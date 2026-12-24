@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="380" viewBox="0 0 720 380" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="middle">
+  <rect width="720" height="380" fill="#f7f4ec"/>
+  <path d="M100 300.0H650" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="90" y="305.0" fill="#6b665c" font-size="12" text-anchor="end">0%</text>
+  <path d="M100 237.5H650" fill="none" stroke="#d9d3c4" stroke-width="1"/>
+  <text x="90" y="242.5" fill="#6b665c" font-size="12" text-anchor="end">25%</text>
+  <path d="M100 175.0H650" fill="none" stroke="#d9d3c4" stroke-width="1"/>
+  <text x="90" y="180.0" fill="#6b665c" font-size="12" text-anchor="end">50%</text>
+  <path d="M100 112.5H650" fill="none" stroke="#d9d3c4" stroke-width="1"/>
+  <text x="90" y="117.5" fill="#6b665c" font-size="12" text-anchor="end">75%</text>
+  <path d="M100 50.0H650" fill="none" stroke="#d9d3c4" stroke-width="1"/>
+  <text x="90" y="55.0" fill="#6b665c" font-size="12" text-anchor="end">100%</text>
+  <path d="M100.0 300v6" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="100.0" y="322" fill="#6b665c" font-size="12">0.1%</text>
+  <path d="M322.0 300v6" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="322.0319247400927" y="322" fill="#6b665c" font-size="12">1%</text>
+  <path d="M477.2 300v6" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="477.2255801384098" y="322" fill="#6b665c" font-size="12">5%</text>
+  <path d="M544.1 300v6" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="544.0638494801854" y="322" fill="#6b665c" font-size="12">10%</text>
+  <path d="M632.4 300v6" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="632.4192355367269" y="322" fill="#6b665c" font-size="12">25%</text>
+  <text x="375.0" y="348" fill="#6b665c" font-size="12">cache size, as a share of 1.2 million titles (log scale)</text>
+  <text x="40" y="32" fill="#6b665c" font-size="12" text-anchor="start">hit rate</text>
+  <polyline points="100.0,167.5 322.0,130.0 477.2,102.5 544.1,90.0 632.4,72.5" fill="none" stroke="#8a8478" stroke-width="1.6" stroke-dasharray="5 4"/>
+  <polyline points="100.0,197.5 322.0,152.5 477.2,120.0 544.1,105.0 632.4,85.0" fill="none" stroke="#0f5c73" stroke-width="2"/>
+  <circle cx="100.0" cy="167.5" r="3.5" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.4"/>
+  <text x="100.0" y="157.5" fill="#6b665c" font-size="11">53</text>
+  <circle cx="322.0" cy="130.0" r="3.5" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.4"/>
+  <text x="322.0319247400927" y="120.0" fill="#6b665c" font-size="11">68</text>
+  <circle cx="477.2" cy="102.5" r="3.5" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.4"/>
+  <text x="477.2255801384098" y="92.5" fill="#6b665c" font-size="11">79</text>
+  <circle cx="544.1" cy="90.0" r="3.5" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.4"/>
+  <text x="544.0638494801854" y="80.0" fill="#6b665c" font-size="11">84</text>
+  <circle cx="632.4" cy="72.5" r="3.5" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.4"/>
+  <text x="632.4192355367269" y="62.5" fill="#6b665c" font-size="11">91</text>
+  <circle cx="100.0" cy="197.5" r="3.5" fill="#0f5c73"/>
+  <text x="100.0" y="217.5" fill="#0f5c73" font-size="11">41</text>
+  <circle cx="322.0" cy="152.5" r="3.5" fill="#0f5c73"/>
+  <text x="322.0319247400927" y="172.5" fill="#0f5c73" font-size="11">59</text>
+  <circle cx="477.2" cy="120.0" r="3.5" fill="#0f5c73"/>
+  <text x="477.2255801384098" y="140.0" fill="#0f5c73" font-size="11">72</text>
+  <circle cx="544.1" cy="105.0" r="3.5" fill="#0f5c73"/>
+  <text x="544.0638494801854" y="125.0" fill="#0f5c73" font-size="11">78</text>
+  <circle cx="632.4" cy="85.0" r="3.5" fill="#0f5c73"/>
+  <text x="632.4192355367269" y="105.0" fill="#0f5c73" font-size="11">86</text>
+  <path d="M120 240h30" fill="none" stroke="#8a8478" stroke-width="1.6" stroke-dasharray="5 4"/>
+  <text x="158" y="245" fill="#6b665c" font-size="12" text-anchor="start">best possible (the top titles)</text>
+  <path d="M120 264h30" fill="none" stroke="#0f5c73" stroke-width="2"/>
+  <text x="158" y="269" fill="#0f5c73" font-size="12" text-anchor="start">LRU, measured</text>
+</svg>

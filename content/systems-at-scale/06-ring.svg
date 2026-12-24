@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="360" viewBox="0 0 720 360" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="middle">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#0f5c73" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+  <rect width="720" height="360" fill="#f7f4ec"/>
+  <circle cx="220" cy="185" r="130" fill="none" stroke="#8a8478" stroke-width="1.4"/>
+  <circle cx="264.5" cy="62.8" r="7" fill="#0f5c73"/>
+  <text x="272.0" y="47.2" fill="#1c1a17" font-size="14">A</text>
+  <circle cx="303.6" cy="284.6" r="7" fill="#0f5c73"/>
+  <text x="317.7" y="306.4" fill="#1c1a17" font-size="14">A</text>
+  <circle cx="92.0" cy="207.6" r="7" fill="#0f5c73"/>
+  <text x="70.3" y="216.4" fill="#1c1a17" font-size="14">A</text>
+  <circle cx="342.2" cy="140.5" r="7" fill="#0f5c73"/>
+  <text x="362.8" y="138.0" fill="#1c1a17" font-size="14">B</text>
+  <circle cx="197.4" cy="313.0" r="7" fill="#0f5c73"/>
+  <text x="193.6" y="339.7" fill="#1c1a17" font-size="14">B</text>
+  <circle cx="120.4" cy="101.4" r="7" fill="#0f5c73"/>
+  <text x="103.6" y="92.3" fill="#1c1a17" font-size="14">B</text>
+  <circle cx="345.6" cy="218.6" r="7" fill="#0f5c73"/>
+  <text x="366.8" y="229.3" fill="#1c1a17" font-size="14">C</text>
+  <circle cx="128.1" cy="276.9" r="7" fill="#0f5c73"/>
+  <text x="112.5" y="297.5" fill="#1c1a17" font-size="14">C</text>
+  <circle cx="186.4" cy="59.4" r="7" fill="#0f5c73"/>
+  <text x="180.7" y="43.2" fill="#1c1a17" font-size="14">C</text>
+  <circle cx="97.8" cy="140.5" r="7" fill="#f7f4ec" stroke="#0f5c73" stroke-width="2"/>
+  <text x="73.4" y="136.6" fill="#0f5c73" font-size="14">D</text>
+  <rect x="290.0" y="105.0" width="10" height="10" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.3"/>
+  <text x="279.4" y="129.6" fill="#1c1a17" font-size="12">k1</text>
+  <path d="M309.2 101.8A122 122 0 0 1 332.3 137.3" fill="none" stroke="#0f5c73" stroke-width="1.6" marker-end="url(#a)"/>
+  <rect x="308.6" y="229.8" width="10" height="10" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.3"/>
+  <text x="294.2" y="228.4" fill="#1c1a17" font-size="12">k2</text>
+  <path d="M325.7 246.0A122 122 0 0 1 303.2 274.2" fill="none" stroke="#0f5c73" stroke-width="1.6" marker-end="url(#a)"/>
+  <rect x="109.6" y="168.9" width="10" height="10" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.3"/>
+  <text x="136.5" y="180.2" fill="#1c1a17" font-size="12">k3</text>
+  <path d="M99.2 168.0A122 122 0 0 1 122.6 111.6" fill="none" stroke="#8a8478" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#m)"/>
+  <path d="M83.3 165.8A138 138 0 0 1 88.0 144.7" fill="none" stroke="#0f5c73" stroke-width="1.6" marker-end="url(#a)"/>
+  <text x="420" y="90" fill="#1c1a17" font-size="13" text-anchor="start">each key belongs to the next</text>
+  <text x="420" y="112" fill="#1c1a17" font-size="13" text-anchor="start">machine point clockwise:</text>
+  <text x="420" y="156" fill="#1c1a17" font-size="13" text-anchor="start">k1 to B, k2 to A, k3 to B</text>
+  <text x="420" y="200" fill="#0f5c73" font-size="13" text-anchor="start">when D joins, it takes only</text>
+  <text x="420" y="222" fill="#0f5c73" font-size="13" text-anchor="start">the arc just before its point:</text>
+  <text x="420" y="244" fill="#0f5c73" font-size="13" text-anchor="start">k3 moves from B to D,</text>
+  <text x="420" y="266" fill="#0f5c73" font-size="13" text-anchor="start">every other key stays put</text>
+</svg>

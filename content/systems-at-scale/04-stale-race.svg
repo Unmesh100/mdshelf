@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="340" viewBox="0 0 720 340" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="middle">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#0f5c73" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+  <rect width="720" height="340" fill="#f7f4ec"/>
+  <text x="24" y="95" fill="#1c1a17" font-size="14" text-anchor="start">reader</text>
+  <path d="M96 90H668" fill="none" stroke="#8a8478" stroke-width="0.8" stroke-dasharray="2 4"/>
+  <text x="24" y="163" fill="#1c1a17" font-size="14" text-anchor="start">writer</text>
+  <path d="M96 158H668" fill="none" stroke="#8a8478" stroke-width="0.8" stroke-dasharray="2 4"/>
+  <text x="24" y="231" fill="#1c1a17" font-size="14" text-anchor="start">cache</text>
+  <path d="M96 226H668" fill="none" stroke="#8a8478" stroke-width="0.8" stroke-dasharray="2 4"/>
+  <text x="150" y="52" fill="#6b665c" font-size="12">t1</text>
+  <text x="262" y="52" fill="#6b665c" font-size="12">t2</text>
+  <text x="374" y="52" fill="#6b665c" font-size="12">t3</text>
+  <text x="486" y="52" fill="#6b665c" font-size="12">t4</text>
+  <text x="598" y="52" fill="#6b665c" font-size="12">t5</text>
+  <rect x="100.0" y="70" width="100" height="40" rx="4" fill="#f7f4ec" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="150" y="87" fill="#1c1a17" font-size="12">misses</text>
+  <text x="150" y="102" fill="#6b665c" font-size="12">token 7</text>
+  <rect x="212.0" y="70" width="100" height="40" rx="4" fill="#f7f4ec" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="262" y="87" fill="#1c1a17" font-size="12">reads v1</text>
+  <text x="262" y="102" fill="#6b665c" font-size="12">then pauses</text>
+  <rect x="324.0" y="138" width="100" height="40" rx="4" fill="#f7f4ec" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="374" y="155" fill="#1c1a17" font-size="12">saves v2</text>
+  <text x="374" y="170" fill="#6b665c" font-size="12">to database</text>
+  <rect x="436.0" y="138" width="100" height="40" rx="4" fill="#f7f4ec" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="486" y="155" fill="#1c1a17" font-size="12">deletes</text>
+  <text x="486" y="170" fill="#6b665c" font-size="12">the entry</text>
+  <rect x="548.0" y="70" width="100" height="40" rx="4" fill="#f7f4ec" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="598" y="87" fill="#1c1a17" font-size="12">fills v1</text>
+  <text x="598" y="102" fill="#6b665c" font-size="12">with token 7</text>
+  <rect x="100.0" y="214" width="448" height="24" rx="4" fill="#d6e7ec" stroke="#8a8478" stroke-width="1"/>
+  <text x="344.0" y="231" fill="#6b665c" font-size="12">empty</text>
+  <path d="M486 178V212" fill="none" stroke="#0f5c73" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M598 110V212" fill="none" stroke="#0f5c73" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="478" y="208" fill="#0f5c73" font-size="11" text-anchor="end">cancels lease 7</text>
+  <rect x="60" y="262" width="600" height="64" rx="4" fill="none" stroke="#8a8478" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="360" y="286" fill="#1c1a17" font-size="13">plain cache-aside: v1 is stored, stale until it expires</text>
+  <text x="360" y="310" fill="#0f5c73" font-size="13">with a lease: the fill is refused; the next read loads v2</text>
+</svg>

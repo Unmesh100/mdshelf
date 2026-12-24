@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="330" viewBox="0 0 720 330" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="middle">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#0f5c73" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+  <rect width="720" height="330" fill="#f7f4ec"/>
+  <rect x="40" y="120" width="130" height="50" rx="25" fill="none" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="105" y="150" fill="#1c1a17">ready</text>
+  <rect x="295" y="120" width="130" height="50" rx="25" fill="none" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="360" y="150" fill="#1c1a17">running</text>
+  <rect x="550" y="120" width="130" height="50" rx="25" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="615" y="150" fill="#1c1a17">done</text>
+  <rect x="295" y="250" width="130" height="50" rx="25" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="360" y="280" fill="#1c1a17">dead</text>
+  <path d="M170 140H291" fill="none" stroke="#0f5c73" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="230" y="132" fill="#6b665c" font-size="12">claimed</text>
+  <path d="M425 145H546" fill="none" stroke="#0f5c73" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="486" y="137" fill="#6b665c" font-size="12">finished</text>
+  <path d="M330 120C300 66 150 66 110 116" fill="none" stroke="#0f5c73" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="220" y="34" fill="#6b665c" font-size="12">transient failure, or lease ran out</text>
+  <text x="220" y="50" fill="#6b665c" font-size="12">(wait, then try again)</text>
+  <path d="M360 170V246" fill="none" stroke="#0f5c73" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="370" y="205" fill="#6b665c" font-size="12" text-anchor="start">attempts used up,</text>
+  <text x="370" y="221" fill="#6b665c" font-size="12" text-anchor="start">or a permanent failure</text>
+  <path d="M295 280C180 290 110 250 105 174" fill="none" stroke="#8a8478" stroke-width="1.5" marker-end="url(#m)"/>
+  <text x="150" y="300" fill="#6b665c" font-size="12">replayed by a person</text>
+</svg>

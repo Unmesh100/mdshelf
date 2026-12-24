@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="290" viewBox="0 0 720 290" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="middle">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#0f5c73" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+  <rect width="720" height="290" fill="#f7f4ec"/>
+  <text x="360" y="34" fill="#6b665c" font-size="13">a title-page read stops at the first layer that has the answer</text>
+  <rect x="26" y="92" width="116" height="52" rx="4" fill="none" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="84.0" y="123" fill="#1c1a17">browser</text>
+  <text x="84.0" y="172" fill="#0f5c73" font-size="13">no request</text>
+  <text x="84.0" y="194" fill="#6b665c" font-size="12">one reader</text>
+  <path d="M142 118H161" fill="none" stroke="#0f5c73" stroke-width="1.5" marker-end="url(#a)"/>
+  <rect x="164" y="92" width="116" height="52" rx="4" fill="none" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="222.0" y="123" fill="#1c1a17">edge cache</text>
+  <text x="222.0" y="172" fill="#0f5c73" font-size="13">5-30 ms</text>
+  <text x="222.0" y="194" fill="#6b665c" font-size="12">one region</text>
+  <path d="M280 118H299" fill="none" stroke="#0f5c73" stroke-width="1.5" marker-end="url(#a)"/>
+  <rect x="302" y="92" width="116" height="52" rx="4" fill="none" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="360.0" y="123" fill="#1c1a17">app memory</text>
+  <text x="360.0" y="172" fill="#0f5c73" font-size="13">&lt; 0.001 ms</text>
+  <text x="360.0" y="194" fill="#6b665c" font-size="12">one process</text>
+  <path d="M418 118H437" fill="none" stroke="#0f5c73" stroke-width="1.5" marker-end="url(#a)"/>
+  <rect x="440" y="92" width="116" height="52" rx="4" fill="none" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="498.0" y="123" fill="#1c1a17">shared cache</text>
+  <text x="498.0" y="172" fill="#0f5c73" font-size="13">0.5-1 ms</text>
+  <text x="498.0" y="194" fill="#6b665c" font-size="12">all servers</text>
+  <path d="M556 118H575" fill="none" stroke="#0f5c73" stroke-width="1.5" marker-end="url(#a)"/>
+  <rect x="578" y="92" width="116" height="52" rx="4" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="636.0" y="123" fill="#1c1a17">database</text>
+  <text x="636.0" y="172" fill="#0f5c73" font-size="13">about 50 ms</text>
+  <text x="636.0" y="194" fill="#6b665c" font-size="12">the truth</text>
+  <text x="153.0" y="82" fill="#6b665c" font-size="11">miss</text>
+  <path d="M36 240H684" fill="none" stroke="#8a8478" stroke-width="1.4" marker-end="url(#m)"/>
+  <path d="M684 240H36" fill="none" stroke="#8a8478" stroke-width="1.4" marker-end="url(#m)"/>
+  <text x="40" y="264" fill="#6b665c" font-size="12" text-anchor="start">faster, cheaper, harder to correct</text>
+  <text x="680" y="264" fill="#6b665c" font-size="12" text-anchor="end">slower, authoritative</text>
+</svg>

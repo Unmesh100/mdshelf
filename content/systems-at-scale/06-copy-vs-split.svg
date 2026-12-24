@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="290" viewBox="0 0 720 290" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="middle">
+  <rect width="720" height="290" fill="#f7f4ec"/>
+  <text x="125" y="34" fill="#1c1a17" font-size="15">copying</text>
+  <rect x="35" y="56" width="180" height="38" rx="4" fill="none" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="125" y="80" fill="#1c1a17" font-size="14">A B C D E F</text>
+  <rect x="35" y="110" width="180" height="38" rx="4" fill="none" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="125" y="134" fill="#1c1a17" font-size="14">A B C D E F</text>
+  <rect x="35" y="164" width="180" height="38" rx="4" fill="none" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="125" y="188" fill="#1c1a17" font-size="14">A B C D E F</text>
+  <text x="125" y="240" fill="#6b665c" font-size="12">every machine has everything:</text>
+  <text x="125" y="258" fill="#6b665c" font-size="12">more reads; survives a loss</text>
+  <text x="360" y="34" fill="#1c1a17" font-size="15">splitting</text>
+  <rect x="270" y="56" width="180" height="38" rx="4" fill="none" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="360" y="80" fill="#1c1a17" font-size="14">A B</text>
+  <rect x="270" y="110" width="180" height="38" rx="4" fill="none" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="360" y="134" fill="#1c1a17" font-size="14">C D</text>
+  <rect x="270" y="164" width="180" height="38" rx="4" fill="none" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="360" y="188" fill="#1c1a17" font-size="14">E F</text>
+  <text x="360" y="240" fill="#6b665c" font-size="12">each machine has one part:</text>
+  <text x="360" y="258" fill="#6b665c" font-size="12">more space; more writes</text>
+  <text x="595" y="34" fill="#1c1a17" font-size="15">both</text>
+  <rect x="490" y="56" width="64" height="38" rx="4" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="522" y="80" fill="#1c1a17" font-size="13">A B</text>
+  <rect x="562" y="56" width="64" height="38" rx="4" fill="none" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="594" y="80" fill="#1c1a17" font-size="13">A B</text>
+  <rect x="634" y="56" width="64" height="38" rx="4" fill="none" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="666" y="80" fill="#1c1a17" font-size="13">A B</text>
+  <rect x="490" y="110" width="64" height="38" rx="4" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="522" y="134" fill="#1c1a17" font-size="13">C D</text>
+  <rect x="562" y="110" width="64" height="38" rx="4" fill="none" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="594" y="134" fill="#1c1a17" font-size="13">C D</text>
+  <rect x="634" y="110" width="64" height="38" rx="4" fill="none" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="666" y="134" fill="#1c1a17" font-size="13">C D</text>
+  <rect x="490" y="164" width="64" height="38" rx="4" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="522" y="188" fill="#1c1a17" font-size="13">E F</text>
+  <rect x="562" y="164" width="64" height="38" rx="4" fill="none" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="594" y="188" fill="#1c1a17" font-size="13">E F</text>
+  <rect x="634" y="164" width="64" height="38" rx="4" fill="none" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="666" y="188" fill="#1c1a17" font-size="13">E F</text>
+  <text x="595" y="240" fill="#6b665c" font-size="12">each part: a leader (shaded)</text>
+  <text x="595" y="258" fill="#6b665c" font-size="12">and two followers</text>
+  <path d="M245 30V270" fill="none" stroke="#8a8478" stroke-width="1" stroke-dasharray="4 4"/>
+  <path d="M478 30V270" fill="none" stroke="#8a8478" stroke-width="1" stroke-dasharray="4 4"/>
+</svg>
