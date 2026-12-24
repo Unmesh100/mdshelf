@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" viewBox="0 0 760 330" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="middle">
+  <rect width="760" height="330" fill="#f7f4ec"/>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2a43c4"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8a8478"/></marker></defs>
+  <line x1="78.0" y1="272.0" x2="578.0" y2="272.0" stroke="#8a8478" stroke-width="0.7"/>
+  <text x="68.0" y="277.0" fill="#6b665c" font-size="13" text-anchor="end">1</text>
+  <line x1="78.0" y1="194.0" x2="578.0" y2="194.0" stroke="#8a8478" stroke-width="0.7" stroke-dasharray="2 4"/>
+  <text x="68.0" y="199.0" fill="#6b665c" font-size="13" text-anchor="end">10^3</text>
+  <line x1="78.0" y1="116.0" x2="578.0" y2="116.0" stroke="#8a8478" stroke-width="0.7" stroke-dasharray="2 4"/>
+  <text x="68.0" y="121.0" fill="#6b665c" font-size="13" text-anchor="end">10^6</text>
+  <line x1="78.0" y1="38.0" x2="578.0" y2="38.0" stroke="#8a8478" stroke-width="0.7" stroke-dasharray="2 4"/>
+  <text x="68.0" y="43.0" fill="#6b665c" font-size="13" text-anchor="end">10^9</text>
+  <text x="78.0" y="292.0" fill="#6b665c" font-size="13" text-anchor="middle">5</text>
+  <text x="178.0" y="292.0" fill="#6b665c" font-size="13" text-anchor="middle">10</text>
+  <text x="278.0" y="292.0" fill="#6b665c" font-size="13" text-anchor="middle">15</text>
+  <text x="378.0" y="292.0" fill="#6b665c" font-size="13" text-anchor="middle">20</text>
+  <text x="478.0" y="292.0" fill="#6b665c" font-size="13" text-anchor="middle">25</text>
+  <text x="578.0" y="292.0" fill="#6b665c" font-size="13" text-anchor="middle">30</text>
+  <text x="328.0" y="314.0" fill="#6b665c" font-size="13" text-anchor="middle">talks; each step up the left-hand scale is ten times more</text>
+  <path d="M78.0 232.9 L178.0 193.7 L278.0 154.6 L378.0 115.5 L478.0 76.3 L578.0 37.2" fill="none" stroke="#1c1a17" stroke-width="2.1"/>
+  <text x="586.0" y="42.2" fill="#1c1a17" font-size="12" text-anchor="start">every subset</text>
+  <path d="M78.0 228.1 L178.0 199.7 L278.0 173.2 L378.0 157.3 L478.0 133.6 L578.0 121.9" fill="none" stroke="#1c1a17" stroke-width="2.1" stroke-dasharray="5 4"/>
+  <text x="586.0" y="126.9" fill="#1c1a17" font-size="12" text-anchor="start">sets without a clash</text>
+  <path d="M78.0 246.0 L178.0 229.0 L278.0 219.4 L378.0 212.8 L478.0 207.6 L578.0 203.4" fill="none" stroke="#2a43c4" stroke-width="2.1" stroke-dasharray="5 4"/>
+  <text x="586.0" y="204.4" fill="#2a43c4" font-size="12" text-anchor="start">table</text>
+  <path d="M78.0 242.2 L178.0 231.9 L278.0 226.0 L378.0 222.1 L478.0 218.6 L578.0 216.1" fill="none" stroke="#2a43c4" stroke-width="2.1"/>
+  <text x="586.0" y="229.1" fill="#2a43c4" font-size="12" text-anchor="start">sort and pass</text>
+</svg>

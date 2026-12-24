@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="270" viewBox="0 0 760 270" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="middle">
+  <rect width="760" height="270" fill="#f7f4ec"/>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2a43c4"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8a8478"/></marker></defs>
+  <text x="195.2" y="26.0" fill="#1c1a17" font-size="14" text-anchor="middle">most people first: 297</text>
+  <rect x="56.0" y="52.4" width="115.2" height="169.6" rx="0" fill="#e6e0d2" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="113.6" y="214.0" fill="#1c1a17" font-size="14" text-anchor="middle">D</text>
+  <text x="171.2" y="240.0" fill="#6b665c" font-size="12" text-anchor="middle">12</text>
+  <rect x="171.2" y="116.0" width="76.8" height="106.0" rx="0" fill="#e6e0d2" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="209.6" y="214.0" fill="#1c1a17" font-size="14" text-anchor="middle">A</text>
+  <text x="248.0" y="240.0" fill="#6b665c" font-size="12" text-anchor="middle">20</text>
+  <rect x="248.0" y="169.0" width="38.4" height="53.0" rx="0" fill="#e6e0d2" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="267.2" y="214.0" fill="#1c1a17" font-size="14" text-anchor="middle">B</text>
+  <text x="286.4" y="240.0" fill="#6b665c" font-size="12" text-anchor="middle">24</text>
+  <rect x="286.4" y="211.4" width="48.0" height="10.6" rx="0" fill="#e6e0d2" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="310.4" y="214.0" fill="#1c1a17" font-size="14" text-anchor="middle">C</text>
+  <text x="334.4" y="240.0" fill="#6b665c" font-size="12" text-anchor="middle">29</text>
+  <text x="56.0" y="240.0" fill="#6b665c" font-size="12" text-anchor="middle">0</text>
+  <text x="48.0" y="62.4" fill="#6b665c" font-size="12" text-anchor="end">16</text>
+  <text x="48.0" y="223.0" fill="#6b665c" font-size="12" text-anchor="end">0</text>
+  <text x="195.2" y="262.0" fill="#6b665c" font-size="12" text-anchor="middle">minutes across, people waiting up</text>
+  <text x="559.2" y="26.0" fill="#2a43c4" font-size="14" text-anchor="middle">fewest minutes per person: 249</text>
+  <rect x="420.0" y="52.4" width="38.4" height="169.6" rx="0" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2"/>
+  <text x="439.2" y="214.0" fill="#1c1a17" font-size="14" text-anchor="middle">B</text>
+  <text x="458.4" y="240.0" fill="#6b665c" font-size="12" text-anchor="middle">4</text>
+  <rect x="458.4" y="94.8" width="76.8" height="127.2" rx="0" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2"/>
+  <text x="496.8" y="214.0" fill="#1c1a17" font-size="14" text-anchor="middle">A</text>
+  <text x="535.2" y="240.0" fill="#6b665c" font-size="12" text-anchor="middle">12</text>
+  <rect x="535.2" y="147.8" width="115.2" height="74.2" rx="0" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2"/>
+  <text x="592.8" y="214.0" fill="#1c1a17" font-size="14" text-anchor="middle">D</text>
+  <text x="650.4" y="240.0" fill="#6b665c" font-size="12" text-anchor="middle">24</text>
+  <rect x="650.4" y="211.4" width="48.0" height="10.6" rx="0" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2"/>
+  <text x="674.4" y="214.0" fill="#1c1a17" font-size="14" text-anchor="middle">C</text>
+  <text x="698.4" y="240.0" fill="#6b665c" font-size="12" text-anchor="middle">29</text>
+  <text x="420.0" y="240.0" fill="#6b665c" font-size="12" text-anchor="middle">0</text>
+  <text x="412.0" y="62.4" fill="#6b665c" font-size="12" text-anchor="end">16</text>
+  <text x="412.0" y="223.0" fill="#6b665c" font-size="12" text-anchor="end">0</text>
+  <text x="559.2" y="262.0" fill="#6b665c" font-size="12" text-anchor="middle">minutes across, people waiting up</text>
+</svg>

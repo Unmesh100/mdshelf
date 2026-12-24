@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" viewBox="0 0 760 330" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="middle">
+  <rect width="760" height="330" fill="#f7f4ec"/>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2a43c4"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8a8478"/></marker></defs>
+  <line x1="40.0" y1="142.0" x2="246.0" y2="142.0" stroke="#1c1a17" stroke-width="1.4"/>
+  <rect x="44.0" y="48.4" width="26.0" height="93.6" rx="0" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.8"/>
+  <text x="57.0" y="43.4" fill="#2a43c4" font-size="11" text-anchor="middle">190</text>
+  <text x="143.0" y="161.0" fill="#2a43c4" font-size="12" text-anchor="middle">190 goes in at place 0</text>
+  <line x1="280.0" y1="142.0" x2="486.0" y2="142.0" stroke="#1c1a17" stroke-width="1.4"/>
+  <rect x="284.0" y="62.8" width="26.0" height="79.2" rx="0" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.8"/>
+  <text x="297.0" y="57.8" fill="#2a43c4" font-size="11" text-anchor="middle">170</text>
+  <rect x="318.0" y="48.4" width="26.0" height="93.6" rx="0" fill="#e6e0d2" stroke="#8a8478" stroke-width="1"/>
+  <text x="331.0" y="43.4" fill="#6b665c" font-size="11" text-anchor="middle">190</text>
+  <text x="383.0" y="161.0" fill="#2a43c4" font-size="12" text-anchor="middle">170 goes in at place 0</text>
+  <line x1="520.0" y1="142.0" x2="726.0" y2="142.0" stroke="#1c1a17" stroke-width="1.4"/>
+  <rect x="524.0" y="62.8" width="26.0" height="79.2" rx="0" fill="#e6e0d2" stroke="#8a8478" stroke-width="1"/>
+  <text x="537.0" y="57.8" fill="#6b665c" font-size="11" text-anchor="middle">170</text>
+  <rect x="558.0" y="77.2" width="26.0" height="64.8" rx="0" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.8"/>
+  <text x="571.0" y="72.2" fill="#2a43c4" font-size="11" text-anchor="middle">150</text>
+  <rect x="592.0" y="48.4" width="26.0" height="93.6" rx="0" fill="#e6e0d2" stroke="#8a8478" stroke-width="1"/>
+  <text x="605.0" y="43.4" fill="#6b665c" font-size="11" text-anchor="middle">190</text>
+  <text x="623.0" y="161.0" fill="#2a43c4" font-size="12" text-anchor="middle">150 goes in at place 1</text>
+  <line x1="40.0" y1="302.0" x2="246.0" y2="302.0" stroke="#1c1a17" stroke-width="1.4"/>
+  <rect x="44.0" y="222.8" width="26.0" height="79.2" rx="0" fill="#e6e0d2" stroke="#8a8478" stroke-width="1"/>
+  <text x="57.0" y="217.8" fill="#6b665c" font-size="11" text-anchor="middle">170</text>
+  <rect x="78.0" y="237.2" width="26.0" height="64.8" rx="0" fill="#e6e0d2" stroke="#8a8478" stroke-width="1"/>
+  <text x="91.0" y="232.2" fill="#6b665c" font-size="11" text-anchor="middle">150</text>
+  <rect x="112.0" y="237.2" width="26.0" height="64.8" rx="0" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.8"/>
+  <text x="125.0" y="232.2" fill="#2a43c4" font-size="11" text-anchor="middle">150</text>
+  <rect x="146.0" y="208.4" width="26.0" height="93.6" rx="0" fill="#e6e0d2" stroke="#8a8478" stroke-width="1"/>
+  <text x="159.0" y="203.4" fill="#6b665c" font-size="11" text-anchor="middle">190</text>
+  <text x="143.0" y="321.0" fill="#2a43c4" font-size="12" text-anchor="middle">150 goes in at place 2</text>
+  <line x1="280.0" y1="302.0" x2="486.0" y2="302.0" stroke="#1c1a17" stroke-width="1.4"/>
+  <rect x="284.0" y="222.8" width="26.0" height="79.2" rx="0" fill="#e6e0d2" stroke="#8a8478" stroke-width="1"/>
+  <text x="297.0" y="217.8" fill="#6b665c" font-size="11" text-anchor="middle">170</text>
+  <rect x="318.0" y="258.8" width="26.0" height="43.2" rx="0" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.8"/>
+  <text x="331.0" y="253.8" fill="#2a43c4" font-size="11" text-anchor="middle">120</text>
+  <rect x="352.0" y="237.2" width="26.0" height="64.8" rx="0" fill="#e6e0d2" stroke="#8a8478" stroke-width="1"/>
+  <text x="365.0" y="232.2" fill="#6b665c" font-size="11" text-anchor="middle">150</text>
+  <rect x="386.0" y="237.2" width="26.0" height="64.8" rx="0" fill="#e6e0d2" stroke="#8a8478" stroke-width="1"/>
+  <text x="399.0" y="232.2" fill="#6b665c" font-size="11" text-anchor="middle">150</text>
+  <rect x="420.0" y="208.4" width="26.0" height="93.6" rx="0" fill="#e6e0d2" stroke="#8a8478" stroke-width="1"/>
+  <text x="433.0" y="203.4" fill="#6b665c" font-size="11" text-anchor="middle">190</text>
+  <text x="383.0" y="321.0" fill="#2a43c4" font-size="12" text-anchor="middle">120 goes in at place 1</text>
+  <line x1="520.0" y1="302.0" x2="726.0" y2="302.0" stroke="#1c1a17" stroke-width="1.4"/>
+  <rect x="524.0" y="222.8" width="26.0" height="79.2" rx="0" fill="#e6e0d2" stroke="#8a8478" stroke-width="1"/>
+  <text x="537.0" y="217.8" fill="#6b665c" font-size="11" text-anchor="middle">170</text>
+  <rect x="558.0" y="258.8" width="26.0" height="43.2" rx="0" fill="#e6e0d2" stroke="#8a8478" stroke-width="1"/>
+  <text x="571.0" y="253.8" fill="#6b665c" font-size="11" text-anchor="middle">120</text>
+  <rect x="592.0" y="237.2" width="26.0" height="64.8" rx="0" fill="#e6e0d2" stroke="#8a8478" stroke-width="1"/>
+  <text x="605.0" y="232.2" fill="#6b665c" font-size="11" text-anchor="middle">150</text>
+  <rect x="626.0" y="237.2" width="26.0" height="64.8" rx="0" fill="#e6e0d2" stroke="#8a8478" stroke-width="1"/>
+  <text x="639.0" y="232.2" fill="#6b665c" font-size="11" text-anchor="middle">150</text>
+  <rect x="660.0" y="208.4" width="26.0" height="93.6" rx="0" fill="#e6e0d2" stroke="#8a8478" stroke-width="1"/>
+  <text x="673.0" y="203.4" fill="#6b665c" font-size="11" text-anchor="middle">190</text>
+  <rect x="694.0" y="266.0" width="26.0" height="36.0" rx="0" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.8"/>
+  <text x="707.0" y="261.0" fill="#2a43c4" font-size="11" text-anchor="middle">110</text>
+  <text x="623.0" y="321.0" fill="#2a43c4" font-size="12" text-anchor="middle">110 goes in at place 5</text>
+</svg>

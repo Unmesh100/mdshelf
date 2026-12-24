@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="276" viewBox="0 0 760 276" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="middle">
+  <rect width="760" height="276" fill="#f7f4ec"/>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2a43c4"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8a8478"/></marker></defs>
+  <text x="96.0" y="30.0" fill="#1c1a17" font-size="14" text-anchor="start">shortest engraving first: 35 hours</text>
+  <text x="86.0" y="63.0" fill="#6b665c" font-size="13" text-anchor="end">engrave</text>
+  <text x="86.0" y="97.0" fill="#6b665c" font-size="13" text-anchor="end">polish</text>
+  <rect x="96.0" y="44.0" width="52.8" height="28.0" rx="0" fill="#e6e0d2" stroke="#8a8478" stroke-width="1"/>
+  <text x="122.4" y="63.0" fill="#1c1a17" font-size="13" text-anchor="middle">B</text>
+  <rect x="148.8" y="78.0" width="140.8" height="28.0" rx="0" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.4"/>
+  <text x="219.2" y="97.0" fill="#1c1a17" font-size="13" text-anchor="middle">B</text>
+  <rect x="148.8" y="44.0" width="70.4" height="28.0" rx="0" fill="#e6e0d2" stroke="#8a8478" stroke-width="1"/>
+  <text x="184.0" y="63.0" fill="#1c1a17" font-size="13" text-anchor="middle">C</text>
+  <rect x="289.6" y="78.0" width="35.2" height="28.0" rx="0" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.4"/>
+  <text x="307.2" y="97.0" fill="#1c1a17" font-size="13" text-anchor="middle">C</text>
+  <rect x="219.2" y="44.0" width="88.0" height="28.0" rx="0" fill="#e6e0d2" stroke="#8a8478" stroke-width="1"/>
+  <text x="263.2" y="63.0" fill="#1c1a17" font-size="13" text-anchor="middle">A</text>
+  <rect x="324.8" y="78.0" width="158.4" height="28.0" rx="0" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.4"/>
+  <text x="404.0" y="97.0" fill="#1c1a17" font-size="13" text-anchor="middle">A</text>
+  <rect x="307.2" y="44.0" width="105.6" height="28.0" rx="0" fill="#e6e0d2" stroke="#8a8478" stroke-width="1"/>
+  <text x="360.0" y="63.0" fill="#1c1a17" font-size="13" text-anchor="middle">D</text>
+  <rect x="483.2" y="78.0" width="17.6" height="28.0" rx="0" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.4"/>
+  <text x="492.0" y="97.0" fill="#1c1a17" font-size="13" text-anchor="middle">D</text>
+  <rect x="412.8" y="44.0" width="140.8" height="28.0" rx="0" fill="#e6e0d2" stroke="#8a8478" stroke-width="1"/>
+  <text x="483.2" y="63.0" fill="#1c1a17" font-size="13" text-anchor="middle">E</text>
+  <rect x="500.8" y="78.0" width="52.8" height="28.0" rx="0" fill="none" stroke="#1c1a17" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <rect x="553.6" y="78.0" width="158.4" height="28.0" rx="0" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.4"/>
+  <text x="632.8" y="97.0" fill="#1c1a17" font-size="13" text-anchor="middle">E</text>
+  <line x1="96.0" y1="110.0" x2="96.0" y2="115.0" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="96.0" y="129.0" fill="#6b665c" font-size="12" text-anchor="middle">0</text>
+  <line x1="184.0" y1="110.0" x2="184.0" y2="115.0" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="184.0" y="129.0" fill="#6b665c" font-size="12" text-anchor="middle">5</text>
+  <line x1="272.0" y1="110.0" x2="272.0" y2="115.0" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="272.0" y="129.0" fill="#6b665c" font-size="12" text-anchor="middle">10</text>
+  <line x1="360.0" y1="110.0" x2="360.0" y2="115.0" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="360.0" y="129.0" fill="#6b665c" font-size="12" text-anchor="middle">15</text>
+  <line x1="448.0" y1="110.0" x2="448.0" y2="115.0" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="448.0" y="129.0" fill="#6b665c" font-size="12" text-anchor="middle">20</text>
+  <line x1="536.0" y1="110.0" x2="536.0" y2="115.0" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="536.0" y="129.0" fill="#6b665c" font-size="12" text-anchor="middle">25</text>
+  <line x1="624.0" y1="110.0" x2="624.0" y2="115.0" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="624.0" y="129.0" fill="#6b665c" font-size="12" text-anchor="middle">30</text>
+  <line x1="712.0" y1="110.0" x2="712.0" y2="115.0" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="712.0" y="129.0" fill="#6b665c" font-size="12" text-anchor="middle">35</text>
+  <text x="96.0" y="158.0" fill="#2a43c4" font-size="14" text-anchor="start">the best order: 32 hours</text>
+  <text x="86.0" y="191.0" fill="#6b665c" font-size="13" text-anchor="end">engrave</text>
+  <text x="86.0" y="225.0" fill="#6b665c" font-size="13" text-anchor="end">polish</text>
+  <rect x="96.0" y="172.0" width="52.8" height="28.0" rx="0" fill="#e6e0d2" stroke="#8a8478" stroke-width="1"/>
+  <text x="122.4" y="191.0" fill="#1c1a17" font-size="13" text-anchor="middle">B</text>
+  <rect x="148.8" y="206.0" width="140.8" height="28.0" rx="0" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.4"/>
+  <text x="219.2" y="225.0" fill="#1c1a17" font-size="13" text-anchor="middle">B</text>
+  <rect x="148.8" y="172.0" width="88.0" height="28.0" rx="0" fill="#e6e0d2" stroke="#8a8478" stroke-width="1"/>
+  <text x="192.8" y="191.0" fill="#1c1a17" font-size="13" text-anchor="middle">A</text>
+  <rect x="289.6" y="206.0" width="158.4" height="28.0" rx="0" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.4"/>
+  <text x="368.8" y="225.0" fill="#1c1a17" font-size="13" text-anchor="middle">A</text>
+  <rect x="236.8" y="172.0" width="140.8" height="28.0" rx="0" fill="#e6e0d2" stroke="#8a8478" stroke-width="1"/>
+  <text x="307.2" y="191.0" fill="#1c1a17" font-size="13" text-anchor="middle">E</text>
+  <rect x="448.0" y="206.0" width="158.4" height="28.0" rx="0" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.4"/>
+  <text x="527.2" y="225.0" fill="#1c1a17" font-size="13" text-anchor="middle">E</text>
+  <rect x="377.6" y="172.0" width="70.4" height="28.0" rx="0" fill="#e6e0d2" stroke="#8a8478" stroke-width="1"/>
+  <text x="412.8" y="191.0" fill="#1c1a17" font-size="13" text-anchor="middle">C</text>
+  <rect x="606.4" y="206.0" width="35.2" height="28.0" rx="0" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.4"/>
+  <text x="624.0" y="225.0" fill="#1c1a17" font-size="13" text-anchor="middle">C</text>
+  <rect x="448.0" y="172.0" width="105.6" height="28.0" rx="0" fill="#e6e0d2" stroke="#8a8478" stroke-width="1"/>
+  <text x="500.8" y="191.0" fill="#1c1a17" font-size="13" text-anchor="middle">D</text>
+  <rect x="641.6" y="206.0" width="17.6" height="28.0" rx="0" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.4"/>
+  <text x="650.4" y="225.0" fill="#1c1a17" font-size="13" text-anchor="middle">D</text>
+  <line x1="96.0" y1="238.0" x2="96.0" y2="243.0" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="96.0" y="257.0" fill="#6b665c" font-size="12" text-anchor="middle">0</text>
+  <line x1="184.0" y1="238.0" x2="184.0" y2="243.0" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="184.0" y="257.0" fill="#6b665c" font-size="12" text-anchor="middle">5</text>
+  <line x1="272.0" y1="238.0" x2="272.0" y2="243.0" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="272.0" y="257.0" fill="#6b665c" font-size="12" text-anchor="middle">10</text>
+  <line x1="360.0" y1="238.0" x2="360.0" y2="243.0" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="360.0" y="257.0" fill="#6b665c" font-size="12" text-anchor="middle">15</text>
+  <line x1="448.0" y1="238.0" x2="448.0" y2="243.0" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="448.0" y="257.0" fill="#6b665c" font-size="12" text-anchor="middle">20</text>
+  <line x1="536.0" y1="238.0" x2="536.0" y2="243.0" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="536.0" y="257.0" fill="#6b665c" font-size="12" text-anchor="middle">25</text>
+  <line x1="624.0" y1="238.0" x2="624.0" y2="243.0" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="624.0" y="257.0" fill="#6b665c" font-size="12" text-anchor="middle">30</text>
+  <line x1="712.0" y1="238.0" x2="712.0" y2="243.0" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="712.0" y="257.0" fill="#6b665c" font-size="12" text-anchor="middle">35</text>
+</svg>

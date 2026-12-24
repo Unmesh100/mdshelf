@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" viewBox="0 0 760 330" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="middle">
+  <rect width="760" height="330" fill="#f7f4ec"/>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2a43c4"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8a8478"/></marker></defs>
+  <line x1="96.0" y1="38.0" x2="96.0" y2="300.0" stroke="#8a8478" stroke-width="0.8" stroke-dasharray="2 4"/>
+  <text x="96.0" y="30.0" fill="#6b665c" font-size="13" text-anchor="middle">0</text>
+  <line x1="158.0" y1="38.0" x2="158.0" y2="300.0" stroke="#8a8478" stroke-width="0.8" stroke-dasharray="2 4"/>
+  <text x="158.0" y="30.0" fill="#6b665c" font-size="13" text-anchor="middle">1</text>
+  <line x1="220.0" y1="38.0" x2="220.0" y2="300.0" stroke="#8a8478" stroke-width="0.8" stroke-dasharray="2 4"/>
+  <text x="220.0" y="30.0" fill="#6b665c" font-size="13" text-anchor="middle">2</text>
+  <line x1="282.0" y1="38.0" x2="282.0" y2="300.0" stroke="#8a8478" stroke-width="0.8" stroke-dasharray="2 4"/>
+  <text x="282.0" y="30.0" fill="#6b665c" font-size="13" text-anchor="middle">3</text>
+  <line x1="344.0" y1="38.0" x2="344.0" y2="300.0" stroke="#8a8478" stroke-width="0.8" stroke-dasharray="2 4"/>
+  <text x="344.0" y="30.0" fill="#6b665c" font-size="13" text-anchor="middle">4</text>
+  <line x1="406.0" y1="38.0" x2="406.0" y2="300.0" stroke="#8a8478" stroke-width="0.8" stroke-dasharray="2 4"/>
+  <text x="406.0" y="30.0" fill="#6b665c" font-size="13" text-anchor="middle">5</text>
+  <line x1="468.0" y1="38.0" x2="468.0" y2="300.0" stroke="#8a8478" stroke-width="0.8" stroke-dasharray="2 4"/>
+  <text x="468.0" y="30.0" fill="#6b665c" font-size="13" text-anchor="middle">6</text>
+  <line x1="530.0" y1="38.0" x2="530.0" y2="300.0" stroke="#8a8478" stroke-width="0.8" stroke-dasharray="2 4"/>
+  <text x="530.0" y="30.0" fill="#6b665c" font-size="13" text-anchor="middle">7</text>
+  <line x1="592.0" y1="38.0" x2="592.0" y2="300.0" stroke="#8a8478" stroke-width="0.8" stroke-dasharray="2 4"/>
+  <text x="592.0" y="30.0" fill="#6b665c" font-size="13" text-anchor="middle">8</text>
+  <line x1="654.0" y1="38.0" x2="654.0" y2="300.0" stroke="#8a8478" stroke-width="0.8" stroke-dasharray="2 4"/>
+  <text x="654.0" y="30.0" fill="#6b665c" font-size="13" text-anchor="middle">9</text>
+  <text x="706.0" y="30.0" fill="#6b665c" font-size="13" text-anchor="middle">clashes</text>
+  <rect x="96.0" y="48.0" width="62.0" height="20.0" rx="4" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.8"/>
+  <text x="706.0" y="63.0" fill="#2a43c4" font-size="13" text-anchor="middle">2</text>
+  <rect x="96.0" y="76.0" width="124.0" height="20.0" rx="4" fill="#e6e0d2" stroke="#8a8478" stroke-width="1"/>
+  <text x="706.0" y="91.0" fill="#1c1a17" font-size="13" text-anchor="middle">3</text>
+  <rect x="96.0" y="104.0" width="186.0" height="20.0" rx="4" fill="#e6e0d2" stroke="#8a8478" stroke-width="1"/>
+  <text x="706.0" y="119.0" fill="#1c1a17" font-size="13" text-anchor="middle">3</text>
+  <rect x="158.0" y="132.0" width="186.0" height="20.0" rx="4" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.8"/>
+  <text x="706.0" y="147.0" fill="#2a43c4" font-size="13" text-anchor="middle">3</text>
+  <rect x="282.0" y="160.0" width="186.0" height="20.0" rx="4" fill="#e6e0d2" stroke="#1c1a17" stroke-width="1.8" stroke-dasharray="5 3"/>
+  <text x="706.0" y="175.0" fill="#1c1a17" font-size="13" text-anchor="middle">2</text>
+  <rect x="344.0" y="188.0" width="186.0" height="20.0" rx="4" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.8"/>
+  <text x="706.0" y="203.0" fill="#2a43c4" font-size="13" text-anchor="middle">3</text>
+  <rect x="468.0" y="216.0" width="124.0" height="20.0" rx="4" fill="#e6e0d2" stroke="#8a8478" stroke-width="1"/>
+  <text x="706.0" y="231.0" fill="#1c1a17" font-size="13" text-anchor="middle">3</text>
+  <rect x="468.0" y="244.0" width="186.0" height="20.0" rx="4" fill="#e6e0d2" stroke="#8a8478" stroke-width="1"/>
+  <text x="706.0" y="259.0" fill="#1c1a17" font-size="13" text-anchor="middle">3</text>
+  <rect x="530.0" y="272.0" width="124.0" height="20.0" rx="4" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.8"/>
+  <text x="706.0" y="287.0" fill="#2a43c4" font-size="13" text-anchor="middle">2</text>
+  <text x="375.0" y="320.0" fill="#6b665c" font-size="13" text-anchor="middle">dashed: the rule's pick; it clashes with two of the best four</text>
+</svg>
