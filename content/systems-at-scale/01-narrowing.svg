@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="350" viewBox="0 0 720 350" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="middle">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#0f5c73" stroke-width="1.6"/></marker></defs>
+  <rect width="720" height="350" fill="#f7f4ec"/>
+  <text x="600" y="30" fill="#8a8478" font-size="12">set aside</text>
+  <rect x="20" y="40" width="460" height="48" rx="4" fill="none" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="250" y="69" fill="#1c1a17">a tool-lending service</text>
+  <rect x="50" y="100" width="400" height="48" rx="4" fill="none" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="250" y="129" fill="#1c1a17">finding tools or payments?</text>
+  <text x="505" y="129" fill="#8a8478" font-size="12" text-anchor="start">payments, deposits</text>
+  <path d="M505 125H635" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <rect x="80" y="160" width="340" height="48" rx="4" fill="none" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="250" y="189" fill="#1c1a17">how many, and where?</text>
+  <text x="505" y="189" fill="#8a8478" font-size="12" text-anchor="start">many regions, sharding</text>
+  <path d="M505 185H664" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <rect x="110" y="220" width="280" height="48" rx="4" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="250" y="249" fill="#1c1a17" font-size="13">same drill, same day?</text>
+  <text x="505" y="249" fill="#0f5c73" font-size="12" text-anchor="start">found: the hard part</text>
+  <path d="M250 268V296" fill="none" stroke="#0f5c73" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="250" y="322" fill="#0f5c73">one city, one database, one booking rule</text>
+</svg>

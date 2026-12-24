@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="400" viewBox="0 0 720 400" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="middle">
+  <rect width="720" height="400" fill="#f7f4ec"/>
+  <path d="M302 42V354" fill="none" stroke="#8a8478" stroke-width="1" stroke-dasharray="3 4"/>
+  <text x="302" y="34" fill="#8a8478" font-size="12">1 ns</text>
+  <path d="M422 42V354" fill="none" stroke="#8a8478" stroke-width="1" stroke-dasharray="3 4"/>
+  <text x="422" y="34" fill="#8a8478" font-size="12">1 µs</text>
+  <path d="M542 42V354" fill="none" stroke="#8a8478" stroke-width="1" stroke-dasharray="3 4"/>
+  <text x="542" y="34" fill="#8a8478" font-size="12">1 ms</text>
+  <path d="M662 42V354" fill="none" stroke="#8a8478" stroke-width="1" stroke-dasharray="3 4"/>
+  <text x="662" y="34" fill="#8a8478" font-size="12">1 s</text>
+  <text x="252" y="71" fill="#1c1a17" font-size="13" text-anchor="end">processor cache read</text>
+  <rect x="262" y="56" width="40" height="20" fill="#c9c2b3"/>
+  <text x="308" y="71" fill="#6b665c" font-size="12" text-anchor="start">1 ns</text>
+  <text x="252" y="105" fill="#1c1a17" font-size="13" text-anchor="end">main memory read</text>
+  <rect x="262" y="90" width="120" height="20" fill="#0f5c73"/>
+  <text x="388" y="105" fill="#0f5c73" font-size="12" text-anchor="start">100 ns</text>
+  <text x="252" y="139" fill="#1c1a17" font-size="13" text-anchor="end">1 MB from memory</text>
+  <rect x="262" y="124" width="228" height="20" fill="#c9c2b3"/>
+  <text x="496" y="139" fill="#6b665c" font-size="12" text-anchor="start">50 µs</text>
+  <text x="252" y="173" fill="#1c1a17" font-size="13" text-anchor="end">SSD random read</text>
+  <rect x="262" y="158" width="240" height="20" fill="#0f5c73"/>
+  <text x="508" y="173" fill="#0f5c73" font-size="12" text-anchor="start">100 µs</text>
+  <text x="252" y="207" fill="#1c1a17" font-size="13" text-anchor="end">round trip, same building</text>
+  <rect x="262" y="192" width="268" height="20" fill="#c9c2b3"/>
+  <text x="536" y="207" fill="#6b665c" font-size="12" text-anchor="start">500 µs</text>
+  <text x="252" y="241" fill="#1c1a17" font-size="13" text-anchor="end">1 MB from SSD</text>
+  <rect x="262" y="226" width="280" height="20" fill="#c9c2b3"/>
+  <text x="548" y="241" fill="#6b665c" font-size="12" text-anchor="start">1 ms</text>
+  <text x="252" y="275" fill="#1c1a17" font-size="13" text-anchor="end">spinning-disk seek</text>
+  <rect x="262" y="260" width="320" height="20" fill="#c9c2b3"/>
+  <text x="588" y="275" fill="#6b665c" font-size="12" text-anchor="start">10 ms</text>
+  <text x="252" y="309" fill="#1c1a17" font-size="13" text-anchor="end">round trip, one continent</text>
+  <rect x="262" y="294" width="339.1" height="20" fill="#c9c2b3"/>
+  <text x="607.1" y="309" fill="#6b665c" font-size="12" text-anchor="start">30 ms</text>
+  <text x="252" y="343" fill="#1c1a17" font-size="13" text-anchor="end">round trip, between continents</text>
+  <rect x="262" y="328" width="367" height="20" fill="#0f5c73"/>
+  <text x="635" y="343" fill="#0f5c73" font-size="12" text-anchor="start">150 ms</text>
+  <text x="360" y="382" fill="#8a8478" font-size="12">each dashed line is 1,000 times the one before; dark bars: the three rows to remember</text>
+</svg>

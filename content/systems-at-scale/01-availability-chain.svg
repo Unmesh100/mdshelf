@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="360" viewBox="0 0 720 360" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="middle">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#0f5c73" stroke-width="1.6"/></marker></defs>
+  <rect width="720" height="360" fill="#f7f4ec"/>
+  <text x="30" y="34" fill="#0f5c73" text-anchor="start">in a row: every part must be up</text>
+  <rect x="30" y="50" width="120" height="56" rx="4" fill="none" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="90" y="74" fill="#1c1a17">balancer</text><text x="90" y="94" fill="#6b665c" font-size="13">99.95%</text>
+  <rect x="180" y="50" width="120" height="56" rx="4" fill="none" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="240" y="74" fill="#1c1a17">app</text><text x="240" y="94" fill="#6b665c" font-size="13">99.9%</text>
+  <rect x="330" y="50" width="120" height="56" rx="4" fill="none" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="390" y="74" fill="#1c1a17">database</text><text x="390" y="94" fill="#6b665c" font-size="13">99.9%</text>
+  <rect x="480" y="50" width="120" height="56" rx="4" fill="none" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="540" y="74" fill="#1c1a17">payments</text><text x="540" y="94" fill="#6b665c" font-size="13">99.5%</text>
+  <path d="M150 78H176" fill="none" stroke="#0f5c73" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M300 78H326" fill="none" stroke="#0f5c73" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M450 78H476" fill="none" stroke="#0f5c73" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="660" y="83" fill="#0f5c73">= 99.25%</text>
+  <text x="315" y="136" fill="#8a8478" font-size="12">multiply: 0.9995 x 0.999 x 0.999 x 0.995, about 5.4 hours down a month</text>
+  <path d="M30 160H690" fill="none" stroke="#8a8478" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="30" y="190" fill="#0f5c73" text-anchor="start">side by side: any copy will do</text>
+  <rect x="130" y="242" width="120" height="50" rx="4" fill="none" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="190" y="272" fill="#1c1a17">app</text>
+  <rect x="330" y="207" width="120" height="50" rx="4" fill="none" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="390" y="229" fill="#1c1a17">copy A</text><text x="390" y="247" fill="#6b665c" font-size="13">99.9%</text>
+  <rect x="330" y="277" width="120" height="50" rx="4" fill="none" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="390" y="299" fill="#1c1a17">copy B</text><text x="390" y="317" fill="#6b665c" font-size="13">99.9%</text>
+  <path d="M250 260L326 234" fill="none" stroke="#0f5c73" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M250 274L326 300" fill="none" stroke="#0f5c73" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="560" y="262" fill="#0f5c73">= 99.9999%</text>
+  <text x="560" y="284" fill="#8a8478" font-size="12">1 - 0.001 x 0.001</text>
+  <text x="560" y="304" fill="#8a8478" font-size="12">if they fail independently</text>
+</svg>

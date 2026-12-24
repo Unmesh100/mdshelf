@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="210" viewBox="0 0 720 210" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="middle">
+  <rect width="720" height="210" fill="#f7f4ec"/>
+  <text x="360" y="30" fill="#1c1a17">one 45-minute design interview</text>
+  <text x="89.8" y="58" fill="#0f5c73" font-size="12">this chapter</text>
+  <rect x="40" y="68" width="99.6" height="56" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="89.8" y="101" fill="#1c1a17">questions</text>
+  <rect x="139.6" y="68" width="71.1" height="56" fill="none" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="175.1" y="101" fill="#1c1a17" font-size="13">numbers</text>
+  <rect x="210.7" y="68" width="184.9" height="56" fill="none" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="303.1" y="101" fill="#1c1a17">high-level design</text>
+  <rect x="395.6" y="68" width="213.3" height="56" fill="none" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="502.2" y="101" fill="#1c1a17">deep dives</text>
+  <rect x="608.9" y="68" width="71.1" height="56" fill="none" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="644.4" y="101" fill="#1c1a17" font-size="13">wrap-up</text>
+  <path d="M40 124v8M139.6 124v8M210.7 124v8M395.6 124v8M608.9 124v8M680 124v8" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <g fill="#8a8478" font-size="12">
+    <text x="40" y="148">0</text>
+    <text x="139.6" y="148">7</text>
+    <text x="210.7" y="148">12</text>
+    <text x="395.6" y="148">25</text>
+    <text x="608.9" y="148">40</text>
+    <text x="680" y="148">45 min</text>
+  </g>
+  <g fill="#8a8478" font-size="12">
+    <text x="89.8" y="184">the sheet</text>
+    <text x="175.1" y="184">Chapter 2</text>
+    <text x="303.1" y="184">boxes and arrows</text>
+    <text x="502.2" y="184">the awkward part</text>
+    <text x="644.4" y="184">risks</text>
+  </g>
+</svg>

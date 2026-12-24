@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="400" viewBox="0 0 720 400" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="middle">
+  <rect width="720" height="400" fill="#f7f4ec"/>
+  <text x="360" y="30" fill="#1c1a17">index on (shop, due_date); today is 03-05</text>
+  <rect x="250" y="62" width="170" height="24" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="335" y="79" fill="#1c1a17" font-size="14">S01   03-02</text>
+  <circle cx="442" cy="74" r="5" fill="#0f5c73"/>
+  <rect x="250" y="86" width="170" height="24" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="335" y="103" fill="#1c1a17" font-size="14">S01   03-04</text>
+  <circle cx="442" cy="98" r="5" fill="#0f5c73"/>
+  <rect x="250" y="110" width="170" height="24" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="335" y="127" fill="#1c1a17" font-size="14">S01   03-07</text>
+  <rect x="250" y="134" width="170" height="24" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="335" y="151" fill="#1c1a17" font-size="14">S01   03-09</text>
+  <rect x="250" y="158" width="170" height="24" fill="#d6e7ec" stroke="#8a8478" stroke-width="1"/>
+  <text x="335" y="175" fill="#1c1a17" font-size="14">S02   03-01</text>
+  <circle cx="442" cy="170" r="5" fill="#0f5c73"/>
+  <rect x="250" y="182" width="170" height="24" fill="#d6e7ec" stroke="#8a8478" stroke-width="1"/>
+  <text x="335" y="199" fill="#1c1a17" font-size="14">S02   03-03</text>
+  <circle cx="442" cy="194" r="5" fill="#0f5c73"/>
+  <rect x="250" y="206" width="170" height="24" fill="#d6e7ec" stroke="#8a8478" stroke-width="1"/>
+  <text x="335" y="223" fill="#1c1a17" font-size="14">S02   03-04</text>
+  <circle cx="442" cy="218" r="5" fill="#0f5c73"/>
+  <rect x="250" y="230" width="170" height="24" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="335" y="247" fill="#1c1a17" font-size="14">S02   03-08</text>
+  <rect x="250" y="254" width="170" height="24" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="335" y="271" fill="#1c1a17" font-size="14">S03   03-03</text>
+  <circle cx="442" cy="266" r="5" fill="#0f5c73"/>
+  <rect x="250" y="278" width="170" height="24" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="335" y="295" fill="#1c1a17" font-size="14">S03   03-06</text>
+  <rect x="250" y="302" width="170" height="24" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="335" y="319" fill="#1c1a17" font-size="14">S03   03-10</text>
+  <rect x="250" y="326" width="170" height="24" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="335" y="343" fill="#1c1a17" font-size="14">S03   03-12</text>
+  <path d="M250 158h170" fill="none" stroke="#1c1a17" stroke-width="1.6"/>
+  <path d="M250 254h170" fill="none" stroke="#1c1a17" stroke-width="1.6"/>
+  <path d="M238 160h-8v68h8" fill="none" stroke="#0f5c73" stroke-width="1.6"/>
+  <text x="222" y="190" fill="#0f5c73" font-size="12" text-anchor="end">late in S02:</text>
+  <text x="222" y="206" fill="#0f5c73" font-size="12" text-anchor="end">one run, 3 read</text>
+  <path d="M464 64h8v284h-8" fill="none" stroke="#8a8478" stroke-width="1.4"/>
+  <text x="484" y="202" fill="#1c1a17" font-size="12" text-anchor="start">late anywhere:</text>
+  <text x="484" y="218" fill="#1c1a17" font-size="12" text-anchor="start">scattered, so all 12 read</text>
+  <text x="360" y="384" fill="#8a8478" font-size="12">dots: due before today; shaded: the one range the shop query reads</text>
+</svg>
