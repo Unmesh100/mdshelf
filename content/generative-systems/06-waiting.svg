@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="320" viewBox="0 0 720 320" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#46337f" stroke-width="1.6"/></marker></defs>
+<rect width="720" height="320" fill="#f7f4ec"/>
+<path d="M70.0 270.0L665.0 270.0" stroke="#8a8478" stroke-width="1.5" fill="none"/>
+<path d="M70.0 270.0L70.0 40.0" stroke="#8a8478" stroke-width="1.5" fill="none"/>
+<text x="62.0" y="274.0" fill="#6b665c" font-size="12" text-anchor="end">0</text>
+<text x="62.0" y="202.0" fill="#6b665c" font-size="12" text-anchor="end">20</text>
+<text x="62.0" y="130.0" fill="#6b665c" font-size="12" text-anchor="end">40</text>
+<text x="62.0" y="58.0" fill="#6b665c" font-size="12" text-anchor="end">60</text>
+<text x="70.0" y="290.0" fill="#6b665c" font-size="12" text-anchor="middle">0</text>
+<text x="217.5" y="290.0" fill="#6b665c" font-size="12" text-anchor="middle">300</text>
+<text x="365.0" y="290.0" fill="#6b665c" font-size="12" text-anchor="middle">600</text>
+<text x="512.5" y="290.0" fill="#6b665c" font-size="12" text-anchor="middle">900</text>
+<text x="660.0" y="290.0" fill="#6b665c" font-size="12" text-anchor="middle">1,200</text>
+<path d="M70.0 208.8L665.0 208.8" stroke="#8a8478" stroke-width="1.2" fill="none" stroke-dasharray="4 4"/>
+<text x="76.0" y="202.8" fill="#6b665c" font-size="12" text-anchor="start">17 s: what is left of 20 after checks</text>
+<path d="M106.9 226.8L131.5 226.8L156.0 226.8L180.6 226.8L205.2 226.8L229.8 226.8L254.4 226.8L279.0 223.9L303.5 219.1L328.1 215.0L352.7 211.3L377.3 207.8L401.9 204.3L426.5 200.7L451.0 196.3L475.6 190.7L500.2 182.5L524.8 171.7L549.4 157.4L574.0 133.2L598.5 86.9" stroke="#46337f" stroke-width="2.2" fill="none"/>
+<text x="463.3" y="82.8" fill="#46337f" font-size="13" text-anchor="middle">one machine per design</text>
+<path d="M106.9 256.5L131.5 252.9L156.0 251.0L180.6 249.9L205.2 249.2L229.8 248.5L254.4 246.3L279.0 244.2L303.5 242.3L328.1 240.4L352.7 238.3L377.3 235.3L401.9 232.1L426.5 228.4L451.0 223.8L475.6 217.5L500.2 209.1L524.8 198.5L549.4 184.4L574.0 160.4L598.5 113.1" stroke="#1c1a17" stroke-width="2.2" fill="none" stroke-dasharray="6 4"/>
+<text x="443.7" y="259.2" fill="#1c1a17" font-size="13" text-anchor="middle">split over four machines</text>
+<text x="76.0" y="34.0" fill="#6b665c" font-size="12" text-anchor="start">seconds within which 95% of designs are finished</text>
+<text x="365.0" y="312.0" fill="#6b665c" font-size="12" text-anchor="middle">designs an hour, four machines</text>
+</svg>

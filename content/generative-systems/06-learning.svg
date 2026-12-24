@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="330" viewBox="0 0 720 330" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#46337f" stroke-width="1.6"/></marker></defs>
+<rect width="720" height="330" fill="#f7f4ec"/>
+<path d="M80.0 270.0L700.0 270.0" stroke="#8a8478" stroke-width="1.5" fill="none"/>
+<path d="M80.0 270.0L80.0 40.0" stroke="#8a8478" stroke-width="1.5" fill="none"/>
+<text x="72.0" y="274.0" fill="#6b665c" font-size="12" text-anchor="end">0</text>
+<text x="72.0" y="219.0" fill="#6b665c" font-size="12" text-anchor="end">0.2</text>
+<text x="72.0" y="164.0" fill="#6b665c" font-size="12" text-anchor="end">0.4</text>
+<text x="72.0" y="109.0" fill="#6b665c" font-size="12" text-anchor="end">0.6</text>
+<text x="72.0" y="54.0" fill="#6b665c" font-size="12" text-anchor="end">0.8</text>
+<rect x="111.0" y="58.2" width="24.0" height="211.8" fill="#e3def0" stroke="#8a8478" stroke-width="1"/>
+<rect x="138.0" y="143.5" width="24.0" height="126.5" fill="#46337f"/>
+<rect x="165.0" y="268.5" width="24.0" height="1.5" fill="#1c1a17"/>
+<text x="150.0" y="290.0" fill="#6b665c" font-size="12" text-anchor="middle">1–50</text>
+<rect x="231.0" y="201.8" width="24.0" height="68.2" fill="#e3def0" stroke="#8a8478" stroke-width="1"/>
+<rect x="258.0" y="255.7" width="24.0" height="14.3" fill="#46337f"/>
+<rect x="285.0" y="268.5" width="24.0" height="1.5" fill="#1c1a17"/>
+<text x="270.0" y="290.0" fill="#6b665c" font-size="12" text-anchor="middle">51–150</text>
+<rect x="351.0" y="231.5" width="24.0" height="38.5" fill="#e3def0" stroke="#8a8478" stroke-width="1"/>
+<rect x="378.0" y="242.8" width="24.0" height="27.2" fill="#46337f"/>
+<rect x="405.0" y="248.0" width="24.0" height="22.0" fill="#1c1a17"/>
+<text x="390.0" y="290.0" fill="#6b665c" font-size="12" text-anchor="middle">151–300</text>
+<rect x="471.0" y="233.4" width="24.0" height="36.6" fill="#e3def0" stroke="#8a8478" stroke-width="1"/>
+<rect x="498.0" y="244.2" width="24.0" height="25.8" fill="#46337f"/>
+<rect x="525.0" y="246.6" width="24.0" height="23.4" fill="#1c1a17"/>
+<text x="510.0" y="290.0" fill="#6b665c" font-size="12" text-anchor="middle">301–500</text>
+<rect x="591.0" y="258.4" width="24.0" height="11.5" fill="#e3def0" stroke="#8a8478" stroke-width="1"/>
+<rect x="618.0" y="266.4" width="24.0" height="3.6" fill="#46337f"/>
+<rect x="645.0" y="268.1" width="24.0" height="1.9" fill="#1c1a17"/>
+<text x="630.0" y="290.0" fill="#6b665c" font-size="12" text-anchor="middle">501–1,000</text>
+<text x="390.0" y="312.0" fill="#6b665c" font-size="12" text-anchor="middle">noise level t, from faint to almost pure noise</text>
+<rect x="440.0" y="50.0" width="14.0" height="14.0" fill="#e3def0" stroke="#8a8478" stroke-width="1"/>
+<text x="462.0" y="62.0" fill="#6b665c" font-size="13" text-anchor="start">after 10,000 rounds</text>
+<rect x="440.0" y="72.0" width="14.0" height="14.0" fill="#46337f"/>
+<text x="462.0" y="84.0" fill="#6b665c" font-size="13" text-anchor="start">after 60,000 rounds</text>
+<rect x="440.0" y="94.0" width="14.0" height="14.0" fill="#1c1a17"/>
+<text x="462.0" y="106.0" fill="#6b665c" font-size="13" text-anchor="start">the best possible guesser</text>
+<text x="86.0" y="34.0" fill="#6b665c" font-size="12" text-anchor="start">average squared error of the noise guess</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="340" viewBox="0 0 720 340" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#46337f" stroke-width="1.6"/></marker></defs>
+<rect width="720" height="340" fill="#f7f4ec"/>
+<path d="M80.0 280.0L665.0 280.0" stroke="#8a8478" stroke-width="1.5" fill="none"/>
+<path d="M80.0 280.0L80.0 50.0" stroke="#8a8478" stroke-width="1.5" fill="none"/>
+<text x="72.0" y="284.0" fill="#6b665c" font-size="12" text-anchor="end">0%</text>
+<text x="72.0" y="229.0" fill="#6b665c" font-size="12" text-anchor="end">25%</text>
+<text x="72.0" y="174.0" fill="#6b665c" font-size="12" text-anchor="end">50%</text>
+<text x="72.0" y="119.0" fill="#6b665c" font-size="12" text-anchor="end">75%</text>
+<text x="72.0" y="64.0" fill="#6b665c" font-size="12" text-anchor="end">100%</text>
+<text x="80.0" y="300.0" fill="#6b665c" font-size="12" text-anchor="middle">0</text>
+<text x="196.0" y="300.0" fill="#6b665c" font-size="12" text-anchor="middle">0.2</text>
+<text x="312.0" y="300.0" fill="#6b665c" font-size="12" text-anchor="middle">0.4</text>
+<text x="428.0" y="300.0" fill="#6b665c" font-size="12" text-anchor="middle">0.6</text>
+<text x="544.0" y="300.0" fill="#6b665c" font-size="12" text-anchor="middle">0.8</text>
+<text x="660.0" y="300.0" fill="#6b665c" font-size="12" text-anchor="middle">1</text>
+<text x="370.0" y="324.0" fill="#6b665c" font-size="12" text-anchor="middle">strength</text>
+<path d="M80.0 60.0L109.0 60.0L138.0 60.0L167.0 60.0L196.0 60.0L225.0 60.0L254.0 60.0L283.0 60.0L312.0 61.5L341.0 62.9L370.0 75.4L399.0 87.9L428.0 102.5L457.0 121.6L486.0 136.3L515.0 145.1L544.0 156.1L573.0 159.7L602.0 163.4L631.0 169.3L660.0 172.2" stroke="#46337f" stroke-width="2.2" fill="none"/>
+<path d="M80.0 60.0L109.0 60.0L138.0 60.0L167.0 60.0L196.0 60.7L225.0 64.4L254.0 72.5L283.0 88.6L312.0 109.1L341.0 123.1L370.0 145.8L399.0 166.3L428.0 183.2L457.0 203.7L486.0 211.1L515.0 221.3L544.0 218.4L573.0 214.0L602.0 213.3L631.0 214.0L660.0 214.0" stroke="#1c1a17" stroke-width="2.2" fill="none"/>
+<path d="M80.0 60.0L109.0 60.0L138.0 60.7L167.0 71.0L196.0 81.3L225.0 98.9L254.0 118.7L283.0 128.9L312.0 140.7L341.0 148.7L370.0 154.6L399.0 156.8L428.0 167.1L457.0 168.5L486.0 167.1L515.0 167.8L544.0 167.1L573.0 164.1L602.0 164.9L631.0 166.3L660.0 164.9" stroke="#6b665c" stroke-width="2.2" fill="none" stroke-dasharray="5 4"/>
+<text x="439.6" y="90.8" fill="#46337f" font-size="13" text-anchor="start">sky still night</text>
+<text x="355.5" y="124.9" fill="#6b665c" font-size="13" text-anchor="middle"></text>
+<text x="312.0" y="207.4" fill="#1c1a17" font-size="13" text-anchor="end">shape still a house</text>
+<text x="486.0" y="189.8" fill="#6b665c" font-size="13" text-anchor="start">window still lit</text>
+</svg>
