@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" viewBox="0 0 760 330" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="middle">
+  <rect width="760" height="330" fill="#f7f4ec"/>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2a43c4"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8a8478"/></marker></defs>
+  <line x1="379.5" y1="57.0" x2="205.5" y2="93.0" stroke="#8a8478" stroke-width="1.3"/>
+  <line x1="379.5" y1="57.0" x2="553.5" y2="93.0" stroke="#8a8478" stroke-width="1.3"/>
+  <line x1="205.5" y1="127.0" x2="118.5" y2="163.0" stroke="#8a8478" stroke-width="1.3"/>
+  <line x1="205.5" y1="127.0" x2="292.5" y2="163.0" stroke="#8a8478" stroke-width="1.3"/>
+  <line x1="553.5" y1="127.0" x2="466.5" y2="163.0" stroke="#8a8478" stroke-width="1.3"/>
+  <line x1="553.5" y1="127.0" x2="640.5" y2="163.0" stroke="#8a8478" stroke-width="1.3"/>
+  <line x1="118.5" y1="197.0" x2="75.0" y2="233.0" stroke="#8a8478" stroke-width="1.3"/>
+  <line x1="118.5" y1="197.0" x2="162.0" y2="233.0" stroke="#8a8478" stroke-width="1.3"/>
+  <line x1="292.5" y1="197.0" x2="249.0" y2="233.0" stroke="#8a8478" stroke-width="1.3"/>
+  <line x1="292.5" y1="197.0" x2="336.0" y2="233.0" stroke="#8a8478" stroke-width="1.3"/>
+  <line x1="466.5" y1="197.0" x2="423.0" y2="233.0" stroke="#8a8478" stroke-width="1.3"/>
+  <line x1="466.5" y1="197.0" x2="510.0" y2="233.0" stroke="#8a8478" stroke-width="1.3"/>
+  <line x1="640.5" y1="197.0" x2="597.0" y2="233.0" stroke="#8a8478" stroke-width="1.3"/>
+  <line x1="640.5" y1="197.0" x2="684.0" y2="233.0" stroke="#8a8478" stroke-width="1.3"/>
+  <rect x="50.0" y="233.0" width="50.0" height="34.0" rx="5" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.3"/>
+  <text x="75.0" y="255.0" fill="#1c1a17" font-size="15" text-anchor="middle">31</text>
+  <rect x="137.0" y="233.0" width="50.0" height="34.0" rx="5" fill="#dfe3f7" stroke="#2a43c4" stroke-width="2"/>
+  <text x="162.0" y="255.0" fill="#1c1a17" font-size="15" text-anchor="middle">28</text>
+  <rect x="224.0" y="233.0" width="50.0" height="34.0" rx="5" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.3"/>
+  <text x="249.0" y="255.0" fill="#1c1a17" font-size="15" text-anchor="middle">35</text>
+  <rect x="311.0" y="233.0" width="50.0" height="34.0" rx="5" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.3"/>
+  <text x="336.0" y="255.0" fill="#1c1a17" font-size="15" text-anchor="middle">40</text>
+  <rect x="398.0" y="233.0" width="50.0" height="34.0" rx="5" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.3"/>
+  <text x="423.0" y="255.0" fill="#1c1a17" font-size="15" text-anchor="middle">26</text>
+  <rect x="485.0" y="233.0" width="50.0" height="34.0" rx="5" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.3"/>
+  <text x="510.0" y="255.0" fill="#1c1a17" font-size="15" text-anchor="middle">33</text>
+  <rect x="572.0" y="233.0" width="50.0" height="34.0" rx="5" fill="#dfe3f7" stroke="#2a43c4" stroke-width="2"/>
+  <text x="597.0" y="255.0" fill="#1c1a17" font-size="15" text-anchor="middle">38</text>
+  <rect x="659.0" y="233.0" width="50.0" height="34.0" rx="5" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.3"/>
+  <text x="684.0" y="255.0" fill="#1c1a17" font-size="15" text-anchor="middle">30</text>
+  <rect x="615.5" y="163.0" width="50.0" height="34.0" rx="5" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.3"/>
+  <text x="640.5" y="185.0" fill="#1c1a17" font-size="15" text-anchor="middle">30</text>
+  <text x="670.5" y="172.0" fill="#6b665c" font-size="11" text-anchor="start">#7</text>
+  <rect x="441.5" y="163.0" width="50.0" height="34.0" rx="5" fill="#dfe3f7" stroke="#2a43c4" stroke-width="2"/>
+  <text x="466.5" y="185.0" fill="#1c1a17" font-size="15" text-anchor="middle">26</text>
+  <text x="496.5" y="172.0" fill="#6b665c" font-size="11" text-anchor="start">#6</text>
+  <rect x="267.5" y="163.0" width="50.0" height="34.0" rx="5" fill="#dfe3f7" stroke="#2a43c4" stroke-width="2"/>
+  <text x="292.5" y="185.0" fill="#1c1a17" font-size="15" text-anchor="middle">35</text>
+  <text x="322.5" y="172.0" fill="#6b665c" font-size="11" text-anchor="start">#5</text>
+  <rect x="93.5" y="163.0" width="50.0" height="34.0" rx="5" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.3"/>
+  <text x="118.5" y="185.0" fill="#1c1a17" font-size="15" text-anchor="middle">28</text>
+  <text x="148.5" y="172.0" fill="#6b665c" font-size="11" text-anchor="start">#4</text>
+  <rect x="528.5" y="93.0" width="50.0" height="34.0" rx="5" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.3"/>
+  <text x="553.5" y="115.0" fill="#1c1a17" font-size="15" text-anchor="middle">26</text>
+  <text x="583.5" y="102.0" fill="#6b665c" font-size="11" text-anchor="start">#3</text>
+  <rect x="180.5" y="93.0" width="50.0" height="34.0" rx="5" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.3"/>
+  <text x="205.5" y="115.0" fill="#1c1a17" font-size="15" text-anchor="middle">28</text>
+  <text x="235.5" y="102.0" fill="#6b665c" font-size="11" text-anchor="start">#2</text>
+  <rect x="354.5" y="23.0" width="50.0" height="34.0" rx="5" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.3"/>
+  <text x="379.5" y="45.0" fill="#1c1a17" font-size="15" text-anchor="middle">26</text>
+  <text x="409.5" y="32.0" fill="#6b665c" font-size="11" text-anchor="start">#1</text>
+  <text x="75.0" y="290.0" fill="#6b665c" font-size="12" text-anchor="middle">bridge 0</text>
+  <text x="162.0" y="290.0" fill="#1c1a17" font-size="12" text-anchor="middle">bridge 1</text>
+  <text x="249.0" y="290.0" fill="#1c1a17" font-size="12" text-anchor="middle">bridge 2</text>
+  <text x="336.0" y="290.0" fill="#1c1a17" font-size="12" text-anchor="middle">bridge 3</text>
+  <text x="423.0" y="290.0" fill="#1c1a17" font-size="12" text-anchor="middle">bridge 4</text>
+  <text x="510.0" y="290.0" fill="#1c1a17" font-size="12" text-anchor="middle">bridge 5</text>
+  <text x="597.0" y="290.0" fill="#1c1a17" font-size="12" text-anchor="middle">bridge 6</text>
+  <text x="684.0" y="290.0" fill="#6b665c" font-size="12" text-anchor="middle">bridge 7</text>
+  <line x1="130.0" y1="302.0" x2="629.0" y2="302.0" stroke="#2a43c4" stroke-width="2.4"/>
+  <text x="379.5" y="322.0" fill="#2a43c4" font-size="13" text-anchor="middle">asked for: bridges 1 to 6</text>
+</svg>
