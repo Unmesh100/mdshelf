@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="300" viewBox="0 0 740 300" font-family="ui-monospace, Menlo, monospace" font-size="14">
+  <rect width="740" height="300" fill="#f7f4ec"/>
+  <text x="140.0" y="64.0" fill="#1c1a17" font-size="13" text-anchor="end">new servers</text>
+  <text x="140.0" y="124.0" fill="#1c1a17" font-size="13" text-anchor="end">shared cache</text>
+  <text x="140.0" y="184.0" fill="#1c1a17" font-size="13" text-anchor="end">old servers</text>
+  <rect x="150.0" y="48.0" width="111.0" height="26.0" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="205.5" y="65.0" fill="#1c1a17" font-size="12" text-anchor="middle">write format 4</text>
+  <text x="269.0" y="65.0" fill="#6b665c" font-size="12" text-anchor="start">rolled back at 14:10</text>
+  <rect x="150.0" y="108.0" width="488.4" height="26.0" fill="#f3dfd3" stroke="#a3431f" stroke-width="1.5"/>
+  <text x="394.2" y="125.0" fill="#1c1a17" font-size="12" text-anchor="middle">format 4 entries still in the cache</text>
+  <rect x="638.4" y="108.0" width="66.6" height="26.0" fill="none" stroke="#8a8478" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <text x="671.7" y="125.0" fill="#6b665c" font-size="12" text-anchor="middle">cold</text>
+  <rect x="183.3" y="168.0" width="455.1" height="26.0" fill="none" stroke="#a3431f" stroke-width="1.5"/>
+  <text x="410.8" y="185.0" fill="#a3431f" font-size="12" text-anchor="middle">errors on costumes in the new format</text>
+  <path d="M261.0 74.0L261.0 104.0" fill="none" stroke="#8a8478" stroke-width="1" stroke-dasharray="3 3"/>
+  <path d="M638.4 134.0L638.4 232.0" fill="none" stroke="#8a8478" stroke-width="1" stroke-dasharray="3 3"/>
+  <path d="M150.0 232.0L710.0 232.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <path d="M150.0 232.0L150.0 238.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="150.0" y="254.0" fill="#6b665c" font-size="12" text-anchor="middle">14:00</text>
+  <path d="M261.0 232.0L261.0 238.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="261.0" y="254.0" fill="#6b665c" font-size="12" text-anchor="middle">14:10</text>
+  <path d="M427.5 232.0L427.5 238.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="427.5" y="254.0" fill="#6b665c" font-size="12" text-anchor="middle">14:25</text>
+  <path d="M638.4 232.0L638.4 238.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="638.4" y="254.0" fill="#6b665c" font-size="12" text-anchor="middle">14:44</text>
+  <path d="M705.0 232.0L705.0 238.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="705.0" y="254.0" fill="#6b665c" font-size="12" text-anchor="middle">14:50</text>
+  <text x="261.0" y="272.0" fill="#6b665c" font-size="12" text-anchor="middle">rollback</text>
+  <text x="427.5" y="272.0" fill="#6b665c" font-size="12" text-anchor="middle">restart</text>
+  <text x="638.4" y="272.0" fill="#6b665c" font-size="12" text-anchor="middle">entries deleted</text>
+</svg>

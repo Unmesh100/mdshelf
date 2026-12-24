@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="250" viewBox="0 0 720 250" font-family="ui-monospace, Menlo, monospace" font-size="14">
+  <rect width="720" height="250" fill="#f7f4ec"/>
+  <rect x="60.0" y="40.0" width="564.0" height="34.0" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="342.0" y="62.0" fill="#1c1a17" font-size="13" text-anchor="middle">shared cache keeps it for 60 min</text>
+  <rect x="624.0" y="92.0" width="30.0" height="34.0" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="614.0" y="114.0" fill="#1c1a17" font-size="12" text-anchor="end">edge copies it at 59:59, keeps it 1 min</text>
+  <rect x="654.0" y="144.0" width="30.0" height="34.0" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="644.0" y="166.0" fill="#1c1a17" font-size="12" text-anchor="end">browser copies that at 60:59, keeps it 1 min</text>
+  <path d="M624.0 74.0L624.0 92.0" fill="none" stroke="#8a8478" stroke-width="1" stroke-dasharray="3 3"/>
+  <path d="M654.0 126.0L654.0 144.0" fill="none" stroke="#8a8478" stroke-width="1" stroke-dasharray="3 3"/>
+  <path d="M60.0 205.0L690.0 205.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <path d="M60.0 205.0L60.0 211.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="60.0" y="226.0" fill="#6b665c" font-size="12" text-anchor="middle">0</text>
+  <path d="M624.0 205.0L624.0 211.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="624.0" y="226.0" fill="#6b665c" font-size="12" text-anchor="middle">60</text>
+  <path d="M654.0 205.0L654.0 211.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="654.0" y="226.0" fill="#6b665c" font-size="12" text-anchor="middle">61</text>
+  <path d="M684.0 205.0L684.0 211.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="684.0" y="226.0" fill="#6b665c" font-size="12" text-anchor="middle">62</text>
+  <text x="60.0" y="30.0" fill="#6b665c" font-size="12" text-anchor="start">value read from the database</text>
+  <text x="350.0" y="243.0" fill="#6b665c" font-size="12" text-anchor="middle">age of what the reader sees, in minutes (the last two are drawn wider)</text>
+</svg>

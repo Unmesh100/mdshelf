@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="280" viewBox="0 0 740 280" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#9c7420" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="280" fill="#f7f4ec"/>
+<text x="24" y="34" text-anchor="start" font-size="13" fill="#1c1a17">two edits</text>
+<rect x="130" y="12" width="96" height="34" rx="17" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5"/>
+<text x="178" y="34" text-anchor="middle" font-size="13" fill="#1c1a17">dirty</text>
+<rect x="330" y="12" width="96" height="34" rx="17" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5"/>
+<text x="378" y="34" text-anchor="middle" font-size="13" fill="#1c1a17">cleaning</text>
+<rect x="530" y="12" width="96" height="34" rx="17" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5"/>
+<text x="578" y="34" text-anchor="middle" font-size="13" fill="#1c1a17">clean</text>
+<path d="M226 29H326" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M426 29H526" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="276" y="21" text-anchor="middle" font-size="12" fill="#6b665c">e1</text>
+<text x="476" y="21" text-anchor="middle" font-size="12" fill="#6b665c">e2</text>
+<path d="M24 68H716" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="24" y="104" text-anchor="start" font-size="13" fill="#1c1a17">newer only</text>
+<rect x="330" y="82" width="96" height="34" rx="17" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5"/>
+<text x="378" y="104" text-anchor="middle" font-size="13" fill="#1c1a17">cleaning</text>
+<rect x="530" y="82" width="96" height="34" rx="17" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5"/>
+<text x="578" y="104" text-anchor="middle" font-size="13" fill="#1c1a17">clean</text>
+<path d="M426 99H526" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="24" y="146" text-anchor="start" font-size="13" fill="#1c1a17">server has</text>
+<rect x="130" y="124" width="96" height="34" rx="17" fill="#e7cf94" stroke="#9c7420" stroke-width="1.5"/>
+<text x="178" y="146" text-anchor="middle" font-size="13" fill="#1c1a17">dirty</text>
+<path d="M226 141C290 141 300 130 344 120" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)" stroke-dasharray="4 3"/>
+<text x="400" y="152" text-anchor="start" font-size="12" fill="#6b665c">not equal: a clash with nobody</text>
+<path d="M24 176H716" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="24" y="212" text-anchor="start" font-size="13" fill="#1c1a17">folded</text>
+<rect x="130" y="190" width="96" height="34" rx="17" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5"/>
+<text x="178" y="212" text-anchor="middle" font-size="13" fill="#1c1a17">dirty</text>
+<rect x="530" y="190" width="96" height="34" rx="17" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5"/>
+<text x="578" y="212" text-anchor="middle" font-size="13" fill="#1c1a17">clean</text>
+<path d="M226 207H526" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="24" y="254" text-anchor="start" font-size="13" fill="#1c1a17">server has</text>
+<rect x="130" y="232" width="96" height="34" rx="17" fill="#e7cf94" stroke="#9c7420" stroke-width="1.5"/>
+<text x="178" y="254" text-anchor="middle" font-size="13" fill="#1c1a17">dirty</text>
+<text x="246" y="254" text-anchor="start" font-size="12" fill="#6b665c">equal: the edit applies</text>
+</svg>

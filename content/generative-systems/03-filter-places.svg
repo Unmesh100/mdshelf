@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="280" viewBox="0 0 720 280" font-family="ui-monospace, Menlo, monospace">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#46337f" stroke-width="1.6"/></marker></defs>
+<rect width="720" height="280" fill="#f7f4ec"/>
+<text x="30.0" y="36.0" font-size="12.5" fill="#1c1a17" text-anchor="start">filter after: take the top five, then remove</text>
+<text x="30.0" y="146.0" font-size="12.5" fill="#1c1a17" text-anchor="start">filter inside: only passages the driver may see compete</text>
+<rect x="30.0" y="50.0" width="56.0" height="34.0" rx="0" fill="#cfcabd" stroke="#8a8478" stroke-width="1.5"/>
+<text x="58.0" y="72.0" font-size="13" fill="#1c1a17" text-anchor="middle">1</text>
+<rect x="96.0" y="50.0" width="56.0" height="34.0" rx="0" fill="#cfcabd" stroke="#8a8478" stroke-width="1.5"/>
+<text x="124.0" y="72.0" font-size="13" fill="#1c1a17" text-anchor="middle">2</text>
+<rect x="162.0" y="50.0" width="56.0" height="34.0" rx="0" fill="#cfcabd" stroke="#8a8478" stroke-width="1.5"/>
+<text x="190.0" y="72.0" font-size="13" fill="#1c1a17" text-anchor="middle">3</text>
+<rect x="228.0" y="50.0" width="56.0" height="34.0" rx="0" fill="#cfcabd" stroke="#8a8478" stroke-width="1.5"/>
+<text x="256.0" y="72.0" font-size="13" fill="#1c1a17" text-anchor="middle">4</text>
+<rect x="294.0" y="50.0" width="56.0" height="34.0" rx="0" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/>
+<text x="322.0" y="72.0" font-size="13" fill="#1c1a17" text-anchor="middle">5</text>
+<rect x="360.0" y="50.0" width="56.0" height="34.0" rx="0" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/>
+<text x="388.0" y="72.0" font-size="13" fill="#1c1a17" text-anchor="middle">6</text>
+<rect x="426.0" y="50.0" width="56.0" height="34.0" rx="0" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/>
+<text x="454.0" y="72.0" font-size="13" fill="#1c1a17" text-anchor="middle">7</text>
+<rect x="492.0" y="50.0" width="56.0" height="34.0" rx="0" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/>
+<text x="520.0" y="72.0" font-size="13" fill="#1c1a17" text-anchor="middle">8</text>
+<rect x="558.0" y="50.0" width="56.0" height="34.0" rx="0" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/>
+<text x="586.0" y="72.0" font-size="13" fill="#1c1a17" text-anchor="middle">9</text>
+<rect x="624.0" y="50.0" width="56.0" height="34.0" rx="0" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/>
+<text x="652.0" y="72.0" font-size="13" fill="#1c1a17" text-anchor="middle">10</text>
+<path d="M30 92v8H350v-8" fill="none" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="190.0" y="117.0" font-size="12" fill="#1c1a17" text-anchor="middle">top five: one is left for the driver</text>
+<rect x="30.0" y="160.0" width="56.0" height="34.0" rx="0" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/>
+<text x="58.0" y="182.0" font-size="13" fill="#1c1a17" text-anchor="middle">5</text>
+<rect x="96.0" y="160.0" width="56.0" height="34.0" rx="0" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/>
+<text x="124.0" y="182.0" font-size="13" fill="#1c1a17" text-anchor="middle">6</text>
+<rect x="162.0" y="160.0" width="56.0" height="34.0" rx="0" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/>
+<text x="190.0" y="182.0" font-size="13" fill="#1c1a17" text-anchor="middle">7</text>
+<rect x="228.0" y="160.0" width="56.0" height="34.0" rx="0" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/>
+<text x="256.0" y="182.0" font-size="13" fill="#1c1a17" text-anchor="middle">8</text>
+<rect x="294.0" y="160.0" width="56.0" height="34.0" rx="0" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/>
+<text x="322.0" y="182.0" font-size="13" fill="#1c1a17" text-anchor="middle">9</text>
+<rect x="360.0" y="160.0" width="56.0" height="34.0" rx="0" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/>
+<text x="388.0" y="182.0" font-size="13" fill="#1c1a17" text-anchor="middle">10</text>
+<path d="M30 202v8H350v-8" fill="none" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="190.0" y="227.0" font-size="12" fill="#1c1a17" text-anchor="middle">top five: five are left</text>
+<rect x="30.0" y="248.0" width="14.0" height="14.0" rx="0" fill="#cfcabd" stroke="#8a8478" stroke-width="1.5"/>
+<text x="52.0" y="260.0" font-size="12" fill="#6b665c" text-anchor="start">managers only</text>
+<rect x="190.0" y="248.0" width="14.0" height="14.0" rx="0" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/>
+<text x="212.0" y="260.0" font-size="12" fill="#6b665c" text-anchor="start">drivers may read</text>
+<text x="380.0" y="260.0" font-size="12" fill="#6b665c" text-anchor="start">number: place in the full ranking</text>
+</svg>

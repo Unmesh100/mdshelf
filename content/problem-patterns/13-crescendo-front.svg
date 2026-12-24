@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="380" viewBox="0 0 760 380" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="middle">
+  <rect width="760" height="380" fill="#f7f4ec"/>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2a43c4"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8a8478"/></marker></defs>
+  <line x1="100.0" y1="320.0" x2="708.4" y2="320.0" stroke="#e3dccb" stroke-width="1"/>
+  <text x="90.0" y="324.0" fill="#6b665c" font-size="12" text-anchor="end">0</text>
+  <line x1="100.0" y1="280.5" x2="708.4" y2="280.5" stroke="#e3dccb" stroke-width="1"/>
+  <text x="90.0" y="284.5" fill="#6b665c" font-size="12" text-anchor="end">5</text>
+  <line x1="100.0" y1="241.0" x2="708.4" y2="241.0" stroke="#e3dccb" stroke-width="1"/>
+  <text x="90.0" y="245.0" fill="#6b665c" font-size="12" text-anchor="end">10</text>
+  <line x1="100.0" y1="201.5" x2="708.4" y2="201.5" stroke="#e3dccb" stroke-width="1"/>
+  <text x="90.0" y="205.5" fill="#6b665c" font-size="12" text-anchor="end">15</text>
+  <line x1="100.0" y1="162.0" x2="708.4" y2="162.0" stroke="#e3dccb" stroke-width="1"/>
+  <text x="90.0" y="166.0" fill="#6b665c" font-size="12" text-anchor="end">20</text>
+  <line x1="100.0" y1="122.5" x2="708.4" y2="122.5" stroke="#e3dccb" stroke-width="1"/>
+  <text x="90.0" y="126.5" fill="#6b665c" font-size="12" text-anchor="end">25</text>
+  <line x1="100.0" y1="83.0" x2="708.4" y2="83.0" stroke="#e3dccb" stroke-width="1"/>
+  <text x="90.0" y="87.0" fill="#6b665c" font-size="12" text-anchor="end">30</text>
+  <line x1="100.0" y1="43.5" x2="708.4" y2="43.5" stroke="#e3dccb" stroke-width="1"/>
+  <text x="90.0" y="47.5" fill="#6b665c" font-size="12" text-anchor="end">35</text>
+  <text x="178.0" y="340.0" fill="#6b665c" font-size="12" text-anchor="middle">3</text>
+  <text x="256.0" y="340.0" fill="#6b665c" font-size="12" text-anchor="middle">4</text>
+  <text x="334.0" y="340.0" fill="#6b665c" font-size="12" text-anchor="middle">5</text>
+  <text x="412.0" y="340.0" fill="#6b665c" font-size="12" text-anchor="middle">6</text>
+  <text x="490.0" y="340.0" fill="#6b665c" font-size="12" text-anchor="middle">7</text>
+  <text x="568.0" y="340.0" fill="#6b665c" font-size="12" text-anchor="middle">8</text>
+  <text x="646.0" y="340.0" fill="#6b665c" font-size="12" text-anchor="middle">9</text>
+  <line x1="100.0" y1="320.0" x2="708.4" y2="320.0" stroke="#8a8478" stroke-width="1.2"/>
+  <line x1="100.0" y1="320.0" x2="100.0" y2="43.5" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="404.2" y="364.0" fill="#6b665c" font-size="13" text-anchor="middle">loudness of the last piece</text>
+  <text x="30.0" y="22.0" fill="#6b665c" font-size="13" text-anchor="start">total applause</text>
+  <path d="M178.0 320.0 L178.0 264.7 L334.0 264.7 L334.0 248.9 L412.0 248.9 L412.0 225.2 L490.0 225.2 L490.0 130.4 L568.0 130.4 L568.0 98.8 L646.0 98.8 L646.0 59.3 L708.4 59.3" fill="none" stroke="#2a43c4" stroke-width="1.6" stroke-dasharray="5 4"/>
+  <circle cx="256.0" cy="272.6" r="6" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.8"/>
+  <text x="267.0" y="287.6" fill="#6b665c" font-size="12" text-anchor="start">6, dominated</text>
+  <circle cx="490.0" cy="130.4" r="6" fill="#2a43c4" stroke="#2a43c4" stroke-width="1.8"/>
+  <text x="480.0" y="121.4" fill="#1c1a17" font-size="13" text-anchor="end">24</text>
+  <circle cx="178.0" cy="264.7" r="6" fill="#2a43c4" stroke="#2a43c4" stroke-width="1.8"/>
+  <text x="168.0" y="255.7" fill="#1c1a17" font-size="13" text-anchor="end">7</text>
+  <circle cx="334.0" cy="248.9" r="6" fill="#2a43c4" stroke="#2a43c4" stroke-width="1.8"/>
+  <text x="324.0" y="239.9" fill="#1c1a17" font-size="13" text-anchor="end">9</text>
+  <circle cx="568.0" cy="98.8" r="6" fill="#2a43c4" stroke="#2a43c4" stroke-width="1.8"/>
+  <text x="558.0" y="89.8" fill="#1c1a17" font-size="13" text-anchor="end">28</text>
+  <circle cx="412.0" cy="225.2" r="6" fill="#2a43c4" stroke="#2a43c4" stroke-width="1.8"/>
+  <text x="402.0" y="216.2" fill="#1c1a17" font-size="13" text-anchor="end">12</text>
+  <circle cx="490.0" cy="154.1" r="6" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.8"/>
+  <text x="501.0" y="159.1" fill="#6b665c" font-size="12" text-anchor="start">21, dominated</text>
+  <circle cx="646.0" cy="59.3" r="6" fill="#2a43c4" stroke="#2a43c4" stroke-width="1.8"/>
+  <text x="636.0" y="50.3" fill="#1c1a17" font-size="13" text-anchor="end">33</text>
+</svg>

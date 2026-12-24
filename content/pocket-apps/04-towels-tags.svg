@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="280" viewBox="0 0 740 280" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#9c7420" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="280" fill="#f7f4ec"/>
+<text x="100" y="94" text-anchor="middle" font-size="13" fill="#1c1a17">at 9:00</text>
+<rect x="20" y="104" width="160" height="42" rx="4" fill="none" stroke="#9c7420" stroke-width="1.5"/>
+<text x="34" y="131" text-anchor="start" font-size="13" fill="#1c1a17">70 towels</text>
+<text x="166" y="131" text-anchor="end" font-size="12" fill="#9c7420">open</text>
+<text x="360" y="36" text-anchor="middle" font-size="13" fill="#1c1a17">Mia, 10:05</text>
+<rect x="270" y="46" width="180" height="42" rx="4" fill="none" stroke="#9c7420" stroke-width="1.5"/>
+<text x="284" y="73" text-anchor="start" font-size="13" fill="#6b665c">70 towels</text>
+<text x="436" y="73" text-anchor="end" font-size="12" fill="#6b665c">done</text>
+<path d="M282 69H364" fill="none" stroke="#6b665c" stroke-width="1.5"/>
+<text x="360" y="148" text-anchor="middle" font-size="13" fill="#1c1a17">front desk</text>
+<rect x="270" y="158" width="180" height="70" rx="4" fill="none" stroke="#9c7420" stroke-width="1.5"/>
+<text x="284" y="185" text-anchor="start" font-size="13" fill="#6b665c">70 towels</text>
+<text x="436" y="185" text-anchor="end" font-size="12" fill="#6b665c">done</text>
+<path d="M282 181H364" fill="none" stroke="#6b665c" stroke-width="1.5"/>
+<text x="284" y="213" text-anchor="start" font-size="13" fill="#1c1a17">77 towels</text>
+<text x="436" y="213" text-anchor="end" font-size="12" fill="#9c7420">open</text>
+<text x="630" y="86" text-anchor="middle" font-size="13" fill="#1c1a17">merged</text>
+<rect x="540" y="96" width="180" height="70" rx="4" fill="none" stroke="#9c7420" stroke-width="1.5"/>
+<text x="554" y="123" text-anchor="start" font-size="13" fill="#6b665c">70 towels</text>
+<text x="706" y="123" text-anchor="end" font-size="12" fill="#6b665c">done</text>
+<path d="M552 119H634" fill="none" stroke="#6b665c" stroke-width="1.5"/>
+<text x="554" y="151" text-anchor="start" font-size="13" fill="#1c1a17">77 towels</text>
+<text x="706" y="151" text-anchor="end" font-size="12" fill="#9c7420">open</text>
+<path d="M180 118C225 110 225 70 266 68" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M180 130C225 138 225 190 266 192" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M450 68C500 70 500 112 536 120" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M450 192C500 190 500 148 536 140" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="630" y="206" text-anchor="middle" font-size="12" fill="#6b665c">towels still needed</text>
+<text x="360" y="262" text-anchor="middle" font-size="12" fill="#6b665c">a removal names what it has seen</text>
+</svg>

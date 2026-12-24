@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="320" viewBox="0 0 740 320" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#9c7420" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="320" fill="#f7f4ec"/>
+<text x="20" y="95" text-anchor="start" font-size="13" fill="#1c1a17">phone</text>
+<path d="M100 90H720" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="20" y="205" text-anchor="start" font-size="13" fill="#1c1a17">server</text>
+<path d="M100 200H720" fill="none" stroke="#8a8478" stroke-width="1"/>
+<circle cx="130" cy="90" r="5" fill="#9c7420" stroke="none" stroke-width="1.5"/>
+<text x="130" y="40" text-anchor="middle" font-size="12" fill="#1c1a17">taps +3</text>
+<text x="130" y="56" text-anchor="middle" font-size="12" fill="#6b665c">shows 3</text>
+<path d="M190 90L240 194" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="176" y="74" text-anchor="middle" font-size="12" fill="#1c1a17">add 3</text>
+<circle cx="242" cy="200" r="5" fill="#9c7420" stroke="none" stroke-width="1.5"/>
+<text x="242" y="224" text-anchor="middle" font-size="12" fill="#1c1a17">holds 3</text>
+<path d="M242 200L284 128" fill="none" stroke="#9c7420" stroke-width="1.5" stroke-dasharray="5 4"/>
+<path d="M282 115L294 127M294 115L282 127" fill="none" stroke="#1c1a17" stroke-width="2"/>
+<text x="302" y="132" text-anchor="start" font-size="12" fill="#6b665c">answer lost</text>
+<path d="M400 90L430 194" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M432 200L464 97" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="400" y="74" text-anchor="middle" font-size="12" fill="#1c1a17">pull</text>
+<text x="456" y="158" text-anchor="start" font-size="12" fill="#1c1a17">it is 3</text>
+<circle cx="466" cy="90" r="5" fill="#9c7420" stroke="none" stroke-width="1.5"/>
+<rect x="424" y="26" width="130" height="40" rx="4" fill="#e7cf94" stroke="#9c7420" stroke-width="1.5"/>
+<text x="489" y="43" text-anchor="middle" font-size="12" fill="#1c1a17">shows 6:</text>
+<text x="489" y="58" text-anchor="middle" font-size="12" fill="#1c1a17">3 pulled + 3</text>
+<path d="M600 90L630 194" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M632 200L664 97" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="596" y="74" text-anchor="middle" font-size="12" fill="#1c1a17">add 3 again</text>
+<text x="656" y="158" text-anchor="start" font-size="12" fill="#1c1a17">done</text>
+<circle cx="666" cy="90" r="5" fill="#9c7420" stroke="none" stroke-width="1.5"/>
+<text x="680" y="60" text-anchor="middle" font-size="12" fill="#1c1a17">shows 3</text>
+<path d="M466 262H666" fill="none" stroke="#9c7420" stroke-width="2"/>
+<path d="M466 256V268M666 256V268" fill="none" stroke="#9c7420" stroke-width="2"/>
+<text x="566" y="284" text-anchor="middle" font-size="12" fill="#6b665c">wrong on the screen</text>
+<text x="566" y="302" text-anchor="middle" font-size="12" fill="#6b665c">never wrong on the server</text>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="330" viewBox="0 0 740 330" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#9c7420" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="330" fill="#f7f4ec"/>
+<text x="110" y="28" text-anchor="middle" font-size="12" fill="#6b665c">wave 1</text>
+<text x="330" y="28" text-anchor="middle" font-size="12" fill="#6b665c">wave 2</text>
+<text x="560" y="28" text-anchor="middle" font-size="12" fill="#6b665c">wave 3</text>
+<rect x="45" y="80" width="130" height="32" rx="4" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5"/>
+<text x="110" y="101" text-anchor="middle" font-size="13" fill="#1c1a17">job</text>
+<rect x="265" y="40" width="130" height="32" rx="4" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5"/>
+<text x="330" y="61" text-anchor="middle" font-size="13" fill="#1c1a17">task 1</text>
+<path d="M177 96C220 96 220 56 261 56" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="265" y="80" width="130" height="32" rx="4" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5"/>
+<text x="330" y="101" text-anchor="middle" font-size="13" fill="#1c1a17">task 2</text>
+<path d="M177 96C220 96 220 96 261 96" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="265" y="120" width="130" height="32" rx="4" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5"/>
+<text x="330" y="141" text-anchor="middle" font-size="13" fill="#1c1a17">task 3</text>
+<path d="M177 96C220 96 220 136 261 136" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="495" y="80" width="130" height="32" rx="4" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5"/>
+<text x="560" y="101" text-anchor="middle" font-size="13" fill="#1c1a17">photo</text>
+<path d="M397 96H491" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M24 170H716" fill="none" stroke="#8a8478" stroke-width="1"/>
+<rect x="45" y="222" width="130" height="32" rx="4" fill="none" stroke="#8a8478" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="110" y="243" text-anchor="middle" font-size="13" fill="#6b665c">job</text>
+<rect x="265" y="182" width="130" height="32" rx="4" fill="none" stroke="#8a8478" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="330" y="203" text-anchor="middle" font-size="13" fill="#6b665c">task 1</text>
+<path d="M177 238C220 238 220 198 261 198" fill="none" stroke="#8a8478" stroke-width="1.5" marker-end="url(#a)" stroke-dasharray="5 4"/>
+<rect x="265" y="222" width="130" height="32" rx="4" fill="none" stroke="#8a8478" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="330" y="243" text-anchor="middle" font-size="13" fill="#6b665c">task 2</text>
+<path d="M177 238C220 238 220 238 261 238" fill="none" stroke="#8a8478" stroke-width="1.5" marker-end="url(#a)" stroke-dasharray="5 4"/>
+<rect x="265" y="262" width="130" height="32" rx="4" fill="none" stroke="#8a8478" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="330" y="283" text-anchor="middle" font-size="13" fill="#6b665c">task 3</text>
+<path d="M177 238C220 238 220 278 261 278" fill="none" stroke="#8a8478" stroke-width="1.5" marker-end="url(#a)" stroke-dasharray="5 4"/>
+<rect x="495" y="222" width="130" height="32" rx="4" fill="none" stroke="#8a8478" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="560" y="243" text-anchor="middle" font-size="13" fill="#6b665c">photo</text>
+<path d="M397 238H491" fill="none" stroke="#8a8478" stroke-width="1.5" marker-end="url(#a)" stroke-dasharray="5 4"/>
+<path d="M102 196L118 212M118 196L102 212" fill="none" stroke="#1c1a17" stroke-width="2"/>
+<text x="110" y="280" text-anchor="middle" font-size="12" fill="#6b665c">refused:</text>
+<text x="110" y="296" text-anchor="middle" font-size="12" fill="#6b665c">floor closed</text>
+<text x="560" y="290" text-anchor="middle" font-size="12" fill="#6b665c">one notice, one draft</text>
+</svg>

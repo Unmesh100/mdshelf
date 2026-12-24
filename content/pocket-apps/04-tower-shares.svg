@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="340" viewBox="0 0 740 340" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#9c7420" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="340" fill="#f7f4ec"/>
+<path d="M70 40V280H560" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="60" y="284" text-anchor="end" font-size="12" fill="#6b665c">0</text>
+<path d="M70 280.0H560" fill="none" stroke="#ddd6c4" stroke-width="1"/>
+<text x="60" y="204" text-anchor="end" font-size="12" fill="#6b665c">10</text>
+<path d="M70 200.0H560" fill="none" stroke="#ddd6c4" stroke-width="1"/>
+<text x="60" y="124" text-anchor="end" font-size="12" fill="#6b665c">20</text>
+<path d="M70 120.0H560" fill="none" stroke="#ddd6c4" stroke-width="1"/>
+<text x="60" y="44" text-anchor="end" font-size="12" fill="#6b665c">30</text>
+<path d="M70 40.0H560" fill="none" stroke="#ddd6c4" stroke-width="1"/>
+<text x="70" y="300" text-anchor="middle" font-size="12" fill="#6b665c">0%</text>
+<text x="192.5" y="300" text-anchor="middle" font-size="12" fill="#6b665c">25%</text>
+<text x="315" y="300" text-anchor="middle" font-size="12" fill="#6b665c">50%</text>
+<text x="437.5" y="300" text-anchor="middle" font-size="12" fill="#6b665c">75%</text>
+<text x="560" y="300" text-anchor="middle" font-size="12" fill="#6b665c">100%</text>
+<path d="M70.0 205.6L94.5 205.6L119.0 205.6L143.5 205.6L168.0 205.6L192.5 205.6L217.0 205.6L241.5 205.6L266.0 205.6L290.5 205.6L315.0 205.6L339.5 205.6L364.0 205.6L388.5 205.6L413.0 205.6L437.5 205.6L462.0 205.6L486.5 205.6L511.0 205.6L535.5 205.6L560.0 205.6" fill="none" stroke="#8a8478" stroke-width="2.2"/>
+<text x="570" y="209.556" text-anchor="start" font-size="12" fill="#6b665c">equal shares</text>
+<path d="M70.0 236.0L94.5 236.0L119.0 236.0L143.5 236.0L168.0 236.0L192.5 236.0L217.0 236.0L241.5 236.0L266.0 236.0L290.5 236.0L315.0 236.0L339.5 236.0L364.0 236.0L388.5 236.0L413.0 236.0L437.5 236.0L462.0 236.0L486.5 236.0L511.0 236.0L535.5 236.0L560.0 236.0" fill="none" stroke="#1c1a17" stroke-width="2.2"/>
+<text x="570" y="234.024" text-anchor="start" font-size="12" fill="#1c1a17">shares by habit</text>
+<path d="M70.0 63.8L94.5 126.2L119.0 168.6L143.5 197.8L168.0 217.1L192.5 229.1L217.0 235.6L241.5 240.1L266.0 242.7L290.5 244.8L315.0 245.8L339.5 246.6L364.0 247.4L388.5 247.6L413.0 247.9L437.5 248.2L462.0 248.3L486.5 248.3L511.0 248.2L535.5 248.2L560.0 248.2" fill="none" stroke="#9c7420" stroke-width="2.2"/>
+<text x="570" y="258.244" text-anchor="start" font-size="12" fill="#9c7420">small + reserve</text>
+<text x="24" y="24" text-anchor="start" font-size="12" fill="#6b665c">turned away per climb while there was room</text>
+<text x="315" y="322" text-anchor="middle" font-size="12" fill="#6b665c">share of sales made with a signal</text>
+</svg>

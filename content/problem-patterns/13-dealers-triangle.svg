@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="380" viewBox="0 0 760 380" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="middle">
+  <rect width="760" height="380" fill="#f7f4ec"/>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2a43c4"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8a8478"/></marker></defs>
+  <text x="324.0" y="22.0" fill="#6b665c" font-size="13" text-anchor="middle">right end of the stretch</text>
+  <text x="20.0" y="90.0" fill="#6b665c" font-size="13" text-anchor="start">left end</text>
+  <text x="154.0" y="50.0" fill="#1c1a17" font-size="14" text-anchor="middle">8</text>
+  <text x="106.0" y="92.0" fill="#1c1a17" font-size="14" text-anchor="end">8</text>
+  <text x="222.0" y="50.0" fill="#1c1a17" font-size="14" text-anchor="middle">7</text>
+  <text x="106.0" y="138.0" fill="#1c1a17" font-size="14" text-anchor="end">7</text>
+  <text x="290.0" y="50.0" fill="#1c1a17" font-size="14" text-anchor="middle">4</text>
+  <text x="106.0" y="184.0" fill="#1c1a17" font-size="14" text-anchor="end">4</text>
+  <text x="358.0" y="50.0" fill="#1c1a17" font-size="14" text-anchor="middle">9</text>
+  <text x="106.0" y="230.0" fill="#1c1a17" font-size="14" text-anchor="end">9</text>
+  <text x="426.0" y="50.0" fill="#1c1a17" font-size="14" text-anchor="middle">3</text>
+  <text x="106.0" y="276.0" fill="#1c1a17" font-size="14" text-anchor="end">3</text>
+  <text x="494.0" y="50.0" fill="#1c1a17" font-size="14" text-anchor="middle">2</text>
+  <text x="106.0" y="322.0" fill="#1c1a17" font-size="14" text-anchor="end">2</text>
+  <rect x="120.0" y="64.0" width="68.0" height="46.0" rx="0" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <rect x="188.0" y="110.0" width="68.0" height="46.0" rx="0" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <rect x="256.0" y="156.0" width="68.0" height="46.0" rx="0" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <rect x="324.0" y="202.0" width="68.0" height="46.0" rx="0" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <rect x="392.0" y="248.0" width="68.0" height="46.0" rx="0" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.8"/>
+  <rect x="460.0" y="294.0" width="68.0" height="46.0" rx="0" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <rect x="188.0" y="64.0" width="68.0" height="46.0" rx="0" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <rect x="256.0" y="110.0" width="68.0" height="46.0" rx="0" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <rect x="324.0" y="156.0" width="68.0" height="46.0" rx="0" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <rect x="392.0" y="202.0" width="68.0" height="46.0" rx="0" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.8"/>
+  <rect x="460.0" y="248.0" width="68.0" height="46.0" rx="0" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <rect x="256.0" y="64.0" width="68.0" height="46.0" rx="0" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <rect x="324.0" y="110.0" width="68.0" height="46.0" rx="0" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <rect x="392.0" y="156.0" width="68.0" height="46.0" rx="0" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.8"/>
+  <rect x="460.0" y="202.0" width="68.0" height="46.0" rx="0" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <rect x="324.0" y="64.0" width="68.0" height="46.0" rx="0" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <rect x="392.0" y="110.0" width="68.0" height="46.0" rx="0" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <rect x="460.0" y="156.0" width="68.0" height="46.0" rx="0" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.8"/>
+  <rect x="392.0" y="64.0" width="68.0" height="46.0" rx="0" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <rect x="460.0" y="110.0" width="68.0" height="46.0" rx="0" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.8"/>
+  <rect x="460.0" y="64.0" width="68.0" height="46.0" rx="0" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.8"/>
+  <text x="154.0" y="92.0" fill="#6b665c" font-size="15" text-anchor="middle">8</text>
+  <text x="222.0" y="138.0" fill="#6b665c" font-size="15" text-anchor="middle">7</text>
+  <text x="290.0" y="184.0" fill="#6b665c" font-size="15" text-anchor="middle">4</text>
+  <text x="358.0" y="230.0" fill="#6b665c" font-size="15" text-anchor="middle">9</text>
+  <text x="426.0" y="276.0" fill="#1c1a17" font-size="15" text-anchor="middle">3</text>
+  <text x="494.0" y="322.0" fill="#6b665c" font-size="15" text-anchor="middle">2</text>
+  <text x="222.0" y="92.0" fill="#6b665c" font-size="15" text-anchor="middle">1</text>
+  <text x="290.0" y="138.0" fill="#6b665c" font-size="15" text-anchor="middle">3</text>
+  <text x="358.0" y="184.0" fill="#6b665c" font-size="15" text-anchor="middle">5</text>
+  <text x="426.0" y="230.0" fill="#1c1a17" font-size="15" text-anchor="middle">6</text>
+  <text x="494.0" y="276.0" fill="#6b665c" font-size="15" text-anchor="middle">1</text>
+  <text x="290.0" y="92.0" fill="#6b665c" font-size="15" text-anchor="middle">5</text>
+  <text x="358.0" y="138.0" fill="#6b665c" font-size="15" text-anchor="middle">6</text>
+  <text x="426.0" y="184.0" fill="#1c1a17" font-size="15" text-anchor="middle">−2</text>
+  <text x="494.0" y="230.0" fill="#6b665c" font-size="15" text-anchor="middle">8</text>
+  <text x="358.0" y="92.0" fill="#6b665c" font-size="15" text-anchor="middle">4</text>
+  <text x="426.0" y="138.0" fill="#6b665c" font-size="15" text-anchor="middle">9</text>
+  <text x="494.0" y="184.0" fill="#1c1a17" font-size="15" text-anchor="middle">4</text>
+  <text x="426.0" y="92.0" fill="#6b665c" font-size="15" text-anchor="middle">−1</text>
+  <text x="494.0" y="138.0" fill="#1c1a17" font-size="15" text-anchor="middle">3</text>
+  <text x="494.0" y="92.0" fill="#1c1a17" font-size="15" text-anchor="middle">5</text>
+  <text x="548.0" y="84.0" fill="#2a43c4" font-size="12" text-anchor="start">whole row:</text>
+  <text x="548.0" y="101.0" fill="#2a43c4" font-size="12" text-anchor="start">a lead of 5</text>
+  <text x="548.0" y="138.0" fill="#6b665c" font-size="12" text-anchor="start">after taking the 8</text>
+  <text x="548.0" y="184.0" fill="#6b665c" font-size="12" text-anchor="start">after the 7</text>
+  <text x="20.0" y="362.0" fill="#6b665c" font-size="13" text-anchor="start">shaded: the stretches met when both play well</text>
+</svg>

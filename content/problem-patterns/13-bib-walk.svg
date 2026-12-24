@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" viewBox="0 0 760 330" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="middle">
+  <rect width="760" height="330" fill="#f7f4ec"/>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2a43c4"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8a8478"/></marker></defs>
+  <text x="30.0" y="26.0" fill="#2a43c4" font-size="13" text-anchor="start">on the limit</text>
+  <text x="30.0" y="312.0" fill="#6b665c" font-size="13" text-anchor="start">off the limit: any digit but the last one</text>
+  <rect x="85.0" y="46.0" width="70.0" height="40.0" rx="6" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.8"/>
+  <text x="120.0" y="71.0" fill="#1c1a17" font-size="15" text-anchor="middle">3</text>
+  <line x1="156.0" y1="66.0" x2="263.0" y2="66.0" stroke="#2a43c4" stroke-width="2.2" marker-end="url(#a)"/>
+  <rect x="265.0" y="46.0" width="70.0" height="40.0" rx="6" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.8"/>
+  <text x="300.0" y="71.0" fill="#1c1a17" font-size="15" text-anchor="middle">32</text>
+  <line x1="336.0" y1="66.0" x2="443.0" y2="66.0" stroke="#2a43c4" stroke-width="2.2" marker-end="url(#a)"/>
+  <rect x="445.0" y="46.0" width="70.0" height="40.0" rx="6" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.8"/>
+  <text x="480.0" y="71.0" fill="#1c1a17" font-size="15" text-anchor="middle">328</text>
+  <line x1="516.0" y1="66.0" x2="623.0" y2="66.0" stroke="#2a43c4" stroke-width="2.2" marker-end="url(#a)"/>
+  <rect x="625.0" y="46.0" width="70.0" height="40.0" rx="6" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.8"/>
+  <text x="660.0" y="71.0" fill="#1c1a17" font-size="15" text-anchor="middle">3285</text>
+  <line x1="16.0" y1="66.0" x2="83.0" y2="66.0" stroke="#2a43c4" stroke-width="2.2" marker-end="url(#a)"/>
+  <rect x="16.0" y="150.0" width="152.0" height="68.0" rx="4" fill="#f7f4ec" stroke="#8a8478" stroke-width="1"/>
+  <text x="92.0" y="170.0" fill="#6b665c" font-size="12" text-anchor="middle">begins with 0</text>
+  <text x="92.0" y="188.0" fill="#6b665c" font-size="12" text-anchor="middle">9 + 81 + 729</text>
+  <text x="92.0" y="206.0" fill="#1c1a17" font-size="12" text-anchor="middle">= 819</text>
+  <rect x="16.0" y="232.0" width="152.0" height="50.0" rx="4" fill="#f7f4ec" stroke="#8a8478" stroke-width="1"/>
+  <text x="92.0" y="252.0" fill="#6b665c" font-size="12" text-anchor="middle">1xxx and 2xxx</text>
+  <text x="92.0" y="270.0" fill="#1c1a17" font-size="12" text-anchor="middle">2 × 729 = 1,458</text>
+  <rect x="202.0" y="150.0" width="152.0" height="50.0" rx="4" fill="#f7f4ec" stroke="#8a8478" stroke-width="1"/>
+  <text x="278.0" y="170.0" fill="#6b665c" font-size="12" text-anchor="middle">30xx and 31xx</text>
+  <text x="278.0" y="188.0" fill="#1c1a17" font-size="12" text-anchor="middle">2 × 81 = 162</text>
+  <rect x="382.0" y="150.0" width="152.0" height="68.0" rx="4" fill="#f7f4ec" stroke="#8a8478" stroke-width="1"/>
+  <text x="458.0" y="170.0" fill="#6b665c" font-size="12" text-anchor="middle">320x to 327x</text>
+  <text x="458.0" y="188.0" fill="#6b665c" font-size="12" text-anchor="middle">but not 322x</text>
+  <text x="458.0" y="206.0" fill="#1c1a17" font-size="12" text-anchor="middle">7 × 9 = 63</text>
+  <rect x="564.0" y="150.0" width="152.0" height="50.0" rx="4" fill="#f7f4ec" stroke="#8a8478" stroke-width="1"/>
+  <text x="640.0" y="170.0" fill="#6b665c" font-size="12" text-anchor="middle">3280 to 3284</text>
+  <text x="640.0" y="188.0" fill="#1c1a17" font-size="12" text-anchor="middle">5</text>
+  <rect x="564.0" y="232.0" width="152.0" height="50.0" rx="4" fill="#f7f4ec" stroke="#8a8478" stroke-width="1"/>
+  <text x="640.0" y="252.0" fill="#6b665c" font-size="12" text-anchor="middle">3285 itself</text>
+  <text x="640.0" y="270.0" fill="#1c1a17" font-size="12" text-anchor="middle">1</text>
+  <line x1="40.0" y1="66.0" x2="60.0" y2="148.0" stroke="#8a8478" stroke-width="1.4" marker-end="url(#m)"/>
+  <line x1="212.0" y1="66.0" x2="250.0" y2="148.0" stroke="#8a8478" stroke-width="1.4" marker-end="url(#m)"/>
+  <line x1="392.0" y1="66.0" x2="430.0" y2="148.0" stroke="#8a8478" stroke-width="1.4" marker-end="url(#m)"/>
+  <line x1="572.0" y1="66.0" x2="612.0" y2="148.0" stroke="#8a8478" stroke-width="1.4" marker-end="url(#m)"/>
+  <path d="M26.0 66.0 L8.0 110.0 L8.0 252.0 L14.0 252.0" fill="none" stroke="#8a8478" stroke-width="1.4"/>
+  <path d="M695.0 66.0 L738.0 66.0 L738.0 252.0 L717.0 252.0" fill="none" stroke="#2a43c4" stroke-width="2"/>
+  <text x="500.0" y="290.0" fill="#2a43c4" font-size="14" text-anchor="middle">total 2,508</text>
+</svg>

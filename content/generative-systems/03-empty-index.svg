@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="320" viewBox="0 0 720 320" font-family="ui-monospace, Menlo, monospace">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#46337f" stroke-width="1.6"/></marker></defs>
+<rect width="720" height="320" fill="#f7f4ec"/>
+<text x="80.0" y="26.0" font-size="12" fill="#6b665c" text-anchor="start">passages in the index</text>
+<path d="M80 140.0H660" fill="none" stroke="#d9d4c6" stroke-width="1"/>
+<text x="72.0" y="144.0" font-size="12" fill="#6b665c" text-anchor="end">0</text>
+<path d="M80 90.0H660" fill="none" stroke="#d9d4c6" stroke-width="1"/>
+<text x="72.0" y="94.0" font-size="12" fill="#6b665c" text-anchor="end">4,500</text>
+<path d="M80 40.0H660" fill="none" stroke="#d9d4c6" stroke-width="1"/>
+<text x="72.0" y="44.0" font-size="12" fill="#6b665c" text-anchor="end">9,000</text>
+<path d="M80.0 40.0L138.0 40.0L140.9 140.0L161.2 140.0L190.2 111.1L196.0 111.1L582.9 111.1L585.8 40.0L660.0 40.0" fill="none" stroke="#46337f" stroke-width="2.5"/>
+<text x="80.0" y="170.0" font-size="12" fill="#6b665c" text-anchor="start">share of questions answered “not found”</text>
+<path d="M80 270.0H660" fill="none" stroke="#d9d4c6" stroke-width="1"/>
+<text x="72.0" y="274.0" font-size="12" fill="#6b665c" text-anchor="end">0%</text>
+<path d="M80 225.0H660" fill="none" stroke="#d9d4c6" stroke-width="1"/>
+<text x="72.0" y="229.0" font-size="12" fill="#6b665c" text-anchor="end">30%</text>
+<path d="M80 180.0H660" fill="none" stroke="#d9d4c6" stroke-width="1"/>
+<text x="72.0" y="184.0" font-size="12" fill="#6b665c" text-anchor="end">60%</text>
+<path d="M80.0 261.0L138.0 261.0L143.8 180.0L190.2 187.5L201.8 208.5L312.0 207.0L370.0 204.0L428.0 202.5L486.0 202.5L544.0 204.0L584.6 204.0L596.2 259.5L660.0 261.0" fill="none" stroke="#46337f" stroke-width="2.5"/>
+<text x="80.0" y="292.0" font-size="12" fill="#6b665c" text-anchor="middle">01:00</text>
+<text x="196.0" y="292.0" font-size="12" fill="#6b665c" text-anchor="middle">03:00</text>
+<text x="312.0" y="292.0" font-size="12" fill="#6b665c" text-anchor="middle">05:00</text>
+<text x="428.0" y="292.0" font-size="12" fill="#6b665c" text-anchor="middle">07:00</text>
+<text x="544.0" y="292.0" font-size="12" fill="#6b665c" text-anchor="middle">09:00</text>
+<text x="660.0" y="292.0" font-size="12" fill="#6b665c" text-anchor="middle">11:00</text>
+<text x="207.6" y="103.1" font-size="12" fill="#1c1a17" text-anchor="start">job stopped at 2,600 of 9,000</text>
+<text x="580.0" y="82.2" font-size="12" fill="#1c1a17" text-anchor="end">old copy restored</text>
+<text x="370.0" y="314.0" font-size="12" fill="#6b665c" text-anchor="middle">time on the Tuesday morning</text>
+</svg>

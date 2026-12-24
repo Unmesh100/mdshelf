@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="310" viewBox="0 0 720 310" font-family="ui-monospace, Menlo, monospace">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#46337f" stroke-width="1.6"/></marker></defs>
+<rect width="720" height="310" fill="#f7f4ec"/>
+<path d="M80 250.0H640" fill="none" stroke="#d9d4c6" stroke-width="1"/>
+<text x="72.0" y="254.0" font-size="12" fill="#6b665c" text-anchor="end">50%</text>
+<path d="M80 213.0H640" fill="none" stroke="#d9d4c6" stroke-width="1"/>
+<text x="72.0" y="217.0" font-size="12" fill="#6b665c" text-anchor="end">60%</text>
+<path d="M80 176.0H640" fill="none" stroke="#d9d4c6" stroke-width="1"/>
+<text x="72.0" y="180.0" font-size="12" fill="#6b665c" text-anchor="end">70%</text>
+<path d="M80 139.0H640" fill="none" stroke="#d9d4c6" stroke-width="1"/>
+<text x="72.0" y="143.0" font-size="12" fill="#6b665c" text-anchor="end">80%</text>
+<path d="M80 102.0H640" fill="none" stroke="#d9d4c6" stroke-width="1"/>
+<text x="72.0" y="106.0" font-size="12" fill="#6b665c" text-anchor="end">90%</text>
+<path d="M80 65.0H640" fill="none" stroke="#d9d4c6" stroke-width="1"/>
+<text x="72.0" y="69.0" font-size="12" fill="#6b665c" text-anchor="end">100%</text>
+<text x="80.0" y="268.0" font-size="12" fill="#6b665c" text-anchor="middle">0</text>
+<text x="204.4" y="268.0" font-size="12" fill="#6b665c" text-anchor="middle">400</text>
+<text x="328.9" y="268.0" font-size="12" fill="#6b665c" text-anchor="middle">800</text>
+<text x="453.3" y="268.0" font-size="12" fill="#6b665c" text-anchor="middle">1,200</text>
+<text x="577.8" y="268.0" font-size="12" fill="#6b665c" text-anchor="middle">1,600</text>
+<text x="360.0" y="294.0" font-size="12" fill="#6b665c" text-anchor="middle">vectors compared per question, out of 4,000</text>
+<text x="80.0" y="26.0" font-size="12" fill="#6b665c" text-anchor="start">share of the true ten nearest that were found</text>
+<path d="M120.7 237.8L140.8 183.4L182.8 135.7L266.7 99.8L432.0 73.5L596.5 67.2" fill="none" stroke="#8a8478" stroke-width="2"/>
+<path d="M128.0 153.8L150.1 111.2L190.9 85.7L268.0 67.2L397.9 65.4" fill="none" stroke="#46337f" stroke-width="2.5"/>
+<circle cx="120.7" cy="237.8" r="4" fill="#f7f4ec" stroke="#8a8478" stroke-width="2"/>
+<circle cx="140.8" cy="183.4" r="4" fill="#f7f4ec" stroke="#8a8478" stroke-width="2"/>
+<circle cx="182.8" cy="135.7" r="4" fill="#f7f4ec" stroke="#8a8478" stroke-width="2"/>
+<circle cx="266.7" cy="99.8" r="4" fill="#f7f4ec" stroke="#8a8478" stroke-width="2"/>
+<circle cx="432.0" cy="73.5" r="4" fill="#f7f4ec" stroke="#8a8478" stroke-width="2"/>
+<circle cx="596.5" cy="67.2" r="4" fill="#f7f4ec" stroke="#8a8478" stroke-width="2"/>
+<circle cx="128.0" cy="153.8" r="4.5" fill="#46337f" stroke="none" stroke-width="1.5"/>
+<circle cx="150.1" cy="111.2" r="4.5" fill="#46337f" stroke="none" stroke-width="1.5"/>
+<circle cx="190.9" cy="85.7" r="4.5" fill="#46337f" stroke="none" stroke-width="1.5"/>
+<circle cx="268.0" cy="67.2" r="4.5" fill="#46337f" stroke="none" stroke-width="1.5"/>
+<circle cx="397.9" cy="65.4" r="4.5" fill="#46337f" stroke="none" stroke-width="1.5"/>
+<text x="266.7" y="55.0" font-size="12.5" fill="#46337f" text-anchor="start">links, width 10 to 160</text>
+<text x="297.8" y="124.2" font-size="12.5" fill="#1c1a17" text-anchor="start">clusters, 1 to 24 cells searched</text>
+</svg>

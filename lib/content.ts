@@ -47,6 +47,15 @@ function titleFromMarkdown(source: string, fallback: string): string {
   return h1.replace(/^\d+\.\s*/, "");
 }
 
+/** Words a reader reads: no figure markup, HTML tags or table bars. */
+function readableWords(prose: string): number {
+  return prose
+    .replace(/!\[[^\]]*\]\([^)]*\)/g, " ")
+    .replace(/<[^>\n]+>/g, " ")
+    .split(/[\s|]+/)
+    .filter((w) => /[\p{L}\p{N}]/u.test(w)).length;
+}
+
 const chapterCache = new Map<string, ChapterMeta[]>();
 
 export function getChapters(bookSlug: string): ChapterMeta[] {
@@ -65,7 +74,7 @@ export function getChapters(bookSlug: string): ChapterMeta[] {
       const number = Number.parseInt(file, 10) || i + 1;
       const fallback = file.replace(/^\d+_/, "").replace(/\.md$/, "").replace(/_/g, " ");
       const prose = source.replace(/```[\s\S]*?```/g, "");
-      const words = prose.split(/\s+/).length;
+      const words = readableWords(prose);
       return {
         book: bookSlug,
         slug: chapterSlug(file),

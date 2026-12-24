@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="320" viewBox="0 0 740 320" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#9c7420" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="320" fill="#f7f4ec"/>
+<text x="20" y="85" text-anchor="start" font-size="13" fill="#1c1a17">phone</text>
+<path d="M140 80H720" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="20" y="195" text-anchor="start" font-size="13" fill="#1c1a17">room 214</text>
+<path d="M140 190H720" fill="none" stroke="#8a8478" stroke-width="1"/>
+<circle cx="167.2" cy="80" r="5" fill="#9c7420" stroke="none" stroke-width="1.5"/>
+<text x="169.2" y="44" text-anchor="middle" font-size="12" fill="#1c1a17">backup, with</text>
+<text x="169.2" y="60" text-anchor="middle" font-size="12" fill="#1c1a17">the edit in it</text>
+<path d="M210.2 80V176" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="218.2" y="130" text-anchor="start" font-size="12" fill="#1c1a17">dirty to clean</text>
+<path d="M281.6 74L293.6 86M293.6 74L281.6 86" fill="none" stroke="#1c1a17" stroke-width="2"/>
+<text x="287.6" y="60" text-anchor="start" font-size="12" fill="#1c1a17">phone breaks</text>
+<circle cx="459" cy="80" r="5" fill="#9c7420" stroke="none" stroke-width="1.5"/>
+<text x="459" y="44" text-anchor="middle" font-size="12" fill="#1c1a17">new phone,</text>
+<text x="459" y="60" text-anchor="middle" font-size="12" fill="#1c1a17">from the backup</text>
+<path d="M459.0 80V176" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="467" y="130" text-anchor="start" font-size="12" fill="#1c1a17">dirty to clean, again</text>
+<rect x="141.4" y="180" width="68.8" height="30" rx="0" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5"/>
+<text x="175.8" y="200" text-anchor="middle" font-size="12" fill="#1c1a17">dirty</text>
+<rect x="210.2" y="180" width="236.5" height="30" rx="0" fill="#f7f4ec" stroke="#9c7420" stroke-width="1.5"/>
+<text x="328.45" y="200" text-anchor="middle" font-size="12" fill="#1c1a17">clean, then sold</text>
+<rect x="446.7" y="180" width="12.04" height="30" rx="0" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5"/>
+<rect x="458.74" y="180" width="224.46" height="30" rx="0" fill="#e7cf94" stroke="#9c7420" stroke-width="1.5"/>
+<text x="570.97" y="200" text-anchor="middle" font-size="12" fill="#1c1a17">clean, says the server</text>
+<path d="M452.7 212V228" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="452.72" y="242" text-anchor="middle" font-size="12" fill="#6b665c">guest leaves: dirty for 35 minutes</text>
+<path d="M167.2 268V276" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="167.2" y="294" text-anchor="middle" font-size="11" fill="#6b665c">Tue 02:00</text>
+<path d="M287.6 268V276" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="287.6" y="294" text-anchor="middle" font-size="11" fill="#6b665c">Tue 16:00</text>
+<path d="M459.59999999999997 268V276" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="459.6" y="294" text-anchor="middle" font-size="11" fill="#6b665c">Wed 11:05</text>
+<path d="M666.0 268V276" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="666" y="294" text-anchor="middle" font-size="11" fill="#6b665c">Thu 12:00</text>
+<path d="M140 272H720" fill="none" stroke="#8a8478" stroke-width="1"/>
+</svg>

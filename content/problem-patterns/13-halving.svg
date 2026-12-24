@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" viewBox="0 0 760 330" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="middle">
+  <rect width="760" height="330" fill="#f7f4ec"/>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2a43c4"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8a8478"/></marker></defs>
+  <text x="200.0" y="44.0" fill="#1c1a17" font-size="13" text-anchor="middle">first pass: the whole grid</text>
+  <rect x="60.0" y="60.0" width="280.0" height="220.0" rx="0" fill="none" stroke="#8a8478" stroke-width="1.4"/>
+  <rect x="60.0" y="60.0" width="280.0" height="220.0" rx="0" fill="#e6e0d2" stroke="#8a8478" stroke-width="1.4"/>
+  <line x1="60.0" y1="170.0" x2="340.0" y2="170.0" stroke="#1c1a17" stroke-width="1.6" stroke-dasharray="6 4"/>
+  <circle cx="170.0" cy="170.0" r="6" fill="#2a43c4" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="180.0" y="162.0" fill="#2a43c4" font-size="12" text-anchor="start">crossing point</text>
+  <text x="200.0" y="110.0" fill="#6b665c" font-size="12" text-anchor="middle">rows filled downwards</text>
+  <text x="200.0" y="232.0" fill="#6b665c" font-size="12" text-anchor="middle">rows filled upwards</text>
+  <text x="570.0" y="44.0" fill="#1c1a17" font-size="13" text-anchor="middle">second pass: two blocks, half the cells</text>
+  <rect x="430.0" y="60.0" width="280.0" height="220.0" rx="0" fill="none" stroke="#8a8478" stroke-width="1.4"/>
+  <rect x="430.0" y="60.0" width="110.0" height="110.0" rx="0" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.6"/>
+  <rect x="540.0" y="170.0" width="170.0" height="110.0" rx="0" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.6"/>
+  <line x1="430.0" y1="115.0" x2="540.0" y2="115.0" stroke="#1c1a17" stroke-width="1.4" stroke-dasharray="6 4"/>
+  <line x1="540.0" y1="225.0" x2="710.0" y2="225.0" stroke="#1c1a17" stroke-width="1.4" stroke-dasharray="6 4"/>
+  <circle cx="540.0" cy="170.0" r="5" fill="#2a43c4" stroke="#2a43c4" stroke-width="1.5"/>
+  <circle cx="480.0" cy="115.0" r="5" fill="#2a43c4" stroke="#2a43c4" stroke-width="1.5"/>
+  <circle cx="640.0" cy="225.0" r="5" fill="#2a43c4" stroke="#2a43c4" stroke-width="1.5"/>
+  <path d="M430.0 60.0 L462.0 92.0 L462.0 97.0 L480.0 115.0 L515.0 150.0 L520.0 150.0 L540.0 170.0 L570.0 200.0 L615.0 200.0 L640.0 225.0 L670.0 255.0 L685.0 255.0 L710.0 280.0" fill="none" stroke="#2a43c4" stroke-width="1.6"/>
+  <text x="625.0" y="115.0" fill="#6b665c" font-size="12" text-anchor="middle">never needed</text>
+  <text x="485.0" y="230.0" fill="#6b665c" font-size="12" text-anchor="middle">never needed</text>
+  <text x="200.0" y="308.0" fill="#6b665c" font-size="12" text-anchor="middle">one row of memory at a time</text>
+  <text x="570.0" y="308.0" fill="#6b665c" font-size="12" text-anchor="middle">the best path stays inside the blocks</text>
+</svg>

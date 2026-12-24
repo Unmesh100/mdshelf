@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="270" viewBox="0 0 720 270" font-family="ui-monospace, Menlo, monospace">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#46337f" stroke-width="1.6"/></marker></defs>
+<rect width="720" height="270" fill="#f7f4ec"/>
+<text x="360.0" y="36.0" font-size="12.5" fill="#1c1a17" text-anchor="middle">“ low-altitude Mediterranean seed that still germinates well, from salty places ”</text>
+<path d="M70.3 46H160.6" fill="none" stroke="#46337f" stroke-width="2.5"/>
+<path d="M115.4 50L95 106" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="20.0" y="110.0" width="150.0" height="50.0" rx="4" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/>
+<text x="95.0" y="130.0" font-size="12.5" fill="#1c1a17" text-anchor="middle">metres</text>
+<text x="95.0" y="148.0" font-size="12" fill="#6b665c" text-anchor="middle">at most 100</text>
+<path d="M168.1 46H265.9" fill="none" stroke="#46337f" stroke-width="2.5"/>
+<path d="M217.0 50L265 106" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="190.0" y="110.0" width="150.0" height="50.0" rx="4" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/>
+<text x="265.0" y="130.0" font-size="12.5" fill="#1c1a17" text-anchor="middle">country</text>
+<text x="265.0" y="148.0" font-size="12" fill="#6b665c" text-anchor="middle">22 names</text>
+<path d="M393.9 46H506.7" fill="none" stroke="#46337f" stroke-width="2.5"/>
+<path d="M450.3 50L435 106" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="360.0" y="110.0" width="150.0" height="50.0" rx="4" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/>
+<text x="435.0" y="130.0" font-size="12.5" fill="#1c1a17" text-anchor="middle">alive</text>
+<text x="435.0" y="148.0" font-size="12" fill="#6b665c" text-anchor="middle">at least 80%</text>
+<path d="M559.4 46H649.7" fill="none" stroke="#46337f" stroke-width="2.5"/>
+<path d="M604.6 50L620 106" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="545.0" y="110.0" width="150.0" height="50.0" rx="4" fill="#f7f4ec" stroke="#46337f" stroke-width="1.5"/>
+<text x="620.0" y="130.0" font-size="12.5" fill="#1c1a17" text-anchor="middle">free text</text>
+<text x="620.0" y="148.0" font-size="12" fill="#6b665c" text-anchor="middle">salt, coast, marsh</text>
+<path d="M20 180H510" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+<text x="265.0" y="200.0" font-size="12" fill="#6b665c" text-anchor="middle">exact limits: rows outside are never seen</text>
+<path d="M545 180H695" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+<text x="620.0" y="200.0" font-size="12" fill="#6b665c" text-anchor="middle">ranks what is left</text>
+<text x="265.0" y="238.0" font-size="12.5" fill="#1c1a17" text-anchor="middle">38,000 samples to 412</text>
+<text x="620.0" y="238.0" font-size="12.5" fill="#1c1a17" text-anchor="middle">412 in order</text>
+<path d="M365 234H550" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+</svg>

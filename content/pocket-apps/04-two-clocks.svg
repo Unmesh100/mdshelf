@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="280" viewBox="0 0 740 280" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#9c7420" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="280" fill="#f7f4ec"/>
+<text x="20" y="40" text-anchor="start" font-size="13" fill="#1c1a17">running clock</text>
+<text x="20" y="130" text-anchor="start" font-size="13" fill="#1c1a17">server time</text>
+<text x="20" y="220" text-anchor="start" font-size="13" fill="#1c1a17">lock screen</text>
+<path d="M170 56H720" fill="none" stroke="#8a8478" stroke-width="1"/>
+<path d="M170 146H720" fill="none" stroke="#8a8478" stroke-width="1"/>
+<path d="M170 236H720" fill="none" stroke="#8a8478" stroke-width="1"/>
+<rect x="200" y="49" width="60" height="14" rx="0" fill="#e7cf94" stroke="#9c7420" stroke-width="1.5"/>
+<circle cx="200" cy="56" r="4" fill="#9c7420" stroke="none" stroke-width="1.5"/>
+<circle cx="260" cy="56" r="4" fill="#9c7420" stroke="none" stroke-width="1.5"/>
+<circle cx="600" cy="56" r="6" fill="#9c7420" stroke="none" stroke-width="1.5"/>
+<text x="196" y="40" text-anchor="middle" font-size="12" fill="#1c1a17">50,000.0</text>
+<text x="292" y="40" text-anchor="middle" font-size="12" fill="#1c1a17">50,000.8</text>
+<text x="600" y="40" text-anchor="middle" font-size="12" fill="#1c1a17">50,305.0</text>
+<path d="M230 63V140" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+<circle cx="230" cy="146" r="4" fill="#9c7420" stroke="none" stroke-width="1.5"/>
+<text x="230" y="168" text-anchor="middle" font-size="12" fill="#1c1a17">10:00:00</text>
+<path d="M230 92H596" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)" stroke-dasharray="5 4"/>
+<text x="430" y="84" text-anchor="middle" font-size="12" fill="#6b665c">304.6 s later</text>
+<path d="M600 62V136" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="590" y="141" width="20" height="10" rx="0" fill="#9c7420" stroke="#9c7420" stroke-width="1.5"/>
+<text x="600" y="168" text-anchor="middle" font-size="12" fill="#1c1a17">10:05:04.6, give or take 0.43</text>
+<circle cx="600" cy="236" r="5" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.5"/>
+<text x="600" y="258" text-anchor="middle" font-size="12" fill="#6b665c">10:52: 47 minutes fast</text>
+<text x="300" y="228" text-anchor="middle" font-size="12" fill="#6b665c">not used</text>
+</svg>

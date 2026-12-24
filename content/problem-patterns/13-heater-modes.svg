@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="300" viewBox="0 0 760 300" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="middle">
+  <rect width="760" height="300" fill="#f7f4ec"/>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2a43c4"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8a8478"/></marker></defs>
+  <text x="12.0" y="28.0" fill="#6b665c" font-size="13" text-anchor="start">night</text>
+  <text x="146.0" y="28.0" fill="#1c1a17" font-size="13" text-anchor="middle">0</text>
+  <text x="224.0" y="28.0" fill="#1c1a17" font-size="13" text-anchor="middle">1</text>
+  <text x="302.0" y="28.0" fill="#1c1a17" font-size="13" text-anchor="middle">2</text>
+  <text x="380.0" y="28.0" fill="#1c1a17" font-size="13" text-anchor="middle">3</text>
+  <text x="458.0" y="28.0" fill="#1c1a17" font-size="13" text-anchor="middle">4</text>
+  <text x="536.0" y="28.0" fill="#1c1a17" font-size="13" text-anchor="middle">5</text>
+  <text x="614.0" y="28.0" fill="#1c1a17" font-size="13" text-anchor="middle">6</text>
+  <text x="692.0" y="28.0" fill="#1c1a17" font-size="13" text-anchor="middle">7</text>
+  <text x="12.0" y="50.0" fill="#6b665c" font-size="13" text-anchor="start">fuel if on</text>
+  <text x="146.0" y="50.0" fill="#6b665c" font-size="13" text-anchor="middle">3</text>
+  <text x="224.0" y="50.0" fill="#6b665c" font-size="13" text-anchor="middle">2</text>
+  <text x="302.0" y="50.0" fill="#6b665c" font-size="13" text-anchor="middle">4</text>
+  <text x="380.0" y="50.0" fill="#6b665c" font-size="13" text-anchor="middle">4</text>
+  <text x="458.0" y="50.0" fill="#6b665c" font-size="13" text-anchor="middle">2</text>
+  <text x="536.0" y="50.0" fill="#6b665c" font-size="13" text-anchor="middle">3</text>
+  <text x="614.0" y="50.0" fill="#6b665c" font-size="13" text-anchor="middle">3</text>
+  <text x="692.0" y="50.0" fill="#6b665c" font-size="13" text-anchor="middle">2</text>
+  <text x="12.0" y="72.0" fill="#6b665c" font-size="13" text-anchor="start">loss if off</text>
+  <text x="146.0" y="72.0" fill="#6b665c" font-size="13" text-anchor="middle">4</text>
+  <text x="224.0" y="72.0" fill="#6b665c" font-size="13" text-anchor="middle">0</text>
+  <text x="302.0" y="72.0" fill="#6b665c" font-size="13" text-anchor="middle">9</text>
+  <text x="380.0" y="72.0" fill="#6b665c" font-size="13" text-anchor="middle">8</text>
+  <text x="458.0" y="72.0" fill="#6b665c" font-size="13" text-anchor="middle">1</text>
+  <text x="536.0" y="72.0" fill="#6b665c" font-size="13" text-anchor="middle">7</text>
+  <text x="614.0" y="72.0" fill="#6b665c" font-size="13" text-anchor="middle">6</text>
+  <text x="692.0" y="72.0" fill="#6b665c" font-size="13" text-anchor="middle">0</text>
+  <text x="12.0" y="126.0" fill="#1c1a17" font-size="13" text-anchor="start">heater off</text>
+  <text x="12.0" y="226.0" fill="#1c1a17" font-size="13" text-anchor="start">heater on</text>
+  <line x1="176.0" y1="121.0" x2="193.0" y2="121.0" stroke="#2a43c4" stroke-width="2.2" marker-end="url(#a)"/>
+  <line x1="254.0" y1="133.0" x2="271.0" y2="209.0" stroke="#2a43c4" stroke-width="2.2" marker-end="url(#a)"/>
+  <line x1="332.0" y1="221.0" x2="349.0" y2="221.0" stroke="#2a43c4" stroke-width="2.2" marker-end="url(#a)"/>
+  <line x1="410.0" y1="221.0" x2="427.0" y2="221.0" stroke="#2a43c4" stroke-width="2.2" marker-end="url(#a)"/>
+  <line x1="488.0" y1="221.0" x2="505.0" y2="221.0" stroke="#2a43c4" stroke-width="2.2" marker-end="url(#a)"/>
+  <line x1="566.0" y1="221.0" x2="583.0" y2="221.0" stroke="#2a43c4" stroke-width="2.2" marker-end="url(#a)"/>
+  <line x1="644.0" y1="209.0" x2="661.0" y2="133.0" stroke="#2a43c4" stroke-width="2.2" marker-end="url(#a)"/>
+  <rect x="116.0" y="100.0" width="60.0" height="42.0" rx="4" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.8"/>
+  <text x="146.0" y="127.0" fill="#1c1a17" font-size="15" text-anchor="middle">4</text>
+  <rect x="194.0" y="100.0" width="60.0" height="42.0" rx="4" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.8"/>
+  <text x="224.0" y="127.0" fill="#1c1a17" font-size="15" text-anchor="middle">4</text>
+  <rect x="272.0" y="100.0" width="60.0" height="42.0" rx="4" fill="#f7f4ec" stroke="#8a8478" stroke-width="1"/>
+  <text x="302.0" y="127.0" fill="#6b665c" font-size="15" text-anchor="middle">13</text>
+  <rect x="350.0" y="100.0" width="60.0" height="42.0" rx="4" fill="#f7f4ec" stroke="#8a8478" stroke-width="1"/>
+  <text x="380.0" y="127.0" fill="#6b665c" font-size="15" text-anchor="middle">20</text>
+  <rect x="428.0" y="100.0" width="60.0" height="42.0" rx="4" fill="#f7f4ec" stroke="#8a8478" stroke-width="1"/>
+  <text x="458.0" y="127.0" fill="#6b665c" font-size="15" text-anchor="middle">17</text>
+  <rect x="506.0" y="100.0" width="60.0" height="42.0" rx="4" fill="#f7f4ec" stroke="#8a8478" stroke-width="1"/>
+  <text x="536.0" y="127.0" fill="#6b665c" font-size="15" text-anchor="middle">24</text>
+  <rect x="584.0" y="100.0" width="60.0" height="42.0" rx="4" fill="#f7f4ec" stroke="#8a8478" stroke-width="1"/>
+  <text x="614.0" y="127.0" fill="#6b665c" font-size="15" text-anchor="middle">27</text>
+  <rect x="662.0" y="100.0" width="60.0" height="42.0" rx="4" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.8"/>
+  <text x="692.0" y="127.0" fill="#1c1a17" font-size="15" text-anchor="middle">24</text>
+  <rect x="116.0" y="200.0" width="60.0" height="42.0" rx="4" fill="#f7f4ec" stroke="#8a8478" stroke-width="1"/>
+  <text x="146.0" y="227.0" fill="#6b665c" font-size="15" text-anchor="middle">7</text>
+  <rect x="194.0" y="200.0" width="60.0" height="42.0" rx="4" fill="#f7f4ec" stroke="#8a8478" stroke-width="1"/>
+  <text x="224.0" y="227.0" fill="#6b665c" font-size="15" text-anchor="middle">9</text>
+  <rect x="272.0" y="200.0" width="60.0" height="42.0" rx="4" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.8"/>
+  <text x="302.0" y="227.0" fill="#1c1a17" font-size="15" text-anchor="middle">12</text>
+  <rect x="350.0" y="200.0" width="60.0" height="42.0" rx="4" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.8"/>
+  <text x="380.0" y="227.0" fill="#1c1a17" font-size="15" text-anchor="middle">16</text>
+  <rect x="428.0" y="200.0" width="60.0" height="42.0" rx="4" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.8"/>
+  <text x="458.0" y="227.0" fill="#1c1a17" font-size="15" text-anchor="middle">18</text>
+  <rect x="506.0" y="200.0" width="60.0" height="42.0" rx="4" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.8"/>
+  <text x="536.0" y="227.0" fill="#1c1a17" font-size="15" text-anchor="middle">21</text>
+  <rect x="584.0" y="200.0" width="60.0" height="42.0" rx="4" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.8"/>
+  <text x="614.0" y="227.0" fill="#1c1a17" font-size="15" text-anchor="middle">24</text>
+  <rect x="662.0" y="200.0" width="60.0" height="42.0" rx="4" fill="#f7f4ec" stroke="#8a8478" stroke-width="1"/>
+  <text x="692.0" y="227.0" fill="#6b665c" font-size="15" text-anchor="middle">26</text>
+  <text x="275.0" y="175.0" fill="#2a43c4" font-size="12" text-anchor="start">+4 to light</text>
+  <text x="380.0" y="280.0" fill="#6b665c" font-size="13" text-anchor="middle">each cell: the cheapest total so far, if tonight ends in that mode</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="230" viewBox="0 0 720 230" font-family="ui-monospace, Menlo, monospace" font-size="14">
+  <rect width="720" height="230" fill="#f7f4ec"/>
+  <rect x="86.0" y="90.0" width="48.0" height="40.0" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="110.0" y="116.0" fill="#1c1a17" font-size="16" text-anchor="middle">A</text>
+  <text x="110.0" y="158.0" fill="#6b665c" font-size="16" text-anchor="middle">-</text>
+  <text x="110.0" y="180.0" fill="#6b665c" font-size="11" text-anchor="middle">first read</text>
+  <rect x="174.0" y="90.0" width="48.0" height="40.0" fill="#ffffff" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="198.0" y="116.0" fill="#1c1a17" font-size="16" text-anchor="middle">B</text>
+  <text x="198.0" y="158.0" fill="#6b665c" font-size="16" text-anchor="middle">-</text>
+  <text x="198.0" y="180.0" fill="#6b665c" font-size="11" text-anchor="middle">first read</text>
+  <rect x="262.0" y="90.0" width="48.0" height="40.0" fill="#ffffff" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="286.0" y="116.0" fill="#1c1a17" font-size="16" text-anchor="middle">C</text>
+  <text x="286.0" y="158.0" fill="#6b665c" font-size="16" text-anchor="middle">-</text>
+  <text x="286.0" y="180.0" fill="#6b665c" font-size="11" text-anchor="middle">first read</text>
+  <rect x="350.0" y="90.0" width="48.0" height="40.0" fill="#ffffff" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="374.0" y="116.0" fill="#1c1a17" font-size="16" text-anchor="middle">B</text>
+  <text x="374.0" y="158.0" fill="#0f5c73" font-size="16" text-anchor="middle">1</text>
+  <text x="374.0" y="180.0" fill="#6b665c" font-size="11" text-anchor="middle"></text>
+  <rect x="438.0" y="90.0" width="48.0" height="40.0" fill="#ffffff" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="462.0" y="116.0" fill="#1c1a17" font-size="16" text-anchor="middle">B</text>
+  <text x="462.0" y="158.0" fill="#0f5c73" font-size="16" text-anchor="middle">0</text>
+  <text x="462.0" y="180.0" fill="#6b665c" font-size="11" text-anchor="middle"></text>
+  <rect x="526.0" y="90.0" width="48.0" height="40.0" fill="#ffffff" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="550.0" y="116.0" fill="#1c1a17" font-size="16" text-anchor="middle">D</text>
+  <text x="550.0" y="158.0" fill="#6b665c" font-size="16" text-anchor="middle">-</text>
+  <text x="550.0" y="180.0" fill="#6b665c" font-size="11" text-anchor="middle">first read</text>
+  <rect x="614.0" y="90.0" width="48.0" height="40.0" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="638.0" y="116.0" fill="#1c1a17" font-size="16" text-anchor="middle">A</text>
+  <text x="638.0" y="158.0" fill="#0f5c73" font-size="16" text-anchor="middle">3</text>
+  <text x="638.0" y="180.0" fill="#6b665c" font-size="11" text-anchor="middle"></text>
+  <text x="14.0" y="157.0" fill="#6b665c" font-size="12" text-anchor="start">distance</text>
+  <path d="M110.0 82.0L110.0 56.0" fill="none" stroke="#0f5c73" stroke-width="1.4"/>
+  <path d="M110.0 56.0L638.0 56.0" fill="none" stroke="#0f5c73" stroke-width="1.4"/>
+  <path d="M638.0 56.0L638.0 82.0" fill="none" stroke="#0f5c73" stroke-width="1.4"/>
+  <path d="M633.9 75.1L638.0 82.0L642.1 75.1Z" fill="#0f5c73"/>
+  <text x="374.0" y="46.0" fill="#0f5c73" font-size="13" text-anchor="middle">different keys in between: B, C, D, so 3</text>
+  <text x="360.0" y="212.0" fill="#6b665c" font-size="12" text-anchor="middle">the last A hits in a cache with room for 4 or more, and misses with 3</text>
+</svg>

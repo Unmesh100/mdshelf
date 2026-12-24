@@ -4,7 +4,7 @@
     "folder": "problem-patterns",
     "title": "Problem Patterns",
     "short": "Problem Patterns",
-    "description": "Fifteen short chapters on the ideas behind common coding problems, from two indices to dynamic programming, with tested Python and JavaScript.",
+    "description": "Fifteen chapters on the ideas behind common coding problems, from two indices to dynamic programming, with tested Python and JavaScript.",
     "accent": "#2a43c4",
     "motif": "arrays"
   },

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="190" viewBox="0 0 720 190" font-family="ui-monospace, Menlo, monospace" font-size="14">
+  <rect width="720" height="190" fill="#f7f4ec"/>
+  <rect x="40.0" y="60.0" width="42.6" height="44.0" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.5"/>
+  <rect x="82.6" y="60.0" width="213.0" height="44.0" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.5"/>
+  <rect x="295.6" y="60.0" width="319.5" height="44.0" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.5"/>
+  <rect x="615.1" y="60.0" width="63.9" height="44.0" fill="none" stroke="#8a8478" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text x="50.0" y="50.0" fill="#1c1a17" font-size="12" text-anchor="start">publish: 2 s</text>
+  <text x="189.1" y="87.0" fill="#1c1a17" font-size="12" text-anchor="middle">edge copy: up to 10 s</text>
+  <text x="455.4" y="87.0" fill="#1c1a17" font-size="12" text-anchor="middle">page asks again: up to 15 s</text>
+  <text x="647.1" y="87.0" fill="#6b665c" font-size="12" text-anchor="middle">spare</text>
+  <path d="M40.0 104.0L40.0 112.0" fill="none" stroke="#1c1a17" stroke-width="1"/>
+  <text x="40.0" y="128.0" fill="#6b665c" font-size="12" text-anchor="middle">0 s</text>
+  <path d="M82.6 104.0L82.6 112.0" fill="none" stroke="#1c1a17" stroke-width="1"/>
+  <text x="82.6" y="128.0" fill="#6b665c" font-size="12" text-anchor="middle">2 s</text>
+  <path d="M295.6 104.0L295.6 112.0" fill="none" stroke="#1c1a17" stroke-width="1"/>
+  <text x="295.6" y="128.0" fill="#6b665c" font-size="12" text-anchor="middle">12 s</text>
+  <path d="M615.1 104.0L615.1 112.0" fill="none" stroke="#1c1a17" stroke-width="1"/>
+  <text x="615.1" y="128.0" fill="#6b665c" font-size="12" text-anchor="middle">27 s</text>
+  <path d="M679.0 104.0L679.0 112.0" fill="none" stroke="#1c1a17" stroke-width="1"/>
+  <text x="679.0" y="128.0" fill="#6b665c" font-size="12" text-anchor="middle">30 s</text>
+  <text x="40.0" y="28.0" fill="#a3431f" font-size="12" text-anchor="start">cancelled</text>
+  <path d="M40.0 34.0L40.0 58.0" fill="none" stroke="#a3431f" stroke-width="1.4"/>
+  <path d="M35.9 51.1L40.0 58.0L44.1 51.1Z" fill="#a3431f"/>
+  <text x="679.0" y="28.0" fill="#a3431f" font-size="12" text-anchor="end">promise: half a minute</text>
+  <path d="M679.0 34.0L679.0 58.0" fill="none" stroke="#a3431f" stroke-width="1.4"/>
+  <path d="M674.9 51.1L679.0 58.0L683.1 51.1Z" fill="#a3431f"/>
+  <text x="360.0" y="166.0" fill="#6b665c" font-size="12" text-anchor="middle">company's own work: 2 s. Everything else is waiting that somebody chose.</text>
+</svg>

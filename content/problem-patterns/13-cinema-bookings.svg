@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" viewBox="0 0 760 330" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="middle">
+  <rect width="760" height="330" fill="#f7f4ec"/>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2a43c4"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8a8478"/></marker></defs>
+  <line x1="60.0" y1="40.0" x2="60.0" y2="290.0" stroke="#ddd6c6" stroke-width="1"/>
+  <text x="60.0" y="28.0" fill="#6b665c" font-size="12" text-anchor="middle">1</text>
+  <line x1="94.5" y1="40.0" x2="94.5" y2="290.0" stroke="#ddd6c6" stroke-width="1"/>
+  <text x="94.5" y="28.0" fill="#6b665c" font-size="12" text-anchor="middle">2</text>
+  <line x1="129.0" y1="40.0" x2="129.0" y2="290.0" stroke="#ddd6c6" stroke-width="1"/>
+  <text x="129.0" y="28.0" fill="#6b665c" font-size="12" text-anchor="middle">3</text>
+  <line x1="163.5" y1="40.0" x2="163.5" y2="290.0" stroke="#ddd6c6" stroke-width="1"/>
+  <text x="163.5" y="28.0" fill="#6b665c" font-size="12" text-anchor="middle">4</text>
+  <line x1="198.0" y1="40.0" x2="198.0" y2="290.0" stroke="#ddd6c6" stroke-width="1"/>
+  <text x="198.0" y="28.0" fill="#6b665c" font-size="12" text-anchor="middle">5</text>
+  <line x1="232.5" y1="40.0" x2="232.5" y2="290.0" stroke="#ddd6c6" stroke-width="1"/>
+  <text x="232.5" y="28.0" fill="#6b665c" font-size="12" text-anchor="middle">6</text>
+  <line x1="267.0" y1="40.0" x2="267.0" y2="290.0" stroke="#ddd6c6" stroke-width="1"/>
+  <text x="267.0" y="28.0" fill="#6b665c" font-size="12" text-anchor="middle">7</text>
+  <line x1="301.5" y1="40.0" x2="301.5" y2="290.0" stroke="#ddd6c6" stroke-width="1"/>
+  <text x="301.5" y="28.0" fill="#6b665c" font-size="12" text-anchor="middle">8</text>
+  <line x1="336.0" y1="40.0" x2="336.0" y2="290.0" stroke="#ddd6c6" stroke-width="1"/>
+  <text x="336.0" y="28.0" fill="#6b665c" font-size="12" text-anchor="middle">9</text>
+  <line x1="370.5" y1="40.0" x2="370.5" y2="290.0" stroke="#ddd6c6" stroke-width="1"/>
+  <text x="370.5" y="28.0" fill="#6b665c" font-size="12" text-anchor="middle">10</text>
+  <line x1="405.0" y1="40.0" x2="405.0" y2="290.0" stroke="#ddd6c6" stroke-width="1"/>
+  <text x="405.0" y="28.0" fill="#6b665c" font-size="12" text-anchor="middle">11</text>
+  <line x1="439.5" y1="40.0" x2="439.5" y2="290.0" stroke="#ddd6c6" stroke-width="1"/>
+  <text x="439.5" y="28.0" fill="#6b665c" font-size="12" text-anchor="middle">12</text>
+  <line x1="474.0" y1="40.0" x2="474.0" y2="290.0" stroke="#ddd6c6" stroke-width="1"/>
+  <text x="474.0" y="28.0" fill="#6b665c" font-size="12" text-anchor="middle">13</text>
+  <line x1="508.5" y1="40.0" x2="508.5" y2="290.0" stroke="#ddd6c6" stroke-width="1"/>
+  <text x="508.5" y="28.0" fill="#6b665c" font-size="12" text-anchor="middle">14</text>
+  <line x1="543.0" y1="40.0" x2="543.0" y2="290.0" stroke="#ddd6c6" stroke-width="1"/>
+  <text x="543.0" y="28.0" fill="#6b665c" font-size="12" text-anchor="middle">15</text>
+  <line x1="577.5" y1="40.0" x2="577.5" y2="290.0" stroke="#ddd6c6" stroke-width="1"/>
+  <text x="577.5" y="28.0" fill="#6b665c" font-size="12" text-anchor="middle">16</text>
+  <line x1="612.0" y1="40.0" x2="612.0" y2="290.0" stroke="#ddd6c6" stroke-width="1"/>
+  <text x="612.0" y="28.0" fill="#6b665c" font-size="12" text-anchor="middle">17</text>
+  <line x1="646.5" y1="40.0" x2="646.5" y2="290.0" stroke="#ddd6c6" stroke-width="1"/>
+  <text x="646.5" y="28.0" fill="#6b665c" font-size="12" text-anchor="middle">18</text>
+  <line x1="681.0" y1="40.0" x2="681.0" y2="290.0" stroke="#ddd6c6" stroke-width="1"/>
+  <text x="681.0" y="28.0" fill="#6b665c" font-size="12" text-anchor="middle">19</text>
+  <line x1="715.5" y1="40.0" x2="715.5" y2="290.0" stroke="#ddd6c6" stroke-width="1"/>
+  <text x="715.5" y="28.0" fill="#6b665c" font-size="12" text-anchor="middle">20</text>
+  <text x="14.0" y="28.0" fill="#6b665c" font-size="12" text-anchor="start">day</text>
+  <rect x="60.0" y="48.0" width="138.0" height="25.0" rx="3" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.8"/>
+  <text x="129.0" y="65.0" fill="#1c1a17" font-size="13" text-anchor="middle">A  £40</text>
+  <rect x="198.0" y="82.0" width="138.0" height="25.0" rx="3" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.8"/>
+  <text x="267.0" y="99.0" fill="#1c1a17" font-size="13" text-anchor="middle">C  £35</text>
+  <rect x="129.0" y="116.0" width="241.5" height="25.0" rx="3" fill="#e6e0d2" stroke="#8a8478" stroke-width="1"/>
+  <text x="249.8" y="133.0" fill="#6b665c" font-size="13" text-anchor="middle">B  £60</text>
+  <rect x="336.0" y="150.0" width="103.5" height="25.0" rx="3" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.8"/>
+  <text x="387.8" y="167.0" fill="#1c1a17" font-size="13" text-anchor="middle">E  £30</text>
+  <rect x="301.5" y="184.0" width="172.5" height="25.0" rx="3" fill="#e6e0d2" stroke="#8a8478" stroke-width="1"/>
+  <text x="387.8" y="201.0" fill="#6b665c" font-size="13" text-anchor="middle">D  £45</text>
+  <rect x="439.5" y="218.0" width="103.5" height="25.0" rx="3" fill="#e6e0d2" stroke="#8a8478" stroke-width="1"/>
+  <text x="491.2" y="235.0" fill="#6b665c" font-size="13" text-anchor="middle">F  £15</text>
+  <rect x="474.0" y="252.0" width="241.5" height="25.0" rx="3" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.8"/>
+  <text x="594.8" y="269.0" fill="#1c1a17" font-size="13" text-anchor="middle">G  £50</text>
+  <line x1="198.0" y1="40.0" x2="198.0" y2="290.0" stroke="#2a43c4" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <line x1="336.0" y1="40.0" x2="336.0" y2="290.0" stroke="#2a43c4" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <text x="380.0" y="314.0" fill="#2a43c4" font-size="14" text-anchor="middle">A, C, E and G: 40 + 35 + 30 + 50 = 155</text>
+</svg>

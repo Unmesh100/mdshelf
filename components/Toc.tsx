@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { anchorOffset, scrollToTarget } from "@/lib/scroll";
 import type { TocItem } from "@/lib/markdown";
 import { ArrowUp, ChevronDown } from "./icons";
@@ -36,15 +36,27 @@ function useScrollState(toc: TocItem[]) {
   return { active, progress };
 }
 
+/** Past this many headings, subsections are listed only under the section being read. */
+const LONG_TOC = 40;
+
+function visibleItems(toc: TocItem[], active: string | null): TocItem[] {
+  if (toc.length <= LONG_TOC) return toc;
+  let section = "";
+  const parent = toc.map((t) => (t.depth === 2 ? (section = t.id) : section));
+  const open = parent[toc.findIndex((t) => t.id === active)];
+  return toc.filter((t, i) => t.depth === 2 || parent[i] === open);
+}
+
 function TocList({ toc, active, onPick }: { toc: TocItem[]; active: string | null; onPick?: () => void }) {
   return (
     <ul className="space-y-px">
-      {toc.map((item) => {
+      {visibleItems(toc, active).map((item) => {
         const on = active === item.id;
         return (
           <li key={item.id}>
             <a
               href={`#${item.id}`}
+              aria-current={on ? "location" : undefined}
               onClick={onPick}
               className={`group flex items-start gap-3 py-[0.4rem] text-[0.8125rem] leading-snug transition-colors ${
                 item.depth === 3 ? "pl-4" : ""
@@ -68,6 +80,17 @@ function TocList({ toc, active, onPick }: { toc: TocItem[]; active: string | nul
 /** Desktop: sticky outline with scroll-spy and reading progress. */
 export function Toc({ toc }: { toc: TocItem[] }) {
   const { active, progress } = useScrollState(toc);
+  const list = useRef<HTMLDivElement>(null);
+
+  // Keep the current heading in view inside the list, without moving the page.
+  useEffect(() => {
+    const box = list.current;
+    const item = box?.querySelector<HTMLElement>("[aria-current]");
+    if (!box || !item) return;
+    const top = item.getBoundingClientRect().top - box.getBoundingClientRect().top;
+    if (top < 0 || top > box.clientHeight * 0.75) box.scrollTop += top - box.clientHeight * 0.3;
+  }, [active]);
+
   return (
     <div className="flex h-full flex-col">
       <p className="label mb-4 flex items-center justify-between text-fg-subtle">
@@ -77,7 +100,7 @@ export function Toc({ toc }: { toc: TocItem[] }) {
       <div className="mb-5 h-px bg-line">
         <div className="h-px origin-left bg-book" style={{ transform: `scaleX(${progress})` }} />
       </div>
-      <div className="scroll-thin -mr-4 min-h-0 flex-1 overflow-y-auto pb-8 pr-4 [mask-image:linear-gradient(to_bottom,black_88%,transparent)]">
+      <div ref={list} className="scroll-thin -mr-4 min-h-0 flex-1 overflow-y-auto pb-8 pr-4 [mask-image:linear-gradient(to_bottom,black_88%,transparent)]">
         <TocList toc={toc} active={active} />
       </div>
       <button
