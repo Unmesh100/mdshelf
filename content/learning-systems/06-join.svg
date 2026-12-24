@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="320" viewBox="0 0 740 320" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8a8478"/></marker></defs>
+<rect width="740" height="320" fill="#f7f4ec"/>
+<path d="M60.0 170.0 L690.0 170.0" fill="none" stroke="#1c1a17" stroke-width="1.5"/>
+<path d="M60.0 166.0 L60.0 174.0" fill="none" stroke="#1c1a17" stroke-width="1.2"/>
+<text x="60.0" y="190.0" fill="#6b665c" font-size="12" text-anchor="middle">0</text>
+<path d="M112.5 166.0 L112.5 174.0" fill="none" stroke="#1c1a17" stroke-width="1.2"/>
+<text x="112.5" y="190.0" fill="#6b665c" font-size="12" text-anchor="middle">1</text>
+<path d="M165.0 166.0 L165.0 174.0" fill="none" stroke="#1c1a17" stroke-width="1.2"/>
+<text x="165.0" y="190.0" fill="#6b665c" font-size="12" text-anchor="middle">2</text>
+<path d="M217.5 166.0 L217.5 174.0" fill="none" stroke="#1c1a17" stroke-width="1.2"/>
+<text x="217.5" y="190.0" fill="#6b665c" font-size="12" text-anchor="middle">3</text>
+<path d="M270.0 166.0 L270.0 174.0" fill="none" stroke="#1c1a17" stroke-width="1.2"/>
+<text x="270.0" y="190.0" fill="#6b665c" font-size="12" text-anchor="middle">4</text>
+<path d="M322.5 166.0 L322.5 174.0" fill="none" stroke="#1c1a17" stroke-width="1.2"/>
+<text x="322.5" y="190.0" fill="#6b665c" font-size="12" text-anchor="middle">5</text>
+<path d="M375.0 166.0 L375.0 174.0" fill="none" stroke="#1c1a17" stroke-width="1.2"/>
+<text x="375.0" y="190.0" fill="#6b665c" font-size="12" text-anchor="middle">6</text>
+<path d="M427.5 166.0 L427.5 174.0" fill="none" stroke="#1c1a17" stroke-width="1.2"/>
+<text x="427.5" y="190.0" fill="#6b665c" font-size="12" text-anchor="middle">7</text>
+<path d="M480.0 166.0 L480.0 174.0" fill="none" stroke="#1c1a17" stroke-width="1.2"/>
+<text x="480.0" y="190.0" fill="#6b665c" font-size="12" text-anchor="middle">8</text>
+<path d="M532.5 166.0 L532.5 174.0" fill="none" stroke="#1c1a17" stroke-width="1.2"/>
+<text x="532.5" y="190.0" fill="#6b665c" font-size="12" text-anchor="middle">9</text>
+<path d="M585.0 166.0 L585.0 174.0" fill="none" stroke="#1c1a17" stroke-width="1.2"/>
+<text x="585.0" y="190.0" fill="#6b665c" font-size="12" text-anchor="middle">10</text>
+<path d="M637.5 166.0 L637.5 174.0" fill="none" stroke="#1c1a17" stroke-width="1.2"/>
+<text x="637.5" y="190.0" fill="#6b665c" font-size="12" text-anchor="middle">11</text>
+<path d="M690.0 166.0 L690.0 174.0" fill="none" stroke="#1c1a17" stroke-width="1.2"/>
+<text x="690.0" y="190.0" fill="#6b665c" font-size="12" text-anchor="middle">12</text>
+<text x="690.0" y="208.0" fill="#6b665c" font-size="12" text-anchor="end">day</text>
+<rect x="20.0" y="86.0" width="78.0" height="46.0" fill="#7a2340" rx="4"/>
+<text x="59.0" y="105.0" fill="#f7f4ec" font-size="12" text-anchor="middle">shelf A</text>
+<text x="59.0" y="122.0" fill="#f7f4ec" font-size="12" text-anchor="middle">1, 2, 3</text>
+<path d="M60.0 132.0 L60.0 170.0" fill="none" stroke="#7a2340" stroke-width="1.2"/>
+<rect x="183.5" y="86.0" width="78.0" height="46.0" fill="#7a2340" rx="4"/>
+<text x="222.5" y="105.0" fill="#f7f4ec" font-size="12" text-anchor="middle">shelf B</text>
+<text x="222.5" y="122.0" fill="#f7f4ec" font-size="12" text-anchor="middle">2, 4</text>
+<path d="M217.5 132.0 L217.5 170.0" fill="none" stroke="#7a2340" stroke-width="1.2"/>
+<rect x="133.0" y="216.0" width="64.0" height="26.0" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.2" rx="4"/>
+<text x="165.0" y="233.0" fill="#1c1a17" font-size="12" text-anchor="middle">book 4</text>
+<path d="M165.0 216.0 L165.0 196.0" fill="none" stroke="#1c1a17" stroke-width="1.2"/>
+<rect x="290.5" y="216.0" width="64.0" height="26.0" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.2" rx="4"/>
+<text x="322.5" y="233.0" fill="#1c1a17" font-size="12" text-anchor="middle">book 2</text>
+<path d="M322.5 216.0 L322.5 196.0" fill="none" stroke="#1c1a17" stroke-width="1.2"/>
+<rect x="500.5" y="216.0" width="64.0" height="26.0" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.2" rx="4"/>
+<text x="532.5" y="233.0" fill="#1c1a17" font-size="12" text-anchor="middle">book 3</text>
+<path d="M532.5 216.0 L532.5 196.0" fill="none" stroke="#1c1a17" stroke-width="1.2"/>
+<path d="M322.5 84.0 L322.5 60.0 L222.5 60.0 L222.5 84.0" fill="none" stroke="#7a2340" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M322.5 164.0 L322.5 84.0" fill="none" stroke="#7a2340" stroke-width="1.6"/>
+<text x="332.5" y="64.0" fill="#7a2340" font-size="12" text-anchor="start">credited to B, place 1</text>
+<text x="165.0" y="262.0" fill="#6b665c" font-size="12" text-anchor="middle">before</text>
+<text x="165.0" y="277.0" fill="#6b665c" font-size="12" text-anchor="middle">shelf B</text>
+<text x="322.5" y="262.0" fill="#7a2340" font-size="12" text-anchor="middle">in time</text>
+<text x="532.5" y="262.0" fill="#6b665c" font-size="12" text-anchor="middle">9 days after A:</text>
+<text x="532.5" y="277.0" fill="#6b665c" font-size="12" text-anchor="middle">no credit</text>
+<path d="M60.0 300.0 L427.5 300.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<path d="M60.0 295.0 L60.0 305.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<path d="M427.5 295.0 L427.5 305.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="435.5" y="304.0" fill="#6b665c" font-size="12" text-anchor="start">seven days from A</text>
+</svg>

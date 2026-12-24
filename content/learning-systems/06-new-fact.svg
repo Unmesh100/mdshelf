@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="330" viewBox="0 0 740 330" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8a8478"/></marker></defs>
+<rect width="740" height="330" fill="#f7f4ec"/>
+<rect x="30.0" y="30.0" width="155.0" height="104.0" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.2" rx="4"/>
+<text x="107.5" y="54.0" fill="#7a2340" font-size="14" text-anchor="middle">1. add</text>
+<text x="107.5" y="78.0" fill="#1c1a17" font-size="12" text-anchor="middle">v2 serves</text>
+<text x="107.5" y="98.0" fill="#6b665c" font-size="12" text-anchor="middle">store fills the</text>
+<text x="107.5" y="114.0" fill="#6b665c" font-size="12" text-anchor="middle">new fact</text>
+<path d="M187.0 82.0 L203.0 82.0" fill="none" stroke="#8a8478" stroke-width="1.2" marker-end="url(#a)"/>
+<rect x="205.0" y="30.0" width="155.0" height="104.0" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.2" rx="4"/>
+<text x="282.5" y="54.0" fill="#7a2340" font-size="14" text-anchor="middle">2. ship</text>
+<text x="282.5" y="78.0" fill="#1c1a17" font-size="12" text-anchor="middle">v3 starts at 1%</text>
+<text x="282.5" y="98.0" fill="#6b665c" font-size="12" text-anchor="middle">both find what</text>
+<text x="282.5" y="114.0" fill="#6b665c" font-size="12" text-anchor="middle">they need</text>
+<path d="M362.0 82.0 L378.0 82.0" fill="none" stroke="#8a8478" stroke-width="1.2" marker-end="url(#a)"/>
+<rect x="380.0" y="30.0" width="155.0" height="104.0" fill="#f7f4ec" stroke="#7a2340" stroke-width="1.6" rx="4"/>
+<text x="457.5" y="54.0" fill="#7a2340" font-size="14" text-anchor="middle">3. wait</text>
+<text x="457.5" y="78.0" fill="#1c1a17" font-size="12" text-anchor="middle">v3 serves all</text>
+<text x="457.5" y="98.0" fill="#6b665c" font-size="12" text-anchor="middle">v2 kept loaded,</text>
+<text x="457.5" y="114.0" fill="#6b665c" font-size="12" text-anchor="middle">return possible</text>
+<path d="M537.0 82.0 L553.0 82.0" fill="none" stroke="#8a8478" stroke-width="1.2" marker-end="url(#a)"/>
+<rect x="555.0" y="30.0" width="155.0" height="104.0" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.2" rx="4"/>
+<text x="632.5" y="54.0" fill="#7a2340" font-size="14" text-anchor="middle">4. remove</text>
+<text x="632.5" y="78.0" fill="#1c1a17" font-size="12" text-anchor="middle">v2 retired</text>
+<text x="632.5" y="98.0" fill="#6b665c" font-size="12" text-anchor="middle">only now may old</text>
+<text x="632.5" y="114.0" fill="#6b665c" font-size="12" text-anchor="middle">facts go</text>
+<rect x="30.0" y="165.0" width="565.0" height="22.0" fill="#f1e1e6" stroke="#7a2340" stroke-width="1"/>
+<text x="38.0" y="180.5" fill="#1c1a17" font-size="12" text-anchor="start">fact only v2 reads</text>
+<rect x="60.0" y="199.0" width="650.0" height="22.0" fill="#7a2340" stroke="#7a2340" stroke-width="1"/>
+<text x="68.0" y="214.5" fill="#f7f4ec" font-size="12" text-anchor="start">fact only v3 reads</text>
+<rect x="30.0" y="233.0" width="535.0" height="22.0" fill="#f1e1e6" stroke="#7a2340" stroke-width="1"/>
+<text x="38.0" y="248.5" fill="#1c1a17" font-size="12" text-anchor="start">v2 can answer</text>
+<rect x="225.0" y="267.0" width="485.0" height="22.0" fill="#7a2340" stroke="#7a2340" stroke-width="1"/>
+<text x="233.0" y="282.5" fill="#f7f4ec" font-size="12" text-anchor="start">v3 can answer</text>
+<path d="M30.0 308.0 L712.0 308.0" fill="none" stroke="#8a8478" stroke-width="1.2" marker-end="url(#a)"/>
+<text x="30.0" y="324.0" fill="#6b665c" font-size="12" text-anchor="start">weeks</text>
+</svg>

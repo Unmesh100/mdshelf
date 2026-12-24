@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="360" viewBox="0 0 740 360" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8a8478"/></marker></defs>
+<rect width="740" height="360" fill="#f7f4ec"/>
+<path d="M70.0 300.0 L600.0 300.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<path d="M70.0 300.0 L70.0 50.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<path d="M70.0 300.0 L70.0 305.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="70.0" y="320.0" fill="#6b665c" font-size="12" text-anchor="middle">0</text>
+<path d="M176.0 300.0 L176.0 305.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="176.0" y="320.0" fill="#6b665c" font-size="12" text-anchor="middle">40</text>
+<path d="M282.0 300.0 L282.0 305.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="282.0" y="320.0" fill="#6b665c" font-size="12" text-anchor="middle">80</text>
+<path d="M388.0 300.0 L388.0 305.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="388.0" y="320.0" fill="#6b665c" font-size="12" text-anchor="middle">120</text>
+<path d="M494.0 300.0 L494.0 305.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="494.0" y="320.0" fill="#6b665c" font-size="12" text-anchor="middle">160</text>
+<path d="M600.0 300.0 L600.0 305.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="600.0" y="320.0" fill="#6b665c" font-size="12" text-anchor="middle">200</text>
+<path d="M65.0 300.0 L70.0 300.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="61.0" y="304.0" fill="#6b665c" font-size="12" text-anchor="end">0</text>
+<path d="M65.0 264.3 L70.0 264.3" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="61.0" y="268.3" fill="#6b665c" font-size="12" text-anchor="end">5</text>
+<path d="M65.0 228.6 L70.0 228.6" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="61.0" y="232.6" fill="#6b665c" font-size="12" text-anchor="end">10</text>
+<path d="M65.0 192.9 L70.0 192.9" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="61.0" y="196.9" fill="#6b665c" font-size="12" text-anchor="end">15</text>
+<path d="M65.0 157.1 L70.0 157.1" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="61.0" y="161.1" fill="#6b665c" font-size="12" text-anchor="end">20</text>
+<path d="M65.0 121.4 L70.0 121.4" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="61.0" y="125.4" fill="#6b665c" font-size="12" text-anchor="end">25</text>
+<path d="M65.0 85.7 L70.0 85.7" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="61.0" y="89.7" fill="#6b665c" font-size="12" text-anchor="end">30</text>
+<path d="M65.0 50.0 L70.0 50.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="61.0" y="54.0" fill="#6b665c" font-size="12" text-anchor="end">35</text>
+<text x="335.0" y="340.0" fill="#6b665c" font-size="12" text-anchor="middle">deadline, milliseconds</text>
+<text x="30.0" y="36.0" fill="#6b665c" font-size="12" text-anchor="start">loans lost per 1,000 shelves</text>
+<path d="M600.0 300.0 L600.0 50.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<path d="M600.0 300.0 L605.0 300.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="609.0" y="304.0" fill="#6b665c" font-size="12" text-anchor="start">0</text>
+<path d="M600.0 237.5 L605.0 237.5" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="609.0" y="241.5" fill="#6b665c" font-size="12" text-anchor="start">50</text>
+<path d="M600.0 175.0 L605.0 175.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="609.0" y="179.0" fill="#6b665c" font-size="12" text-anchor="start">100</text>
+<path d="M600.0 112.5 L605.0 112.5" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="609.0" y="116.5" fill="#6b665c" font-size="12" text-anchor="start">150</text>
+<path d="M600.0 50.0 L605.0 50.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="609.0" y="54.0" fill="#6b665c" font-size="12" text-anchor="start">200</text>
+<text x="642.0" y="36.0" fill="#6b665c" font-size="12" text-anchor="middle">p99 wait, ms</text>
+<path d="M176.0 300.0 L176.0 50.0" fill="none" stroke="#1c1a17" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="182.0" y="62.0" fill="#1c1a17" font-size="12" text-anchor="start">40 ms</text>
+<path d="M96.5 287.5 L101.8 285.0 L107.1 282.5 L112.4 280.0 L117.7 277.5 L123.0 275.0 L128.3 272.5 L136.2 268.8 L144.2 265.0 L149.5 262.5 L162.8 256.2 L176.0 250.0 L189.2 243.8 L202.5 237.5 L229.0 225.0 L255.5 212.5 L282.0 200.0 L335.0 175.0 L388.0 150.0 L467.5 112.5 L600.0 50.0" fill="none" stroke="#6b665c" stroke-width="1.6" stroke-dasharray="6 3"/>
+<path d="M96.5 74.7 L101.8 131.5 L107.1 181.2 L112.4 218.7 L117.7 245.5 L123.0 262.9 L128.3 274.4 L136.2 284.8 L144.2 290.1 L149.5 292.1 L162.8 294.5 L176.0 295.4 L189.2 295.7 L202.5 295.8 L229.0 296.0 L255.5 296.1 L282.0 296.3 L335.0 296.5 L388.0 296.9 L467.5 297.2 L600.0 297.9" fill="none" stroke="#7a2340" stroke-width="2.2"/>
+<text x="366.8" y="144.0" fill="#6b665c" font-size="12" text-anchor="end">wait</text>
+<text x="335.0" y="287.6" fill="#7a2340" font-size="12" text-anchor="start">loans lost</text>
+</svg>

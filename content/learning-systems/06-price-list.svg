@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="374" viewBox="0 0 740 374" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8a8478"/></marker></defs>
+<rect width="740" height="374" fill="#f7f4ec"/>
+<text x="230.0" y="26.0" fill="#6b665c" font-size="12" text-anchor="start">loans per 1,000 shelves</text>
+<text x="218.0" y="55.0" fill="#1c1a17" font-size="12" text-anchor="end">live, 600, all facts</text>
+<rect x="230.0" y="40.0" width="432.7" height="19.0" fill="#7a2340" stroke="#7a2340" stroke-width="1"/>
+<text x="670.7" y="54.0" fill="#1c1a17" font-size="12" text-anchor="start">60.1</text>
+<text x="218.0" y="83.0" fill="#1c1a17" font-size="12" text-anchor="end">400 candidates</text>
+<rect x="230.0" y="68.0" width="420.9" height="19.0" fill="#f1e1e6" stroke="#7a2340" stroke-width="1"/>
+<text x="658.9" y="82.0" fill="#1c1a17" font-size="12" text-anchor="start">58.5</text>
+<text x="218.0" y="111.0" fill="#1c1a17" font-size="12" text-anchor="end">200 candidates</text>
+<rect x="230.0" y="96.0" width="391.2" height="19.0" fill="#f1e1e6" stroke="#7a2340" stroke-width="1"/>
+<text x="629.2" y="110.0" fill="#1c1a17" font-size="12" text-anchor="start">54.3</text>
+<text x="218.0" y="139.0" fill="#1c1a17" font-size="12" text-anchor="end">no stock</text>
+<rect x="230.0" y="124.0" width="388.1" height="19.0" fill="#f1e1e6" stroke="#7a2340" stroke-width="1"/>
+<text x="626.1" y="138.0" fill="#1c1a17" font-size="12" text-anchor="start">53.9</text>
+<text x="218.0" y="167.0" fill="#1c1a17" font-size="12" text-anchor="end">no branch popularity</text>
+<rect x="230.0" y="152.0" width="381.7" height="19.0" fill="#f1e1e6" stroke="#7a2340" stroke-width="1"/>
+<text x="619.7" y="166.0" fill="#1c1a17" font-size="12" text-anchor="start">53.0</text>
+<text x="218.0" y="195.0" fill="#1c1a17" font-size="12" text-anchor="end">no taste match</text>
+<rect x="230.0" y="180.0" width="351.7" height="19.0" fill="#f1e1e6" stroke="#7a2340" stroke-width="1"/>
+<text x="589.7" y="194.0" fill="#1c1a17" font-size="12" text-anchor="start">48.9</text>
+<text x="218.0" y="223.0" fill="#1c1a17" font-size="12" text-anchor="end">nothing from today</text>
+<rect x="230.0" y="208.0" width="326.3" height="19.0" fill="#f1e1e6" stroke="#7a2340" stroke-width="1"/>
+<text x="564.3" y="222.0" fill="#1c1a17" font-size="12" text-anchor="start">45.3</text>
+<text x="218.0" y="251.0" fill="#1c1a17" font-size="12" text-anchor="end">60 candidates</text>
+<rect x="230.0" y="236.0" width="310.1" height="19.0" fill="#f1e1e6" stroke="#7a2340" stroke-width="1"/>
+<text x="548.1" y="250.0" fill="#1c1a17" font-size="12" text-anchor="start">43.1</text>
+<text x="218.0" y="279.0" fill="#1c1a17" font-size="12" text-anchor="end">last night's shelf as is</text>
+<rect x="230.0" y="264.0" width="285.6" height="19.0" fill="#f1e1e6" stroke="#7a2340" stroke-width="1"/>
+<text x="523.6" y="278.0" fill="#1c1a17" font-size="12" text-anchor="start">39.7</text>
+<text x="218.0" y="307.0" fill="#1c1a17" font-size="12" text-anchor="end">no history</text>
+<rect x="230.0" y="292.0" width="257.4" height="19.0" fill="#f1e1e6" stroke="#7a2340" stroke-width="1"/>
+<text x="495.4" y="306.0" fill="#1c1a17" font-size="12" text-anchor="start">35.7</text>
+<text x="218.0" y="335.0" fill="#1c1a17" font-size="12" text-anchor="end">popular shelf</text>
+<rect x="230.0" y="320.0" width="88.5" height="19.0" fill="#f1e1e6" stroke="#7a2340" stroke-width="1"/>
+<text x="326.5" y="334.0" fill="#1c1a17" font-size="12" text-anchor="start">12.3</text>
+</svg>

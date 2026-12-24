@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="360" viewBox="0 0 740 360" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8a8478"/></marker></defs>
+<rect width="740" height="360" fill="#f7f4ec"/>
+<path d="M70.0 300.0 L620.0 300.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<path d="M70.0 300.0 L70.0 40.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<path d="M70.0 300.0 L70.0 305.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="70.0" y="320.0" fill="#6b665c" font-size="12" text-anchor="middle">0</text>
+<path d="M148.6 300.0 L148.6 305.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="148.6" y="320.0" fill="#6b665c" font-size="12" text-anchor="middle">100</text>
+<path d="M227.1 300.0 L227.1 305.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="227.1" y="320.0" fill="#6b665c" font-size="12" text-anchor="middle">200</text>
+<path d="M305.7 300.0 L305.7 305.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="305.7" y="320.0" fill="#6b665c" font-size="12" text-anchor="middle">300</text>
+<path d="M384.3 300.0 L384.3 305.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="384.3" y="320.0" fill="#6b665c" font-size="12" text-anchor="middle">400</text>
+<path d="M462.9 300.0 L462.9 305.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="462.9" y="320.0" fill="#6b665c" font-size="12" text-anchor="middle">500</text>
+<path d="M541.4 300.0 L541.4 305.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="541.4" y="320.0" fill="#6b665c" font-size="12" text-anchor="middle">600</text>
+<path d="M620.0 300.0 L620.0 305.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="620.0" y="320.0" fill="#6b665c" font-size="12" text-anchor="middle">700</text>
+<path d="M65.0 300.0 L70.0 300.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="61.0" y="304.0" fill="#6b665c" font-size="12" text-anchor="end">−4</text>
+<path d="M65.0 245.3 L70.0 245.3" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="61.0" y="249.3" fill="#6b665c" font-size="12" text-anchor="end">−2</text>
+<path d="M65.0 190.5 L70.0 190.5" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="61.0" y="194.5" fill="#6b665c" font-size="12" text-anchor="end">0</text>
+<path d="M65.0 135.8 L70.0 135.8" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="61.0" y="139.8" fill="#6b665c" font-size="12" text-anchor="end">2</text>
+<path d="M65.0 81.1 L70.0 81.1" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="61.0" y="85.1" fill="#6b665c" font-size="12" text-anchor="end">4</text>
+<text x="345.0" y="340.0" fill="#6b665c" font-size="12" text-anchor="middle">shelves shown</text>
+<text x="30.0" y="26.0" fill="#6b665c" font-size="12" text-anchor="start">evidence that the release is bad</text>
+<path d="M70.0 109.9 L620.0 109.9" fill="none" stroke="#1c1a17" stroke-width="1.2" stroke-dasharray="5 4"/>
+<path d="M70.0 271.1 L620.0 271.1" fill="none" stroke="#1c1a17" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="628.0" y="113.9" fill="#1c1a17" font-size="12" text-anchor="start">call it bad</text>
+<text x="628.0" y="275.1" fill="#1c1a17" font-size="12" text-anchor="start">call it fine</text>
+<path d="M70.0 190.5 L260.9 244.1 L261.7 200.0 L515.5 271.2" fill="none" stroke="#6b665c" stroke-width="2"/>
+<circle cx="515.5" cy="271.2" r="4" fill="#6b665c"/>
+<text x="525.5" y="261.2" fill="#6b665c" font-size="12" text-anchor="start">0.2% fail</text>
+<path d="M70.0 190.5 L153.3 213.9 L154.1 169.8 L172.1 174.9 L172.9 130.8 L271.1 158.4 L271.9 114.3 L401.6 150.7 L402.4 106.6" fill="none" stroke="#1c1a17" stroke-width="2"/>
+<circle cx="402.4" cy="106.6" r="4" fill="#1c1a17"/>
+<text x="412.4" y="96.6" fill="#1c1a17" font-size="12" text-anchor="start">1% fail</text>
+<path d="M70.0 190.5 L74.7 191.8 L75.5 147.8 L98.3 154.2 L99.1 110.1 L108.5 112.8 L109.3 68.7" fill="none" stroke="#7a2340" stroke-width="2"/>
+<circle cx="109.3" cy="68.7" r="4" fill="#7a2340"/>
+<text x="119.3" y="72.7" fill="#7a2340" font-size="12" text-anchor="start">5% fail</text>
+</svg>

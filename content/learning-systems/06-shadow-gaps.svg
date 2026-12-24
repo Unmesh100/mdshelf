@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="330" viewBox="0 0 740 330" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8a8478"/></marker></defs>
+<rect width="740" height="330" fill="#f7f4ec"/>
+<path d="M588.2 36.0 L588.2 272.0" fill="none" stroke="#8a8478" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="588.2" y="26.0" fill="#6b665c" font-size="12" text-anchor="middle">all requests, 0.95</text>
+<text x="216.0" y="56.0" fill="#1c1a17" font-size="12" text-anchor="end">Gorgie</text>
+<path d="M230.0 52.0 L690.0 52.0" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<circle cx="585.4" cy="52.0" r="6" fill="#1c1a17"/>
+<text x="573.4" y="45.0" fill="#6b665c" font-size="12" text-anchor="end">0.94</text>
+<text x="216.0" y="84.0" fill="#1c1a17" font-size="12" text-anchor="end">Leith</text>
+<path d="M230.0 80.0 L690.0 80.0" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<circle cx="590.9" cy="80.0" r="6" fill="#1c1a17"/>
+<text x="578.9" y="73.0" fill="#6b665c" font-size="12" text-anchor="end">0.95</text>
+<text x="216.0" y="112.0" fill="#1c1a17" font-size="12" text-anchor="end">Morningside</text>
+<path d="M230.0 108.0 L690.0 108.0" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<circle cx="588.4" cy="108.0" r="6" fill="#1c1a17"/>
+<text x="576.4" y="101.0" fill="#6b665c" font-size="12" text-anchor="end">0.95</text>
+<text x="216.0" y="156.0" fill="#1c1a17" font-size="12" text-anchor="end">new app</text>
+<path d="M230.0 152.0 L690.0 152.0" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<circle cx="584.2" cy="152.0" r="6" fill="#1c1a17"/>
+<text x="572.2" y="145.0" fill="#6b665c" font-size="12" text-anchor="end">0.94</text>
+<text x="216.0" y="184.0" fill="#1c1a17" font-size="12" text-anchor="end">old app</text>
+<path d="M230.0 180.0 L690.0 180.0" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<circle cx="592.2" cy="180.0" r="6" fill="#1c1a17"/>
+<text x="580.2" y="173.0" fill="#6b665c" font-size="12" text-anchor="end">0.95</text>
+<text x="216.0" y="228.0" fill="#1c1a17" font-size="12" text-anchor="end">over a month</text>
+<path d="M230.0 224.0 L690.0 224.0" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<circle cx="621.1" cy="224.0" r="6" fill="#1c1a17"/>
+<text x="633.1" y="217.0" fill="#6b665c" font-size="12" text-anchor="start">1.00</text>
+<text x="216.0" y="256.0" fill="#1c1a17" font-size="12" text-anchor="end">under a month</text>
+<path d="M230.0 252.0 L690.0 252.0" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<circle cx="284.5" cy="252.0" r="6" fill="#7a2340"/>
+<text x="296.5" y="245.0" fill="#7a2340" font-size="12" text-anchor="start">0.48</text>
+<path d="M230.0 284.0 L690.0 284.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<path d="M230.0 284.0 L230.0 289.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="230.0" y="304.0" fill="#6b665c" font-size="12" text-anchor="middle">0.4</text>
+<path d="M361.4 284.0 L361.4 289.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="361.4" y="304.0" fill="#6b665c" font-size="12" text-anchor="middle">0.6</text>
+<path d="M492.9 284.0 L492.9 289.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="492.9" y="304.0" fill="#6b665c" font-size="12" text-anchor="middle">0.8</text>
+<path d="M624.3 284.0 L624.3 289.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="624.3" y="304.0" fill="#6b665c" font-size="12" text-anchor="middle">1.0</text>
+<text x="460.0" y="322.0" fill="#6b665c" font-size="12" text-anchor="middle">new model's score divided by the old one's</text>
+</svg>
