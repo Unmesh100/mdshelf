@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="300" viewBox="0 0 740 300" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#bf4f1f" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="300" fill="#f7f4ec"/>
+<path d="M60 240H700" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<rect x="66" y="53" width="58.8889" height="187" rx="0" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="95.4444" y="46" fill="#1c1a17" font-size="13" text-anchor="middle" font-weight="bold">55</text>
+<rect x="134.889" y="144.8" width="58.8889" height="95.2" rx="0" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="164.333" y="137.8" fill="#1c1a17" font-size="13" text-anchor="middle" font-weight="bold">28</text>
+<rect x="203.778" y="189" width="58.8889" height="51" rx="0" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="233.222" y="182" fill="#1c1a17" font-size="13" text-anchor="middle" font-weight="bold">15</text>
+<rect x="272.667" y="209.4" width="58.8889" height="30.6" rx="0" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="302.111" y="202.4" fill="#1c1a17" font-size="13" text-anchor="middle" font-weight="bold">9</text>
+<rect x="341.556" y="219.6" width="58.8889" height="20.4" rx="0" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="371" y="212.6" fill="#1c1a17" font-size="13" text-anchor="middle" font-weight="bold">6</text>
+<rect x="410.444" y="223" width="58.8889" height="17" rx="0" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="439.889" y="216" fill="#1c1a17" font-size="13" text-anchor="middle" font-weight="bold">5</text>
+<rect x="479.333" y="226.4" width="58.8889" height="13.6" rx="0" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="508.778" y="219.4" fill="#1c1a17" font-size="13" text-anchor="middle" font-weight="bold">4</text>
+<rect x="548.222" y="229.8" width="58.8889" height="10.2" rx="0" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="577.667" y="222.8" fill="#1c1a17" font-size="13" text-anchor="middle" font-weight="bold">3</text>
+<rect x="617.111" y="233.2" width="58.8889" height="6.8" rx="0" fill="#bf4f1f" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="646.556" y="226.2" fill="#1c1a17" font-size="13" text-anchor="middle" font-weight="bold">2</text>
+<text x="66" y="268" fill="#6b665c" font-size="12" text-anchor="start">the walk as found</text>
+<text x="690" y="268" fill="#6b665c" font-size="12" text-anchor="end">two steps</text>
+<text x="60" y="26" fill="#6b665c" font-size="12" text-anchor="start">steps in the shortest walk that still fails</text>
+<text x="66" y="290" fill="#6b665c" font-size="12" text-anchor="start">20 replays, of which 8 still failed and were kept</text>
+</svg>

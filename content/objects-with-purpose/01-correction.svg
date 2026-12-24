@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="330" viewBox="0 0 740 330" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#bf4f1f" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="330" fill="#f7f4ec"/>
+<text x="60" y="26" fill="#bf4f1f" font-size="13" text-anchor="start" font-weight="bold">the ride</text>
+<rect x="60" y="40" width="497" height="32" rx="4" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="308.5" y="61" fill="#1c1a17" font-size="12" text-anchor="middle">charged on the day: 71 minutes, 455 pence</text>
+<rect x="60" y="82" width="287" height="32" rx="4" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="203.5" y="103" fill="#1c1a17" font-size="12" text-anchor="middle">41 minutes, 305 pence</text>
+<rect x="347" y="82" width="210" height="32" rx="4" fill="none" stroke="#bf4f1f" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="452" y="103" fill="#bf4f1f" font-size="12" text-anchor="middle">30 min taken off</text>
+<path d="M60.0 128H620.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<path d="M60.0 124v8" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="60" y="148" fill="#6b665c" font-size="12" text-anchor="middle">08:00</text>
+<path d="M347.0 124v8" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="347" y="148" fill="#6b665c" font-size="12" text-anchor="middle">08:41</text>
+<path d="M557.0 124v8" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="557" y="148" fill="#6b665c" font-size="12" text-anchor="middle">09:11</text>
+<text x="60" y="190" fill="#bf4f1f" font-size="13" text-anchor="start" font-weight="bold">the balance, in pence</text>
+<path d="M60 262.0H690" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="700" y="266" fill="#6b665c" font-size="12" text-anchor="start">0</text>
+<path d="M60 262.0L170 262.0L170 202.8L350 202.8L350 262.0L530 262.0L530 281.5L690 281.5" fill="none" stroke="#bf4f1f" stroke-width="2.6"/>
+<text x="180" y="222.85" fill="#1c1a17" font-size="12" text-anchor="start">ride ends: 455</text>
+<text x="360" y="254" fill="#1c1a17" font-size="12" text-anchor="start">she pays: 0</text>
+<text x="540" y="299.5" fill="#1c1a17" font-size="12" text-anchor="start">correction: -150</text>
+<text x="60" y="318" fill="#6b665c" font-size="12" text-anchor="start">below the line, the scheme owes the member</text>
+</svg>

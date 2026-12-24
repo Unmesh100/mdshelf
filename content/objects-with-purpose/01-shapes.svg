@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="400" viewBox="0 0 740 400" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#bf4f1f" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="400" fill="#f7f4ec"/>
+<text x="14" y="24" fill="#bf4f1f" font-size="13" text-anchor="start" font-weight="bold">records</text>
+<rect x="15" y="38" width="74" height="26" rx="5" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="52" y="56" fill="#1c1a17" font-size="12" text-anchor="middle" font-weight="bold">Manager</text>
+<path d="M52 64V350" fill="none" stroke="#8a8478" stroke-width="1" stroke-dasharray="3 4"/>
+<rect x="103" y="38" width="74" height="26" rx="5" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="140" y="56" fill="#1c1a17" font-size="12" text-anchor="middle">ride</text>
+<path d="M140 64V350" fill="none" stroke="#8a8478" stroke-width="1" stroke-dasharray="3 4"/>
+<rect x="191" y="38" width="74" height="26" rx="5" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="228" y="56" fill="#1c1a17" font-size="12" text-anchor="middle">hire</text>
+<path d="M228 64V350" fill="none" stroke="#8a8478" stroke-width="1" stroke-dasharray="3 4"/>
+<rect x="279" y="38" width="74" height="26" rx="5" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="316" y="56" fill="#1c1a17" font-size="12" text-anchor="middle">tariff</text>
+<path d="M316 64V350" fill="none" stroke="#8a8478" stroke-width="1" stroke-dasharray="3 4"/>
+<path d="M55 98L137 98" fill="none" stroke="#bf4f1f" stroke-width="1.5" marker-end="url(#a)"/>
+<text paint-order="stroke" stroke="#f7f4ec" stroke-width="5" x="58" y="93" fill="#1c1a17" font-size="12" text-anchor="start">get start</text>
+<path d="M55 130L137 130" fill="none" stroke="#bf4f1f" stroke-width="1.5" marker-end="url(#a)"/>
+<text paint-order="stroke" stroke="#f7f4ec" stroke-width="5" x="58" y="125" fill="#1c1a17" font-size="12" text-anchor="start">set end</text>
+<path d="M55 162L225 162" fill="none" stroke="#bf4f1f" stroke-width="1.5" marker-end="url(#a)"/>
+<text paint-order="stroke" stroke="#f7f4ec" stroke-width="5" x="58" y="157" fill="#1c1a17" font-size="12" text-anchor="start">get grace</text>
+<path d="M55 194L313 194" fill="none" stroke="#bf4f1f" stroke-width="1.5" marker-end="url(#a)"/>
+<text paint-order="stroke" stroke="#f7f4ec" stroke-width="5" x="58" y="189" fill="#1c1a17" font-size="12" text-anchor="start">get fee</text>
+<path d="M55 226L313 226" fill="none" stroke="#bf4f1f" stroke-width="1.5" marker-end="url(#a)"/>
+<text paint-order="stroke" stroke="#f7f4ec" stroke-width="5" x="58" y="221" fill="#1c1a17" font-size="12" text-anchor="start">get rate</text>
+<path d="M55 258L313 258" fill="none" stroke="#bf4f1f" stroke-width="1.5" marker-end="url(#a)"/>
+<text paint-order="stroke" stroke="#f7f4ec" stroke-width="5" x="58" y="253" fill="#1c1a17" font-size="12" text-anchor="start">get cap</text>
+<path d="M55 290L225 290" fill="none" stroke="#bf4f1f" stroke-width="1.5" marker-end="url(#a)"/>
+<text paint-order="stroke" stroke="#f7f4ec" stroke-width="5" x="58" y="285" fill="#1c1a17" font-size="12" text-anchor="start">set closed</text>
+<path d="M55 322L137 322" fill="none" stroke="#bf4f1f" stroke-width="1.5" marker-end="url(#a)"/>
+<text paint-order="stroke" stroke="#f7f4ec" stroke-width="5" x="58" y="317" fill="#1c1a17" font-size="12" text-anchor="start">set price</text>
+<text x="14" y="380" fill="#6b665c" font-size="12" text-anchor="start">fields go in both directions</text>
+<path d="M368 16V384" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<text x="382" y="24" fill="#bf4f1f" font-size="13" text-anchor="start" font-weight="bold">objects</text>
+<rect x="383" y="38" width="74" height="26" rx="5" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="420" y="56" fill="#1c1a17" font-size="12" text-anchor="middle" font-weight="bold">Scheme</text>
+<path d="M420 64V350" fill="none" stroke="#8a8478" stroke-width="1" stroke-dasharray="3 4"/>
+<rect x="471" y="38" width="74" height="26" rx="5" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="508" y="56" fill="#1c1a17" font-size="12" text-anchor="middle">Station</text>
+<path d="M508 64V350" fill="none" stroke="#8a8478" stroke-width="1" stroke-dasharray="3 4"/>
+<rect x="559" y="38" width="74" height="26" rx="5" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="596" y="56" fill="#1c1a17" font-size="12" text-anchor="middle">Hire</text>
+<path d="M596 64V350" fill="none" stroke="#8a8478" stroke-width="1" stroke-dasharray="3 4"/>
+<rect x="647" y="38" width="74" height="26" rx="5" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="684" y="56" fill="#1c1a17" font-size="12" text-anchor="middle">Tariff</text>
+<path d="M684 64V350" fill="none" stroke="#8a8478" stroke-width="1" stroke-dasharray="3 4"/>
+<path d="M423 98L505 98" fill="none" stroke="#bf4f1f" stroke-width="1.5" marker-end="url(#a)"/>
+<text paint-order="stroke" stroke="#f7f4ec" stroke-width="5" x="426" y="93" fill="#1c1a17" font-size="12" text-anchor="start">full?</text>
+<path d="M505 130L423 130" fill="none" stroke="#8a8478" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#m)"/>
+<text paint-order="stroke" stroke="#f7f4ec" stroke-width="5" x="426" y="125" fill="#6b665c" font-size="12" text-anchor="start">no</text>
+<path d="M423 162L593 162" fill="none" stroke="#bf4f1f" stroke-width="1.5" marker-end="url(#a)"/>
+<text paint-order="stroke" stroke="#f7f4ec" stroke-width="5" x="426" y="157" fill="#1c1a17" font-size="12" text-anchor="start">finish(506)</text>
+<path d="M593 194L423 194" fill="none" stroke="#8a8478" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#m)"/>
+<text paint-order="stroke" stroke="#f7f4ec" stroke-width="5" x="426" y="189" fill="#6b665c" font-size="12" text-anchor="start">26 minutes</text>
+<path d="M423 226L505 226" fill="none" stroke="#bf4f1f" stroke-width="1.5" marker-end="url(#a)"/>
+<text paint-order="stroke" stroke="#f7f4ec" stroke-width="5" x="426" y="221" fill="#1c1a17" font-size="12" text-anchor="start">take back</text>
+<path d="M423 258L681 258" fill="none" stroke="#bf4f1f" stroke-width="1.5" marker-end="url(#a)"/>
+<text paint-order="stroke" stroke="#f7f4ec" stroke-width="5" x="426" y="253" fill="#1c1a17" font-size="12" text-anchor="start">price(26)</text>
+<path d="M681 290L423 290" fill="none" stroke="#8a8478" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#m)"/>
+<text paint-order="stroke" stroke="#f7f4ec" stroke-width="5" x="426" y="285" fill="#6b665c" font-size="12" text-anchor="start">230 pence</text>
+<text x="382" y="380" fill="#6b665c" font-size="12" text-anchor="start">finished answers come back</text>
+</svg>

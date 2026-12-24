@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="440" viewBox="0 0 740 440" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#bf4f1f" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="440" fill="#f7f4ec"/>
+<text x="222" y="26" fill="#1c1a17" font-size="12" text-anchor="middle" font-weight="bold">version 2</text>
+<text x="222" y="44" fill="#6b665c" font-size="12" text-anchor="middle">holds</text>
+<text x="326" y="26" fill="#1c1a17" font-size="12" text-anchor="middle" font-weight="bold">version 3</text>
+<text x="326" y="44" fill="#6b665c" font-size="12" text-anchor="middle">batteries</text>
+<text x="430" y="26" fill="#1c1a17" font-size="12" text-anchor="middle" font-weight="bold">version 4</text>
+<text x="430" y="44" fill="#6b665c" font-size="12" text-anchor="middle">family</text>
+<text x="534" y="26" fill="#1c1a17" font-size="12" text-anchor="middle" font-weight="bold">version 5</text>
+<text x="534" y="44" fill="#6b665c" font-size="12" text-anchor="middle">support</text>
+<text x="638" y="26" fill="#1c1a17" font-size="12" text-anchor="middle" font-weight="bold">version 6</text>
+<text x="638" y="44" fill="#6b665c" font-size="12" text-anchor="middle">van</text>
+<text x="156" y="80" fill="#1c1a17" font-size="13" text-anchor="end">Ride</text>
+<rect x="173" y="64" width="98" height="23" rx="3" fill="#fbf8f2" stroke="#ddd6c6" stroke-width="1.2"/>
+<rect x="277" y="64" width="98" height="23" rx="3" fill="#fbf8f2" stroke="#ddd6c6" stroke-width="1.2"/>
+<rect x="381" y="64" width="98" height="23" rx="3" fill="#fbf8f2" stroke="#ddd6c6" stroke-width="1.2"/>
+<rect x="485" y="64" width="98" height="23" rx="3" fill="#fbf8f2" stroke="#ddd6c6" stroke-width="1.2"/>
+<rect x="589" y="64" width="98" height="23" rx="3" fill="#fbf8f2" stroke="#ddd6c6" stroke-width="1.2"/>
+<text x="156" y="108" fill="#1c1a17" font-size="13" text-anchor="end">Hire</text>
+<rect x="173" y="92" width="98" height="23" rx="3" fill="#fbf8f2" stroke="#ddd6c6" stroke-width="1.2"/>
+<rect x="277" y="92" width="98" height="23" rx="3" fill="#fbf8f2" stroke="#ddd6c6" stroke-width="1.2"/>
+<rect x="381" y="92" width="98" height="23" rx="3" fill="#fbf8f2" stroke="#ddd6c6" stroke-width="1.2"/>
+<rect x="485" y="92" width="98" height="23" rx="3" fill="#fbf8f2" stroke="#ddd6c6" stroke-width="1.2"/>
+<rect x="589" y="92" width="98" height="23" rx="3" fill="#fbf8f2" stroke="#ddd6c6" stroke-width="1.2"/>
+<text x="156" y="136" fill="#1c1a17" font-size="13" text-anchor="end">Tariff</text>
+<rect x="173" y="120" width="98" height="23" rx="3" fill="#fbf8f2" stroke="#ddd6c6" stroke-width="1.2"/>
+<rect x="277" y="120" width="98" height="23" rx="3" fill="#fbf8f2" stroke="#ddd6c6" stroke-width="1.2"/>
+<rect x="381" y="120" width="98" height="23" rx="3" fill="#fbf8f2" stroke="#ddd6c6" stroke-width="1.2"/>
+<rect x="485" y="120" width="98" height="23" rx="3" fill="#fbf8f2" stroke="#ddd6c6" stroke-width="1.2"/>
+<rect x="589" y="120" width="98" height="23" rx="3" fill="#fbf8f2" stroke="#ddd6c6" stroke-width="1.2"/>
+<text x="156" y="164" fill="#1c1a17" font-size="13" text-anchor="end">Bike</text>
+<rect x="173" y="148" width="98" height="23" rx="3" fill="#fbf8f2" stroke="#ddd6c6" stroke-width="1.2"/>
+<rect x="277" y="148" width="98" height="23" rx="3" fill="#fbf8f2" stroke="#ddd6c6" stroke-width="1.2"/>
+<rect x="381" y="148" width="98" height="23" rx="3" fill="#fbf8f2" stroke="#ddd6c6" stroke-width="1.2"/>
+<rect x="485" y="148" width="98" height="23" rx="3" fill="#fbf8f2" stroke="#ddd6c6" stroke-width="1.2"/>
+<rect x="589" y="148" width="98" height="23" rx="3" fill="#fbf8f2" stroke="#ddd6c6" stroke-width="1.2"/>
+<text x="156" y="192" fill="#1c1a17" font-size="13" text-anchor="end">Dock</text>
+<rect x="173" y="176" width="98" height="23" rx="3" fill="#fbf8f2" stroke="#ddd6c6" stroke-width="1.2"/>
+<rect x="277" y="176" width="98" height="23" rx="3" fill="#fbf8f2" stroke="#ddd6c6" stroke-width="1.2"/>
+<rect x="381" y="176" width="98" height="23" rx="3" fill="#fbf8f2" stroke="#ddd6c6" stroke-width="1.2"/>
+<rect x="485" y="176" width="98" height="23" rx="3" fill="#fbf8f2" stroke="#ddd6c6" stroke-width="1.2"/>
+<rect x="589" y="176" width="98" height="23" rx="3" fill="#bf4f1f" stroke="#bf4f1f" stroke-width="1.2"/>
+<text x="638" y="192" fill="#f7f4ec" font-size="12" text-anchor="middle">replaced</text>
+<text x="156" y="220" fill="#1c1a17" font-size="13" text-anchor="end">Station</text>
+<rect x="173" y="204" width="98" height="23" rx="3" fill="#fbf8f2" stroke="#ddd6c6" stroke-width="1.2"/>
+<rect x="277" y="204" width="98" height="23" rx="3" fill="#fbf8f2" stroke="#ddd6c6" stroke-width="1.2"/>
+<rect x="381" y="204" width="98" height="23" rx="3" fill="#fbf8f2" stroke="#ddd6c6" stroke-width="1.2"/>
+<rect x="485" y="204" width="98" height="23" rx="3" fill="#fbf8f2" stroke="#ddd6c6" stroke-width="1.2"/>
+<rect x="589" y="204" width="98" height="23" rx="3" fill="#bf4f1f" stroke="#bf4f1f" stroke-width="1.2"/>
+<text x="638" y="220" fill="#f7f4ec" font-size="12" text-anchor="middle">replaced</text>
+<text x="156" y="248" fill="#1c1a17" font-size="13" text-anchor="end">Member</text>
+<rect x="173" y="232" width="98" height="23" rx="3" fill="#fbf8f2" stroke="#ddd6c6" stroke-width="1.2"/>
+<rect x="277" y="232" width="98" height="23" rx="3" fill="#fbf8f2" stroke="#ddd6c6" stroke-width="1.2"/>
+<rect x="381" y="232" width="98" height="23" rx="3" fill="#bf4f1f" stroke="#bf4f1f" stroke-width="1.2"/>
+<text x="430" y="248" fill="#f7f4ec" font-size="12" text-anchor="middle">replaced</text>
+<rect x="485" y="232" width="98" height="23" rx="3" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.2"/>
+<text x="534" y="248" fill="#1c1a17" font-size="12" text-anchor="middle">edited</text>
+<rect x="589" y="232" width="98" height="23" rx="3" fill="#fbf8f2" stroke="#ddd6c6" stroke-width="1.2"/>
+<text x="156" y="276" fill="#1c1a17" font-size="13" text-anchor="end">coordinator</text>
+<rect x="173" y="260" width="98" height="23" rx="3" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.2"/>
+<text x="222" y="276" fill="#1c1a17" font-size="12" text-anchor="middle">edited</text>
+<rect x="277" y="260" width="98" height="23" rx="3" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.2"/>
+<text x="326" y="276" fill="#1c1a17" font-size="12" text-anchor="middle">edited</text>
+<rect x="381" y="260" width="98" height="23" rx="3" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.2"/>
+<text x="430" y="276" fill="#1c1a17" font-size="12" text-anchor="middle">edited</text>
+<rect x="485" y="260" width="98" height="23" rx="3" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.2"/>
+<text x="534" y="276" fill="#1c1a17" font-size="12" text-anchor="middle">edited</text>
+<rect x="589" y="260" width="98" height="23" rx="3" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.2"/>
+<text x="638" y="276" fill="#1c1a17" font-size="12" text-anchor="middle">edited</text>
+<text x="156" y="304" fill="#1c1a17" font-size="13" text-anchor="end">HoldBoard</text>
+<rect x="173" y="288" width="98" height="23" rx="3" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.2"/>
+<text x="222" y="304" fill="#1c1a17" font-size="12" text-anchor="middle">new</text>
+<rect x="277" y="288" width="98" height="23" rx="3" fill="#fbf8f2" stroke="#ddd6c6" stroke-width="1.2"/>
+<rect x="381" y="288" width="98" height="23" rx="3" fill="#fbf8f2" stroke="#ddd6c6" stroke-width="1.2"/>
+<rect x="485" y="288" width="98" height="23" rx="3" fill="#fbf8f2" stroke="#ddd6c6" stroke-width="1.2"/>
+<rect x="589" y="288" width="98" height="23" rx="3" fill="#fbf8f2" stroke="#ddd6c6" stroke-width="1.2"/>
+<text x="156" y="332" fill="#1c1a17" font-size="13" text-anchor="end">ElectricBike</text>
+<rect x="173" y="316" width="98" height="23" rx="3" fill="#fbf8f2" stroke="#ddd6c6" stroke-width="1.2"/>
+<rect x="277" y="316" width="98" height="23" rx="3" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.2"/>
+<text x="326" y="332" fill="#1c1a17" font-size="12" text-anchor="middle">new</text>
+<rect x="381" y="316" width="98" height="23" rx="3" fill="#fbf8f2" stroke="#ddd6c6" stroke-width="1.2"/>
+<rect x="485" y="316" width="98" height="23" rx="3" fill="#fbf8f2" stroke="#ddd6c6" stroke-width="1.2"/>
+<rect x="589" y="316" width="98" height="23" rx="3" fill="#fbf8f2" stroke="#ddd6c6" stroke-width="1.2"/>
+<text x="156" y="360" fill="#1c1a17" font-size="13" text-anchor="end">Receipt</text>
+<rect x="173" y="344" width="98" height="23" rx="3" fill="#fbf8f2" stroke="#ddd6c6" stroke-width="1.2"/>
+<rect x="277" y="344" width="98" height="23" rx="3" fill="#fbf8f2" stroke="#ddd6c6" stroke-width="1.2"/>
+<rect x="381" y="344" width="98" height="23" rx="3" fill="#fbf8f2" stroke="#ddd6c6" stroke-width="1.2"/>
+<rect x="485" y="344" width="98" height="23" rx="3" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.2"/>
+<text x="534" y="360" fill="#1c1a17" font-size="12" text-anchor="middle">new</text>
+<rect x="589" y="344" width="98" height="23" rx="3" fill="#fbf8f2" stroke="#ddd6c6" stroke-width="1.2"/>
+<text x="156" y="388" fill="#1c1a17" font-size="13" text-anchor="end">Fleet</text>
+<rect x="173" y="372" width="98" height="23" rx="3" fill="#fbf8f2" stroke="#ddd6c6" stroke-width="1.2"/>
+<rect x="277" y="372" width="98" height="23" rx="3" fill="#fbf8f2" stroke="#ddd6c6" stroke-width="1.2"/>
+<rect x="381" y="372" width="98" height="23" rx="3" fill="#fbf8f2" stroke="#ddd6c6" stroke-width="1.2"/>
+<rect x="485" y="372" width="98" height="23" rx="3" fill="#fbf8f2" stroke="#ddd6c6" stroke-width="1.2"/>
+<rect x="589" y="372" width="98" height="23" rx="3" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.2"/>
+<text x="638" y="388" fill="#1c1a17" font-size="12" text-anchor="middle">new</text>
+<path d="M20 284.5H690" fill="none" stroke="#8a8478" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="20" y="424" fill="#6b665c" font-size="12" text-anchor="start">above the dashed line: the classes of version one</text>
+</svg>

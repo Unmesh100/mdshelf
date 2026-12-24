@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="420" viewBox="0 0 740 420" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#bf4f1f" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="420" fill="#f7f4ec"/>
+<rect x="272" y="184" width="44" height="44" rx="4" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+<path d="M150 350V62M150 350H438" fill="none" stroke="#ddd6c6" stroke-width="1.2"/>
+<path d="M222 350V62M150 278H438" fill="none" stroke="#ddd6c6" stroke-width="1.2"/>
+<path d="M294 350V62M150 206H438" fill="none" stroke="#ddd6c6" stroke-width="1.2"/>
+<path d="M366 350V62M150 134H438" fill="none" stroke="#ddd6c6" stroke-width="1.2"/>
+<path d="M438 350V62M150 62H438" fill="none" stroke="#ddd6c6" stroke-width="1.2"/>
+<text x="186" y="374" fill="#1c1a17" font-size="12" text-anchor="middle">check</text>
+<text x="136" y="318" fill="#1c1a17" font-size="12" text-anchor="end">check</text>
+<text x="258" y="374" fill="#1c1a17" font-size="12" text-anchor="middle">look</text>
+<text x="136" y="246" fill="#1c1a17" font-size="12" text-anchor="end">look</text>
+<text x="330" y="374" fill="#1c1a17" font-size="12" text-anchor="middle">take</text>
+<text x="136" y="174" fill="#1c1a17" font-size="12" text-anchor="end">take</text>
+<text x="402" y="374" fill="#1c1a17" font-size="12" text-anchor="middle">begin</text>
+<text x="136" y="102" fill="#1c1a17" font-size="12" text-anchor="end">begin</text>
+<text x="294" y="396" fill="#6b665c" font-size="12" text-anchor="middle">Ana's steps</text>
+<text x="136" y="50" fill="#6b665c" font-size="12" text-anchor="end">Ben's steps</text>
+<path d="M150 350L222 350L294 350L366 350L366 278L366 206L438 206L438 134L438 62" fill="none" stroke="#8a8478" stroke-width="2.6" stroke-dasharray="7 4"/>
+<path d="M150 350L222 350L222 278L294 278L294 206L366 206L366 134L438 134L438 62" fill="none" stroke="#bf4f1f" stroke-width="3"/>
+<path d="M480 90h36" fill="none" stroke="#bf4f1f" stroke-width="3"/>
+<text x="526" y="94" fill="#1c1a17" font-size="12" text-anchor="start">both get B-07</text>
+<path d="M480 118h36" fill="none" stroke="#8a8478" stroke-width="2.6" stroke-dasharray="7 4"/>
+<text x="526" y="122" fill="#1c1a17" font-size="12" text-anchor="start">Ben is refused</text>
+<rect x="486" y="142" width="24" height="24" rx="4" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="526" y="152" fill="#1c1a17" font-size="12" text-anchor="start">both have looked,</text>
+<text x="526" y="168" fill="#1c1a17" font-size="12" text-anchor="start">neither has taken</text>
+<text x="480" y="212" fill="#6b665c" font-size="12" text-anchor="start">70 paths in all</text>
+<text x="480" y="232" fill="#6b665c" font-size="12" text-anchor="start">36 enter the square</text>
+<text x="480" y="252" fill="#6b665c" font-size="12" text-anchor="start">34 go round it</text>
+</svg>

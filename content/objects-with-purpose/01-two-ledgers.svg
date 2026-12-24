@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="330" viewBox="0 0 740 330" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#bf4f1f" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="330" fill="#f7f4ec"/>
+<text x="30" y="28" fill="#bf4f1f" font-size="13" text-anchor="start" font-weight="bold">one line for each dock</text>
+<text x="42" y="56" fill="#6b665c" font-size="12" text-anchor="start">dock</text>
+<text x="180" y="56" fill="#6b665c" font-size="12" text-anchor="start">bike</text>
+<rect x="30" y="66" width="260" height="28" rx="3" fill="#fbf8f2" stroke="#8a8478" stroke-width="1"/>
+<text x="42" y="85" fill="#1c1a17" font-size="13" text-anchor="start" font-weight="bold">Market 1</text>
+<text x="180" y="85" fill="#1c1a17" font-size="13" text-anchor="start">B-02</text>
+<rect x="30" y="100" width="260" height="28" rx="3" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.8"/>
+<text x="42" y="119" fill="#1c1a17" font-size="13" text-anchor="start" font-weight="bold">Market 2</text>
+<text x="180" y="119" fill="#bf4f1f" font-size="13" text-anchor="start" font-weight="bold">B-07</text>
+<rect x="30" y="134" width="260" height="28" rx="3" fill="#fbf8f2" stroke="#8a8478" stroke-width="1"/>
+<text x="42" y="153" fill="#1c1a17" font-size="13" text-anchor="start" font-weight="bold">Hill 1</text>
+<text x="180" y="153" fill="#1c1a17" font-size="13" text-anchor="start">B-05</text>
+<rect x="30" y="168" width="260" height="28" rx="3" fill="#fbf8f2" stroke="#8a8478" stroke-width="1"/>
+<text x="42" y="187" fill="#1c1a17" font-size="13" text-anchor="start" font-weight="bold">Hill 2</text>
+<text x="180" y="187" fill="#1c1a17" font-size="13" text-anchor="start">none</text>
+<rect x="30" y="202" width="260" height="28" rx="3" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.8"/>
+<text x="42" y="221" fill="#1c1a17" font-size="13" text-anchor="start" font-weight="bold">River 1</text>
+<text x="180" y="221" fill="#bf4f1f" font-size="13" text-anchor="start" font-weight="bold">B-07</text>
+<text x="30" y="264" fill="#1c1a17" font-size="12" text-anchor="start">one bike in two docks: possible</text>
+<text x="30" y="284" fill="#6b665c" font-size="12" text-anchor="start">two bikes in one dock: cannot be written</text>
+<text x="30" y="304" fill="#6b665c" font-size="12" text-anchor="start">check by looking everywhere</text>
+<path d="M352 16V314" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<text x="384" y="28" fill="#bf4f1f" font-size="13" text-anchor="start" font-weight="bold">one line for each bike</text>
+<text x="396" y="56" fill="#6b665c" font-size="12" text-anchor="start">bike</text>
+<text x="534" y="56" fill="#6b665c" font-size="12" text-anchor="start">place</text>
+<rect x="384" y="66" width="260" height="28" rx="3" fill="#fbf8f2" stroke="#8a8478" stroke-width="1"/>
+<text x="396" y="85" fill="#1c1a17" font-size="13" text-anchor="start" font-weight="bold">B-02</text>
+<text x="534" y="85" fill="#1c1a17" font-size="13" text-anchor="start">Market 1</text>
+<rect x="384" y="100" width="260" height="28" rx="3" fill="#fbf8f2" stroke="#8a8478" stroke-width="1"/>
+<text x="396" y="119" fill="#1c1a17" font-size="13" text-anchor="start" font-weight="bold">B-05</text>
+<text x="534" y="119" fill="#1c1a17" font-size="13" text-anchor="start">Hill 1</text>
+<rect x="384" y="134" width="260" height="28" rx="3" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.8"/>
+<text x="396" y="153" fill="#1c1a17" font-size="13" text-anchor="start" font-weight="bold">B-07</text>
+<text x="534" y="153" fill="#bf4f1f" font-size="13" text-anchor="start" font-weight="bold">River 1</text>
+<rect x="384" y="168" width="260" height="28" rx="3" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.8"/>
+<text x="396" y="187" fill="#1c1a17" font-size="13" text-anchor="start" font-weight="bold">B-11</text>
+<text x="534" y="187" fill="#bf4f1f" font-size="13" text-anchor="start" font-weight="bold">River 1</text>
+<text x="384" y="264" fill="#1c1a17" font-size="12" text-anchor="start">two bikes in one dock: possible</text>
+<text x="384" y="284" fill="#6b665c" font-size="12" text-anchor="start">one bike in two places: cannot be written</text>
+<text x="384" y="304" fill="#6b665c" font-size="12" text-anchor="start">check by looking at one place</text>
+</svg>

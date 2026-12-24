@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="380" viewBox="0 0 740 380" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#bf4f1f" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="380" fill="#f7f4ec"/>
+<path d="M64 245.0H584.0" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<path d="M64 180.0H584.0" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<path d="M64 115.0H584.0" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<path d="M64 50.0H584.0" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<text x="56" y="314" fill="#6b665c" font-size="12" text-anchor="end">0%</text>
+<text x="56" y="249" fill="#6b665c" font-size="12" text-anchor="end">25%</text>
+<text x="56" y="184" fill="#6b665c" font-size="12" text-anchor="end">50%</text>
+<text x="56" y="119" fill="#6b665c" font-size="12" text-anchor="end">75%</text>
+<text x="56" y="54" fill="#6b665c" font-size="12" text-anchor="end">100%</text>
+<path d="M64 310H584.0M64 310V40" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="64" y="330" fill="#6b665c" font-size="12" text-anchor="middle">0</text>
+<text x="194" y="330" fill="#6b665c" font-size="12" text-anchor="middle">10</text>
+<text x="324" y="330" fill="#6b665c" font-size="12" text-anchor="middle">20</text>
+<text x="454" y="330" fill="#6b665c" font-size="12" text-anchor="middle">30</text>
+<text x="584" y="330" fill="#6b665c" font-size="12" text-anchor="middle">40</text>
+<text x="324" y="352" fill="#6b665c" font-size="12" text-anchor="middle">similar umbrellas on the shelf</text>
+<text x="64" y="28" fill="#6b665c" font-size="12" text-anchor="start">chance that a thief with three tries gets one of them</text>
+<path d="M64.0 310.0L77.0 282.6L90.0 258.1L103.0 236.2L116.0 216.5L129.0 199.0L142.0 183.3L155.0 169.2L168.0 156.7L181.0 145.4L194.0 135.4L207.0 126.4L220.0 118.3L233.0 111.1L246.0 104.7L259.0 98.9L272.0 93.8L285.0 89.2L298.0 85.0L311.0 81.3L324.0 78.0L337.0 75.1L350.0 72.4L363.0 70.1L376.0 68.0L389.0 66.1L402.0 64.4L415.0 62.9L428.0 61.5L441.0 60.3L454.0 59.2L467.0 58.2L480.0 57.4L493.0 56.6L506.0 55.9L519.0 55.3L532.0 54.7L545.0 54.2L558.0 53.8L571.0 53.4L584.0 53.0" fill="none" stroke="#bf4f1f" stroke-width="2.6"/>
+<text x="594" y="57.0239" fill="#1c1a17" font-size="12" text-anchor="start">2 of 3 details</text>
+<path d="M64.0 310.0L77.0 302.8L90.0 295.8L103.0 289.0L116.0 282.4L129.0 276.0L142.0 269.7L155.0 263.6L168.0 257.7L181.0 252.0L194.0 246.4L207.0 241.0L220.0 235.7L233.0 230.5L246.0 225.5L259.0 220.7L272.0 216.0L285.0 211.4L298.0 206.9L311.0 202.6L324.0 198.3L337.0 194.2L350.0 190.2L363.0 186.4L376.0 182.6L389.0 178.9L402.0 175.3L415.0 171.9L428.0 168.5L441.0 165.2L454.0 162.0L467.0 158.9L480.0 155.9L493.0 153.0L506.0 150.1L519.0 147.4L532.0 144.7L545.0 142.1L558.0 139.5L571.0 137.0L584.0 134.6" fill="none" stroke="#bf4f1f" stroke-width="2.4" stroke-dasharray="7 4"/>
+<text x="594" y="138.627" fill="#1c1a17" font-size="12" text-anchor="start">3 of 5 details</text>
+<path d="M64.0 310.0L77.0 309.2L90.0 308.4L103.0 307.6L116.0 306.9L129.0 306.1L142.0 305.3L155.0 304.5L168.0 303.8L181.0 303.0L194.0 302.2L207.0 301.5L220.0 300.7L233.0 299.9L246.0 299.2L259.0 298.4L272.0 297.7L285.0 296.9L298.0 296.2L311.0 295.4L324.0 294.7L337.0 293.9L350.0 293.2L363.0 292.5L376.0 291.7L389.0 291.0L402.0 290.3L415.0 289.5L428.0 288.8L441.0 288.1L454.0 287.4L467.0 286.6L480.0 285.9L493.0 285.2L506.0 284.5L519.0 283.8L532.0 283.1L545.0 282.4L558.0 281.7L571.0 280.9L584.0 280.2" fill="none" stroke="#8a8478" stroke-width="2"/>
+<text x="594" y="284.249" fill="#1c1a17" font-size="12" text-anchor="start">3 of 3 details</text>
+<path d="M64.0 310.0L77.0 309.8L90.0 309.6L103.0 309.4L116.0 309.2L129.0 309.0L142.0 308.8L155.0 308.5L168.0 308.3L181.0 308.1L194.0 307.9L207.0 307.7L220.0 307.5L233.0 307.3L246.0 307.1L259.0 306.9L272.0 306.7L285.0 306.5L298.0 306.3L311.0 306.1L324.0 305.9L337.0 305.7L350.0 305.4L363.0 305.2L376.0 305.0L389.0 304.8L402.0 304.6L415.0 304.4L428.0 304.2L441.0 304.0L454.0 303.8L467.0 303.6L480.0 303.4L493.0 303.2L506.0 303.0L519.0 302.8L532.0 302.6L545.0 302.4L558.0 302.2L571.0 302.0L584.0 301.8" fill="none" stroke="#8a8478" stroke-width="2.4" stroke-dasharray="2 4"/>
+<text x="594" y="305.786" fill="#1c1a17" font-size="12" text-anchor="start">4 of 5 details</text>
+</svg>

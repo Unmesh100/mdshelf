@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="300" viewBox="0 0 740 300" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#bf4f1f" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="300" fill="#f7f4ec"/>
+<text x="20" y="28" fill="#bf4f1f" font-size="13" text-anchor="start" font-weight="bold">the clerk compares</text>
+<rect x="20" y="46" width="84" height="30" rx="5" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="62" y="66" fill="#1c1a17" font-size="13" text-anchor="middle" font-weight="bold">caller</text>
+<path d="M62.0 76V240" fill="none" stroke="#8a8478" stroke-width="1" stroke-dasharray="3 4"/>
+<rect x="138" y="46" width="84" height="30" rx="5" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="180" y="66" fill="#1c1a17" font-size="13" text-anchor="middle" font-weight="bold">clerk</text>
+<path d="M180.0 76V240" fill="none" stroke="#8a8478" stroke-width="1" stroke-dasharray="3 4"/>
+<rect x="256" y="46" width="84" height="30" rx="5" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="298" y="66" fill="#1c1a17" font-size="13" text-anchor="middle" font-weight="bold">umbrella</text>
+<path d="M298.0 76V240" fill="none" stroke="#8a8478" stroke-width="1" stroke-dasharray="3 4"/>
+<path d="M121 90V240" fill="none" stroke="#ddd6c6" stroke-width="6"/>
+<path d="M65 108L177 108" fill="none" stroke="#8a8478" stroke-width="1.8" marker-end="url(#m)"/>
+<text paint-order="stroke" stroke="#f7f4ec" stroke-width="5" x="121" y="101" fill="#1c1a17" font-size="12" text-anchor="middle">umbrella?</text>
+<path d="M295 146L183 146" fill="none" stroke="#bf4f1f" stroke-width="1.8" marker-end="url(#a)"/>
+<text paint-order="stroke" stroke="#f7f4ec" stroke-width="5" x="239" y="139" fill="#1c1a17" font-size="12" text-anchor="middle">burn, strap</text>
+<path d="M177 184L65 184" fill="none" stroke="#bf4f1f" stroke-width="1.8" marker-end="url(#a)"/>
+<text paint-order="stroke" stroke="#f7f4ec" stroke-width="5" x="121" y="177" fill="#1c1a17" font-size="12" text-anchor="middle">a burn?</text>
+<path d="M65 222L177 222" fill="none" stroke="#8a8478" stroke-width="1.8" marker-end="url(#m)"/>
+<text paint-order="stroke" stroke="#f7f4ec" stroke-width="5" x="121" y="215" fill="#1c1a17" font-size="12" text-anchor="middle">yes, mine</text>
+<text x="121" y="254" fill="#6b665c" font-size="12" text-anchor="middle">counter</text>
+<text x="20" y="280" fill="#6b665c" font-size="12" text-anchor="start">the secret has crossed the counter</text>
+<path d="M368 16V284" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<text x="388" y="28" fill="#bf4f1f" font-size="13" text-anchor="start" font-weight="bold">the umbrella compares</text>
+<rect x="388" y="46" width="84" height="30" rx="5" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="430" y="66" fill="#1c1a17" font-size="13" text-anchor="middle" font-weight="bold">caller</text>
+<path d="M430.0 76V240" fill="none" stroke="#8a8478" stroke-width="1" stroke-dasharray="3 4"/>
+<rect x="506" y="46" width="84" height="30" rx="5" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="548" y="66" fill="#1c1a17" font-size="13" text-anchor="middle" font-weight="bold">office</text>
+<path d="M548.0 76V240" fill="none" stroke="#8a8478" stroke-width="1" stroke-dasharray="3 4"/>
+<rect x="624" y="46" width="84" height="30" rx="5" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="666" y="66" fill="#1c1a17" font-size="13" text-anchor="middle" font-weight="bold">umbrella</text>
+<path d="M666.0 76V240" fill="none" stroke="#8a8478" stroke-width="1" stroke-dasharray="3 4"/>
+<path d="M489 90V240" fill="none" stroke="#ddd6c6" stroke-width="6"/>
+<path d="M433 108L545 108" fill="none" stroke="#8a8478" stroke-width="1.8" marker-end="url(#m)"/>
+<text paint-order="stroke" stroke="#f7f4ec" stroke-width="5" x="489" y="101" fill="#1c1a17" font-size="12" text-anchor="middle">burn, strap</text>
+<path d="M551 146L663 146" fill="none" stroke="#8a8478" stroke-width="1.8" marker-end="url(#m)"/>
+<text paint-order="stroke" stroke="#f7f4ec" stroke-width="5" x="607" y="139" fill="#1c1a17" font-size="12" text-anchor="middle">fits(report)?</text>
+<path d="M663 184L551 184" fill="none" stroke="#bf4f1f" stroke-width="1.8" marker-end="url(#a)"/>
+<text paint-order="stroke" stroke="#f7f4ec" stroke-width="5" x="607" y="177" fill="#1c1a17" font-size="12" text-anchor="middle">yes</text>
+<path d="M545 222L433 222" fill="none" stroke="#bf4f1f" stroke-width="1.8" marker-end="url(#a)"/>
+<text paint-order="stroke" stroke="#f7f4ec" stroke-width="5" x="489" y="215" fill="#1c1a17" font-size="12" text-anchor="middle">come in</text>
+<text x="489" y="254" fill="#6b665c" font-size="12" text-anchor="middle">counter</text>
+<text x="388" y="280" fill="#6b665c" font-size="12" text-anchor="start">only yes or no has come back</text>
+</svg>

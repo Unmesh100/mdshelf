@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="384" viewBox="0 0 740 384" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#bf4f1f" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="384" fill="#f7f4ec"/>
+<path d="M50 300H720" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<rect x="66" y="168" width="34" height="132" rx="0" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+<rect x="108" y="80" width="34" height="220" rx="0" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.5"/>
+<text x="83" y="162" fill="#1c1a17" font-size="12" text-anchor="middle" font-weight="bold">60</text>
+<text x="125" y="74" fill="#1c1a17" font-size="12" text-anchor="middle">100</text>
+<text x="104" y="320" fill="#6b665c" font-size="12" text-anchor="middle">start</text>
+<text x="104" y="338" fill="#1c1a17" font-size="12" text-anchor="middle">delivered</text>
+<rect x="178" y="168" width="34" height="33" rx="0" fill="none" stroke="#bf4f1f" stroke-width="1.2" stroke-dasharray="4 3"/>
+<rect x="178" y="201" width="34" height="99" rx="0" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+<rect x="220" y="80" width="34" height="220" rx="0" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.5"/>
+<text x="195" y="162" fill="#1c1a17" font-size="12" text-anchor="middle" font-weight="bold">45</text>
+<text x="237" y="74" fill="#1c1a17" font-size="12" text-anchor="middle">100</text>
+<text x="216" y="320" fill="#6b665c" font-size="12" text-anchor="middle">day 1</text>
+<text x="216" y="338" fill="#1c1a17" font-size="12" text-anchor="middle">Rex 15</text>
+<rect x="290" y="201" width="34" height="44" rx="0" fill="none" stroke="#bf4f1f" stroke-width="1.2" stroke-dasharray="4 3"/>
+<rect x="290" y="245" width="34" height="55" rx="0" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+<rect x="332" y="80" width="34" height="220" rx="0" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.5"/>
+<text x="307" y="195" fill="#1c1a17" font-size="12" text-anchor="middle" font-weight="bold">25</text>
+<text x="349" y="74" fill="#1c1a17" font-size="12" text-anchor="middle">100</text>
+<text x="328" y="320" fill="#6b665c" font-size="12" text-anchor="middle">day 2</text>
+<text x="328" y="338" fill="#1c1a17" font-size="12" text-anchor="middle">Mitzi 20</text>
+<rect x="402" y="245" width="34" height="33" rx="0" fill="none" stroke="#bf4f1f" stroke-width="1.2" stroke-dasharray="4 3"/>
+<rect x="402" y="278" width="34" height="22" rx="0" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+<rect x="444" y="80" width="34" height="220" rx="0" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.5"/>
+<text x="419" y="239" fill="#1c1a17" font-size="12" text-anchor="middle" font-weight="bold">10</text>
+<text x="461" y="74" fill="#1c1a17" font-size="12" text-anchor="middle">100</text>
+<text x="440" y="320" fill="#6b665c" font-size="12" text-anchor="middle">day 3</text>
+<text x="440" y="338" fill="#1c1a17" font-size="12" text-anchor="middle">Rex 15</text>
+<rect x="556" y="80" width="34" height="55" rx="0" fill="none" stroke="#8a8478" stroke-width="1.2" stroke-dasharray="4 3"/>
+<rect x="514" y="278" width="34" height="22" rx="0" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+<rect x="556" y="135" width="34" height="165" rx="0" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.5"/>
+<text x="531" y="272" fill="#1c1a17" font-size="12" text-anchor="middle" font-weight="bold">10</text>
+<text x="573" y="74" fill="#1c1a17" font-size="12" text-anchor="middle">75</text>
+<text x="552" y="320" fill="#6b665c" font-size="12" text-anchor="middle">day 4</text>
+<text x="552" y="338" fill="#1c1a17" font-size="12" text-anchor="middle">Bruno 25</text>
+<rect x="626" y="278" width="34" height="6.6" rx="0" fill="none" stroke="#bf4f1f" stroke-width="1.2" stroke-dasharray="4 3"/>
+<rect x="626" y="284.6" width="34" height="15.4" rx="0" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+<rect x="668" y="135" width="34" height="165" rx="0" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.5"/>
+<text x="643" y="272" fill="#1c1a17" font-size="12" text-anchor="middle" font-weight="bold">7</text>
+<text x="685" y="129" fill="#1c1a17" font-size="12" text-anchor="middle">75</text>
+<text x="664" y="320" fill="#6b665c" font-size="12" text-anchor="middle">day 5</text>
+<text x="664" y="338" fill="#bf4f1f" font-size="12" text-anchor="middle" font-weight="bold">count</text>
+<rect x="66" y="20" width="14" height="14" rx="0" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="88" y="32" fill="#1c1a17" font-size="12" text-anchor="start">K2, last day 12</text>
+<rect x="236" y="20" width="14" height="14" rx="0" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.5"/>
+<text x="258" y="32" fill="#1c1a17" font-size="12" text-anchor="start">M7, last day 40</text>
+<text x="420" y="32" fill="#6b665c" font-size="12" text-anchor="start">dashed: what has just gone</text>
+<text x="66" y="370" fill="#6b665c" font-size="12" text-anchor="start">day 4: K2 holds 10 and Bruno needs 25, so his dose comes from M7</text>
+</svg>
