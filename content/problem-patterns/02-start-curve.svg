@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="392" viewBox="0 0 760 392" font-family="ui-monospace, Menlo, monospace" font-size="14">
+  <rect width="760" height="392" fill="#f7f4ec"/>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2a43c4"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8a8478"/></marker></defs>
+  <text x="335" y="24" fill="#6b665c" font-size="13" text-anchor="middle">last day of the run (end)</text>
+  <text x="149" y="50" fill="#6b665c" font-size="13" text-anchor="middle">0</text>
+  <text x="211" y="50" fill="#6b665c" font-size="13" text-anchor="middle">1</text>
+  <text x="273" y="50" fill="#6b665c" font-size="13" text-anchor="middle">2</text>
+  <text x="335" y="50" fill="#6b665c" font-size="13" text-anchor="middle">3</text>
+  <text x="397" y="50" fill="#6b665c" font-size="13" text-anchor="middle">4</text>
+  <text x="459" y="50" fill="#6b665c" font-size="13" text-anchor="middle">5</text>
+  <text x="521" y="50" fill="#6b665c" font-size="13" text-anchor="middle">6</text>
+  <text x="104" y="86" fill="#6b665c" font-size="13" text-anchor="end">start 0</text>
+  <rect x="118" y="62" width="62" height="38" fill="#dfe3f7" stroke="#f7f4ec" stroke-width="2"/>
+  <text x="149" y="86" fill="#1c1a17" font-size="14" text-anchor="middle">6</text>
+  <rect x="180" y="62" width="62" height="38" fill="#ebe6da" stroke="#f7f4ec" stroke-width="2"/>
+  <text x="211" y="86" fill="#6b665c" font-size="14" text-anchor="middle">11</text>
+  <rect x="242" y="62" width="62" height="38" fill="#ebe6da" stroke="#f7f4ec" stroke-width="2"/>
+  <text x="273" y="86" fill="#6b665c" font-size="14" text-anchor="middle">13</text>
+  <rect x="304" y="62" width="62" height="38" fill="#ebe6da" stroke="#f7f4ec" stroke-width="2"/>
+  <text x="335" y="86" fill="#6b665c" font-size="14" text-anchor="middle">17</text>
+  <rect x="366" y="62" width="62" height="38" fill="#ebe6da" stroke="#f7f4ec" stroke-width="2"/>
+  <text x="397" y="86" fill="#6b665c" font-size="14" text-anchor="middle">20</text>
+  <rect x="428" y="62" width="62" height="38" fill="#ebe6da" stroke="#f7f4ec" stroke-width="2"/>
+  <text x="459" y="86" fill="#6b665c" font-size="14" text-anchor="middle">27</text>
+  <rect x="490" y="62" width="62" height="38" fill="#ebe6da" stroke="#f7f4ec" stroke-width="2"/>
+  <text x="521" y="86" fill="#6b665c" font-size="14" text-anchor="middle">28</text>
+  <text x="104" y="124" fill="#6b665c" font-size="13" text-anchor="end">start 1</text>
+  <rect x="180" y="100" width="62" height="38" fill="#dfe3f7" stroke="#f7f4ec" stroke-width="2"/>
+  <text x="211" y="124" fill="#1c1a17" font-size="14" text-anchor="middle">5</text>
+  <rect x="242" y="100" width="62" height="38" fill="#dfe3f7" stroke="#f7f4ec" stroke-width="2"/>
+  <text x="273" y="124" fill="#1c1a17" font-size="14" text-anchor="middle">7</text>
+  <rect x="304" y="100" width="62" height="38" fill="#ebe6da" stroke="#f7f4ec" stroke-width="2"/>
+  <text x="335" y="124" fill="#6b665c" font-size="14" text-anchor="middle">11</text>
+  <rect x="366" y="100" width="62" height="38" fill="#ebe6da" stroke="#f7f4ec" stroke-width="2"/>
+  <text x="397" y="124" fill="#6b665c" font-size="14" text-anchor="middle">14</text>
+  <rect x="428" y="100" width="62" height="38" fill="#ebe6da" stroke="#f7f4ec" stroke-width="2"/>
+  <text x="459" y="124" fill="#6b665c" font-size="14" text-anchor="middle">21</text>
+  <rect x="490" y="100" width="62" height="38" fill="#ebe6da" stroke="#f7f4ec" stroke-width="2"/>
+  <text x="521" y="124" fill="#6b665c" font-size="14" text-anchor="middle">22</text>
+  <text x="104" y="162" fill="#6b665c" font-size="13" text-anchor="end">start 2</text>
+  <rect x="242" y="138" width="62" height="38" fill="#dfe3f7" stroke="#f7f4ec" stroke-width="2"/>
+  <text x="273" y="162" fill="#1c1a17" font-size="14" text-anchor="middle">2</text>
+  <rect x="304" y="138" width="62" height="38" fill="#dfe3f7" stroke="#f7f4ec" stroke-width="2"/>
+  <text x="335" y="162" fill="#1c1a17" font-size="14" text-anchor="middle">6</text>
+  <rect x="366" y="138" width="62" height="38" fill="#dfe3f7" stroke="#f7f4ec" stroke-width="2"/>
+  <text x="397" y="162" fill="#1c1a17" font-size="14" text-anchor="middle">9</text>
+  <rect x="428" y="138" width="62" height="38" fill="#ebe6da" stroke="#f7f4ec" stroke-width="2"/>
+  <text x="459" y="162" fill="#6b665c" font-size="14" text-anchor="middle">16</text>
+  <rect x="490" y="138" width="62" height="38" fill="#ebe6da" stroke="#f7f4ec" stroke-width="2"/>
+  <text x="521" y="162" fill="#6b665c" font-size="14" text-anchor="middle">17</text>
+  <text x="104" y="200" fill="#6b665c" font-size="13" text-anchor="end">start 3</text>
+  <rect x="304" y="176" width="62" height="38" fill="#dfe3f7" stroke="#f7f4ec" stroke-width="2"/>
+  <text x="335" y="200" fill="#1c1a17" font-size="14" text-anchor="middle">4</text>
+  <rect x="366" y="176" width="62" height="38" fill="#dfe3f7" stroke="#f7f4ec" stroke-width="2"/>
+  <text x="397" y="200" fill="#1c1a17" font-size="14" text-anchor="middle">7</text>
+  <rect x="428" y="176" width="62" height="38" fill="#ebe6da" stroke="#f7f4ec" stroke-width="2"/>
+  <text x="459" y="200" fill="#6b665c" font-size="14" text-anchor="middle">14</text>
+  <rect x="490" y="176" width="62" height="38" fill="#ebe6da" stroke="#f7f4ec" stroke-width="2"/>
+  <text x="521" y="200" fill="#6b665c" font-size="14" text-anchor="middle">15</text>
+  <text x="104" y="238" fill="#6b665c" font-size="13" text-anchor="end">start 4</text>
+  <rect x="366" y="214" width="62" height="38" fill="#dfe3f7" stroke="#f7f4ec" stroke-width="2"/>
+  <text x="397" y="238" fill="#1c1a17" font-size="14" text-anchor="middle">3</text>
+  <rect x="428" y="214" width="62" height="38" fill="#ebe6da" stroke="#f7f4ec" stroke-width="2"/>
+  <text x="459" y="238" fill="#6b665c" font-size="14" text-anchor="middle">10</text>
+  <rect x="490" y="214" width="62" height="38" fill="#ebe6da" stroke="#f7f4ec" stroke-width="2"/>
+  <text x="521" y="238" fill="#6b665c" font-size="14" text-anchor="middle">11</text>
+  <text x="104" y="276" fill="#6b665c" font-size="13" text-anchor="end">start 5</text>
+  <rect x="428" y="252" width="62" height="38" fill="#dfe3f7" stroke="#f7f4ec" stroke-width="2"/>
+  <text x="459" y="276" fill="#1c1a17" font-size="14" text-anchor="middle">7</text>
+  <rect x="490" y="252" width="62" height="38" fill="#dfe3f7" stroke="#f7f4ec" stroke-width="2"/>
+  <text x="521" y="276" fill="#1c1a17" font-size="14" text-anchor="middle">8</text>
+  <text x="104" y="314" fill="#6b665c" font-size="13" text-anchor="end">start 6</text>
+  <rect x="490" y="290" width="62" height="38" fill="#dfe3f7" stroke="#f7f4ec" stroke-width="2"/>
+  <text x="521" y="314" fill="#1c1a17" font-size="14" text-anchor="middle">1</text>
+  <path d="M118 62L118 62L180 62L180 100L242 100L242 100L304 100L304 138L366 138L366 138L428 138L428 252L490 252L490 252L552 252" fill="none" stroke="#2a43c4" stroke-width="3" stroke-linejoin="round"/>
+  <text x="572" y="176" fill="#6b665c" font-size="13" text-anchor="start">above the line:</text>
+  <text x="572" y="194" fill="#6b665c" font-size="13" text-anchor="start">over the budget of 9</text>
+  <text x="572" y="226" fill="#1c1a17" font-size="13" text-anchor="start">on and below it:</text>
+  <text x="572" y="244" fill="#1c1a17" font-size="13" text-anchor="start">within the budget</text>
+  <text x="118" y="362" fill="#6b665c" font-size="13" text-anchor="start">each number is the cost of the run from that start to that end</text>
+</svg>

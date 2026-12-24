@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="300" viewBox="0 0 760 300" font-family="ui-monospace, Menlo, monospace" font-size="14">
+<rect width="760" height="300" fill="#f7f4ec"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#2a43c4" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+<rect x="63" y="40" width="48" height="40" fill="none" stroke="#8a8478" stroke-width="1.4" />
+<text x="87" y="66" font-size="17" fill="#6b665c" text-anchor="middle" >A</text>
+<text x="87" y="30" font-size="12" fill="#6b665c" text-anchor="middle" >1</text>
+<path d="M70 74L104 46" fill="none" stroke="#8a8478" stroke-width="1.6" />
+<rect x="117" y="40" width="48" height="40" fill="none" stroke="#8a8478" stroke-width="1.4" />
+<text x="141" y="66" font-size="17" fill="#6b665c" text-anchor="middle" >B</text>
+<text x="141" y="30" font-size="12" fill="#6b665c" text-anchor="middle" >2</text>
+<path d="M124 74L158 46" fill="none" stroke="#8a8478" stroke-width="1.6" />
+<rect x="171" y="40" width="48" height="40" fill="none" stroke="#8a8478" stroke-width="1.4" />
+<text x="195" y="66" font-size="17" fill="#6b665c" text-anchor="middle" >A</text>
+<text x="195" y="30" font-size="12" fill="#6b665c" text-anchor="middle" >3</text>
+<path d="M178 74L212 46" fill="none" stroke="#8a8478" stroke-width="1.6" />
+<rect x="225" y="40" width="48" height="40" fill="none" stroke="#8a8478" stroke-width="1.4" />
+<text x="249" y="66" font-size="17" fill="#6b665c" text-anchor="middle" >C</text>
+<text x="249" y="30" font-size="12" fill="#6b665c" text-anchor="middle" >4</text>
+<path d="M232 74L266 46" fill="none" stroke="#8a8478" stroke-width="1.6" />
+<rect x="279" y="40" width="48" height="40" fill="none" stroke="#8a8478" stroke-width="1.4" />
+<text x="303" y="66" font-size="17" fill="#6b665c" text-anchor="middle" >A</text>
+<text x="303" y="30" font-size="12" fill="#6b665c" text-anchor="middle" >5</text>
+<path d="M286 74L320 46" fill="none" stroke="#8a8478" stroke-width="1.6" />
+<rect x="333" y="40" width="48" height="40" fill="none" stroke="#8a8478" stroke-width="1.4" />
+<text x="357" y="66" font-size="17" fill="#6b665c" text-anchor="middle" >D</text>
+<text x="357" y="30" font-size="12" fill="#6b665c" text-anchor="middle" >6</text>
+<path d="M340 74L374 46" fill="none" stroke="#8a8478" stroke-width="1.6" />
+<rect x="387" y="40" width="48" height="40" fill="none" stroke="#8a8478" stroke-width="1.4" />
+<text x="411" y="66" font-size="17" fill="#6b665c" text-anchor="middle" >B</text>
+<text x="411" y="30" font-size="12" fill="#6b665c" text-anchor="middle" >7</text>
+<path d="M394 74L428 46" fill="none" stroke="#8a8478" stroke-width="1.6" />
+<rect x="441" y="40" width="48" height="40" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.4" />
+<text x="465" y="66" font-size="17" fill="#1c1a17" text-anchor="middle" >A</text>
+<text x="465" y="30" font-size="12" fill="#6b665c" text-anchor="middle" >8</text>
+<rect x="495" y="40" width="48" height="40" fill="none" stroke="#8a8478" stroke-width="1.4" />
+<text x="519" y="66" font-size="17" fill="#6b665c" text-anchor="middle" >C</text>
+<text x="519" y="30" font-size="12" fill="#6b665c" text-anchor="middle" >9</text>
+<path d="M502 74L536 46" fill="none" stroke="#8a8478" stroke-width="1.6" />
+<rect x="549" y="40" width="48" height="40" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.4" />
+<text x="573" y="66" font-size="17" fill="#1c1a17" text-anchor="middle" >A</text>
+<text x="573" y="30" font-size="12" fill="#6b665c" text-anchor="middle" >10</text>
+<rect x="603" y="40" width="48" height="40" fill="none" stroke="#8a8478" stroke-width="1.4" />
+<text x="627" y="66" font-size="17" fill="#6b665c" text-anchor="middle" >E</text>
+<text x="627" y="30" font-size="12" fill="#6b665c" text-anchor="middle" >11</text>
+<path d="M610 74L644 46" fill="none" stroke="#8a8478" stroke-width="1.6" />
+<rect x="657" y="40" width="48" height="40" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.4" />
+<text x="681" y="66" font-size="17" fill="#1c1a17" text-anchor="middle" >A</text>
+<text x="681" y="30" font-size="12" fill="#6b665c" text-anchor="middle" >12</text>
+<path d="M87 82L87 132" fill="none" stroke="#8a8478" stroke-width="1" stroke-dasharray="3 3"/>
+<circle cx="87" cy="132" r="3.5" fill="#8a8478" stroke="none" stroke-width="1.4"/>
+<path d="M141 82L141 132" fill="none" stroke="#8a8478" stroke-width="1" stroke-dasharray="3 3"/>
+<circle cx="141" cy="132" r="3.5" fill="#8a8478" stroke="none" stroke-width="1.4"/>
+<path d="M249 82L249 132" fill="none" stroke="#8a8478" stroke-width="1" stroke-dasharray="3 3"/>
+<circle cx="249" cy="132" r="3.5" fill="#8a8478" stroke="none" stroke-width="1.4"/>
+<path d="M87 132L249 132" fill="none" stroke="#8a8478" stroke-width="1.4" />
+<text x="656" y="136" font-size="12" fill="#6b665c" text-anchor="start" >group 1</text>
+<path d="M195 82L195 160" fill="none" stroke="#8a8478" stroke-width="1" stroke-dasharray="3 3"/>
+<circle cx="195" cy="160" r="3.5" fill="#8a8478" stroke="none" stroke-width="1.4"/>
+<path d="M357 82L357 160" fill="none" stroke="#8a8478" stroke-width="1" stroke-dasharray="3 3"/>
+<circle cx="357" cy="160" r="3.5" fill="#8a8478" stroke="none" stroke-width="1.4"/>
+<path d="M411 82L411 160" fill="none" stroke="#8a8478" stroke-width="1" stroke-dasharray="3 3"/>
+<circle cx="411" cy="160" r="3.5" fill="#8a8478" stroke="none" stroke-width="1.4"/>
+<path d="M195 160L411 160" fill="none" stroke="#8a8478" stroke-width="1.4" />
+<text x="656" y="164" font-size="12" fill="#6b665c" text-anchor="start" >group 2</text>
+<path d="M303 82L303 188" fill="none" stroke="#8a8478" stroke-width="1" stroke-dasharray="3 3"/>
+<circle cx="303" cy="188" r="3.5" fill="#8a8478" stroke="none" stroke-width="1.4"/>
+<path d="M519 82L519 188" fill="none" stroke="#8a8478" stroke-width="1" stroke-dasharray="3 3"/>
+<circle cx="519" cy="188" r="3.5" fill="#8a8478" stroke="none" stroke-width="1.4"/>
+<path d="M627 82L627 188" fill="none" stroke="#8a8478" stroke-width="1" stroke-dasharray="3 3"/>
+<circle cx="627" cy="188" r="3.5" fill="#8a8478" stroke="none" stroke-width="1.4"/>
+<path d="M303 188L627 188" fill="none" stroke="#8a8478" stroke-width="1.4" />
+<text x="656" y="192" font-size="12" fill="#6b665c" text-anchor="start" >group 3</text>
+<text x="60" y="244" font-size="13" fill="#2a43c4" text-anchor="start" >left over: A A A, so A has a counter at the end</text>
+<text x="60" y="268" font-size="13" fill="#1c1a17" text-anchor="start" >12 calls allow at most 12 / 3 = 4 groups; A made 6 calls and cannot lose more than 4</text>
+</svg>

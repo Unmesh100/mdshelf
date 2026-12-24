@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="400" viewBox="0 0 720 400" font-family="ui-monospace, Menlo, monospace" font-size="13">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#0f5c73" stroke-width="1.6"/></marker></defs>
+  <rect width="720" height="400" fill="#f7f4ec"/>
+  <path d="M220.0 50.0L220.0 340.0" fill="none" stroke="#ddd8ca" stroke-width="1"/>
+  <text x="220.0" y="360.0" fill="#6b665c" text-anchor="middle" font-size="12">0</text>
+  <path d="M315.0 50.0L315.0 340.0" fill="none" stroke="#ddd8ca" stroke-width="1"/>
+  <text x="315.0" y="360.0" fill="#6b665c" text-anchor="middle" font-size="12">50</text>
+  <path d="M410.0 50.0L410.0 340.0" fill="none" stroke="#ddd8ca" stroke-width="1"/>
+  <text x="410.0" y="360.0" fill="#6b665c" text-anchor="middle" font-size="12">100</text>
+  <path d="M505.0 50.0L505.0 340.0" fill="none" stroke="#ddd8ca" stroke-width="1"/>
+  <text x="505.0" y="360.0" fill="#6b665c" text-anchor="middle" font-size="12">150</text>
+  <path d="M600.0 50.0L600.0 340.0" fill="none" stroke="#ddd8ca" stroke-width="1"/>
+  <text x="600.0" y="360.0" fill="#6b665c" text-anchor="middle" font-size="12">200</text>
+  <text x="410.0" y="384.0" fill="#6b665c" text-anchor="middle" font-size="12">terabytes after ten years</text>
+  <text x="208.0" y="80.0" fill="#1c1a17" text-anchor="end" font-size="12">megabytes a photograph</text>
+  <rect x="245.9" y="66.0" width="362.0" height="20.0" rx="2" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.4"/>
+  <text x="704.0" y="81.0" fill="#0f5c73" text-anchor="end" font-size="12">14 to 204</text>
+  <text x="208.0" y="119.0" fill="#1c1a17" text-anchor="end" font-size="12">photographs a visit</text>
+  <rect x="288.9" y="105.0" width="68.9" height="20.0" rx="2" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.4"/>
+  <text x="704.0" y="120.0" fill="#0f5c73" text-anchor="end" font-size="12">36 to 73</text>
+  <text x="208.0" y="158.0" fill="#1c1a17" text-anchor="end" font-size="12">share photographed</text>
+  <rect x="269.2" y="144.0" width="44.3" height="20.0" rx="2" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.4"/>
+  <text x="704.0" y="159.0" fill="#6b665c" text-anchor="end" font-size="12">26 to 49</text>
+  <text x="208.0" y="197.0" fill="#1c1a17" text-anchor="end" font-size="12">eye tests a day at each</text>
+  <rect x="273.6" y="183.0" width="38.3" height="20.0" rx="2" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.4"/>
+  <text x="704.0" y="198.0" fill="#6b665c" text-anchor="end" font-size="12">28 to 48</text>
+  <text x="208.0" y="236.0" fill="#1c1a17" text-anchor="end" font-size="12">years kept</text>
+  <rect x="268.3" y="222.0" width="20.7" height="20.0" rx="2" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.4"/>
+  <text x="704.0" y="237.0" fill="#6b665c" text-anchor="end" font-size="12">25 to 36</text>
+  <text x="208.0" y="275.0" fill="#1c1a17" text-anchor="end" font-size="12">practices</text>
+  <rect x="283.2" y="261.0" width="11.5" height="20.0" rx="2" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.4"/>
+  <text x="704.0" y="276.0" fill="#6b665c" text-anchor="end" font-size="12">33 to 39</text>
+  <text x="208.0" y="314.0" fill="#1c1a17" text-anchor="end" font-size="12">open days a year</text>
+  <rect x="286.6" y="300.0" width="4.6" height="20.0" rx="2" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.4"/>
+  <text x="704.0" y="315.0" fill="#6b665c" text-anchor="end" font-size="12">35 to 37</text>
+  <path d="M288.9 50.0L288.9 340.0" fill="none" stroke="#1c1a17" stroke-width="1.4"/>
+  <path d="M334.0 50.0L334.0 340.0" fill="none" stroke="#0f5c73" stroke-width="1.6" stroke-dasharray="5 4"/>
+  <text x="288.9" y="40.0" fill="#1c1a17" text-anchor="end" font-size="12">36</text>
+  <text x="338.0" y="40.0" fill="#0f5c73" text-anchor="start" font-size="12">limit of one server: 60</text>
+</svg>

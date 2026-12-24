@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="390" viewBox="0 0 720 390" font-family="ui-monospace, Menlo, monospace" font-size="13">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#0f5c73" stroke-width="1.6"/></marker></defs>
+  <rect width="720" height="390" fill="#f7f4ec"/>
+  <path d="M60.0 190.0L690.0 190.0" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+  <path d="M60.0 186.0L60.0 194.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="60.0" y="212.0" fill="#6b665c" text-anchor="middle" font-size="12">0</text>
+  <path d="M120.0 186.0L120.0 194.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="111.0" y="212.0" fill="#6b665c" text-anchor="middle" font-size="12">1</text>
+  <path d="M180.0 186.0L180.0 194.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="180.0" y="212.0" fill="#6b665c" text-anchor="middle" font-size="12">2</text>
+  <path d="M240.0 186.0L240.0 194.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="240.0" y="212.0" fill="#6b665c" text-anchor="middle" font-size="12">3</text>
+  <path d="M300.0 186.0L300.0 194.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="300.0" y="212.0" fill="#6b665c" text-anchor="middle" font-size="12">4</text>
+  <path d="M360.0 186.0L360.0 194.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="360.0" y="212.0" fill="#6b665c" text-anchor="middle" font-size="12">5</text>
+  <path d="M420.0 186.0L420.0 194.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="420.0" y="212.0" fill="#6b665c" text-anchor="middle" font-size="12">6</text>
+  <path d="M480.0 186.0L480.0 194.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="480.0" y="212.0" fill="#6b665c" text-anchor="middle" font-size="12">7</text>
+  <path d="M540.0 186.0L540.0 194.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="540.0" y="212.0" fill="#6b665c" text-anchor="middle" font-size="12">8</text>
+  <path d="M600.0 186.0L600.0 194.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="600.0" y="212.0" fill="#6b665c" text-anchor="middle" font-size="12">9</text>
+  <path d="M660.0 186.0L660.0 194.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="660.0" y="212.0" fill="#6b665c" text-anchor="middle" font-size="12">10</text>
+  <text x="690.0" y="232.0" fill="#6b665c" text-anchor="end" font-size="12">minutes since the call</text>
+  <rect x="46.0" y="96.0" width="144.0" height="48.0" rx="4" fill="none" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="56.0" y="116.0" fill="#0f5c73" text-anchor="start" font-size="12">message to all 48</text>
+  <text x="56.0" y="134.0" fill="#1c1a17" text-anchor="start" font-size="12">first provider</text>
+  <circle cx="60.0" cy="190.0" r="4" fill="#0f5c73" stroke="#0f5c73" stroke-width="1.5"/>
+  <path d="M60.0 144.0L60.0 186.0" fill="none" stroke="#0f5c73" stroke-width="1.3"/>
+  <rect x="106.0" y="246.0" width="190.0" height="48.0" rx="4" fill="none" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="116.0" y="266.0" fill="#0f5c73" text-anchor="start" font-size="12">voice call to the silent</text>
+  <text x="116.0" y="284.0" fill="#1c1a17" text-anchor="start" font-size="12">second provider</text>
+  <circle cx="120.0" cy="190.0" r="4" fill="#0f5c73" stroke="#0f5c73" stroke-width="1.5"/>
+  <path d="M120.0 246.0L120.0 194.0" fill="none" stroke="#0f5c73" stroke-width="1.3"/>
+  <rect x="202.0" y="96.0" width="146.0" height="48.0" rx="4" fill="none" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="212.0" y="116.0" fill="#0f5c73" text-anchor="start" font-size="12">voice call again</text>
+  <text x="212.0" y="134.0" fill="#1c1a17" text-anchor="start" font-size="12">still silent only</text>
+  <circle cx="240.0" cy="190.0" r="4" fill="#0f5c73" stroke="#0f5c73" stroke-width="1.5"/>
+  <path d="M240.0 144.0L240.0 186.0" fill="none" stroke="#0f5c73" stroke-width="1.3"/>
+  <rect x="346.0" y="40.0" width="200.0" height="48.0" rx="4" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="356.0" y="60.0" fill="#0f5c73" text-anchor="start" font-size="12">fewer than 8 coming?</text>
+  <text x="356.0" y="78.0" fill="#1c1a17" text-anchor="start" font-size="12">ring the next valley</text>
+  <circle cx="360.0" cy="190.0" r="4" fill="#0f5c73" stroke="#0f5c73" stroke-width="1.5"/>
+  <path d="M360.0 88.0L360.0 186.0" fill="none" stroke="#0f5c73" stroke-width="1.3"/>
+  <text x="560.0" y="140.0" fill="#6b665c" text-anchor="start" font-size="12">no one has to decide</text>
+  <text x="560.0" y="156.0" fill="#6b665c" text-anchor="start" font-size="12">this at 5 minutes</text>
+  <rect x="46.0" y="328.0" width="634.0" height="38.0" rx="4" fill="none" stroke="#8a8478" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <text x="60.0" y="352.0" fill="#1c1a17" text-anchor="start" font-size="12">if nothing answers at all: the printed list in the controller's jacket</text>
+</svg>

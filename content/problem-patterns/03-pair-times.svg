@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="360" viewBox="0 0 760 360" font-family="ui-monospace, Menlo, monospace" font-size="14">
+<rect width="760" height="360" fill="#f7f4ec"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#2a43c4" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+<path d="M100 310L650 310" fill="none" stroke="#ddd8ca" stroke-width="1" />
+<text x="90" y="314" font-size="12" fill="#6b665c" text-anchor="end" >1 µs</text>
+<path d="M100 262L650 262" fill="none" stroke="#ddd8ca" stroke-width="1" />
+<text x="90" y="266" font-size="12" fill="#6b665c" text-anchor="end" >10 µs</text>
+<path d="M100 214L650 214" fill="none" stroke="#ddd8ca" stroke-width="1" />
+<text x="90" y="218" font-size="12" fill="#6b665c" text-anchor="end" >100 µs</text>
+<path d="M100 166L650 166" fill="none" stroke="#ddd8ca" stroke-width="1" />
+<text x="90" y="170" font-size="12" fill="#6b665c" text-anchor="end" >1 ms</text>
+<path d="M100 118L650 118" fill="none" stroke="#ddd8ca" stroke-width="1" />
+<text x="90" y="122" font-size="12" fill="#6b665c" text-anchor="end" >10 ms</text>
+<path d="M100 70L650 70" fill="none" stroke="#ddd8ca" stroke-width="1" />
+<text x="90" y="74" font-size="12" fill="#6b665c" text-anchor="end" >100 ms</text>
+<path d="M100 310L100 316" fill="none" stroke="#8a8478" stroke-width="1.2" />
+<text x="100" y="334" font-size="12" fill="#6b665c" text-anchor="middle" >10</text>
+<path d="M305 310L305 316" fill="none" stroke="#8a8478" stroke-width="1.2" />
+<text x="305" y="334" font-size="12" fill="#6b665c" text-anchor="middle" >100</text>
+<path d="M510 310L510 316" fill="none" stroke="#8a8478" stroke-width="1.2" />
+<text x="510" y="334" font-size="12" fill="#6b665c" text-anchor="middle" >1,000</text>
+<path d="M633.422 310L633.422 316" fill="none" stroke="#8a8478" stroke-width="1.2" />
+<text x="633.422" y="334" font-size="12" fill="#6b665c" text-anchor="middle" >4,000</text>
+<path d="M100 310L650 310" fill="none" stroke="#1c1a17" stroke-width="1.2" />
+<path d="M100 310L100 30" fill="none" stroke="#1c1a17" stroke-width="1.2" />
+<path d="M100.0 296.6L305.0 207.5L510.0 109.7L633.4 50.6" fill="none" stroke="#1c1a17" stroke-width="2" />
+<circle cx="100" cy="296.62" r="4.5" fill="#1c1a17" stroke="none" stroke-width="1.4"/>
+<circle cx="305" cy="207.544" r="4.5" fill="#1c1a17" stroke="none" stroke-width="1.4"/>
+<circle cx="510" cy="109.735" r="4.5" fill="#1c1a17" stroke="none" stroke-width="1.4"/>
+<circle cx="633.422" cy="50.6047" r="4.5" fill="#1c1a17" stroke="none" stroke-width="1.4"/>
+<text x="645.422" y="55.6047" font-size="13" fill="#1c1a17" text-anchor="start" >all pairs</text>
+<path d="M100.0 310.0L305.0 261.8L510.0 211.2L633.4 181.7" fill="none" stroke="#2a43c4" stroke-width="2" />
+<circle cx="100" cy="310" r="4.5" fill="#2a43c4" stroke="none" stroke-width="1.4"/>
+<circle cx="305" cy="261.793" r="4.5" fill="#2a43c4" stroke="none" stroke-width="1.4"/>
+<circle cx="510" cy="211.159" r="4.5" fill="#2a43c4" stroke="none" stroke-width="1.4"/>
+<circle cx="633.422" cy="181.682" r="4.5" fill="#2a43c4" stroke="none" stroke-width="1.4"/>
+<text x="645.422" y="186.682" font-size="13" fill="#2a43c4" text-anchor="start" >one map</text>
+<text x="100" y="20" font-size="12" fill="#6b665c" text-anchor="start" >time</text>
+<text x="650" y="354" font-size="12" fill="#6b665c" text-anchor="end" >invoices</text>
+</svg>

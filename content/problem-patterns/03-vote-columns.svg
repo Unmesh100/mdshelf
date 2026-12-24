@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="300" viewBox="0 0 760 300" font-family="ui-monospace, Menlo, monospace" font-size="14">
+<rect width="760" height="300" fill="#f7f4ec"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#2a43c4" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+<text x="24" y="28" font-size="13" fill="#1c1a17" text-anchor="start" >before</text>
+<rect x="44" y="196" width="92" height="32" fill="none" stroke="#8a8478" stroke-width="1.4" />
+<text x="90" y="217" font-size="13" fill="#1c1a17" text-anchor="middle" >Harbour</text>
+<rect x="44" y="158" width="92" height="32" fill="none" stroke="#8a8478" stroke-width="1.4" />
+<text x="90" y="179" font-size="13" fill="#1c1a17" text-anchor="middle" >Moss</text>
+<path d="M40 234L140 234" fill="none" stroke="#8a8478" stroke-width="1.2" />
+<text x="90" y="254" font-size="12" fill="#6b665c" text-anchor="middle" >1 vote</text>
+<text x="90" y="274" font-size="12" fill="#6b665c" text-anchor="middle" >2 films</text>
+<rect x="149" y="196" width="92" height="32" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.4" />
+<text x="195" y="217" font-size="13" fill="#1c1a17" text-anchor="middle" >Lantern</text>
+<path d="M145 234L245 234" fill="none" stroke="#2a43c4" stroke-width="3" />
+<text x="195" y="254" font-size="12" fill="#2a43c4" text-anchor="middle" >2 votes</text>
+<text x="195" y="274" font-size="12" fill="#6b665c" text-anchor="middle" >1 film</text>
+<text x="195" y="292" font-size="12" fill="#2a43c4" text-anchor="middle" >top</text>
+<path d="M250 234L350 234" fill="none" stroke="#8a8478" stroke-width="1.2" />
+<text x="300" y="254" font-size="12" fill="#6b665c" text-anchor="middle" >3 votes</text>
+<text x="300" y="274" font-size="12" fill="#6b665c" text-anchor="middle" >0 films</text>
+<text x="404" y="28" font-size="13" fill="#1c1a17" text-anchor="start" >after Lantern loses a vote</text>
+<rect x="424" y="196" width="92" height="32" fill="none" stroke="#8a8478" stroke-width="1.4" />
+<text x="470" y="217" font-size="13" fill="#1c1a17" text-anchor="middle" >Harbour</text>
+<rect x="424" y="158" width="92" height="32" fill="none" stroke="#8a8478" stroke-width="1.4" />
+<text x="470" y="179" font-size="13" fill="#1c1a17" text-anchor="middle" >Moss</text>
+<rect x="424" y="120" width="92" height="32" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.4" />
+<text x="470" y="141" font-size="13" fill="#1c1a17" text-anchor="middle" >Lantern</text>
+<path d="M420 234L520 234" fill="none" stroke="#2a43c4" stroke-width="3" />
+<text x="470" y="254" font-size="12" fill="#2a43c4" text-anchor="middle" >1 vote</text>
+<text x="470" y="274" font-size="12" fill="#6b665c" text-anchor="middle" >3 films</text>
+<text x="470" y="292" font-size="12" fill="#2a43c4" text-anchor="middle" >top</text>
+<path d="M525 234L625 234" fill="none" stroke="#8a8478" stroke-width="1.2" />
+<text x="575" y="254" font-size="12" fill="#6b665c" text-anchor="middle" >2 votes</text>
+<text x="575" y="274" font-size="12" fill="#6b665c" text-anchor="middle" >0 films</text>
+<path d="M630 234L730 234" fill="none" stroke="#8a8478" stroke-width="1.2" />
+<text x="680" y="254" font-size="12" fill="#6b665c" text-anchor="middle" >3 votes</text>
+<text x="680" y="274" font-size="12" fill="#6b665c" text-anchor="middle" >0 films</text>
+</svg>

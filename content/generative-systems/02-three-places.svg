@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="330" viewBox="0 0 740 330" font-family="ui-monospace, Menlo, monospace">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#46337f" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="330" fill="#f7f4ec"/>
+<text x="24" y="32" font-size="13" fill="#1c1a17" text-anchor="start" font-weight="700" xml:space="preserve">mountain railway</text>
+<rect x="24" y="44" width="142.1" height="38" rx="3" fill="none" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="95.05" y="68" font-size="12" fill="#1c1a17" text-anchor="middle" xml:space="preserve">controller's note</text>
+<path d="M166.1 63L186.1 63" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="190.1" y="44" width="98.3" height="38" rx="3" fill="#46337f" stroke="#46337f" stroke-width="1.5"/>
+<text x="239.25" y="68" font-size="12" fill="#ffffff" text-anchor="middle" xml:space="preserve">model picks</text>
+<path d="M288.4 63L308.4 63" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="312.4" y="44" width="98.3" height="38" rx="3" fill="none" stroke="#46337f" stroke-width="1.5"/>
+<text x="361.55" y="68" font-size="12" fill="#1c1a17" text-anchor="middle" xml:space="preserve">code checks</text>
+<path d="M410.7 63L430.7 63" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="434.7" y="44" width="120.2" height="38" rx="3" fill="none" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="494.8" y="68" font-size="12" fill="#1c1a17" text-anchor="middle" xml:space="preserve">controller: OK</text>
+<path d="M554.9 63L574.9 63" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="578.9" y="44" width="142.1" height="38" rx="3" fill="none" stroke="#46337f" stroke-width="1.5"/>
+<text x="649.95" y="68" font-size="12" fill="#1c1a17" text-anchor="middle" xml:space="preserve">approved sentence</text>
+<text x="24" y="132" font-size="13" fill="#1c1a17" text-anchor="start" font-weight="700" xml:space="preserve">herbarium</text>
+<rect x="24" y="144" width="91" height="38" rx="3" fill="none" stroke="#46337f" stroke-width="1.5"/>
+<text x="69.5" y="168" font-size="12" fill="#1c1a17" text-anchor="middle" xml:space="preserve">label text</text>
+<path d="M115 163L135 163" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="139" y="144" width="134.8" height="38" rx="3" fill="#46337f" stroke="#46337f" stroke-width="1.5"/>
+<text x="206.4" y="168" font-size="12" fill="#ffffff" text-anchor="middle" xml:space="preserve">model copies out</text>
+<path d="M273.8 163L293.8 163" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="297.8" y="144" width="149.4" height="38" rx="3" fill="none" stroke="#46337f" stroke-width="1.5"/>
+<text x="372.5" y="168" font-size="12" fill="#1c1a17" text-anchor="middle" xml:space="preserve">code checks quotes</text>
+<path d="M447.2 163L467.2 163" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="471.2" y="144" width="178.6" height="38" rx="3" fill="none" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="560.5" y="168" font-size="12" fill="#1c1a17" text-anchor="middle" xml:space="preserve">person: sample, doubts</text>
+<text x="24" y="232" font-size="13" fill="#1c1a17" text-anchor="start" font-weight="700" xml:space="preserve">music exams</text>
+<rect x="24" y="244" width="134.8" height="38" rx="3" fill="none" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="91.4" y="268" font-size="12" fill="#1c1a17" text-anchor="middle" xml:space="preserve">examiner's notes</text>
+<path d="M158.8 263L178.8 263" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="182.8" y="244" width="105.6" height="38" rx="3" fill="#46337f" stroke="#46337f" stroke-width="1.5"/>
+<text x="235.6" y="268" font-size="12" fill="#ffffff" text-anchor="middle" xml:space="preserve">model drafts</text>
+<path d="M288.4 263L308.4 263" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="312.4" y="244" width="142.1" height="38" rx="3" fill="none" stroke="#46337f" stroke-width="1.5"/>
+<text x="383.45" y="268" font-size="12" fill="#1c1a17" text-anchor="middle" xml:space="preserve">code checks marks</text>
+<path d="M454.5 263L474.5 263" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="478.5" y="244" width="171.3" height="38" rx="3" fill="none" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="564.15" y="268" font-size="12" fill="#1c1a17" text-anchor="middle" xml:space="preserve">examiner edits, signs</text>
+<rect x="24" y="300" width="14" height="14" rx="2" fill="#46337f" stroke="#46337f" stroke-width="1"/>
+<text x="46" y="312" font-size="12" fill="#6b665c" text-anchor="start" xml:space="preserve">model</text>
+<rect x="130" y="300" width="14" height="14" rx="2" fill="none" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="152" y="312" font-size="12" fill="#6b665c" text-anchor="start" xml:space="preserve">person</text>
+<rect x="240" y="300" width="14" height="14" rx="2" fill="none" stroke="#46337f" stroke-width="1.5"/>
+<text x="262" y="312" font-size="12" fill="#6b665c" text-anchor="start" xml:space="preserve">code or stored text</text>
+</svg>

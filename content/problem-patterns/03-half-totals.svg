@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="366" viewBox="0 0 760 366" font-family="ui-monospace, Menlo, monospace" font-size="14">
+<rect width="760" height="366" fill="#f7f4ec"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#2a43c4" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+<text x="185" y="26" font-size="13" fill="#6b665c" text-anchor="middle" >racks 1 and 2</text>
+<text x="575" y="26" font-size="13" fill="#6b665c" text-anchor="middle" >racks 3 and 4</text>
+<rect x="130" y="42" width="110" height="32" fill="none" stroke="#8a8478" stroke-width="1.4" />
+<text x="185" y="63" font-size="14" fill="#1c1a17" text-anchor="middle" >7</text>
+<text x="118" y="63" font-size="12" fill="#6b665c" text-anchor="end" >1 way</text>
+<rect x="130" y="104" width="110" height="32" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.4" />
+<text x="185" y="125" font-size="14" fill="#1c1a17" text-anchor="middle" >9</text>
+<text x="118" y="125" font-size="12" fill="#6b665c" text-anchor="end" >1 way</text>
+<rect x="130" y="166" width="110" height="32" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.4" />
+<text x="185" y="187" font-size="14" fill="#1c1a17" text-anchor="middle" >10</text>
+<text x="118" y="187" font-size="12" fill="#6b665c" text-anchor="end" >1 way</text>
+<rect x="130" y="228" width="110" height="32" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.4" />
+<text x="185" y="249" font-size="14" fill="#1c1a17" text-anchor="middle" >12</text>
+<text x="118" y="249" font-size="12" fill="#6b665c" text-anchor="end" >2 ways</text>
+<rect x="130" y="290" width="110" height="32" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.4" />
+<text x="185" y="311" font-size="14" fill="#1c1a17" text-anchor="middle" >14</text>
+<text x="118" y="311" font-size="12" fill="#6b665c" text-anchor="end" >1 way</text>
+<rect x="520" y="33" width="110" height="30" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.4" />
+<text x="575" y="53" font-size="14" fill="#1c1a17" text-anchor="middle" >8</text>
+<text x="642" y="53" font-size="12" fill="#6b665c" text-anchor="start" >1 way</text>
+<rect x="520" y="71" width="110" height="30" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.4" />
+<text x="575" y="91" font-size="14" fill="#1c1a17" text-anchor="middle" >10</text>
+<text x="642" y="91" font-size="12" fill="#6b665c" text-anchor="start" >1 way</text>
+<rect x="520" y="109" width="110" height="30" fill="none" stroke="#8a8478" stroke-width="1.4" />
+<text x="575" y="129" font-size="14" fill="#1c1a17" text-anchor="middle" >11</text>
+<text x="642" y="129" font-size="12" fill="#6b665c" text-anchor="start" >1 way</text>
+<rect x="520" y="147" width="110" height="30" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.4" />
+<text x="575" y="167" font-size="14" fill="#1c1a17" text-anchor="middle" >12</text>
+<text x="642" y="167" font-size="12" fill="#6b665c" text-anchor="start" >1 way</text>
+<rect x="520" y="185" width="110" height="30" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.4" />
+<text x="575" y="205" font-size="14" fill="#1c1a17" text-anchor="middle" >13</text>
+<text x="642" y="205" font-size="12" fill="#6b665c" text-anchor="start" >2 ways</text>
+<rect x="520" y="223" width="110" height="30" fill="none" stroke="#8a8478" stroke-width="1.4" />
+<text x="575" y="243" font-size="14" fill="#1c1a17" text-anchor="middle" >14</text>
+<text x="642" y="243" font-size="12" fill="#6b665c" text-anchor="start" >1 way</text>
+<rect x="520" y="261" width="110" height="30" fill="none" stroke="#8a8478" stroke-width="1.4" />
+<text x="575" y="281" font-size="14" fill="#1c1a17" text-anchor="middle" >16</text>
+<text x="642" y="281" font-size="12" fill="#6b665c" text-anchor="start" >1 way</text>
+<rect x="520" y="299" width="110" height="30" fill="none" stroke="#8a8478" stroke-width="1.4" />
+<text x="575" y="319" font-size="14" fill="#1c1a17" text-anchor="middle" >17</text>
+<text x="642" y="319" font-size="12" fill="#6b665c" text-anchor="start" >1 way</text>
+<path d="M242 120L518 200" fill="none" stroke="#2a43c4" stroke-width="1.8" />
+<path d="M242 182L518 162" fill="none" stroke="#2a43c4" stroke-width="1.8" />
+<path d="M242 244L518 86" fill="none" stroke="#2a43c4" stroke-width="1.8" />
+<path d="M242 306L518 48" fill="none" stroke="#2a43c4" stroke-width="1.8" />
+<text x="380" y="28" font-size="14" fill="#2a43c4" text-anchor="middle" >load 22</text>
+</svg>

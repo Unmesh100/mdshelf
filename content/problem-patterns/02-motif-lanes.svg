@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="312" viewBox="0 0 760 312" font-family="ui-monospace, Menlo, monospace" font-size="14">
+  <rect width="760" height="312" fill="#f7f4ec"/>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2a43c4"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8a8478"/></marker></defs>
+  <text x="90" y="57" fill="#6b665c" font-size="13" text-anchor="end">band</text>
+  <rect x="104" y="38" width="34" height="28" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="121" y="57" fill="#1c1a17" font-size="14" text-anchor="middle">b</text>
+  <rect x="138" y="38" width="34" height="28" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="155" y="57" fill="#1c1a17" font-size="14" text-anchor="middle">r</text>
+  <rect x="172" y="38" width="34" height="28" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="189" y="57" fill="#1c1a17" font-size="14" text-anchor="middle">w</text>
+  <rect x="206" y="38" width="34" height="28" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="223" y="57" fill="#1c1a17" font-size="14" text-anchor="middle">b</text>
+  <rect x="240" y="38" width="34" height="28" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="257" y="57" fill="#1c1a17" font-size="14" text-anchor="middle">b</text>
+  <rect x="274" y="38" width="34" height="28" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="291" y="57" fill="#1c1a17" font-size="14" text-anchor="middle">b</text>
+  <rect x="308" y="38" width="34" height="28" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="325" y="57" fill="#1c1a17" font-size="14" text-anchor="middle">r</text>
+  <rect x="342" y="38" width="34" height="28" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="359" y="57" fill="#1c1a17" font-size="14" text-anchor="middle">r</text>
+  <rect x="376" y="38" width="34" height="28" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="393" y="57" fill="#1c1a17" font-size="14" text-anchor="middle">w</text>
+  <rect x="410" y="38" width="34" height="28" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="427" y="57" fill="#1c1a17" font-size="14" text-anchor="middle">b</text>
+  <rect x="444" y="38" width="34" height="28" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="461" y="57" fill="#1c1a17" font-size="14" text-anchor="middle">r</text>
+  <rect x="478" y="38" width="34" height="28" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="495" y="57" fill="#1c1a17" font-size="14" text-anchor="middle">w</text>
+  <rect x="512" y="38" width="34" height="28" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="529" y="57" fill="#1c1a17" font-size="14" text-anchor="middle">b</text>
+  <rect x="546" y="38" width="34" height="28" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="563" y="57" fill="#1c1a17" font-size="14" text-anchor="middle">b</text>
+  <rect x="580" y="38" width="34" height="28" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="597" y="57" fill="#1c1a17" font-size="14" text-anchor="middle">b</text>
+  <rect x="614" y="38" width="34" height="28" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="631" y="57" fill="#1c1a17" font-size="14" text-anchor="middle">r</text>
+  <rect x="648" y="38" width="34" height="28" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="665" y="57" fill="#1c1a17" font-size="14" text-anchor="middle">w</text>
+  <rect x="682" y="38" width="34" height="28" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="699" y="57" fill="#1c1a17" font-size="14" text-anchor="middle">w</text>
+  <text x="121" y="26" fill="#6b665c" font-size="12" text-anchor="middle">0</text>
+  <text x="155" y="26" fill="#6b665c" font-size="12" text-anchor="middle">1</text>
+  <text x="189" y="26" fill="#6b665c" font-size="12" text-anchor="middle">2</text>
+  <text x="223" y="26" fill="#6b665c" font-size="12" text-anchor="middle">3</text>
+  <text x="257" y="26" fill="#6b665c" font-size="12" text-anchor="middle">4</text>
+  <text x="291" y="26" fill="#6b665c" font-size="12" text-anchor="middle">5</text>
+  <text x="325" y="26" fill="#6b665c" font-size="12" text-anchor="middle">6</text>
+  <text x="359" y="26" fill="#6b665c" font-size="12" text-anchor="middle">7</text>
+  <text x="393" y="26" fill="#6b665c" font-size="12" text-anchor="middle">8</text>
+  <text x="427" y="26" fill="#6b665c" font-size="12" text-anchor="middle">9</text>
+  <text x="461" y="26" fill="#6b665c" font-size="12" text-anchor="middle">10</text>
+  <text x="495" y="26" fill="#6b665c" font-size="12" text-anchor="middle">11</text>
+  <text x="529" y="26" fill="#6b665c" font-size="12" text-anchor="middle">12</text>
+  <text x="563" y="26" fill="#6b665c" font-size="12" text-anchor="middle">13</text>
+  <text x="597" y="26" fill="#6b665c" font-size="12" text-anchor="middle">14</text>
+  <text x="631" y="26" fill="#6b665c" font-size="12" text-anchor="middle">15</text>
+  <text x="665" y="26" fill="#6b665c" font-size="12" text-anchor="middle">16</text>
+  <text x="699" y="26" fill="#6b665c" font-size="12" text-anchor="middle">17</text>
+  <text x="90" y="111" fill="#6b665c" font-size="13" text-anchor="end">lane 0</text>
+  <rect x="104" y="92" width="102" height="28" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="155" y="111" fill="#6b665c" font-size="14" text-anchor="middle">brw</text>
+  <rect x="206" y="92" width="102" height="28" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="257" y="111" fill="#6b665c" font-size="14" text-anchor="middle">bbb</text>
+  <rect x="308" y="92" width="102" height="28" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="359" y="111" fill="#6b665c" font-size="14" text-anchor="middle">rrw</text>
+  <rect x="410" y="92" width="102" height="28" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="461" y="111" fill="#6b665c" font-size="14" text-anchor="middle">brw</text>
+  <rect x="512" y="92" width="102" height="28" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="563" y="111" fill="#6b665c" font-size="14" text-anchor="middle">bbb</text>
+  <rect x="614" y="92" width="102" height="28" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="665" y="111" fill="#6b665c" font-size="14" text-anchor="middle">rww</text>
+  <text x="90" y="151" fill="#6b665c" font-size="13" text-anchor="end">lane 1</text>
+  <rect x="138" y="132" width="102" height="28" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="189" y="151" fill="#1c1a17" font-size="14" text-anchor="middle">rwb</text>
+  <rect x="240" y="132" width="102" height="28" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="291" y="151" fill="#1c1a17" font-size="14" text-anchor="middle">bbr</text>
+  <rect x="342" y="132" width="102" height="28" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="393" y="151" fill="#1c1a17" font-size="14" text-anchor="middle">rwb</text>
+  <rect x="444" y="132" width="102" height="28" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="495" y="151" fill="#1c1a17" font-size="14" text-anchor="middle">rwb</text>
+  <rect x="546" y="132" width="102" height="28" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="597" y="151" fill="#1c1a17" font-size="14" text-anchor="middle">bbr</text>
+  <text x="90" y="191" fill="#6b665c" font-size="13" text-anchor="end">lane 2</text>
+  <rect x="172" y="172" width="102" height="28" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="223" y="191" fill="#6b665c" font-size="14" text-anchor="middle">wbb</text>
+  <rect x="274" y="172" width="102" height="28" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="325" y="191" fill="#6b665c" font-size="14" text-anchor="middle">brr</text>
+  <rect x="376" y="172" width="102" height="28" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="427" y="191" fill="#6b665c" font-size="14" text-anchor="middle">wbr</text>
+  <rect x="478" y="172" width="102" height="28" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="529" y="191" fill="#6b665c" font-size="14" text-anchor="middle">wbb</text>
+  <rect x="580" y="172" width="102" height="28" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="631" y="191" fill="#6b665c" font-size="14" text-anchor="middle">brw</text>
+  <line x1="138" y1="222" x2="444" y2="222" stroke="#2a43c4" stroke-width="4"/>
+  <text x="456" y="227" fill="#1c1a17" font-size="13" text-anchor="start">start 1</text>
+  <line x1="240" y1="248" x2="546" y2="248" stroke="#2a43c4" stroke-width="4"/>
+  <text x="558" y="253" fill="#1c1a17" font-size="13" text-anchor="start">start 4</text>
+  <line x1="342" y1="274" x2="648" y2="274" stroke="#2a43c4" stroke-width="4"/>
+  <text x="660" y="279" fill="#1c1a17" font-size="13" text-anchor="start">start 7</text>
+  <text x="90" y="253" fill="#6b665c" font-size="13" text-anchor="end">found</text>
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="372" viewBox="0 0 760 372" font-family="ui-monospace, Menlo, monospace" font-size="14">
+  <rect width="760" height="372" fill="#f7f4ec"/>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2a43c4"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8a8478"/></marker></defs>
+  <line x1="90" y1="320" x2="530" y2="320" stroke="#e3dccb" stroke-width="1"/>
+  <text x="80" y="324" fill="#6b665c" font-size="11" text-anchor="end">1,000</text>
+  <line x1="90" y1="262" x2="530" y2="262" stroke="#e3dccb" stroke-width="1"/>
+  <text x="80" y="266" fill="#6b665c" font-size="11" text-anchor="end">10,000</text>
+  <line x1="90" y1="204" x2="530" y2="204" stroke="#e3dccb" stroke-width="1"/>
+  <text x="80" y="208" fill="#6b665c" font-size="11" text-anchor="end">100,000</text>
+  <line x1="90" y1="146" x2="530" y2="146" stroke="#e3dccb" stroke-width="1"/>
+  <text x="80" y="150" fill="#6b665c" font-size="11" text-anchor="end">1,000,000</text>
+  <line x1="90" y1="88" x2="530" y2="88" stroke="#e3dccb" stroke-width="1"/>
+  <text x="80" y="92" fill="#6b665c" font-size="11" text-anchor="end">10,000,000</text>
+  <line x1="90" y1="30" x2="530" y2="30" stroke="#e3dccb" stroke-width="1"/>
+  <text x="80" y="34" fill="#6b665c" font-size="11" text-anchor="end">100,000,000</text>
+  <text x="90" y="340" fill="#6b665c" font-size="12" text-anchor="middle">1,000</text>
+  <text x="200" y="340" fill="#6b665c" font-size="12" text-anchor="middle">2,000</text>
+  <text x="310" y="340" fill="#6b665c" font-size="12" text-anchor="middle">4,000</text>
+  <text x="420" y="340" fill="#6b665c" font-size="12" text-anchor="middle">8,000</text>
+  <text x="530" y="340" fill="#6b665c" font-size="12" text-anchor="middle">16,000</text>
+  <text x="310" y="362" fill="#6b665c" font-size="12" text-anchor="middle">days in the list</text>
+  <path d="M90.0 186.3L200.0 151.4L310.0 116.8L420.0 82.1L530.0 47.3" fill="none" stroke="#1c1a17" stroke-width="2.5" stroke-linejoin="round"/>
+  <circle cx="90" cy="186.326" r="4" fill="#1c1a17" stroke="none" stroke-width="1.5"/>
+  <circle cx="200" cy="151.402" r="4" fill="#1c1a17" stroke="none" stroke-width="1.5"/>
+  <circle cx="310" cy="116.798" r="4" fill="#1c1a17" stroke="none" stroke-width="1.5"/>
+  <circle cx="420" cy="82.0881" r="4" fill="#1c1a17" stroke="none" stroke-width="1.5"/>
+  <circle cx="530" cy="47.2592" r="4" fill="#1c1a17" stroke="none" stroke-width="1.5"/>
+  <text x="546" y="45.2592" fill="#1c1a17" font-size="13" text-anchor="start">restarting,</text>
+  <text x="546" y="61.2592" fill="#6b665c" font-size="13" text-anchor="start">budget grows with n</text>
+  <path d="M90.0 240.9L200.0 223.3L310.0 206.0L420.0 188.6L530.0 171.1" fill="none" stroke="#8a8478" stroke-width="2.5" stroke-linejoin="round"/>
+  <circle cx="90" cy="240.925" r="4" fill="#8a8478" stroke="none" stroke-width="1.5"/>
+  <circle cx="200" cy="223.261" r="4" fill="#8a8478" stroke="none" stroke-width="1.5"/>
+  <circle cx="310" cy="205.955" r="4" fill="#8a8478" stroke="none" stroke-width="1.5"/>
+  <circle cx="420" cy="188.639" r="4" fill="#8a8478" stroke="none" stroke-width="1.5"/>
+  <circle cx="530" cy="171.111" r="4" fill="#8a8478" stroke="none" stroke-width="1.5"/>
+  <text x="546" y="169.111" fill="#1c1a17" font-size="13" text-anchor="start">restarting,</text>
+  <text x="546" y="185.111" fill="#6b665c" font-size="13" text-anchor="start">budget stays 100</text>
+  <path d="M90.0 302.9L200.0 285.2L310.0 267.7L420.0 250.2L530.0 232.7" fill="none" stroke="#2a43c4" stroke-width="2.5" stroke-linejoin="round"/>
+  <circle cx="90" cy="302.87" r="4" fill="#2a43c4" stroke="none" stroke-width="1.5"/>
+  <circle cx="200" cy="285.213" r="4" fill="#2a43c4" stroke="none" stroke-width="1.5"/>
+  <circle cx="310" cy="267.696" r="4" fill="#2a43c4" stroke="none" stroke-width="1.5"/>
+  <circle cx="420" cy="250.188" r="4" fill="#2a43c4" stroke="none" stroke-width="1.5"/>
+  <circle cx="530" cy="232.715" r="4" fill="#2a43c4" stroke="none" stroke-width="1.5"/>
+  <text x="546" y="230.715" fill="#1c1a17" font-size="13" text-anchor="start">sliding,</text>
+  <text x="546" y="246.715" fill="#6b665c" font-size="13" text-anchor="start">either budget</text>
+</svg>

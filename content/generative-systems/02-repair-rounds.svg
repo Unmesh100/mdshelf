@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="320" viewBox="0 0 740 320" font-family="ui-monospace, Menlo, monospace">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#46337f" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="320" fill="#f7f4ec"/>
+<text x="24" y="26" font-size="12" fill="#6b665c" text-anchor="start" xml:space="preserve">calls per 1,000 messages</text>
+<text x="62" y="264" font-size="12" fill="#6b665c" text-anchor="end" xml:space="preserve">0</text>
+<path d="M70 260L470 260" fill="none" stroke="#1c1a17" stroke-width="1"/>
+<text x="62" y="216.5" font-size="12" fill="#6b665c" text-anchor="end" xml:space="preserve">25</text>
+<path d="M70 212.5L470 212.5" fill="none" stroke="#ddd8cb" stroke-width="1"/>
+<text x="62" y="169" font-size="12" fill="#6b665c" text-anchor="end" xml:space="preserve">50</text>
+<path d="M70 165L470 165" fill="none" stroke="#ddd8cb" stroke-width="1"/>
+<text x="62" y="121.5" font-size="12" fill="#6b665c" text-anchor="end" xml:space="preserve">75</text>
+<path d="M70 117.5L470 117.5" fill="none" stroke="#ddd8cb" stroke-width="1"/>
+<text x="62" y="74" font-size="12" fill="#6b665c" text-anchor="end" xml:space="preserve">100</text>
+<path d="M70 70L470 70" fill="none" stroke="#ddd8cb" stroke-width="1"/>
+<rect x="94" y="203" width="44" height="57" rx="0" fill="#46337f" stroke="#46337f" stroke-width="1"/>
+<rect x="94" y="55.56" width="44" height="147.44" rx="0" fill="#e4dff0" stroke="#46337f" stroke-width="1"/>
+<text x="116" y="48.56" font-size="12" fill="#1c1a17" text-anchor="middle" xml:space="preserve">28%</text>
+<text x="116" y="280" font-size="12" fill="#6b665c" text-anchor="middle" xml:space="preserve">1</text>
+<rect x="170" y="203" width="44" height="57" rx="0" fill="#46337f" stroke="#46337f" stroke-width="1"/>
+<rect x="170" y="158.768" width="44" height="44.232" rx="0" fill="#e4dff0" stroke="#46337f" stroke-width="1"/>
+<text x="192" y="151.768" font-size="12" fill="#1c1a17" text-anchor="middle" xml:space="preserve">56%</text>
+<text x="192" y="280" font-size="12" fill="#6b665c" text-anchor="middle" xml:space="preserve">2</text>
+<rect x="246" y="203" width="44" height="57" rx="0" fill="#46337f" stroke="#46337f" stroke-width="1"/>
+<rect x="246" y="189.73" width="44" height="13.2696" rx="0" fill="#e4dff0" stroke="#46337f" stroke-width="1"/>
+<text x="268" y="182.73" font-size="12" fill="#1c1a17" text-anchor="middle" xml:space="preserve">81%</text>
+<text x="268" y="280" font-size="12" fill="#6b665c" text-anchor="middle" xml:space="preserve">3</text>
+<rect x="322" y="203" width="44" height="57" rx="0" fill="#46337f" stroke="#46337f" stroke-width="1"/>
+<rect x="322" y="199.019" width="44" height="3.98088" rx="0" fill="#e4dff0" stroke="#46337f" stroke-width="1"/>
+<text x="344" y="192.019" font-size="12" fill="#1c1a17" text-anchor="middle" xml:space="preserve">93%</text>
+<text x="344" y="280" font-size="12" fill="#6b665c" text-anchor="middle" xml:space="preserve">4</text>
+<rect x="398" y="203" width="44" height="57" rx="0" fill="#46337f" stroke="#46337f" stroke-width="1"/>
+<rect x="398" y="201.806" width="44" height="1.19426" rx="0" fill="#e4dff0" stroke="#46337f" stroke-width="1"/>
+<text x="420" y="194.806" font-size="12" fill="#1c1a17" text-anchor="middle" xml:space="preserve">98%</text>
+<text x="420" y="280" font-size="12" fill="#6b665c" text-anchor="middle" xml:space="preserve">5</text>
+<text x="270" y="304" font-size="12" fill="#6b665c" text-anchor="middle" xml:space="preserve">repair round</text>
+<rect x="500" y="60" width="14" height="14" rx="0" fill="#e4dff0" stroke="#46337f" stroke-width="1.2"/>
+<text x="522" y="72" font-size="12" fill="#1c1a17" text-anchor="start" xml:space="preserve">can still be fixed</text>
+<rect x="500" y="86" width="14" height="14" rx="0" fill="#46337f" stroke="#46337f" stroke-width="1.2"/>
+<text x="522" y="98" font-size="12" fill="#1c1a17" text-anchor="start" xml:space="preserve">cannot be fixed</text>
+<text x="500" y="132" font-size="12" fill="#6b665c" text-anchor="start" xml:space="preserve">The figure on each bar is</text>
+<text x="500" y="150" font-size="12" fill="#6b665c" text-anchor="start" xml:space="preserve">the share of that round</text>
+<text x="500" y="168" font-size="12" fill="#6b665c" text-anchor="start" xml:space="preserve">spent on hopeless cases.</text>
+</svg>

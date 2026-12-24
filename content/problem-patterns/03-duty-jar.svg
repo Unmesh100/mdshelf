@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" viewBox="0 0 760 330" font-family="ui-monospace, Menlo, monospace" font-size="14">
+<rect width="760" height="330" fill="#f7f4ec"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#2a43c4" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+<text x="24" y="28" font-size="13" fill="#1c1a17" text-anchor="start" >before</text>
+<text x="24" y="58" font-size="12" fill="#6b665c" text-anchor="start" >names</text>
+<rect x="24" y="66" width="66" height="36" fill="none" stroke="#8a8478" stroke-width="1.3" />
+<text x="57" y="89" font-size="13" fill="#1c1a17" text-anchor="middle" >Anya</text>
+<text x="57" y="118" font-size="12" fill="#6b665c" text-anchor="middle" >0</text>
+<rect x="90" y="66" width="66" height="36" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.3" />
+<text x="123" y="89" font-size="13" fill="#1c1a17" text-anchor="middle" >Ferdia</text>
+<text x="123" y="118" font-size="12" fill="#6b665c" text-anchor="middle" >1</text>
+<rect x="156" y="66" width="66" height="36" fill="none" stroke="#8a8478" stroke-width="1.3" />
+<text x="189" y="89" font-size="13" fill="#1c1a17" text-anchor="middle" >Goran</text>
+<text x="189" y="118" font-size="12" fill="#6b665c" text-anchor="middle" >2</text>
+<rect x="222" y="66" width="66" height="36" fill="none" stroke="#8a8478" stroke-width="1.3" />
+<text x="255" y="89" font-size="13" fill="#1c1a17" text-anchor="middle" >Hettie</text>
+<text x="255" y="118" font-size="12" fill="#6b665c" text-anchor="middle" >3</text>
+<rect x="288" y="66" width="66" height="36" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.3" />
+<text x="321" y="89" font-size="13" fill="#1c1a17" text-anchor="middle" >Imke</text>
+<text x="321" y="118" font-size="12" fill="#6b665c" text-anchor="middle" >4</text>
+<text x="24" y="152" font-size="12" fill="#6b665c" text-anchor="start" >place</text>
+<text x="406" y="28" font-size="13" fill="#1c1a17" text-anchor="start" >after Ferdia leaves</text>
+<text x="406" y="58" font-size="12" fill="#6b665c" text-anchor="start" >names</text>
+<rect x="406" y="66" width="66" height="36" fill="none" stroke="#8a8478" stroke-width="1.3" />
+<text x="439" y="89" font-size="13" fill="#1c1a17" text-anchor="middle" >Anya</text>
+<text x="439" y="118" font-size="12" fill="#6b665c" text-anchor="middle" >0</text>
+<rect x="472" y="66" width="66" height="36" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.3" />
+<text x="505" y="89" font-size="13" fill="#1c1a17" text-anchor="middle" >Imke</text>
+<text x="505" y="118" font-size="12" fill="#6b665c" text-anchor="middle" >1</text>
+<rect x="538" y="66" width="66" height="36" fill="none" stroke="#8a8478" stroke-width="1.3" />
+<text x="571" y="89" font-size="13" fill="#1c1a17" text-anchor="middle" >Goran</text>
+<text x="571" y="118" font-size="12" fill="#6b665c" text-anchor="middle" >2</text>
+<rect x="604" y="66" width="66" height="36" fill="none" stroke="#8a8478" stroke-width="1.3" />
+<text x="637" y="89" font-size="13" fill="#1c1a17" text-anchor="middle" >Hettie</text>
+<text x="637" y="118" font-size="12" fill="#6b665c" text-anchor="middle" >3</text>
+<rect x="670" y="66" width="66" height="36" fill="none" stroke="#8a8478" stroke-width="1.3" stroke-dasharray="4 4"/>
+<text x="703" y="89" font-size="13" fill="#1c1a17" text-anchor="middle" ></text>
+<text x="703" y="118" font-size="12" fill="#6b665c" text-anchor="middle" >4</text>
+<text x="406" y="152" font-size="12" fill="#6b665c" text-anchor="start" >place</text>
+<text x="24" y="176" font-size="14" fill="#1c1a17" text-anchor="start" xml:space="preserve">Anya    0</text>
+<text x="406" y="176" font-size="14" fill="#1c1a17" text-anchor="start" xml:space="preserve">Anya    0</text>
+<text x="24" y="204" font-size="14" fill="#2a43c4" text-anchor="start" xml:space="preserve">Ferdia  1</text>
+<text x="406" y="204" font-size="13" fill="#6b665c" text-anchor="start" >(deleted)</text>
+<text x="24" y="232" font-size="14" fill="#1c1a17" text-anchor="start" xml:space="preserve">Goran   2</text>
+<text x="406" y="232" font-size="14" fill="#1c1a17" text-anchor="start" xml:space="preserve">Goran   2</text>
+<text x="24" y="260" font-size="14" fill="#1c1a17" text-anchor="start" xml:space="preserve">Hettie  3</text>
+<text x="406" y="260" font-size="14" fill="#1c1a17" text-anchor="start" xml:space="preserve">Hettie  3</text>
+<text x="24" y="288" font-size="14" fill="#2a43c4" text-anchor="start" xml:space="preserve">Imke    4</text>
+<text x="406" y="288" font-size="14" fill="#2a43c4" text-anchor="start" xml:space="preserve">Imke    1</text>
+<text x="500" y="288" font-size="12" fill="#6b665c" text-anchor="start" >was 4</text>
+<path d="M320 124C300 152 146 152 124 124" fill="none" stroke="#2a43c4" stroke-width="1.8" marker-end="url(#a)"/>
+<text x="222" y="162" font-size="12" fill="#2a43c4" text-anchor="middle" >moves</text>
+</svg>

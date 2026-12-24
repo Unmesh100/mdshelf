@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="350" viewBox="0 0 740 350" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#bf4f1f" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="350" fill="#f7f4ec"/>
+<path d="M90 280.0H700" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<path d="M90 228.9H700" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<path d="M90 177.8H700" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<path d="M90 126.7H700" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<path d="M90 75.6H700" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<text x="80" y="284" fill="#6b665c" font-size="12" text-anchor="end">130</text>
+<text x="80" y="232.889" fill="#6b665c" font-size="12" text-anchor="end">132</text>
+<text x="80" y="181.778" fill="#6b665c" font-size="12" text-anchor="end">134</text>
+<text x="80" y="130.667" fill="#6b665c" font-size="12" text-anchor="end">136</text>
+<text x="80" y="79.5556" fill="#6b665c" font-size="12" text-anchor="end">138</text>
+<path d="M90 290H700" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<path d="M90 40V290" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="90" y="308" fill="#6b665c" font-size="12" text-anchor="middle">0</text>
+<text x="232.857" y="308" fill="#6b665c" font-size="12" text-anchor="middle">10</text>
+<text x="375.714" y="308" fill="#6b665c" font-size="12" text-anchor="middle">20</text>
+<text x="518.571" y="308" fill="#6b665c" font-size="12" text-anchor="middle">30</text>
+<text x="661.429" y="308" fill="#6b665c" font-size="12" text-anchor="middle">40</text>
+<path d="M90.0 290v5" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<path d="M232.9 290v5" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<path d="M375.7 290v5" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<path d="M518.6 290v5" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<path d="M661.4 290v5" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="395" y="332" fill="#6b665c" font-size="12" text-anchor="middle">worst lean while loading, tonnes</text>
+<text x="90" y="26" fill="#6b665c" font-size="12" text-anchor="start">metres of vehicle aboard</text>
+<circle cx="625.7" cy="78.1" r="5.5" fill="#f7f4ec" stroke="#bf4f1f" stroke-width="2"/>
+<text x="625.714" y="64.1111" fill="#1c1a17" font-size="12" text-anchor="middle">first_lane, tightest_lane</text>
+<circle cx="330.0" cy="223.8" r="5.5" fill="#f7f4ec" stroke="#bf4f1f" stroke-width="2"/>
+<text x="342" y="227.778" fill="#1c1a17" font-size="12" text-anchor="start">emptiest_lane</text>
+<circle cx="305.7" cy="90.9" r="5.5" fill="#f7f4ec" stroke="#bf4f1f" stroke-width="2"/>
+<text x="317.714" y="110.889" fill="#1c1a17" font-size="12" text-anchor="start">lighter_side</text>
+<circle cx="295.7" cy="83.2" r="7" fill="#bf4f1f" stroke="#bf4f1f" stroke-width="2"/>
+<text x="291.714" y="69.2222" fill="#bf4f1f" font-size="12" text-anchor="start" font-weight="bold">keep_level(10000, tightest_lane)</text>
+</svg>

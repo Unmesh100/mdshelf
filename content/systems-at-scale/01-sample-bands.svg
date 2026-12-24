@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="380" viewBox="0 0 720 380" font-family="ui-monospace, Menlo, monospace" font-size="13">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#0f5c73" stroke-width="1.6"/></marker></defs>
+  <rect width="720" height="380" fill="#f7f4ec"/>
+  <path d="M80.0 320.0L640.0 320.0" fill="none" stroke="#ddd8ca" stroke-width="1"/>
+  <text x="72.0" y="324.0" fill="#6b665c" text-anchor="end" font-size="12">200</text>
+  <path d="M80.0 284.0L640.0 284.0" fill="none" stroke="#ddd8ca" stroke-width="1"/>
+  <text x="72.0" y="288.0" fill="#6b665c" text-anchor="end" font-size="12">300</text>
+  <path d="M80.0 248.0L640.0 248.0" fill="none" stroke="#ddd8ca" stroke-width="1"/>
+  <text x="72.0" y="252.0" fill="#6b665c" text-anchor="end" font-size="12">400</text>
+  <path d="M80.0 212.0L640.0 212.0" fill="none" stroke="#ddd8ca" stroke-width="1"/>
+  <text x="72.0" y="216.0" fill="#6b665c" text-anchor="end" font-size="12">500</text>
+  <path d="M80.0 176.0L640.0 176.0" fill="none" stroke="#ddd8ca" stroke-width="1"/>
+  <text x="72.0" y="180.0" fill="#6b665c" text-anchor="end" font-size="12">600</text>
+  <path d="M80.0 140.0L640.0 140.0" fill="none" stroke="#ddd8ca" stroke-width="1"/>
+  <text x="72.0" y="144.0" fill="#6b665c" text-anchor="end" font-size="12">700</text>
+  <path d="M80.0 104.0L640.0 104.0" fill="none" stroke="#ddd8ca" stroke-width="1"/>
+  <text x="72.0" y="108.0" fill="#6b665c" text-anchor="end" font-size="12">800</text>
+  <path d="M80.0 68.0L640.0 68.0" fill="none" stroke="#ddd8ca" stroke-width="1"/>
+  <text x="72.0" y="72.0" fill="#6b665c" text-anchor="end" font-size="12">900</text>
+  <path d="M80.0 320.0L640.0 320.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <path d="M80.0 320.0L80.0 326.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="80.0" y="342.0" fill="#6b665c" text-anchor="middle" font-size="12">100</text>
+  <path d="M266.7 320.0L266.7 326.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="266.7" y="342.0" fill="#6b665c" text-anchor="middle" font-size="12">1,000</text>
+  <path d="M453.3 320.0L453.3 326.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="453.3" y="342.0" fill="#6b665c" text-anchor="middle" font-size="12">10,000</text>
+  <path d="M640.0 320.0L640.0 326.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="640.0" y="342.0" fill="#6b665c" text-anchor="middle" font-size="12">100,000</text>
+  <text x="360.0" y="366.0" fill="#6b665c" text-anchor="middle" font-size="12">searches measured</text>
+  <text x="80.0" y="40.0" fill="#6b665c" text-anchor="start" font-size="12">milliseconds</text>
+  <path d="M185.6 245.2L193.2 241.7L200.8 242.1L208.3 242.2L216.0 238.7L223.5 238.5L231.1 237.9L238.7 237.2L246.2 236.3L253.8 235.2L261.4 233.9L268.9 232.5L276.5 231.0L284.1 231.3L291.7 229.4L299.2 229.2L306.8 228.7L314.4 227.9L321.9 227.0L329.5 225.8L337.1 225.7L344.7 225.2L352.2 224.6L359.8 223.7L367.4 223.4L375.0 222.1L382.5 222.1L390.1 221.1L397.7 221.2L405.2 220.4L412.8 219.9L420.4 219.7L428.0 219.1L435.5 218.8L443.1 218.5L450.7 218.0L458.2 217.8L465.8 217.4L473.4 217.2L481.0 216.8L488.5 216.5L496.1 216.2L503.7 216.0L511.3 215.8L518.8 215.5L526.4 215.2L534.0 215.0L541.6 214.8L549.1 214.7L556.7 214.4L564.3 214.2L571.8 214.0L579.4 213.9L587.0 213.7L594.6 213.6L602.1 213.4L609.7 213.3L617.3 213.2L624.9 213.0L632.4 212.9L640.0 212.8L640.0 207.7L632.4 207.5L624.9 207.4L617.3 207.3L609.7 207.2L602.1 206.9L594.6 206.8L587.0 206.6L579.4 206.5L571.8 206.2L564.3 206.1L556.7 205.8L549.1 205.6L541.6 205.4L534.0 205.2L526.4 204.9L518.8 204.7L511.3 204.4L503.7 204.0L496.1 203.8L488.5 203.5L481.0 203.0L473.4 202.5L465.8 202.2L458.2 202.0L450.7 201.4L443.1 200.7L435.5 200.2L428.0 200.0L420.4 199.2L412.8 198.8L405.2 197.9L397.7 197.5L390.1 196.6L382.5 196.5L375.0 194.4L367.4 195.0L359.8 193.3L352.2 193.0L344.7 192.2L337.1 190.9L329.5 188.7L321.9 189.3L314.4 185.5L306.8 185.0L299.2 183.9L291.7 182.1L284.1 179.5L276.5 175.6L268.9 179.7L261.4 173.9L253.8 165.2L246.2 169.4L238.7 155.2L231.1 159.4L223.5 163.7L216.0 135.6L208.3 140.1L200.8 144.5L193.2 148.9L185.6 153.3L185.6 245.2" fill="#e8eef0" stroke="#0f5c73" stroke-width="1.3" stroke-linejoin="round"/>
+  <path d="M80.0 297.7L89.2 294.0L98.7 293.0L107.9 292.0L117.1 293.0L126.7 291.2L136.2 289.3L145.4 289.3L154.6 288.8L164.0 288.0L173.3 287.0L182.7 285.6L192.0 285.3L201.4 284.6L210.6 283.7L220.0 283.4L229.3 282.7L238.7 281.8L248.0 281.2L257.3 281.0L266.7 280.3L276.0 279.9L285.3 279.6L294.7 278.9L304.0 278.6L313.3 278.0L322.7 277.7L332.0 277.5L341.3 277.0L350.7 276.8L360.0 276.5L369.3 276.1L378.7 275.8L388.0 275.6L397.3 275.4L406.7 275.2L416.0 275.0L425.3 274.7L434.7 274.6L444.0 274.4L453.3 274.2L462.7 274.1L472.0 273.9L481.3 273.7L490.7 273.6L500.0 273.5L509.3 273.4L518.7 273.3L528.0 273.1L537.3 273.0L546.7 273.0L556.0 272.8L565.3 272.8L574.7 272.7L584.0 272.6L593.3 272.5L602.7 272.5L612.0 272.4L621.3 272.3L630.7 272.3L640.0 272.2L640.0 270.3L630.7 270.2L621.3 270.2L612.0 270.1L602.7 270.1L593.3 270.0L584.0 269.9L574.7 269.8L565.3 269.7L556.0 269.6L546.7 269.6L537.3 269.4L528.0 269.3L518.7 269.2L509.3 269.1L500.0 269.0L490.7 268.8L481.3 268.7L472.0 268.5L462.7 268.3L453.3 268.2L444.0 268.0L434.7 267.8L425.3 267.5L416.0 267.3L406.7 267.1L397.3 266.8L388.0 266.5L378.7 266.3L369.3 265.8L360.0 265.7L350.7 265.3L341.3 264.9L332.0 264.3L322.7 263.9L313.3 263.3L304.0 263.1L294.7 262.3L285.3 261.6L276.0 260.9L266.7 260.5L257.3 259.4L248.0 258.8L238.7 257.3L229.3 256.6L220.0 255.2L210.6 255.1L201.4 254.4L192.0 253.0L182.7 250.5L173.3 250.9L164.0 245.7L154.6 244.3L145.4 241.7L136.2 237.5L126.7 241.9L117.1 235.5L107.9 224.1L98.7 228.5L89.2 233.0L80.0 209.9L80.0 297.7" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.3" stroke-linejoin="round"/>
+  <path d="M80.0 263.0L101.3 261.7L123.0 258.6L143.9 249.2L166.3 249.7L185.6 245.2" fill="none" stroke="#0f5c73" stroke-width="1.3" stroke-dasharray="5 4" stroke-linejoin="round"/>
+  <path d="M80.0 210.2L640.0 210.2" fill="none" stroke="#1c1a17" stroke-width="1.2" stroke-dasharray="2 3"/>
+  <path d="M80.0 271.3L640.0 271.3" fill="none" stroke="#1c1a17" stroke-width="1.2" stroke-dasharray="2 3"/>
+  <text x="648.0" y="214.2" fill="#1c1a17" text-anchor="start" font-size="13">p99</text>
+  <text x="648.0" y="275.3" fill="#1c1a17" text-anchor="start" font-size="13">p95</text>
+  <text x="195.6" y="80.2" fill="#0f5c73" text-anchor="start" font-size="12">no upper edge for p99</text>
+  <text x="195.6" y="95.2" fill="#0f5c73" text-anchor="start" font-size="12">left of 368 samples</text>
+  <path d="M185.6 44.0L185.6 320.0" fill="none" stroke="#8a8478" stroke-width="1" stroke-dasharray="3 3"/>
+</svg>

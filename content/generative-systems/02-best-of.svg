@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="320" viewBox="0 0 740 320" font-family="ui-monospace, Menlo, monospace">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#46337f" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="320" fill="#f7f4ec"/>
+<path d="M80 270L690 270" fill="none" stroke="#1c1a17" stroke-width="1.2"/>
+<text x="70" y="274" font-size="12" fill="#6b665c" text-anchor="end" xml:space="preserve">75%</text>
+<path d="M80 270L690 270" fill="none" stroke="#ddd8cb" stroke-width="1"/>
+<text x="70" y="216.5" font-size="12" fill="#6b665c" text-anchor="end" xml:space="preserve">80%</text>
+<path d="M80 212.5L690 212.5" fill="none" stroke="#ddd8cb" stroke-width="1"/>
+<text x="70" y="159" font-size="12" fill="#6b665c" text-anchor="end" xml:space="preserve">85%</text>
+<path d="M80 155L690 155" fill="none" stroke="#ddd8cb" stroke-width="1"/>
+<text x="70" y="101.5" font-size="12" fill="#6b665c" text-anchor="end" xml:space="preserve">90%</text>
+<path d="M80 97.5L690 97.5" fill="none" stroke="#ddd8cb" stroke-width="1"/>
+<text x="70" y="44" font-size="12" fill="#6b665c" text-anchor="end" xml:space="preserve">95%</text>
+<path d="M80 40L690 40" fill="none" stroke="#ddd8cb" stroke-width="1"/>
+<path d="M80 212.5L690 212.5" fill="none" stroke="#1c1a17" stroke-width="1.6" stroke-dasharray="6 4"/>
+<text x="686" y="230.5" font-size="12" fill="#1c1a17" text-anchor="end" xml:space="preserve">what every one of them truly scores</text>
+<path d="M92.0 214.4L104.0 171.6L116.0 153.6L140.0 130.7L176.0 114.2L200.0 107.2L260.0 95.6L320.0 87.0L440.0 76.2L560.0 69.9L680.0 64.4" fill="none" stroke="#46337f" stroke-width="2"/>
+<circle cx="92" cy="214.359" r="3.5" fill="#46337f" stroke="none"/>
+<circle cx="104" cy="171.56" r="3.5" fill="#46337f" stroke="none"/>
+<circle cx="116" cy="153.62" r="3.5" fill="#46337f" stroke="none"/>
+<circle cx="140" cy="130.658" r="3.5" fill="#46337f" stroke="none"/>
+<circle cx="176" cy="114.156" r="3.5" fill="#46337f" stroke="none"/>
+<circle cx="200" cy="107.237" r="3.5" fill="#46337f" stroke="none"/>
+<circle cx="260" cy="95.6025" r="3.5" fill="#46337f" stroke="none"/>
+<circle cx="320" cy="86.9679" r="3.5" fill="#46337f" stroke="none"/>
+<circle cx="440" cy="76.2346" r="3.5" fill="#46337f" stroke="none"/>
+<circle cx="560" cy="69.9192" r="3.5" fill="#46337f" stroke="none"/>
+<circle cx="680" cy="64.4087" r="3.5" fill="#46337f" stroke="none"/>
+<text x="92" y="290" font-size="12" fill="#6b665c" text-anchor="middle" xml:space="preserve">1</text>
+<text x="200" y="290" font-size="12" fill="#6b665c" text-anchor="middle" xml:space="preserve">10</text>
+<text x="320" y="290" font-size="12" fill="#6b665c" text-anchor="middle" xml:space="preserve">20</text>
+<text x="440" y="290" font-size="12" fill="#6b665c" text-anchor="middle" xml:space="preserve">30</text>
+<text x="560" y="290" font-size="12" fill="#6b665c" text-anchor="middle" xml:space="preserve">40</text>
+<text x="680" y="290" font-size="12" fill="#6b665c" text-anchor="middle" xml:space="preserve">50</text>
+<text x="385" y="312" font-size="12" fill="#6b665c" text-anchor="middle" xml:space="preserve">prompts tried on the same 40 cases</text>
+<text x="400" y="58" font-size="12" fill="#46337f" text-anchor="start" font-weight="700" xml:space="preserve">average score of the winner</text>
+</svg>

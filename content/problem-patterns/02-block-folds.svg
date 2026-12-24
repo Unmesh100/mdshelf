@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="268" viewBox="0 0 760 268" font-family="ui-monospace, Menlo, monospace" font-size="14">
+  <rect width="760" height="268" fill="#f7f4ec"/>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2a43c4"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8a8478"/></marker></defs>
+  <text x="154" y="73" fill="#6b665c" font-size="13" text-anchor="end">lengths</text>
+  <rect x="170" y="52" width="62" height="32" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="201" y="73" fill="#1c1a17" font-size="14" text-anchor="middle">12</text>
+  <rect x="232" y="52" width="62" height="32" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="263" y="73" fill="#1c1a17" font-size="14" text-anchor="middle">18</text>
+  <rect x="294" y="52" width="62" height="32" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="325" y="73" fill="#1c1a17" font-size="14" text-anchor="middle">30</text>
+  <rect x="356" y="52" width="62" height="32" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="387" y="73" fill="#1c1a17" font-size="14" text-anchor="middle">45</text>
+  <rect x="418" y="52" width="62" height="32" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="449" y="73" fill="#1c1a17" font-size="14" text-anchor="middle">60</text>
+  <rect x="480" y="52" width="62" height="32" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="511" y="73" fill="#1c1a17" font-size="14" text-anchor="middle">36</text>
+  <rect x="542" y="52" width="62" height="32" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="573" y="73" fill="#1c1a17" font-size="14" text-anchor="middle">24</text>
+  <rect x="604" y="52" width="62" height="32" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="635" y="73" fill="#1c1a17" font-size="14" text-anchor="middle">16</text>
+  <text x="154" y="139" fill="#6b665c" font-size="13" text-anchor="end">to_right</text>
+  <rect x="170" y="118" width="62" height="32" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="201" y="139" fill="#1c1a17" font-size="14" text-anchor="middle">6</text>
+  <rect x="232" y="118" width="62" height="32" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="263" y="139" fill="#1c1a17" font-size="14" text-anchor="middle">6</text>
+  <rect x="294" y="118" width="62" height="32" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="325" y="139" fill="#1c1a17" font-size="14" text-anchor="middle">30</text>
+  <rect x="356" y="118" width="62" height="32" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="387" y="139" fill="#1c1a17" font-size="14" text-anchor="middle">3</text>
+  <rect x="418" y="118" width="62" height="32" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="449" y="139" fill="#1c1a17" font-size="14" text-anchor="middle">12</text>
+  <rect x="480" y="118" width="62" height="32" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="511" y="139" fill="#1c1a17" font-size="14" text-anchor="middle">36</text>
+  <rect x="542" y="118" width="62" height="32" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="573" y="139" fill="#1c1a17" font-size="14" text-anchor="middle">8</text>
+  <rect x="604" y="118" width="62" height="32" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="635" y="139" fill="#1c1a17" font-size="14" text-anchor="middle">16</text>
+  <text x="154" y="205" fill="#6b665c" font-size="13" text-anchor="end">from_left</text>
+  <rect x="170" y="184" width="62" height="32" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="201" y="205" fill="#1c1a17" font-size="14" text-anchor="middle">12</text>
+  <rect x="232" y="184" width="62" height="32" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="263" y="205" fill="#1c1a17" font-size="14" text-anchor="middle">6</text>
+  <rect x="294" y="184" width="62" height="32" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="325" y="205" fill="#1c1a17" font-size="14" text-anchor="middle">6</text>
+  <rect x="356" y="184" width="62" height="32" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="387" y="205" fill="#1c1a17" font-size="14" text-anchor="middle">45</text>
+  <rect x="418" y="184" width="62" height="32" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="449" y="205" fill="#1c1a17" font-size="14" text-anchor="middle">15</text>
+  <rect x="480" y="184" width="62" height="32" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="511" y="205" fill="#1c1a17" font-size="14" text-anchor="middle">3</text>
+  <rect x="542" y="184" width="62" height="32" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="573" y="205" fill="#1c1a17" font-size="14" text-anchor="middle">24</text>
+  <rect x="604" y="184" width="62" height="32" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="635" y="205" fill="#1c1a17" font-size="14" text-anchor="middle">8</text>
+  <line x1="356" y1="40" x2="356" y2="228" stroke="#1c1a17" stroke-width="2"/>
+  <line x1="542" y1="40" x2="542" y2="228" stroke="#1c1a17" stroke-width="2"/>
+  <text x="263" y="34" fill="#6b665c" font-size="12" text-anchor="middle">block 0</text>
+  <text x="449" y="34" fill="#6b665c" font-size="12" text-anchor="middle">block 1</text>
+  <text x="604" y="34" fill="#6b665c" font-size="12" text-anchor="middle">block 2</text>
+  <line x1="348" y1="108" x2="238" y2="108" stroke="#2a43c4" stroke-width="1.8" marker-end="url(#a)"/>
+  <line x1="362" y1="174" x2="412" y2="174" stroke="#2a43c4" stroke-width="1.8" marker-end="url(#a)"/>
+  <text x="418" y="250" fill="#1c1a17" font-size="13" text-anchor="middle">window 1 to 3: gcd(to_right[1], from_left[3]) = gcd(6, 45) = 3</text>
+</svg>

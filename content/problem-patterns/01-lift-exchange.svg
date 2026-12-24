@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="250" viewBox="0 0 760 250" font-family="ui-monospace, Menlo, monospace" font-size="14">
+<rect width="760" height="250" fill="#f7f4ec"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#2a43c4" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+<text x="170" y="34" fill="#6b665c" font-size="14" text-anchor="middle">a best plan</text>
+<text x="590" y="34" fill="#6b665c" font-size="14" text-anchor="middle">after the swap</text>
+<rect x="30" y="60" width="130" height="56" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.5" rx="6"/>
+<rect x="39" y="69" width="54" height="38" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.5"/>
+<text x="66" y="93" fill="#1c1a17" font-size="14" text-anchor="middle">H</text>
+<rect x="97" y="69" width="54" height="38" fill="#ebe6da" stroke="#8a8478" stroke-width="1.5"/>
+<text x="124" y="93" fill="#1c1a17" font-size="14" text-anchor="middle">b</text>
+<rect x="180" y="60" width="130" height="56" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.5" rx="6"/>
+<rect x="189" y="69" width="54" height="38" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.5"/>
+<text x="216" y="93" fill="#1c1a17" font-size="14" text-anchor="middle">a</text>
+<rect x="247" y="69" width="54" height="38" fill="#ebe6da" stroke="#8a8478" stroke-width="1.5"/>
+<text x="274" y="93" fill="#1c1a17" font-size="14" text-anchor="middle">z</text>
+<rect x="450" y="60" width="130" height="56" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.5" rx="6"/>
+<rect x="459" y="69" width="54" height="38" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.5"/>
+<text x="486" y="93" fill="#1c1a17" font-size="14" text-anchor="middle">H</text>
+<rect x="517" y="69" width="54" height="38" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.5"/>
+<text x="544" y="93" fill="#1c1a17" font-size="14" text-anchor="middle">a</text>
+<rect x="600" y="60" width="130" height="56" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.5" rx="6"/>
+<rect x="609" y="69" width="54" height="38" fill="#ebe6da" stroke="#8a8478" stroke-width="1.5"/>
+<text x="636" y="93" fill="#1c1a17" font-size="14" text-anchor="middle">b</text>
+<rect x="667" y="69" width="54" height="38" fill="#ebe6da" stroke="#8a8478" stroke-width="1.5"/>
+<text x="694" y="93" fill="#1c1a17" font-size="14" text-anchor="middle">z</text>
+<path d="M330 88H428" fill="none" stroke="#2a43c4" stroke-width="2" marker-end="url(#a)"/>
+<text x="380" y="78" fill="#2a43c4" font-size="13" text-anchor="middle">swap a, b</text>
+<text x="95" y="142" fill="#6b665c" font-size="13" text-anchor="middle">H + b fits</text>
+<text x="245" y="142" fill="#6b665c" font-size="13" text-anchor="middle">a + z fits</text>
+<text x="515" y="142" fill="#1c1a17" font-size="13" text-anchor="middle">H + a fits:</text>
+<text x="515" y="160" fill="#1c1a17" font-size="13" text-anchor="middle">we checked it</text>
+<text x="665" y="142" fill="#1c1a17" font-size="13" text-anchor="middle">b + z fits:</text>
+<text x="665" y="160" fill="#1c1a17" font-size="13" text-anchor="middle">z is no heavier</text>
+<text x="665" y="178" fill="#1c1a17" font-size="13" text-anchor="middle">than H</text>
+<text x="380" y="220" fill="#1c1a17" font-size="14" text-anchor="middle">the same number of trips, and now H travels with the sack we chose</text>
+</svg>

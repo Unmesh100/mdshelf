@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="360" viewBox="0 0 720 360" font-family="ui-monospace, Menlo, monospace" font-size="13">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#0f5c73" stroke-width="1.6"/></marker></defs>
+  <rect width="720" height="360" fill="#f7f4ec"/>
+  <rect x="24.0" y="130.0" width="130.0" height="56.0" rx="4" fill="none" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="89.0" y="163.0" fill="#1c1a17" text-anchor="middle" font-size="13">enquirer</text>
+  <rect x="240.0" y="130.0" width="150.0" height="56.0" rx="4" fill="none" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="315.0" y="154.0" fill="#1c1a17" text-anchor="middle" font-size="13">any office</text>
+  <text x="315.0" y="172.0" fill="#6b665c" text-anchor="middle" font-size="12">volunteer</text>
+  <rect x="500.0" y="116.0" width="196.0" height="84.0" rx="4" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="598.0" y="145.0" fill="#1c1a17" text-anchor="middle" font-size="13">central desk</text>
+  <text x="598.0" y="163.0" fill="#6b665c" text-anchor="middle" font-size="12">4 people</text>
+  <text x="598.0" y="181.0" fill="#6b665c" text-anchor="middle" font-size="12">runs the check</text>
+  <rect x="500.0" y="26.0" width="196.0" height="48.0" rx="4" fill="none" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="598.0" y="46.0" fill="#1c1a17" text-anchor="middle" font-size="13">index</text>
+  <text x="598.0" y="64.0" fill="#6b665c" text-anchor="middle" font-size="12">name, office, case no.</text>
+  <path d="M598.0 116.0L598.0 76.0" fill="none" stroke="#0f5c73" stroke-width="1.4" marker-end="url(#a)"/>
+  <path d="M154.0 146.0L238.0 146.0" fill="none" stroke="#0f5c73" stroke-width="1.4" marker-end="url(#a)"/>
+  <text x="196.0" y="136.0" fill="#6b665c" text-anchor="middle" font-size="12">3 facts</text>
+  <path d="M238.0 172.0L156.0 172.0" fill="none" stroke="#0f5c73" stroke-width="1.4" marker-end="url(#a)"/>
+  <text x="196.0" y="192.0" fill="#6b665c" text-anchor="middle" font-size="12">one</text>
+  <text x="196.0" y="206.0" fill="#6b665c" text-anchor="middle" font-size="12">sentence</text>
+  <path d="M390.0 146.0L498.0 146.0" fill="none" stroke="#0f5c73" stroke-width="1.4" marker-end="url(#a)"/>
+  <text x="444.0" y="136.0" fill="#6b665c" text-anchor="middle" font-size="12">3 facts</text>
+  <path d="M498.0 172.0L392.0 172.0" fill="none" stroke="#8a8478" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <path d="M438.0 166.0L450.0 178.0" fill="none" stroke="#1c1a17" stroke-width="1.8"/>
+  <path d="M450.0 166.0L438.0 178.0" fill="none" stroke="#1c1a17" stroke-width="1.8"/>
+  <text x="444.0" y="192.0" fill="#6b665c" text-anchor="middle" font-size="12">no result</text>
+  <text x="444.0" y="206.0" fill="#6b665c" text-anchor="middle" font-size="12">ever</text>
+  <path d="M598.0 200.0L598.0 290.0L89.0 290.0L89.0 192.0" fill="none" stroke="#0f5c73" stroke-width="1.6" stroke-linejoin="round"/>
+  <path d="M89.0 200.0L89.0 188.0" fill="none" stroke="#0f5c73" stroke-width="1.6" marker-end="url(#a)"/>
+  <text x="344.0" y="280.0" fill="#0f5c73" text-anchor="middle" font-size="12">next day, to everyone alike: a call with an appointment</text>
+  <text x="344.0" y="310.0" fill="#6b665c" text-anchor="middle" font-size="12">here or at a partner, no reason given</text>
+  <rect x="240.0" y="30.0" width="150.0" height="44.0" rx="4" fill="none" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="315.0" y="57.0" fill="#1c1a17" text-anchor="middle" font-size="13">case files</text>
+  <path d="M315.0 130.0L315.0 76.0" fill="none" stroke="#0f5c73" stroke-width="1.4" marker-end="url(#a)"/>
+  <text x="24.0" y="48.0" fill="#6b665c" text-anchor="start" font-size="12">files stay in the</text>
+  <text x="24.0" y="64.0" fill="#6b665c" text-anchor="start" font-size="12">office that owns them</text>
+  <path d="M184.0 52.0L238.0 52.0" fill="none" stroke="#8a8478" stroke-width="1"/>
+</svg>

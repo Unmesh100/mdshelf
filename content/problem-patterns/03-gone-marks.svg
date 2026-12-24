@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="392" viewBox="0 0 760 392" font-family="ui-monospace, Menlo, monospace" font-size="14">
+<rect width="760" height="392" fill="#f7f4ec"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#2a43c4" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+<text x="40" y="16" font-size="13" fill="#1c1a17" text-anchor="start" >dee belongs in slot 6, finds it taken, and moves on to 7</text>
+<rect x="40" y="50" width="56" height="40" fill="none" stroke="#8a8478" stroke-width="1.4" />
+<text x="68" y="75" font-size="14" fill="#1c1a17" text-anchor="middle" >eve</text>
+<text x="68" y="106" font-size="12" fill="#6b665c" text-anchor="middle" >0</text>
+<rect x="96" y="50" width="56" height="40" fill="none" stroke="#8a8478" stroke-width="1.4" />
+<text x="124" y="75" font-size="14" fill="#1c1a17" text-anchor="middle" >bo</text>
+<text x="124" y="106" font-size="12" fill="#6b665c" text-anchor="middle" >1</text>
+<rect x="152" y="50" width="56" height="40" fill="none" stroke="#8a8478" stroke-width="1.4" />
+<text x="180" y="75" font-size="14" fill="#1c1a17" text-anchor="middle" ></text>
+<text x="180" y="106" font-size="12" fill="#6b665c" text-anchor="middle" >2</text>
+<rect x="208" y="50" width="56" height="40" fill="none" stroke="#8a8478" stroke-width="1.4" />
+<text x="236" y="75" font-size="14" fill="#1c1a17" text-anchor="middle" ></text>
+<text x="236" y="106" font-size="12" fill="#6b665c" text-anchor="middle" >3</text>
+<rect x="264" y="50" width="56" height="40" fill="none" stroke="#8a8478" stroke-width="1.4" />
+<text x="292" y="75" font-size="14" fill="#1c1a17" text-anchor="middle" >cy</text>
+<text x="292" y="106" font-size="12" fill="#6b665c" text-anchor="middle" >4</text>
+<rect x="320" y="50" width="56" height="40" fill="none" stroke="#8a8478" stroke-width="1.4" />
+<text x="348" y="75" font-size="14" fill="#1c1a17" text-anchor="middle" ></text>
+<text x="348" y="106" font-size="12" fill="#6b665c" text-anchor="middle" >5</text>
+<rect x="376" y="50" width="56" height="40" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.4" />
+<text x="404" y="75" font-size="14" fill="#1c1a17" text-anchor="middle" >ada</text>
+<text x="404" y="106" font-size="12" fill="#6b665c" text-anchor="middle" >6</text>
+<rect x="432" y="50" width="56" height="40" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.4" />
+<text x="460" y="75" font-size="14" fill="#1c1a17" text-anchor="middle" >dee</text>
+<text x="460" y="106" font-size="12" fill="#6b665c" text-anchor="middle" >7</text>
+<path d="M404.0 46C415.2 30 448.8 30 460.0 46" fill="none" stroke="#2a43c4" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="40" y="142" font-size="13" fill="#1c1a17" text-anchor="start" >ada deleted, slot 6 emptied</text>
+<rect x="40" y="176" width="56" height="40" fill="none" stroke="#8a8478" stroke-width="1.4" />
+<text x="68" y="201" font-size="14" fill="#1c1a17" text-anchor="middle" >eve</text>
+<text x="68" y="232" font-size="12" fill="#6b665c" text-anchor="middle" >0</text>
+<rect x="96" y="176" width="56" height="40" fill="none" stroke="#8a8478" stroke-width="1.4" />
+<text x="124" y="201" font-size="14" fill="#1c1a17" text-anchor="middle" >bo</text>
+<text x="124" y="232" font-size="12" fill="#6b665c" text-anchor="middle" >1</text>
+<rect x="152" y="176" width="56" height="40" fill="none" stroke="#8a8478" stroke-width="1.4" />
+<text x="180" y="201" font-size="14" fill="#1c1a17" text-anchor="middle" ></text>
+<text x="180" y="232" font-size="12" fill="#6b665c" text-anchor="middle" >2</text>
+<rect x="208" y="176" width="56" height="40" fill="none" stroke="#8a8478" stroke-width="1.4" />
+<text x="236" y="201" font-size="14" fill="#1c1a17" text-anchor="middle" ></text>
+<text x="236" y="232" font-size="12" fill="#6b665c" text-anchor="middle" >3</text>
+<rect x="264" y="176" width="56" height="40" fill="none" stroke="#8a8478" stroke-width="1.4" />
+<text x="292" y="201" font-size="14" fill="#1c1a17" text-anchor="middle" >cy</text>
+<text x="292" y="232" font-size="12" fill="#6b665c" text-anchor="middle" >4</text>
+<rect x="320" y="176" width="56" height="40" fill="none" stroke="#8a8478" stroke-width="1.4" />
+<text x="348" y="201" font-size="14" fill="#1c1a17" text-anchor="middle" ></text>
+<text x="348" y="232" font-size="12" fill="#6b665c" text-anchor="middle" >5</text>
+<rect x="376" y="176" width="56" height="40" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.4" />
+<text x="404" y="201" font-size="14" fill="#1c1a17" text-anchor="middle" ></text>
+<text x="404" y="232" font-size="12" fill="#6b665c" text-anchor="middle" >6</text>
+<rect x="432" y="176" width="56" height="40" fill="none" stroke="#8a8478" stroke-width="1.4" />
+<text x="460" y="201" font-size="14" fill="#1c1a17" text-anchor="middle" >dee</text>
+<text x="460" y="232" font-size="12" fill="#6b665c" text-anchor="middle" >7</text>
+<text x="40" y="268" font-size="13" fill="#1c1a17" text-anchor="start" >ada deleted, slot 6 marked</text>
+<rect x="40" y="302" width="56" height="40" fill="none" stroke="#8a8478" stroke-width="1.4" />
+<text x="68" y="327" font-size="14" fill="#1c1a17" text-anchor="middle" >eve</text>
+<text x="68" y="358" font-size="12" fill="#6b665c" text-anchor="middle" >0</text>
+<rect x="96" y="302" width="56" height="40" fill="none" stroke="#8a8478" stroke-width="1.4" />
+<text x="124" y="327" font-size="14" fill="#1c1a17" text-anchor="middle" >bo</text>
+<text x="124" y="358" font-size="12" fill="#6b665c" text-anchor="middle" >1</text>
+<rect x="152" y="302" width="56" height="40" fill="none" stroke="#8a8478" stroke-width="1.4" />
+<text x="180" y="327" font-size="14" fill="#1c1a17" text-anchor="middle" ></text>
+<text x="180" y="358" font-size="12" fill="#6b665c" text-anchor="middle" >2</text>
+<rect x="208" y="302" width="56" height="40" fill="none" stroke="#8a8478" stroke-width="1.4" />
+<text x="236" y="327" font-size="14" fill="#1c1a17" text-anchor="middle" ></text>
+<text x="236" y="358" font-size="12" fill="#6b665c" text-anchor="middle" >3</text>
+<rect x="264" y="302" width="56" height="40" fill="none" stroke="#8a8478" stroke-width="1.4" />
+<text x="292" y="327" font-size="14" fill="#1c1a17" text-anchor="middle" >cy</text>
+<text x="292" y="358" font-size="12" fill="#6b665c" text-anchor="middle" >4</text>
+<rect x="320" y="302" width="56" height="40" fill="none" stroke="#8a8478" stroke-width="1.4" />
+<text x="348" y="327" font-size="14" fill="#1c1a17" text-anchor="middle" ></text>
+<text x="348" y="358" font-size="12" fill="#6b665c" text-anchor="middle" >5</text>
+<rect x="376" y="302" width="56" height="40" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.4" />
+<text x="404" y="327" font-size="13" fill="#6b665c" text-anchor="middle" >gone</text>
+<text x="404" y="358" font-size="12" fill="#6b665c" text-anchor="middle" >6</text>
+<rect x="432" y="302" width="56" height="40" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.4" />
+<text x="460" y="327" font-size="14" fill="#1c1a17" text-anchor="middle" >dee</text>
+<text x="460" y="358" font-size="12" fill="#6b665c" text-anchor="middle" >7</text>
+<path d="M404.0 298C415.2 282 448.8 282 460.0 298" fill="none" stroke="#2a43c4" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="520" y="54" font-size="13" fill="#6b665c" text-anchor="start" >get dee:</text>
+<text x="520" y="74" font-size="13" fill="#1c1a17" text-anchor="start" >slot 6 is ada, go on</text>
+<text x="520" y="94" font-size="13" fill="#2a43c4" text-anchor="start" font-weight="700">slot 7 is dee, found</text>
+<text x="520" y="180" font-size="13" fill="#6b665c" text-anchor="start" >get dee:</text>
+<text x="520" y="200" font-size="13" fill="#1c1a17" text-anchor="start" >slot 6 is empty, stop</text>
+<text x="520" y="220" font-size="13" fill="#1c1a17" text-anchor="start" font-weight="700">answer: not in the map</text>
+<text x="520" y="306" font-size="13" fill="#6b665c" text-anchor="start" >get dee:</text>
+<text x="520" y="326" font-size="13" fill="#1c1a17" text-anchor="start" >slot 6 is gone, go on</text>
+<text x="520" y="346" font-size="13" fill="#2a43c4" text-anchor="start" font-weight="700">slot 7 is dee, found</text>
+</svg>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="268" viewBox="0 0 760 268" font-family="ui-monospace, Menlo, monospace" font-size="14">
+  <rect width="760" height="268" fill="#f7f4ec"/>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2a43c4"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8a8478"/></marker></defs>
+  <rect x="40" y="40" width="170" height="34" fill="#ebe6da" stroke="#8a8478" stroke-width="1"/>
+  <text x="125" y="62" fill="#1c1a17" font-size="13" text-anchor="middle">count 3</text>
+  <rect x="210" y="40" width="170" height="34" fill="#ebe6da" stroke="#8a8478" stroke-width="1"/>
+  <text x="295" y="62" fill="#1c1a17" font-size="13" text-anchor="middle">count 3</text>
+  <rect x="380" y="40" width="170" height="34" fill="#ebe6da" stroke="#8a8478" stroke-width="1"/>
+  <text x="465" y="62" fill="#1c1a17" font-size="13" text-anchor="middle">count 3</text>
+  <rect x="550" y="40" width="170" height="34" fill="#ebe6da" stroke="#8a8478" stroke-width="1"/>
+  <text x="635" y="62" fill="#1c1a17" font-size="13" text-anchor="middle">count 1</text>
+  <text x="40" y="28" fill="#6b665c" font-size="13" text-anchor="start">fixed ten-second blocks</text>
+  <line x1="40" y1="122" x2="720" y2="122" stroke="#1c1a17" stroke-width="1.5"/>
+  <line x1="40" y1="116" x2="40" y2="128" stroke="#1c1a17" stroke-width="1.5"/>
+  <text x="40" y="148" fill="#6b665c" font-size="12" text-anchor="middle">0</text>
+  <line x1="210" y1="116" x2="210" y2="128" stroke="#1c1a17" stroke-width="1.5"/>
+  <text x="210" y="148" fill="#6b665c" font-size="12" text-anchor="middle">10</text>
+  <line x1="380" y1="116" x2="380" y2="128" stroke="#1c1a17" stroke-width="1.5"/>
+  <text x="380" y="148" fill="#6b665c" font-size="12" text-anchor="middle">20</text>
+  <line x1="550" y1="116" x2="550" y2="128" stroke="#1c1a17" stroke-width="1.5"/>
+  <text x="550" y="148" fill="#6b665c" font-size="12" text-anchor="middle">30</text>
+  <line x1="720" y1="116" x2="720" y2="128" stroke="#1c1a17" stroke-width="1.5"/>
+  <text x="720" y="148" fill="#6b665c" font-size="12" text-anchor="middle">40</text>
+  <circle cx="40" cy="122" r="6" fill="#2a43c4" stroke="none" stroke-width="1.5"/>
+  <circle cx="108" cy="122" r="6" fill="#2a43c4" stroke="none" stroke-width="1.5"/>
+  <circle cx="193" cy="122" r="6" fill="#2a43c4" stroke="none" stroke-width="1.5"/>
+  <circle cx="210" cy="122" r="6" fill="#2a43c4" stroke="none" stroke-width="1.5"/>
+  <circle cx="261" cy="122" r="6" fill="#2a43c4" stroke="none" stroke-width="1.5"/>
+  <circle cx="278" cy="122" r="6" fill="#2a43c4" stroke="none" stroke-width="1.5"/>
+  <circle cx="397" cy="122" r="6" fill="#2a43c4" stroke="none" stroke-width="1.5"/>
+  <circle cx="414" cy="122" r="6" fill="#2a43c4" stroke="none" stroke-width="1.5"/>
+  <circle cx="431" cy="122" r="6" fill="#2a43c4" stroke="none" stroke-width="1.5"/>
+  <circle cx="635" cy="122" r="6" fill="#2a43c4" stroke="none" stroke-width="1.5"/>
+  <text x="720" y="104" fill="#6b665c" font-size="12" text-anchor="end">seconds</text>
+  <rect x="108" y="170" width="170" height="26" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="290" y="188" fill="#1c1a17" font-size="13" text-anchor="start">4 up to 14: count 4</text>
+  <circle cx="108" cy="183" r="4" fill="#2a43c4" stroke="none" stroke-width="1.5"/>
+  <circle cx="193" cy="183" r="4" fill="#2a43c4" stroke="none" stroke-width="1.5"/>
+  <circle cx="210" cy="183" r="4" fill="#2a43c4" stroke="none" stroke-width="1.5"/>
+  <circle cx="261" cy="183" r="4" fill="#2a43c4" stroke="none" stroke-width="1.5"/>
+  <rect x="261" y="206" width="170" height="26" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="443" y="224" fill="#1c1a17" font-size="13" text-anchor="start">13 up to 23: count 4</text>
+  <circle cx="261" cy="219" r="4" fill="#2a43c4" stroke="none" stroke-width="1.5"/>
+  <circle cx="278" cy="219" r="4" fill="#2a43c4" stroke="none" stroke-width="1.5"/>
+  <circle cx="397" cy="219" r="4" fill="#2a43c4" stroke="none" stroke-width="1.5"/>
+  <circle cx="414" cy="219" r="4" fill="#2a43c4" stroke="none" stroke-width="1.5"/>
+  <text x="40" y="254" fill="#6b665c" font-size="13" text-anchor="start">a window that follows the entries finds four together; no block holds more than three</text>
+</svg>

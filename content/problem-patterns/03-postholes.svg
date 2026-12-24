@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="430" viewBox="0 0 760 430" font-family="ui-monospace, Menlo, monospace" font-size="14">
+<rect width="760" height="430" fill="#f7f4ec"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#2a43c4" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+<path d="M30 390L30 30" fill="none" stroke="#ddd8ca" stroke-width="1" />
+<path d="M66 390L66 30" fill="none" stroke="#ddd8ca" stroke-width="1" />
+<path d="M102 390L102 30" fill="none" stroke="#ddd8ca" stroke-width="1" />
+<path d="M138 390L138 30" fill="none" stroke="#ddd8ca" stroke-width="1" />
+<path d="M174 390L174 30" fill="none" stroke="#ddd8ca" stroke-width="1" />
+<path d="M210 390L210 30" fill="none" stroke="#ddd8ca" stroke-width="1" />
+<path d="M246 390L246 30" fill="none" stroke="#ddd8ca" stroke-width="1" />
+<path d="M282 390L282 30" fill="none" stroke="#ddd8ca" stroke-width="1" />
+<path d="M318 390L318 30" fill="none" stroke="#ddd8ca" stroke-width="1" />
+<path d="M354 390L354 30" fill="none" stroke="#ddd8ca" stroke-width="1" />
+<path d="M390 390L390 30" fill="none" stroke="#ddd8ca" stroke-width="1" />
+<path d="M426 390L426 30" fill="none" stroke="#ddd8ca" stroke-width="1" />
+<path d="M462 390L462 30" fill="none" stroke="#ddd8ca" stroke-width="1" />
+<path d="M498 390L498 30" fill="none" stroke="#ddd8ca" stroke-width="1" />
+<path d="M534 390L534 30" fill="none" stroke="#ddd8ca" stroke-width="1" />
+<path d="M30 390L534 390" fill="none" stroke="#ddd8ca" stroke-width="1" />
+<path d="M30 354L534 354" fill="none" stroke="#ddd8ca" stroke-width="1" />
+<path d="M30 318L534 318" fill="none" stroke="#ddd8ca" stroke-width="1" />
+<path d="M30 282L534 282" fill="none" stroke="#ddd8ca" stroke-width="1" />
+<path d="M30 246L534 246" fill="none" stroke="#ddd8ca" stroke-width="1" />
+<path d="M30 210L534 210" fill="none" stroke="#ddd8ca" stroke-width="1" />
+<path d="M30 174L534 174" fill="none" stroke="#ddd8ca" stroke-width="1" />
+<path d="M30 138L534 138" fill="none" stroke="#ddd8ca" stroke-width="1" />
+<path d="M30 102L534 102" fill="none" stroke="#ddd8ca" stroke-width="1" />
+<path d="M30 66L534 66" fill="none" stroke="#ddd8ca" stroke-width="1" />
+<path d="M30 30L534 30" fill="none" stroke="#ddd8ca" stroke-width="1" />
+<text x="30" y="410" font-size="12" fill="#6b665c" text-anchor="middle" >0</text>
+<text x="102" y="410" font-size="12" fill="#6b665c" text-anchor="middle" >2</text>
+<text x="174" y="410" font-size="12" fill="#6b665c" text-anchor="middle" >4</text>
+<text x="246" y="410" font-size="12" fill="#6b665c" text-anchor="middle" >6</text>
+<text x="318" y="410" font-size="12" fill="#6b665c" text-anchor="middle" >8</text>
+<text x="390" y="410" font-size="12" fill="#6b665c" text-anchor="middle" >10</text>
+<text x="462" y="410" font-size="12" fill="#6b665c" text-anchor="middle" >12</text>
+<text x="534" y="410" font-size="12" fill="#6b665c" text-anchor="middle" >14</text>
+<text x="22" y="322" font-size="12" fill="#6b665c" text-anchor="end" >2</text>
+<text x="22" y="250" font-size="12" fill="#6b665c" text-anchor="end" >4</text>
+<text x="22" y="178" font-size="12" fill="#6b665c" text-anchor="end" >6</text>
+<text x="22" y="106" font-size="12" fill="#6b665c" text-anchor="end" >8</text>
+<text x="22" y="34" font-size="12" fill="#6b665c" text-anchor="end" >10</text>
+<path d="M30 366L534 198" fill="none" stroke="#2a43c4" stroke-width="1.8" />
+<circle cx="66" cy="354" r="6.5" fill="#2a43c4" stroke="#2a43c4" stroke-width="1.4"/>
+<circle cx="210" cy="174" r="6.5" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.4"/>
+<circle cx="174" cy="318" r="6.5" fill="#2a43c4" stroke="#2a43c4" stroke-width="1.4"/>
+<circle cx="102" cy="174" r="6.5" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.4"/>
+<circle cx="282" cy="282" r="6.5" fill="#2a43c4" stroke="#2a43c4" stroke-width="1.4"/>
+<circle cx="390" cy="102" r="6.5" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.4"/>
+<circle cx="390" cy="246" r="6.5" fill="#2a43c4" stroke="#2a43c4" stroke-width="1.4"/>
+<circle cx="318" cy="210" r="6.5" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.4"/>
+<circle cx="498" cy="210" r="6.5" fill="#2a43c4" stroke="#2a43c4" stroke-width="1.4"/>
+<circle cx="174" cy="66" r="6.5" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.4"/>
+<circle cx="66" cy="354" r="11" fill="none" stroke="#2a43c4" stroke-width="1.4"/>
+<text x="560" y="44" font-size="13" fill="#1c1a17" text-anchor="start" font-weight="700">from (1, 1)</text>
+<text x="645" y="44" font-size="13" fill="#1c1a17" text-anchor="middle" ></text>
+<text x="560" y="66" font-size="12" fill="#6b665c" text-anchor="start" >to</text>
+<text x="638" y="66" font-size="12" fill="#6b665c" text-anchor="start" >step</text>
+<text x="560" y="90" font-size="13" fill="#1c1a17" text-anchor="start" xml:space="preserve">(5, 6)    (4, 5)</text>
+<text x="560" y="114" font-size="13" fill="#2a43c4" text-anchor="start" xml:space="preserve" font-weight="700">(4, 2)    (3, 1)</text>
+<text x="560" y="138" font-size="13" fill="#1c1a17" text-anchor="start" xml:space="preserve">(2, 6)    (1, 5)</text>
+<text x="560" y="162" font-size="13" fill="#2a43c4" text-anchor="start" xml:space="preserve" font-weight="700">(7, 3)    (3, 1)</text>
+<text x="560" y="186" font-size="13" fill="#1c1a17" text-anchor="start" xml:space="preserve">(10, 8)   (9, 7)</text>
+<text x="560" y="210" font-size="13" fill="#2a43c4" text-anchor="start" xml:space="preserve" font-weight="700">(10, 4)   (3, 1)</text>
+<text x="560" y="234" font-size="13" fill="#1c1a17" text-anchor="start" xml:space="preserve">(8, 5)    (7, 4)</text>
+<text x="560" y="258" font-size="13" fill="#2a43c4" text-anchor="start" xml:space="preserve" font-weight="700">(13, 5)   (3, 1)</text>
+<text x="560" y="282" font-size="13" fill="#1c1a17" text-anchor="start" xml:space="preserve">(4, 9)    (3, 8)</text>
+<text x="560" y="326" font-size="13" fill="#2a43c4" text-anchor="start" >(3, 1) four times,</text>
+<text x="560" y="346" font-size="13" fill="#2a43c4" text-anchor="start" >plus the hole itself:</text>
+<text x="560" y="366" font-size="13" fill="#2a43c4" text-anchor="start" >a row of 5</text>
+</svg>

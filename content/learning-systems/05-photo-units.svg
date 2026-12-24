@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="360" viewBox="0 0 740 360" font-family="ui-monospace, Menlo, monospace">
+  <rect width="740" height="360" fill="#f7f4ec"/>
+  <rect x="40.0" y="50.0" width="660.0" height="150.0" fill="#efe9dc" stroke="#8a8478" stroke-width="1"/>
+  <path d="M40.0 50.0 L700.0 50.0" fill="none" stroke="#d8d0be" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M100.0 50.0 L100.0 80.0" fill="none" stroke="#d8d0be" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M160.0 50.0 L160.0 80.0" fill="none" stroke="#d8d0be" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M220.0 50.0 L220.0 80.0" fill="none" stroke="#d8d0be" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M280.0 50.0 L280.0 80.0" fill="none" stroke="#d8d0be" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M340.0 50.0 L340.0 80.0" fill="none" stroke="#d8d0be" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M400.0 50.0 L400.0 80.0" fill="none" stroke="#d8d0be" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M460.0 50.0 L460.0 80.0" fill="none" stroke="#d8d0be" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M520.0 50.0 L520.0 80.0" fill="none" stroke="#d8d0be" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M580.0 50.0 L580.0 80.0" fill="none" stroke="#d8d0be" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M640.0 50.0 L640.0 80.0" fill="none" stroke="#d8d0be" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M40.0 80.0 L700.0 80.0" fill="none" stroke="#d8d0be" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M70.0 80.0 L70.0 110.0" fill="none" stroke="#d8d0be" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M130.0 80.0 L130.0 110.0" fill="none" stroke="#d8d0be" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M190.0 80.0 L190.0 110.0" fill="none" stroke="#d8d0be" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M250.0 80.0 L250.0 110.0" fill="none" stroke="#d8d0be" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M310.0 80.0 L310.0 110.0" fill="none" stroke="#d8d0be" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M370.0 80.0 L370.0 110.0" fill="none" stroke="#d8d0be" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M430.0 80.0 L430.0 110.0" fill="none" stroke="#d8d0be" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M490.0 80.0 L490.0 110.0" fill="none" stroke="#d8d0be" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M550.0 80.0 L550.0 110.0" fill="none" stroke="#d8d0be" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M610.0 80.0 L610.0 110.0" fill="none" stroke="#d8d0be" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M670.0 80.0 L670.0 110.0" fill="none" stroke="#d8d0be" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M40.0 110.0 L700.0 110.0" fill="none" stroke="#d8d0be" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M100.0 110.0 L100.0 140.0" fill="none" stroke="#d8d0be" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M160.0 110.0 L160.0 140.0" fill="none" stroke="#d8d0be" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M220.0 110.0 L220.0 140.0" fill="none" stroke="#d8d0be" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M280.0 110.0 L280.0 140.0" fill="none" stroke="#d8d0be" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M340.0 110.0 L340.0 140.0" fill="none" stroke="#d8d0be" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M400.0 110.0 L400.0 140.0" fill="none" stroke="#d8d0be" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M460.0 110.0 L460.0 140.0" fill="none" stroke="#d8d0be" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M520.0 110.0 L520.0 140.0" fill="none" stroke="#d8d0be" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M580.0 110.0 L580.0 140.0" fill="none" stroke="#d8d0be" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M640.0 110.0 L640.0 140.0" fill="none" stroke="#d8d0be" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M40.0 140.0 L700.0 140.0" fill="none" stroke="#d8d0be" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M70.0 140.0 L70.0 170.0" fill="none" stroke="#d8d0be" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M130.0 140.0 L130.0 170.0" fill="none" stroke="#d8d0be" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M190.0 140.0 L190.0 170.0" fill="none" stroke="#d8d0be" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M250.0 140.0 L250.0 170.0" fill="none" stroke="#d8d0be" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M310.0 140.0 L310.0 170.0" fill="none" stroke="#d8d0be" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M370.0 140.0 L370.0 170.0" fill="none" stroke="#d8d0be" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M430.0 140.0 L430.0 170.0" fill="none" stroke="#d8d0be" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M490.0 140.0 L490.0 170.0" fill="none" stroke="#d8d0be" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M550.0 140.0 L550.0 170.0" fill="none" stroke="#d8d0be" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M610.0 140.0 L610.0 170.0" fill="none" stroke="#d8d0be" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M670.0 140.0 L670.0 170.0" fill="none" stroke="#d8d0be" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M40.0 170.0 L700.0 170.0" fill="none" stroke="#d8d0be" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M100.0 170.0 L100.0 200.0" fill="none" stroke="#d8d0be" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M160.0 170.0 L160.0 200.0" fill="none" stroke="#d8d0be" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M220.0 170.0 L220.0 200.0" fill="none" stroke="#d8d0be" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M280.0 170.0 L280.0 200.0" fill="none" stroke="#d8d0be" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M340.0 170.0 L340.0 200.0" fill="none" stroke="#d8d0be" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M400.0 170.0 L400.0 200.0" fill="none" stroke="#d8d0be" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M460.0 170.0 L460.0 200.0" fill="none" stroke="#d8d0be" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M520.0 170.0 L520.0 200.0" fill="none" stroke="#d8d0be" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M580.0 170.0 L580.0 200.0" fill="none" stroke="#d8d0be" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M640.0 170.0 L640.0 200.0" fill="none" stroke="#d8d0be" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M70.0 150.0 L120.0 132.0 L170.0 141.0 L230.0 118.0 L290.0 128.0 L350.0 104.0 L410.0 117.0 L460.0 98.0" fill="none" stroke="#1c1a17" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M600.0 90.0 L612.0 112.0 L606.0 134.0 L618.0 158.0" fill="none" stroke="#1c1a17" stroke-width="1.2" stroke-linejoin="round"/>
+  <rect x="50.0" y="62.0" width="130.0" height="118.0" fill="none" stroke="#7a2340" stroke-width="2.2"/>
+  <text x="74.0" y="77.0" fill="#7a2340" font-size="12" text-anchor="start">photo 1</text>
+  <rect x="165.0" y="72.0" width="130.0" height="118.0" fill="none" stroke="#7a2340" stroke-width="2.2"/>
+  <text x="189.0" y="87.0" fill="#7a2340" font-size="12" text-anchor="start">photo 2</text>
+  <rect x="280.0" y="62.0" width="130.0" height="118.0" fill="none" stroke="#1c1a17" stroke-width="1.4"/>
+  <text x="304.0" y="77.0" fill="#1c1a17" font-size="12" text-anchor="start">photo 3</text>
+  <rect x="395.0" y="72.0" width="130.0" height="118.0" fill="none" stroke="#7a2340" stroke-width="2.2"/>
+  <text x="419.0" y="87.0" fill="#7a2340" font-size="12" text-anchor="start">photo 4</text>
+  <rect x="545.0" y="62.0" width="130.0" height="118.0" fill="none" stroke="#1c1a17" stroke-width="1.4"/>
+  <text x="569.0" y="77.0" fill="#1c1a17" font-size="12" text-anchor="start">photo 5</text>
+  <text x="40.0" y="32.0" fill="#1c1a17" font-size="12" text-anchor="start">wide crack, four photos</text>
+  <text x="540.0" y="32.0" fill="#1c1a17" font-size="12" text-anchor="start">hairline, one photo</text>
+  <text x="40.0" y="236.0" fill="#1c1a17" font-size="13" text-anchor="start">Counted by photo</text>
+  <text x="40.0" y="296.0" fill="#1c1a17" font-size="13" text-anchor="start">Counted by crack</text>
+  <rect x="250.0" y="218.0" width="34.0" height="26.0" fill="#7a2340" stroke="#7a2340" stroke-width="1.2"/>
+  <text x="267.0" y="236.0" fill="#f7f4ec" font-size="12" text-anchor="middle">yes</text>
+  <rect x="294.0" y="218.0" width="34.0" height="26.0" fill="#7a2340" stroke="#7a2340" stroke-width="1.2"/>
+  <text x="311.0" y="236.0" fill="#f7f4ec" font-size="12" text-anchor="middle">yes</text>
+  <rect x="338.0" y="218.0" width="34.0" height="26.0" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.2"/>
+  <text x="355.0" y="236.0" fill="#1c1a17" font-size="12" text-anchor="middle">no</text>
+  <rect x="382.0" y="218.0" width="34.0" height="26.0" fill="#7a2340" stroke="#7a2340" stroke-width="1.2"/>
+  <text x="399.0" y="236.0" fill="#f7f4ec" font-size="12" text-anchor="middle">yes</text>
+  <rect x="426.0" y="218.0" width="34.0" height="26.0" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.2"/>
+  <text x="443.0" y="236.0" fill="#1c1a17" font-size="12" text-anchor="middle">no</text>
+  <text x="486.0" y="236.0" fill="#6b665c" font-size="13" text-anchor="start">3 of 5 found: 60%</text>
+  <rect x="250.0" y="278.0" width="166.0" height="26.0" fill="#7a2340" stroke="#7a2340" stroke-width="1.2"/>
+  <text x="333.0" y="296.0" fill="#f7f4ec" font-size="12" text-anchor="middle">wide: yes</text>
+  <rect x="426.0" y="278.0" width="34.0" height="26.0" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.2"/>
+  <text x="443.0" y="296.0" fill="#1c1a17" font-size="12" text-anchor="middle">no</text>
+  <text x="486.0" y="296.0" fill="#6b665c" font-size="13" text-anchor="start">1 of 2 found: 50%</text>
+  <text x="40.0" y="340.0" fill="#6b665c" font-size="12" text-anchor="start">Heavy red frame: the model marked the crack in that photo.</text>
+</svg>

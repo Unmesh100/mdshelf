@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="350" viewBox="0 0 720 350" font-family="ui-monospace, Menlo, monospace" font-size="13">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#0f5c73" stroke-width="1.6"/></marker></defs>
+  <rect width="720" height="350" fill="#f7f4ec"/>
+  <path d="M90.0 280.0L690.0 280.0" fill="none" stroke="#ddd8ca" stroke-width="1"/>
+  <text x="82.0" y="284.0" fill="#6b665c" text-anchor="end" font-size="12">£100</text>
+  <path d="M90.0 216.0L690.0 216.0" fill="none" stroke="#ddd8ca" stroke-width="1"/>
+  <text x="82.0" y="220.0" fill="#6b665c" text-anchor="end" font-size="12">£120</text>
+  <path d="M90.0 152.0L690.0 152.0" fill="none" stroke="#ddd8ca" stroke-width="1"/>
+  <text x="82.0" y="156.0" fill="#6b665c" text-anchor="end" font-size="12">£140</text>
+  <path d="M90.0 88.0L690.0 88.0" fill="none" stroke="#ddd8ca" stroke-width="1"/>
+  <text x="82.0" y="92.0" fill="#6b665c" text-anchor="end" font-size="12">£160</text>
+  <path d="M138.0 280.0L138.0 203.2L522.0 203.2L522.0 143.7L570.0 143.7L570.0 97.7L690.0 97.7" fill="none" stroke="#0f5c73" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M330.0 280.0L330.0 208.2L666.0 208.2L666.0 102.7L690.0 102.7" fill="none" stroke="#1c1a17" stroke-width="1.6" stroke-dasharray="5 3" stroke-linejoin="round"/>
+  <path d="M90.0 280.0L690.0 280.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <path d="M138.0 280.0L138.0 286.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="138.0" y="302.0" fill="#6b665c" text-anchor="middle" font-size="12">10</text>
+  <path d="M186.0 280.0L186.0 286.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="186.0" y="302.0" fill="#6b665c" text-anchor="middle" font-size="12">11</text>
+  <path d="M234.0 280.0L234.0 286.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="234.0" y="302.0" fill="#6b665c" text-anchor="middle" font-size="12">12</text>
+  <path d="M282.0 280.0L282.0 286.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="282.0" y="302.0" fill="#6b665c" text-anchor="middle" font-size="12">13</text>
+  <path d="M330.0 280.0L330.0 286.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="330.0" y="302.0" fill="#6b665c" text-anchor="middle" font-size="12">14</text>
+  <path d="M378.0 280.0L378.0 286.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="378.0" y="302.0" fill="#6b665c" text-anchor="middle" font-size="12">15</text>
+  <path d="M426.0 280.0L426.0 286.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="426.0" y="302.0" fill="#6b665c" text-anchor="middle" font-size="12">16</text>
+  <path d="M474.0 280.0L474.0 286.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="474.0" y="302.0" fill="#6b665c" text-anchor="middle" font-size="12">17</text>
+  <path d="M522.0 280.0L522.0 286.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="522.0" y="302.0" fill="#6b665c" text-anchor="middle" font-size="12">18</text>
+  <path d="M570.0 280.0L570.0 286.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="570.0" y="302.0" fill="#6b665c" text-anchor="middle" font-size="12">19</text>
+  <path d="M618.0 280.0L618.0 286.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="618.0" y="302.0" fill="#6b665c" text-anchor="middle" font-size="12">20</text>
+  <path d="M666.0 280.0L666.0 286.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="666.0" y="302.0" fill="#6b665c" text-anchor="middle" font-size="12">21</text>
+  <text x="390.0" y="330.0" fill="#6b665c" text-anchor="middle" font-size="12">August: the day something was recorded</text>
+  <text x="144.0" y="193.2" fill="#0f5c73" text-anchor="start" font-size="12">10 h at £12.40</text>
+  <text x="514.0" y="137.7" fill="#0f5c73" text-anchor="end" font-size="12">timesheet found: 11.5 h</text>
+  <text x="562.0" y="113.7" fill="#0f5c73" text-anchor="end" font-size="12">night rate from the 1st: £13.65</text>
+  <text x="338.0" y="241.6" fill="#1c1a17" text-anchor="start" font-size="12">payday: £124.00</text>
+  <text x="658.0" y="241.6" fill="#1c1a17" text-anchor="end" font-size="12">payday: £32.98 more</text>
+  <circle cx="330.0" cy="203.2" r="4" fill="#1c1a17" stroke="#1c1a17" stroke-width="1.5"/>
+  <circle cx="666.0" cy="97.7" r="4" fill="#1c1a17" stroke="#1c1a17" stroke-width="1.5"/>
+  <text x="90.0" y="34.0" fill="#0f5c73" text-anchor="start" font-size="12">one Saturday's pay:  what is believed</text>
+  <text x="363.8" y="34.0" fill="#1c1a17" text-anchor="start" font-size="12">and what has been paid (dashed)</text>
+</svg>

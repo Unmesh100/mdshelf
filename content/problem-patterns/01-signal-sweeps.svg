@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="270" viewBox="0 0 760 270" font-family="ui-monospace, Menlo, monospace" font-size="14">
+<rect width="760" height="270" fill="#f7f4ec"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#2a43c4" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+<text x="56" y="40" fill="#6b665c" font-size="12" text-anchor="middle">minute</text>
+<text x="56" y="72" fill="#6b665c" font-size="12" text-anchor="middle">event</text>
+<text x="134" y="40" fill="#6b665c" font-size="12" text-anchor="middle">0</text>
+<rect x="110" y="50" width="48" height="34" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2"/>
+<text x="134" y="73" fill="#1c1a17" font-size="15" text-anchor="middle">D</text>
+<text x="188" y="40" fill="#6b665c" font-size="12" text-anchor="middle">1</text>
+<rect x="164" y="50" width="48" height="34" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2"/>
+<text x="188" y="73" fill="#1c1a17" font-size="15" text-anchor="middle">A</text>
+<text x="242" y="40" fill="#6b665c" font-size="12" text-anchor="middle">2</text>
+<rect x="218" y="50" width="48" height="34" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.2"/>
+<text x="242" y="73" fill="#6b665c" font-size="15" text-anchor="middle">X</text>
+<text x="296" y="40" fill="#6b665c" font-size="12" text-anchor="middle">3</text>
+<rect x="272" y="50" width="48" height="34" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2"/>
+<text x="296" y="73" fill="#1c1a17" font-size="15" text-anchor="middle">D</text>
+<text x="350" y="40" fill="#6b665c" font-size="12" text-anchor="middle">4</text>
+<rect x="326" y="50" width="48" height="34" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.2"/>
+<text x="350" y="73" fill="#6b665c" font-size="15" text-anchor="middle">Q</text>
+<text x="404" y="40" fill="#6b665c" font-size="12" text-anchor="middle">5</text>
+<rect x="380" y="50" width="48" height="34" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2"/>
+<text x="404" y="73" fill="#1c1a17" font-size="15" text-anchor="middle">A</text>
+<text x="458" y="40" fill="#6b665c" font-size="12" text-anchor="middle">6</text>
+<rect x="434" y="50" width="48" height="34" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2"/>
+<text x="458" y="73" fill="#1c1a17" font-size="15" text-anchor="middle">R</text>
+<text x="512" y="40" fill="#6b665c" font-size="12" text-anchor="middle">7</text>
+<rect x="488" y="50" width="48" height="34" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.2"/>
+<text x="512" y="73" fill="#6b665c" font-size="15" text-anchor="middle">X</text>
+<text x="566" y="40" fill="#6b665c" font-size="12" text-anchor="middle">8</text>
+<rect x="542" y="50" width="48" height="34" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2"/>
+<text x="566" y="73" fill="#1c1a17" font-size="15" text-anchor="middle">D</text>
+<text x="620" y="40" fill="#6b665c" font-size="12" text-anchor="middle">9</text>
+<rect x="596" y="50" width="48" height="34" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2"/>
+<text x="620" y="73" fill="#1c1a17" font-size="15" text-anchor="middle">A</text>
+<text x="674" y="40" fill="#6b665c" font-size="12" text-anchor="middle">10</text>
+<rect x="650" y="50" width="48" height="34" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2"/>
+<text x="674" y="73" fill="#1c1a17" font-size="15" text-anchor="middle">R</text>
+<path d="M134 116H458" fill="none" stroke="#1c1a17" stroke-width="1.8" marker-end="url(#m)"/>
+<circle cx="134" cy="116" r="4" fill="#1c1a17" stroke="none" stroke-width="1.5"/>
+<circle cx="188" cy="116" r="4" fill="#1c1a17" stroke="none" stroke-width="1.5"/>
+<text x="56" y="121" fill="#6b665c" font-size="12" text-anchor="middle">forward</text>
+<path d="M458 148H296" fill="none" stroke="#2a43c4" stroke-width="1.8" marker-end="url(#a)"/>
+<circle cx="458" cy="148" r="4" fill="#2a43c4" stroke="none" stroke-width="1.5"/>
+<circle cx="404" cy="148" r="4" fill="#2a43c4" stroke="none" stroke-width="1.5"/>
+<text x="56" y="153" fill="#6b665c" font-size="12" text-anchor="middle">back</text>
+<path d="M350 180H674" fill="none" stroke="#1c1a17" stroke-width="1.8" marker-end="url(#m)"/>
+<circle cx="566" cy="180" r="4" fill="#1c1a17" stroke="none" stroke-width="1.5"/>
+<circle cx="620" cy="180" r="4" fill="#1c1a17" stroke="none" stroke-width="1.5"/>
+<text x="56" y="185" fill="#6b665c" font-size="12" text-anchor="middle">forward</text>
+<path d="M674 212H566" fill="none" stroke="#2a43c4" stroke-width="1.8" marker-end="url(#a)"/>
+<circle cx="674" cy="212" r="4" fill="#2a43c4" stroke="none" stroke-width="1.5"/>
+<circle cx="620" cy="212" r="4" fill="#2a43c4" stroke="none" stroke-width="1.5"/>
+<text x="56" y="217" fill="#6b665c" font-size="12" text-anchor="middle">back</text>
+<text x="498" y="153" fill="#2a43c4" font-size="12" text-anchor="start">stretch 3 to 6, length 4</text>
+<text x="492" y="217" fill="#2a43c4" font-size="12" text-anchor="end"></text>
+<text x="520.4" y="217" fill="#2a43c4" font-size="12" text-anchor="end">stretch 8 to 10, length 3</text>
+<text x="407" y="252" fill="#6b665c" font-size="12" text-anchor="middle">dots mark D, A and R as each sweep meets them</text>
+</svg>

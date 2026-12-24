@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="300" viewBox="0 0 740 300" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#bf4f1f" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="300" fill="#f7f4ec"/>
+<text x="95" y="34" fill="#bf4f1f" font-size="13" text-anchor="middle" font-weight="bold">past sales</text>
+<text x="290" y="34" fill="#bf4f1f" font-size="13" text-anchor="middle" font-weight="bold">forecast</text>
+<text x="475" y="34" fill="#bf4f1f" font-size="13" text-anchor="middle" font-weight="bold">add orders</text>
+<text x="647.5" y="34" fill="#bf4f1f" font-size="13" text-anchor="middle" font-weight="bold">fill trays of 12</text>
+<text x="20" y="70" fill="#6b665c" font-size="12" text-anchor="start">sourdough, mon</text>
+<rect x="20" y="78" width="150" height="62" rx="4" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="95" y="103" fill="#1c1a17" font-size="13" text-anchor="middle">13, 12, 7, 1</text>
+<text x="95" y="126" fill="#6b665c" font-size="12" text-anchor="middle">latest first</text>
+<path d="M173 109H202" fill="none" stroke="#bf4f1f" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="205" y="78" width="170" height="62" rx="4" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="290" y="103" fill="#1c1a17" font-size="15" text-anchor="middle" font-weight="bold">8</text>
+<text x="290" y="126" fill="#6b665c" font-size="12" text-anchor="middle">average of 4 weeks</text>
+<path d="M378 109H407" fill="none" stroke="#bf4f1f" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="410" y="78" width="130" height="62" rx="4" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="475" y="103" fill="#1c1a17" font-size="15" text-anchor="middle" font-weight="bold">8 + 2 = 10</text>
+<text x="475" y="126" fill="#6b665c" font-size="12" text-anchor="middle">for the hotel</text>
+<path d="M543 109H572" fill="none" stroke="#bf4f1f" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="575" y="78" width="145" height="62" rx="4" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="647.5" y="103" fill="#1c1a17" font-size="15" text-anchor="middle" font-weight="bold">12</text>
+<text x="647.5" y="126" fill="#6b665c" font-size="12" text-anchor="middle">1 tray</text>
+<text x="20" y="180" fill="#6b665c" font-size="12" text-anchor="start">sourdough, fri</text>
+<rect x="20" y="188" width="150" height="62" rx="4" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="95" y="213" fill="#1c1a17" font-size="13" text-anchor="middle">13, 12, 7, 1</text>
+<text x="95" y="236" fill="#6b665c" font-size="12" text-anchor="middle">latest first</text>
+<path d="M173 219H202" fill="none" stroke="#bf4f1f" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="205" y="188" width="170" height="62" rx="4" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="290" y="213" fill="#1c1a17" font-size="15" text-anchor="middle" font-weight="bold">13</text>
+<text x="290" y="236" fill="#6b665c" font-size="12" text-anchor="middle">highest of 4 weeks</text>
+<path d="M378 219H407" fill="none" stroke="#bf4f1f" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="410" y="188" width="130" height="62" rx="4" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="475" y="213" fill="#1c1a17" font-size="15" text-anchor="middle" font-weight="bold">13 + 2 = 15</text>
+<text x="475" y="236" fill="#6b665c" font-size="12" text-anchor="middle">for the hotel</text>
+<path d="M543 219H572" fill="none" stroke="#bf4f1f" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="575" y="188" width="145" height="62" rx="4" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="647.5" y="213" fill="#1c1a17" font-size="15" text-anchor="middle" font-weight="bold">24</text>
+<text x="647.5" y="236" fill="#6b665c" font-size="12" text-anchor="middle">2 trays</text>
+<text x="290" y="276" fill="#bf4f1f" font-size="12" text-anchor="middle">the day chooses this rule;</text>
+<text x="290" y="292" fill="#bf4f1f" font-size="12" text-anchor="middle">the rest is the same</text>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="330" viewBox="0 0 700 330" font-family="ui-monospace, Menlo, monospace" font-size="14">
+  <rect width="700" height="330" fill="#f7f4ec"/>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2a43c4"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8a8478"/></marker></defs>
+  <line x1="56" y1="276" x2="640" y2="276" stroke="#e3dccb" stroke-width="1"/>
+  <text x="48" y="280" fill="#6b665c" font-size="12" text-anchor="end">300</text>
+  <line x1="56" y1="221" x2="640" y2="221" stroke="#e3dccb" stroke-width="1"/>
+  <text x="48" y="225" fill="#6b665c" font-size="12" text-anchor="end">325</text>
+  <line x1="56" y1="166" x2="640" y2="166" stroke="#e3dccb" stroke-width="1"/>
+  <text x="48" y="170" fill="#6b665c" font-size="12" text-anchor="end">350</text>
+  <line x1="56" y1="111" x2="640" y2="111" stroke="#e3dccb" stroke-width="1"/>
+  <text x="48" y="115" fill="#6b665c" font-size="12" text-anchor="end">375</text>
+  <line x1="56" y1="56" x2="640" y2="56" stroke="#e3dccb" stroke-width="1"/>
+  <text x="48" y="60" fill="#6b665c" font-size="12" text-anchor="end">400</text>
+  <path d="M74 254.0L122 265.0L170 227.6L218 188.0L266 210.0L314 236.4L362 218.8L410 161.6L458 119.8L506 133.0L554 60.4L602 51.6" fill="none" stroke="#8a8478" stroke-width="2" stroke-linejoin="round"/>
+  <circle cx="74" cy="254" r="6" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="74" y="296" fill="#6b665c" font-size="12" text-anchor="middle">0</text>
+  <circle cx="122" cy="265" r="6" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="122" y="296" fill="#6b665c" font-size="12" text-anchor="middle">1</text>
+  <circle cx="170" cy="227.6" r="6" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="170" y="296" fill="#6b665c" font-size="12" text-anchor="middle">2</text>
+  <circle cx="218" cy="188" r="6" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="218" y="296" fill="#6b665c" font-size="12" text-anchor="middle">3</text>
+  <circle cx="266" cy="210" r="6" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="266" y="296" fill="#6b665c" font-size="12" text-anchor="middle">4</text>
+  <circle cx="314" cy="236.4" r="6" fill="#2a43c4" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="314" y="296" fill="#6b665c" font-size="12" text-anchor="middle">5</text>
+  <circle cx="362" cy="218.8" r="6" fill="#2a43c4" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="362" y="296" fill="#6b665c" font-size="12" text-anchor="middle">6</text>
+  <circle cx="410" cy="161.6" r="6" fill="#2a43c4" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="410" y="296" fill="#6b665c" font-size="12" text-anchor="middle">7</text>
+  <circle cx="458" cy="119.8" r="6" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="458" y="296" fill="#6b665c" font-size="12" text-anchor="middle">8</text>
+  <circle cx="506" cy="133" r="6" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="506" y="296" fill="#6b665c" font-size="12" text-anchor="middle">9</text>
+  <circle cx="554" cy="60.4" r="6" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="554" y="296" fill="#6b665c" font-size="12" text-anchor="middle">10</text>
+  <circle cx="602" cy="51.6" r="6" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="602" y="296" fill="#6b665c" font-size="12" text-anchor="middle">11</text>
+  <path d="M362 218.8L458 218.8L458 127.8" fill="none" stroke="#2a43c4" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="5 4" marker-end="url(#a)"/>
+  <text x="468" y="212.8" fill="#2a43c4" font-size="13" text-anchor="start">45 metres up</text>
+  <text x="468" y="230.8" fill="#2a43c4" font-size="13" text-anchor="start">in two steps</text>
+  <text x="338" y="318" fill="#6b665c" font-size="12" text-anchor="middle">marker posts, 100 metres apart</text>
+  <circle cx="92" cy="42" r="6" fill="#2a43c4" stroke="none" stroke-width="1.5"/>
+  <text x="106" y="46" fill="#1c1a17" font-size="12" text-anchor="start">starts still in the queue when post 8 is reached</text>
+</svg>

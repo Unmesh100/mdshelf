@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="380" viewBox="0 0 740 380" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#bf4f1f" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="380" fill="#f7f4ec"/>
+<path d="M60 282.9H700.0" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<path d="M60 245.7H700.0" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<path d="M60 208.6H700.0" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<path d="M60 171.4H700.0" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<path d="M60 134.3H700.0" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<path d="M60 97.1H700.0" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<path d="M60 60.0H700.0" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<text x="52" y="324" fill="#6b665c" font-size="12" text-anchor="end">0.00</text>
+<text x="52" y="286.857" fill="#6b665c" font-size="12" text-anchor="end">3.00</text>
+<text x="52" y="249.714" fill="#6b665c" font-size="12" text-anchor="end">6.00</text>
+<text x="52" y="212.571" fill="#6b665c" font-size="12" text-anchor="end">9.00</text>
+<text x="52" y="175.429" fill="#6b665c" font-size="12" text-anchor="end">12.00</text>
+<text x="52" y="138.286" fill="#6b665c" font-size="12" text-anchor="end">15.00</text>
+<text x="52" y="101.143" fill="#6b665c" font-size="12" text-anchor="end">18.00</text>
+<text x="52" y="64" fill="#6b665c" font-size="12" text-anchor="end">21.00</text>
+<path d="M60 320H708.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<path d="M60 320V40" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<path d="M60.0 320v6" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<path d="M151.4 320v6" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<path d="M242.9 320v6" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<path d="M334.3 320v6" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<path d="M425.7 320v6" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<path d="M517.1 320v6" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<path d="M608.6 320v6" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<path d="M700.0 320v6" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="60" y="342" fill="#6b665c" font-size="12" text-anchor="middle">0</text>
+<text x="151.429" y="342" fill="#6b665c" font-size="12" text-anchor="middle">60</text>
+<text x="242.857" y="342" fill="#6b665c" font-size="12" text-anchor="middle">120</text>
+<text x="334.286" y="342" fill="#6b665c" font-size="12" text-anchor="middle">180</text>
+<text x="425.714" y="342" fill="#6b665c" font-size="12" text-anchor="middle">240</text>
+<text x="517.143" y="342" fill="#6b665c" font-size="12" text-anchor="middle">300</text>
+<text x="608.571" y="342" fill="#6b665c" font-size="12" text-anchor="middle">360</text>
+<text x="700" y="342" fill="#6b665c" font-size="12" text-anchor="middle">420</text>
+<text x="380" y="364" fill="#6b665c" font-size="12" text-anchor="middle">minutes parked</text>
+<path d="M60.0 320.0H90.5V282.9H181.9V245.7H273.3V208.6H364.8V171.4H456.2V134.3H547.6V97.1H639.0V60.0H700.0" fill="none" stroke="#8a8478" stroke-width="2" stroke-dasharray="6 4"/>
+<path d="M60.0 320.0H90.5V282.9H151.4V245.7H242.9V208.6H334.3V171.4H425.7V134.3H517.1V97.1H608.6V60.0H700.0" fill="none" stroke="#bf4f1f" stroke-width="1.6" stroke-dasharray="2 3"/>
+<path d="M60.0 320.0H90.5V282.9H151.4V245.7H242.9V208.6H334.3V171.4H425.7V134.3H700.0" fill="none" stroke="#bf4f1f" stroke-width="3"/>
+<path d="M80 28h34" fill="none" stroke="#bf4f1f" stroke-width="3"/>
+<text x="120" y="32" fill="#1c1a17" font-size="12" text-anchor="start">weekday: free_first and a cap</text>
+<path d="M80 48h34" fill="none" stroke="#bf4f1f" stroke-width="1.6" stroke-dasharray="2 3"/>
+<text x="120" y="52" fill="#1c1a17" font-size="12" text-anchor="start">free_first without the cap</text>
+<path d="M80 68h34" fill="none" stroke="#8a8478" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="120" y="72" fill="#1c1a17" font-size="12" text-anchor="start">minutes_off without a cap</text>
+</svg>

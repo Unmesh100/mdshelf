@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="390" viewBox="0 0 760 390" font-family="ui-monospace, Menlo, monospace" font-size="14">
+  <rect width="760" height="390" fill="#f7f4ec"/>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2a43c4"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8a8478"/></marker></defs>
+  <text x="147" y="34" fill="#1c1a17" font-size="13" text-anchor="middle">fr</text>
+  <text x="147" y="54" fill="#6b665c" font-size="12" text-anchor="middle">0</text>
+  <text x="205" y="34" fill="#1c1a17" font-size="13" text-anchor="middle">fr</text>
+  <text x="205" y="54" fill="#6b665c" font-size="12" text-anchor="middle">1</text>
+  <text x="263" y="34" fill="#1c1a17" font-size="13" text-anchor="middle">de</text>
+  <text x="263" y="54" fill="#6b665c" font-size="12" text-anchor="middle">2</text>
+  <text x="321" y="34" fill="#1c1a17" font-size="13" text-anchor="middle">fr</text>
+  <text x="321" y="54" fill="#6b665c" font-size="12" text-anchor="middle">3</text>
+  <text x="379" y="34" fill="#1c1a17" font-size="13" text-anchor="middle">es</text>
+  <text x="379" y="54" fill="#6b665c" font-size="12" text-anchor="middle">4</text>
+  <text x="437" y="34" fill="#1c1a17" font-size="13" text-anchor="middle">de</text>
+  <text x="437" y="54" fill="#6b665c" font-size="12" text-anchor="middle">5</text>
+  <text x="495" y="34" fill="#1c1a17" font-size="13" text-anchor="middle">es</text>
+  <text x="495" y="54" fill="#6b665c" font-size="12" text-anchor="middle">6</text>
+  <text x="104" y="90" fill="#6b665c" font-size="13" text-anchor="end">start 0</text>
+  <rect x="118" y="66" width="58" height="38" fill="#ebe6da" stroke="#f7f4ec" stroke-width="2"/>
+  <text x="147" y="90" fill="#6b665c" font-size="14" text-anchor="middle">1</text>
+  <rect x="176" y="66" width="58" height="38" fill="#ebe6da" stroke="#f7f4ec" stroke-width="2"/>
+  <text x="205" y="90" fill="#6b665c" font-size="14" text-anchor="middle">1</text>
+  <rect x="234" y="66" width="58" height="38" fill="#dfe3f7" stroke="#f7f4ec" stroke-width="2"/>
+  <text x="263" y="90" fill="#1c1a17" font-size="14" text-anchor="middle">2</text>
+  <rect x="292" y="66" width="58" height="38" fill="#dfe3f7" stroke="#f7f4ec" stroke-width="2"/>
+  <text x="321" y="90" fill="#1c1a17" font-size="14" text-anchor="middle">2</text>
+  <rect x="350" y="66" width="58" height="38" fill="#ebe6da" stroke="#f7f4ec" stroke-width="2"/>
+  <text x="379" y="90" fill="#6b665c" font-size="14" text-anchor="middle">3</text>
+  <rect x="408" y="66" width="58" height="38" fill="#ebe6da" stroke="#f7f4ec" stroke-width="2"/>
+  <text x="437" y="90" fill="#6b665c" font-size="14" text-anchor="middle">3</text>
+  <rect x="466" y="66" width="58" height="38" fill="#ebe6da" stroke="#f7f4ec" stroke-width="2"/>
+  <text x="495" y="90" fill="#6b665c" font-size="14" text-anchor="middle">3</text>
+  <text x="104" y="128" fill="#6b665c" font-size="13" text-anchor="end">start 1</text>
+  <rect x="176" y="104" width="58" height="38" fill="#ebe6da" stroke="#f7f4ec" stroke-width="2"/>
+  <text x="205" y="128" fill="#6b665c" font-size="14" text-anchor="middle">1</text>
+  <rect x="234" y="104" width="58" height="38" fill="#dfe3f7" stroke="#f7f4ec" stroke-width="2"/>
+  <text x="263" y="128" fill="#1c1a17" font-size="14" text-anchor="middle">2</text>
+  <rect x="292" y="104" width="58" height="38" fill="#dfe3f7" stroke="#f7f4ec" stroke-width="2"/>
+  <text x="321" y="128" fill="#1c1a17" font-size="14" text-anchor="middle">2</text>
+  <rect x="350" y="104" width="58" height="38" fill="#ebe6da" stroke="#f7f4ec" stroke-width="2"/>
+  <text x="379" y="128" fill="#6b665c" font-size="14" text-anchor="middle">3</text>
+  <rect x="408" y="104" width="58" height="38" fill="#ebe6da" stroke="#f7f4ec" stroke-width="2"/>
+  <text x="437" y="128" fill="#6b665c" font-size="14" text-anchor="middle">3</text>
+  <rect x="466" y="104" width="58" height="38" fill="#ebe6da" stroke="#f7f4ec" stroke-width="2"/>
+  <text x="495" y="128" fill="#6b665c" font-size="14" text-anchor="middle">3</text>
+  <text x="104" y="166" fill="#6b665c" font-size="13" text-anchor="end">start 2</text>
+  <rect x="234" y="142" width="58" height="38" fill="#ebe6da" stroke="#f7f4ec" stroke-width="2"/>
+  <text x="263" y="166" fill="#6b665c" font-size="14" text-anchor="middle">1</text>
+  <rect x="292" y="142" width="58" height="38" fill="#dfe3f7" stroke="#f7f4ec" stroke-width="2"/>
+  <text x="321" y="166" fill="#1c1a17" font-size="14" text-anchor="middle">2</text>
+  <rect x="350" y="142" width="58" height="38" fill="#ebe6da" stroke="#f7f4ec" stroke-width="2"/>
+  <text x="379" y="166" fill="#6b665c" font-size="14" text-anchor="middle">3</text>
+  <rect x="408" y="142" width="58" height="38" fill="#ebe6da" stroke="#f7f4ec" stroke-width="2"/>
+  <text x="437" y="166" fill="#6b665c" font-size="14" text-anchor="middle">3</text>
+  <rect x="466" y="142" width="58" height="38" fill="#ebe6da" stroke="#f7f4ec" stroke-width="2"/>
+  <text x="495" y="166" fill="#6b665c" font-size="14" text-anchor="middle">3</text>
+  <text x="104" y="204" fill="#6b665c" font-size="13" text-anchor="end">start 3</text>
+  <rect x="292" y="180" width="58" height="38" fill="#ebe6da" stroke="#f7f4ec" stroke-width="2"/>
+  <text x="321" y="204" fill="#6b665c" font-size="14" text-anchor="middle">1</text>
+  <rect x="350" y="180" width="58" height="38" fill="#dfe3f7" stroke="#f7f4ec" stroke-width="2"/>
+  <text x="379" y="204" fill="#1c1a17" font-size="14" text-anchor="middle">2</text>
+  <rect x="408" y="180" width="58" height="38" fill="#ebe6da" stroke="#f7f4ec" stroke-width="2"/>
+  <text x="437" y="204" fill="#6b665c" font-size="14" text-anchor="middle">3</text>
+  <rect x="466" y="180" width="58" height="38" fill="#ebe6da" stroke="#f7f4ec" stroke-width="2"/>
+  <text x="495" y="204" fill="#6b665c" font-size="14" text-anchor="middle">3</text>
+  <text x="104" y="242" fill="#6b665c" font-size="13" text-anchor="end">start 4</text>
+  <rect x="350" y="218" width="58" height="38" fill="#ebe6da" stroke="#f7f4ec" stroke-width="2"/>
+  <text x="379" y="242" fill="#6b665c" font-size="14" text-anchor="middle">1</text>
+  <rect x="408" y="218" width="58" height="38" fill="#dfe3f7" stroke="#f7f4ec" stroke-width="2"/>
+  <text x="437" y="242" fill="#1c1a17" font-size="14" text-anchor="middle">2</text>
+  <rect x="466" y="218" width="58" height="38" fill="#dfe3f7" stroke="#f7f4ec" stroke-width="2"/>
+  <text x="495" y="242" fill="#1c1a17" font-size="14" text-anchor="middle">2</text>
+  <text x="104" y="280" fill="#6b665c" font-size="13" text-anchor="end">start 5</text>
+  <rect x="408" y="256" width="58" height="38" fill="#ebe6da" stroke="#f7f4ec" stroke-width="2"/>
+  <text x="437" y="280" fill="#6b665c" font-size="14" text-anchor="middle">1</text>
+  <rect x="466" y="256" width="58" height="38" fill="#dfe3f7" stroke="#f7f4ec" stroke-width="2"/>
+  <text x="495" y="280" fill="#1c1a17" font-size="14" text-anchor="middle">2</text>
+  <text x="104" y="318" fill="#6b665c" font-size="13" text-anchor="end">start 6</text>
+  <rect x="466" y="294" width="58" height="38" fill="#ebe6da" stroke="#f7f4ec" stroke-width="2"/>
+  <text x="495" y="318" fill="#6b665c" font-size="14" text-anchor="middle">1</text>
+  <path d="M118 66L118 66L176 66L176 66L234 66L234 66L292 66L292 66L350 66L350 180L408 180L408 218L466 218L466 218L524 218" fill="none" stroke="#2a43c4" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M118 66L118 66L176 66L176 66L234 66L234 142L292 142L292 180L350 180L350 218L408 218L408 256L466 256L466 294L524 294" fill="none" stroke="#1c1a17" stroke-width="3" stroke-linejoin="round" stroke-dasharray="6 4"/>
+  <line x1="552" y1="170" x2="592" y2="170" stroke="#2a43c4" stroke-width="3"/>
+  <text x="602" y="174" fill="#1c1a17" font-size="13" text-anchor="start">at most 2</text>
+  <text x="602" y="192" fill="#6b665c" font-size="12" text-anchor="start">from here down</text>
+  <line x1="552" y1="226" x2="592" y2="226" stroke="#1c1a17" stroke-width="3" stroke-dasharray="6 4"/>
+  <text x="602" y="230" fill="#1c1a17" font-size="13" text-anchor="start">at most 1</text>
+  <text x="602" y="248" fill="#6b665c" font-size="12" text-anchor="start">from here down</text>
+  <text x="118" y="362" fill="#6b665c" font-size="13" text-anchor="start">cells hold the number of languages; the blue band between the</text>
+  <text x="118" y="380" fill="#6b665c" font-size="13" text-anchor="start">two staircases is the nine stretches with exactly two</text>
+</svg>

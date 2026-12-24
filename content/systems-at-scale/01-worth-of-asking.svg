@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="380" viewBox="0 0 720 380" font-family="ui-monospace, Menlo, monospace" font-size="13">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#0f5c73" stroke-width="1.6"/></marker></defs>
+  <rect width="720" height="380" fill="#f7f4ec"/>
+  <path d="M80.0 320.0L640.0 320.0" fill="none" stroke="#ddd8ca" stroke-width="1"/>
+  <text x="72.0" y="324.0" fill="#6b665c" text-anchor="end" font-size="12">0</text>
+  <path d="M80.0 262.0L640.0 262.0" fill="none" stroke="#ddd8ca" stroke-width="1"/>
+  <text x="72.0" y="266.0" fill="#6b665c" text-anchor="end" font-size="12">10</text>
+  <path d="M80.0 204.0L640.0 204.0" fill="none" stroke="#ddd8ca" stroke-width="1"/>
+  <text x="72.0" y="208.0" fill="#6b665c" text-anchor="end" font-size="12">20</text>
+  <path d="M80.0 146.0L640.0 146.0" fill="none" stroke="#ddd8ca" stroke-width="1"/>
+  <text x="72.0" y="150.0" fill="#6b665c" text-anchor="end" font-size="12">30</text>
+  <path d="M80.0 88.0L640.0 88.0" fill="none" stroke="#ddd8ca" stroke-width="1"/>
+  <text x="72.0" y="92.0" fill="#6b665c" text-anchor="end" font-size="12">40</text>
+  <path d="M80.0 320.0L640.0 320.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <path d="M80.0 320.0L80.0 326.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="80.0" y="342.0" fill="#6b665c" text-anchor="middle" font-size="12">0%</text>
+  <path d="M220.0 320.0L220.0 326.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="220.0" y="342.0" fill="#6b665c" text-anchor="middle" font-size="12">25%</text>
+  <path d="M360.0 320.0L360.0 326.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="360.0" y="342.0" fill="#6b665c" text-anchor="middle" font-size="12">50%</text>
+  <path d="M500.0 320.0L500.0 326.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="500.0" y="342.0" fill="#6b665c" text-anchor="middle" font-size="12">75%</text>
+  <path d="M640.0 320.0L640.0 326.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="640.0" y="342.0" fill="#6b665c" text-anchor="middle" font-size="12">100%</text>
+  <text x="360.0" y="366.0" fill="#6b665c" text-anchor="middle" font-size="12">chance that parties matter</text>
+  <text x="80.0" y="40.0" fill="#6b665c" text-anchor="start" font-size="12">expected days of work</text>
+  <path d="M80.0 262.0L176.0 227.2L640.0 227.2L80.0 262.0" fill="#d6e7ec" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+  <path d="M80.0 262.0L640.0 59.0" fill="none" stroke="#1c1a17" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M80.0 227.2L640.0 227.2" fill="none" stroke="#1c1a17" stroke-width="2" stroke-dasharray="6 4" stroke-linejoin="round"/>
+  <path d="M80.0 262.0L640.0 227.2" fill="none" stroke="#0f5c73" stroke-width="2.5" stroke-linejoin="round"/>
+  <text x="427.2" y="122.1" fill="#1c1a17" text-anchor="end" font-size="13">one climber</text>
+  <text x="516.8" y="217.2" fill="#1c1a17" text-anchor="middle" font-size="13">parties</text>
+  <text x="427.2" y="284.0" fill="#0f5c73" text-anchor="middle" font-size="13">ask first</text>
+  <path d="M176.0 227.2L176.0 256.0" fill="none" stroke="#0f5c73" stroke-width="2"/>
+  <circle cx="176.0" cy="227.2" r="4" fill="#0f5c73" stroke="#0f5c73" stroke-width="1.5"/>
+  <path d="M176.0 219.2L176.0 146.0" fill="none" stroke="#8a8478" stroke-width="1" stroke-dasharray="3 3"/>
+  <text x="176.0" y="122.0" fill="#0f5c73" text-anchor="middle" font-size="12">the two tie at 17%:</text>
+  <text x="176.0" y="138.0" fill="#0f5c73" text-anchor="middle" font-size="12">asking saves 5 days</text>
+</svg>

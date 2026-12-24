@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" viewBox="0 0 760 330" font-family="ui-monospace, Menlo, monospace" font-size="14">
+  <rect width="760" height="330" fill="#f7f4ec"/>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2a43c4"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8a8478"/></marker></defs>
+  <rect x="173" y="40" width="354" height="246" fill="#ffffff" stroke="#2a43c4" stroke-width="1.5" stroke-dasharray="5 4" fill-opacity="0.5"/>
+  <text x="350" y="30" fill="#2a43c4" font-size="13" text-anchor="middle">window of six hours</text>
+  <rect x="67" y="135" width="44" height="115" fill="#ebe6da" stroke="#8a8478" stroke-width="1"/>
+  <text x="89" y="128" fill="#6b665c" font-size="14" text-anchor="middle">5</text>
+  <text x="89" y="270" fill="#6b665c" font-size="12" text-anchor="middle">0</text>
+  <rect x="125" y="66" width="44" height="184" fill="#ebe6da" stroke="#8a8478" stroke-width="1"/>
+  <text x="147" y="59" fill="#6b665c" font-size="14" text-anchor="middle">8</text>
+  <text x="147" y="270" fill="#6b665c" font-size="12" text-anchor="middle">1</text>
+  <rect x="183" y="158" width="44" height="92" fill="#ebe6da" stroke="#8a8478" stroke-width="1"/>
+  <text x="205" y="151" fill="#6b665c" font-size="14" text-anchor="middle">4</text>
+  <text x="205" y="270" fill="#6b665c" font-size="12" text-anchor="middle">2</text>
+  <rect x="241" y="112" width="44" height="138" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.8"/>
+  <text x="263" y="105" fill="#1c1a17" font-size="14" text-anchor="middle">6</text>
+  <text x="263" y="270" fill="#6b665c" font-size="12" text-anchor="middle">3</text>
+  <rect x="299" y="181" width="44" height="69" fill="#ebe6da" stroke="#8a8478" stroke-width="1"/>
+  <text x="321" y="174" fill="#6b665c" font-size="14" text-anchor="middle">3</text>
+  <text x="321" y="270" fill="#6b665c" font-size="12" text-anchor="middle">4</text>
+  <rect x="357" y="135" width="44" height="115" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.8"/>
+  <text x="379" y="128" fill="#1c1a17" font-size="14" text-anchor="middle">5</text>
+  <text x="379" y="270" fill="#6b665c" font-size="12" text-anchor="middle">5</text>
+  <rect x="415" y="204" width="44" height="46" fill="#ebe6da" stroke="#8a8478" stroke-width="1"/>
+  <text x="437" y="197" fill="#6b665c" font-size="14" text-anchor="middle">2</text>
+  <text x="437" y="270" fill="#6b665c" font-size="12" text-anchor="middle">6</text>
+  <rect x="473" y="158" width="44" height="92" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.8"/>
+  <text x="495" y="151" fill="#1c1a17" font-size="14" text-anchor="middle">4</text>
+  <text x="495" y="270" fill="#6b665c" font-size="12" text-anchor="middle">7</text>
+  <line x1="54" y1="250" x2="530" y2="250" stroke="#1c1a17" stroke-width="1.2"/>
+  <text x="560" y="96" fill="#1c1a17" font-size="14" text-anchor="start" font-weight="700">queue: 3, 5, 7</text>
+  <text x="560" y="118" fill="#1c1a17" font-size="14" text-anchor="start">levels: 6, 5, 4</text>
+  <text x="560" y="160" fill="#6b665c" font-size="12" text-anchor="start">4, 3 and 2 were beaten</text>
+  <text x="560" y="177" fill="#6b665c" font-size="12" text-anchor="start">by a later level</text>
+  <text x="560" y="207" fill="#6b665c" font-size="12" text-anchor="start">8 has left the window</text>
+  <text x="292" y="312" fill="#6b665c" font-size="12" text-anchor="middle">hour</text>
+</svg>

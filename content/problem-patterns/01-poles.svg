@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="300" viewBox="0 0 760 300" font-family="ui-monospace, Menlo, monospace" font-size="14">
+<rect width="760" height="300" fill="#f7f4ec"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#2a43c4" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+<rect x="174" y="94" width="420" height="156" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.5"/>
+<path d="M60 250H708" fill="none" stroke="#1c1a17" stroke-width="1.5"/>
+<path d="M90 250V172" fill="none" stroke="#1c1a17" stroke-width="5"/>
+<text x="90" y="163" fill="#1c1a17" font-size="13" text-anchor="middle">3 m</text>
+<text x="90" y="272" fill="#6b665c" font-size="13" text-anchor="middle">0</text>
+<path d="M174 250V94" fill="none" stroke="#1c1a17" stroke-width="5"/>
+<text x="174" y="85" fill="#1c1a17" font-size="13" text-anchor="middle">6 m</text>
+<text x="174" y="272" fill="#6b665c" font-size="13" text-anchor="middle">2</text>
+<path d="M300 250V146" fill="none" stroke="#1c1a17" stroke-width="5"/>
+<text x="300" y="137" fill="#1c1a17" font-size="13" text-anchor="middle">4 m</text>
+<text x="300" y="272" fill="#6b665c" font-size="13" text-anchor="middle">5</text>
+<path d="M342 250V42" fill="none" stroke="#1c1a17" stroke-width="5"/>
+<text x="342" y="33" fill="#1c1a17" font-size="13" text-anchor="middle">8 m</text>
+<text x="342" y="272" fill="#6b665c" font-size="13" text-anchor="middle">6</text>
+<path d="M468 250V120" fill="none" stroke="#1c1a17" stroke-width="5"/>
+<text x="468" y="111" fill="#1c1a17" font-size="13" text-anchor="middle">5 m</text>
+<text x="468" y="272" fill="#6b665c" font-size="13" text-anchor="middle">9</text>
+<path d="M594 250V68" fill="none" stroke="#1c1a17" stroke-width="5"/>
+<text x="594" y="59" fill="#1c1a17" font-size="13" text-anchor="middle">7 m</text>
+<text x="594" y="272" fill="#6b665c" font-size="13" text-anchor="middle">12</text>
+<path d="M678 250V198" fill="none" stroke="#1c1a17" stroke-width="5"/>
+<text x="678" y="189" fill="#1c1a17" font-size="13" text-anchor="middle">2 m</text>
+<text x="678" y="272" fill="#6b665c" font-size="13" text-anchor="middle">14</text>
+<text x="409.2" y="187.6" fill="#2a43c4" font-size="15" text-anchor="middle">10 m by 6 m</text>
+<text x="720" y="290" fill="#6b665c" font-size="12" text-anchor="end">metres along the green</text>
+</svg>

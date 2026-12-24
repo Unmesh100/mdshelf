@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="306" viewBox="0 0 760 306" font-family="ui-monospace, Menlo, monospace" font-size="14">
+  <rect width="760" height="306" fill="#f7f4ec"/>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2a43c4"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8a8478"/></marker></defs>
+  <line x1="60" y1="250" x2="600" y2="250" stroke="#e3dccb" stroke-width="1"/>
+  <text x="50" y="254" fill="#6b665c" font-size="12" text-anchor="end">10</text>
+  <line x1="60" y1="194" x2="600" y2="194" stroke="#e3dccb" stroke-width="1"/>
+  <text x="50" y="198" fill="#6b665c" font-size="12" text-anchor="end">12</text>
+  <line x1="60" y1="138" x2="600" y2="138" stroke="#e3dccb" stroke-width="1"/>
+  <text x="50" y="142" fill="#6b665c" font-size="12" text-anchor="end">14</text>
+  <line x1="60" y1="82" x2="600" y2="82" stroke="#e3dccb" stroke-width="1"/>
+  <text x="50" y="86" fill="#6b665c" font-size="12" text-anchor="end">16</text>
+  <line x1="60" y1="26" x2="600" y2="26" stroke="#e3dccb" stroke-width="1"/>
+  <text x="50" y="30" fill="#6b665c" font-size="12" text-anchor="end">18</text>
+  <rect x="224" y="96" width="264" height="84" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.5" fill-opacity="0.75"/>
+  <path d="M76 194L132 166L188 222L244 138L300 166L356 110L412 138L468 138L524 54L580 166" fill="none" stroke="#8a8478" stroke-width="2" stroke-linejoin="round"/>
+  <circle cx="76" cy="194" r="6" fill="#8a8478" stroke="none" stroke-width="1.5"/>
+  <text x="76" y="274" fill="#6b665c" font-size="12" text-anchor="middle">0</text>
+  <circle cx="132" cy="166" r="6" fill="#8a8478" stroke="none" stroke-width="1.5"/>
+  <text x="132" y="274" fill="#6b665c" font-size="12" text-anchor="middle">1</text>
+  <circle cx="188" cy="222" r="6" fill="#8a8478" stroke="none" stroke-width="1.5"/>
+  <text x="188" y="274" fill="#6b665c" font-size="12" text-anchor="middle">2</text>
+  <circle cx="244" cy="138" r="6" fill="#2a43c4" stroke="none" stroke-width="1.5"/>
+  <text x="244" y="274" fill="#6b665c" font-size="12" text-anchor="middle">3</text>
+  <circle cx="300" cy="166" r="6" fill="#2a43c4" stroke="none" stroke-width="1.5"/>
+  <text x="300" y="274" fill="#6b665c" font-size="12" text-anchor="middle">4</text>
+  <circle cx="356" cy="110" r="6" fill="#2a43c4" stroke="none" stroke-width="1.5"/>
+  <text x="356" y="274" fill="#6b665c" font-size="12" text-anchor="middle">5</text>
+  <circle cx="412" cy="138" r="6" fill="#2a43c4" stroke="none" stroke-width="1.5"/>
+  <text x="412" y="274" fill="#6b665c" font-size="12" text-anchor="middle">6</text>
+  <circle cx="468" cy="138" r="6" fill="#2a43c4" stroke="none" stroke-width="1.5"/>
+  <text x="468" y="274" fill="#6b665c" font-size="12" text-anchor="middle">7</text>
+  <circle cx="524" cy="54" r="6" fill="#8a8478" stroke="none" stroke-width="1.5"/>
+  <text x="524" y="274" fill="#6b665c" font-size="12" text-anchor="middle">8</text>
+  <circle cx="580" cy="166" r="6" fill="#8a8478" stroke="none" stroke-width="1.5"/>
+  <text x="580" y="274" fill="#6b665c" font-size="12" text-anchor="middle">9</text>
+  <text x="338" y="296" fill="#6b665c" font-size="12" text-anchor="middle">day</text>
+  <text x="616" y="112" fill="#1c1a17" font-size="13" text-anchor="start">days 3 to 7:</text>
+  <text x="616" y="130" fill="#1c1a17" font-size="13" text-anchor="start">13 to 15 °C,</text>
+  <text x="616" y="148" fill="#1c1a17" font-size="13" text-anchor="start">a spread of 2</text>
+</svg>

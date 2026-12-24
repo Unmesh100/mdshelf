@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="230" viewBox="0 0 740 230" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#bf4f1f" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="230" fill="#f7f4ec"/>
+<rect x="262" y="66" width="106" height="58" rx="0" fill="#f6e2d6" stroke="none" stroke-width="0"/>
+<path d="M50 88v14" fill="none" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="50" y="80" fill="#1c1a17" font-size="12" text-anchor="middle">22:00</text>
+<text x="50" y="120" fill="#6b665c" font-size="12" text-anchor="middle">0</text>
+<path d="M103 88v14" fill="none" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="103" y="80" fill="#1c1a17" font-size="12" text-anchor="middle">23:00</text>
+<text x="103" y="120" fill="#6b665c" font-size="12" text-anchor="middle">1</text>
+<path d="M156 88v14" fill="none" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="156" y="80" fill="#1c1a17" font-size="12" text-anchor="middle">00:00</text>
+<text x="156" y="120" fill="#6b665c" font-size="12" text-anchor="middle">2</text>
+<path d="M209 88v14" fill="none" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="209" y="80" fill="#1c1a17" font-size="12" text-anchor="middle">01:00</text>
+<text x="209" y="120" fill="#6b665c" font-size="12" text-anchor="middle">3</text>
+<path d="M262 88v14" fill="none" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="262" y="80" fill="#bf4f1f" font-size="12" text-anchor="middle" font-weight="bold">02:00</text>
+<text x="262" y="120" fill="#6b665c" font-size="12" text-anchor="middle">4</text>
+<path d="M315 88v14" fill="none" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="315" y="80" fill="#bf4f1f" font-size="12" text-anchor="middle" font-weight="bold">02:00</text>
+<text x="315" y="120" fill="#6b665c" font-size="12" text-anchor="middle">5</text>
+<path d="M368 88v14" fill="none" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="368" y="80" fill="#1c1a17" font-size="12" text-anchor="middle">03:00</text>
+<text x="368" y="120" fill="#6b665c" font-size="12" text-anchor="middle">6</text>
+<path d="M421 88v14" fill="none" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="421" y="80" fill="#1c1a17" font-size="12" text-anchor="middle">04:00</text>
+<text x="421" y="120" fill="#6b665c" font-size="12" text-anchor="middle">7</text>
+<path d="M474 88v14" fill="none" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="474" y="80" fill="#1c1a17" font-size="12" text-anchor="middle">05:00</text>
+<text x="474" y="120" fill="#6b665c" font-size="12" text-anchor="middle">8</text>
+<path d="M527 88v14" fill="none" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="527" y="80" fill="#1c1a17" font-size="12" text-anchor="middle">06:00</text>
+<text x="527" y="120" fill="#6b665c" font-size="12" text-anchor="middle">9</text>
+<path d="M580 88v14" fill="none" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="580" y="80" fill="#1c1a17" font-size="12" text-anchor="middle">07:00</text>
+<text x="580" y="120" fill="#6b665c" font-size="12" text-anchor="middle">10</text>
+<path d="M633 88v14" fill="none" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="633" y="80" fill="#1c1a17" font-size="12" text-anchor="middle">08:00</text>
+<text x="633" y="120" fill="#6b665c" font-size="12" text-anchor="middle">11</text>
+<path d="M686 88v14" fill="none" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="686" y="80" fill="#1c1a17" font-size="12" text-anchor="middle">09:00</text>
+<text x="686" y="120" fill="#6b665c" font-size="12" text-anchor="middle">12</text>
+<path d="M50 95H686" fill="none" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="28" y="44" fill="#1c1a17" font-size="12" text-anchor="start">clock on the wall</text>
+<text x="28" y="146" fill="#6b665c" font-size="12" text-anchor="start">hours since arrival</text>
+<text x="315" y="52" fill="#bf4f1f" font-size="12" text-anchor="middle" font-weight="bold">one hour, twice</text>
+<text x="315" y="146" fill="#bf4f1f" font-size="12" text-anchor="middle">the clocks go back</text>
+<path d="M50 176H686" fill="none" stroke="#bf4f1f" stroke-width="5"/>
+<text x="368" y="200" fill="#1c1a17" font-size="13" text-anchor="middle">the car was here for 12 hours, 720 minutes</text>
+<text x="368" y="220" fill="#6b665c" font-size="12" text-anchor="middle">subtracting the times on the wall gives 11 hours</text>
+<text x="50" y="22" fill="#6b665c" font-size="12" text-anchor="start">Sat 24 October 2026</text>
+<text x="712" y="22" fill="#6b665c" font-size="12" text-anchor="end">Sun 25 October</text>
+</svg>

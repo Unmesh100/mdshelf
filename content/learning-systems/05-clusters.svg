@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="320" viewBox="0 0 740 320" font-family="ui-monospace, Menlo, monospace">
+  <rect width="740" height="320" fill="#f7f4ec"/>
+  <path d="M90.0 30.0 L90.0 270.0 L560.0 270.0" fill="none" stroke="#8a8478" stroke-width="1" stroke-linejoin="round"/>
+  <text x="80.0" y="274.0" fill="#6b665c" font-size="12" text-anchor="end">0%</text>
+  <text x="80.0" y="226.0" fill="#6b665c" font-size="12" text-anchor="end">10%</text>
+  <text x="80.0" y="178.0" fill="#6b665c" font-size="12" text-anchor="end">20%</text>
+  <text x="80.0" y="130.0" fill="#6b665c" font-size="12" text-anchor="end">30%</text>
+  <text x="80.0" y="82.0" fill="#6b665c" font-size="12" text-anchor="end">40%</text>
+  <text x="80.0" y="34.0" fill="#6b665c" font-size="12" text-anchor="end">50%</text>
+  <text x="101.8" y="290.0" fill="#6b665c" font-size="12" text-anchor="middle">50</text>
+  <path d="M101.8 270.0 L101.8 275.0" fill="none" stroke="#8a8478" stroke-width="1" stroke-linejoin="round"/>
+  <text x="207.5" y="290.0" fill="#6b665c" font-size="12" text-anchor="middle">500</text>
+  <path d="M207.5 270.0 L207.5 275.0" fill="none" stroke="#8a8478" stroke-width="1" stroke-linejoin="round"/>
+  <text x="325.0" y="290.0" fill="#6b665c" font-size="12" text-anchor="middle">1,000</text>
+  <path d="M325.0 270.0 L325.0 275.0" fill="none" stroke="#8a8478" stroke-width="1" stroke-linejoin="round"/>
+  <text x="560.0" y="290.0" fill="#6b665c" font-size="12" text-anchor="middle">2,000</text>
+  <path d="M560.0 270.0 L560.0 275.0" fill="none" stroke="#8a8478" stroke-width="1" stroke-linejoin="round"/>
+  <text x="325.0" y="312.0" fill="#6b665c" font-size="12" text-anchor="middle">residents in each neighbourhood</text>
+  <text x="28.0" y="150.0" fill="#6b665c" font-size="12" text-anchor="middle" transform="rotate(-90 28 150)">announced a difference</text>
+  <path d="M90.0 246.0 L560.0 246.0" fill="none" stroke="#8a8478" stroke-width="1.2" stroke-dasharray="6 4" stroke-linejoin="round"/>
+  <path d="M101.8 244.0 L137.0 216.4 L207.5 174.9 L325.0 122.7 L560.0 63.5" fill="none" stroke="#1c1a17" stroke-width="2" stroke-linejoin="round"/>
+  <circle cx="101.8" cy="244.0" r="4" fill="#1c1a17" stroke="none" stroke-width="1.5"/>
+  <circle cx="137.0" cy="216.4" r="4" fill="#1c1a17" stroke="none" stroke-width="1.5"/>
+  <circle cx="207.5" cy="174.9" r="4" fill="#1c1a17" stroke="none" stroke-width="1.5"/>
+  <circle cx="325.0" cy="122.7" r="4" fill="#1c1a17" stroke="none" stroke-width="1.5"/>
+  <circle cx="560.0" cy="63.5" r="4" fill="#1c1a17" stroke="none" stroke-width="1.5"/>
+  <path d="M101.8 249.6 L137.0 247.5 L207.5 248.3 L325.0 247.2 L560.0 252.0" fill="none" stroke="#7a2340" stroke-width="2" stroke-linejoin="round"/>
+  <circle cx="101.8" cy="249.6" r="4" fill="#7a2340" stroke="none" stroke-width="1.5"/>
+  <circle cx="137.0" cy="247.5" r="4" fill="#7a2340" stroke="none" stroke-width="1.5"/>
+  <circle cx="207.5" cy="248.3" r="4" fill="#7a2340" stroke="none" stroke-width="1.5"/>
+  <circle cx="325.0" cy="247.2" r="4" fill="#7a2340" stroke="none" stroke-width="1.5"/>
+  <circle cx="560.0" cy="252.0" r="4" fill="#7a2340" stroke="none" stroke-width="1.5"/>
+  <text x="572.0" y="67.5" fill="#1c1a17" font-size="12" text-anchor="start">by residents</text>
+  <text x="572.0" y="248.0" fill="#7a2340" font-size="12" text-anchor="start">by neighbourhoods</text>
+  <text x="572.0" y="266.0" fill="#7a2340" font-size="12" text-anchor="start">(permutation)</text>
+  <text x="104.0" y="264.0" fill="#6b665c" font-size="12" text-anchor="start">the promised 5%</text>
+</svg>

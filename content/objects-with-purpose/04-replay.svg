@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="330" viewBox="0 0 740 330" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#bf4f1f" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="330" fill="#f7f4ec"/>
+<rect x="50" y="253.35" width="48" height="6.65" rx="1" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.4"/>
+<text x="74" y="245.35" fill="#1c1a17" font-size="13" text-anchor="middle">7</text>
+<text x="74" y="280" fill="#1c1a17" font-size="12" text-anchor="middle">-8.00</text>
+<rect x="116" y="255.25" width="48" height="4.75" rx="1" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.4"/>
+<text x="140" y="247.25" fill="#1c1a17" font-size="13" text-anchor="middle">5</text>
+<text x="140" y="280" fill="#1c1a17" font-size="12" text-anchor="middle">-7.00</text>
+<rect x="182" y="222" width="48" height="38" rx="1" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.4"/>
+<text x="206" y="214" fill="#1c1a17" font-size="13" text-anchor="middle">40</text>
+<text x="206" y="280" fill="#1c1a17" font-size="12" text-anchor="middle">-6.00</text>
+<rect x="248" y="259.05" width="48" height="0.95" rx="1" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.4"/>
+<text x="272" y="251.05" fill="#1c1a17" font-size="13" text-anchor="middle">1</text>
+<text x="272" y="280" fill="#1c1a17" font-size="12" text-anchor="middle">-5.00</text>
+<rect x="314" y="210.6" width="48" height="49.4" rx="1" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.4"/>
+<text x="338" y="202.6" fill="#1c1a17" font-size="13" text-anchor="middle">52</text>
+<text x="338" y="280" fill="#1c1a17" font-size="12" text-anchor="middle">-4.00</text>
+<rect x="380" y="241" width="48" height="19" rx="1" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.4"/>
+<text x="404" y="233" fill="#1c1a17" font-size="13" text-anchor="middle">20</text>
+<text x="404" y="280" fill="#1c1a17" font-size="12" text-anchor="middle">-3.00</text>
+<rect x="446" y="114.65" width="48" height="145.35" rx="1" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.4"/>
+<text x="470" y="106.65" fill="#1c1a17" font-size="13" text-anchor="middle">153</text>
+<text x="470" y="280" fill="#1c1a17" font-size="12" text-anchor="middle">-2.00</text>
+<rect x="512" y="202.05" width="48" height="57.95" rx="1" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.4"/>
+<text x="536" y="194.05" fill="#1c1a17" font-size="13" text-anchor="middle">61</text>
+<text x="536" y="280" fill="#1c1a17" font-size="12" text-anchor="middle">-1.00</text>
+<rect x="578" y="70" width="48" height="190" rx="1" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.4"/>
+<text x="602" y="62" fill="#1c1a17" font-size="13" text-anchor="middle" font-weight="bold">1,635</text>
+<text x="602" y="280" fill="#1c1a17" font-size="12" text-anchor="middle">0</text>
+<path d="M572 164l20 -8 20 8 20 -8" fill="none" stroke="#f7f4ec" stroke-width="6"/>
+<path d="M572 161l20 -8 20 8 20 -8" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<path d="M572 167l20 -8 20 8 20 -8" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<rect x="644" y="235.3" width="48" height="24.7" rx="1" fill="#bf4f1f" stroke="#bf4f1f" stroke-width="1.4"/>
+<text x="668" y="227.3" fill="#1c1a17" font-size="13" text-anchor="middle">26</text>
+<text x="668" y="280" fill="#1c1a17" font-size="12" text-anchor="middle">+1.00</text>
+<path d="M40 260H720" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="380" y="304" fill="#6b665c" font-size="12" text-anchor="middle">change in the price of one stay</text>
+<text x="50" y="30" fill="#bf4f1f" font-size="13" text-anchor="start" font-weight="bold">339 stays cheaper</text>
+<text x="720" y="30" fill="#bf4f1f" font-size="13" text-anchor="end" font-weight="bold">26 dearer</text>
+</svg>

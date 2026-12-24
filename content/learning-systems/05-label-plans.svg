@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="300" viewBox="0 0 740 300" font-family="ui-monospace, Menlo, monospace">
+  <rect width="740" height="300" fill="#f7f4ec"/>
+  <path d="M250.0 240.0 L700.0 240.0" fill="none" stroke="#8a8478" stroke-width="1" stroke-linejoin="round"/>
+  <text x="250.0" y="260.0" fill="#6b665c" font-size="12" text-anchor="middle">0.2</text>
+  <path d="M250.0 240.0 L250.0 245.0" fill="none" stroke="#8a8478" stroke-width="1" stroke-linejoin="round"/>
+  <text x="362.5" y="260.0" fill="#6b665c" font-size="12" text-anchor="middle">0.4</text>
+  <path d="M362.5 240.0 L362.5 245.0" fill="none" stroke="#8a8478" stroke-width="1" stroke-linejoin="round"/>
+  <text x="475.0" y="260.0" fill="#6b665c" font-size="12" text-anchor="middle">0.6</text>
+  <path d="M475.0 240.0 L475.0 245.0" fill="none" stroke="#8a8478" stroke-width="1" stroke-linejoin="round"/>
+  <text x="587.5" y="260.0" fill="#6b665c" font-size="12" text-anchor="middle">0.8</text>
+  <path d="M587.5 240.0 L587.5 245.0" fill="none" stroke="#8a8478" stroke-width="1" stroke-linejoin="round"/>
+  <text x="700.0" y="260.0" fill="#6b665c" font-size="12" text-anchor="middle">1</text>
+  <path d="M700.0 240.0 L700.0 245.0" fill="none" stroke="#8a8478" stroke-width="1" stroke-linejoin="round"/>
+  <text x="475.0" y="284.0" fill="#6b665c" font-size="12" text-anchor="middle">estimated recall</text>
+  <path d="M452.3 34.0 L452.3 240.0" fill="none" stroke="#7a2340" stroke-width="1.4" stroke-dasharray="5 4" stroke-linejoin="round"/>
+  <text x="452.3" y="24.0" fill="#7a2340" font-size="12" text-anchor="middle">true recall 0.56</text>
+  <text x="20.0" y="68.0" fill="#1c1a17" font-size="13" text-anchor="start">1,000 from everything</text>
+  <text x="20.0" y="86.0" fill="#6b665c" font-size="12" text-anchor="start">about 15 harmful</text>
+  <path d="M310.6 70.0 L587.5 70.0" fill="none" stroke="#1c1a17" stroke-width="5" stroke-linejoin="round"/>
+  <circle cx="452.0" cy="70.0" r="6" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.5"/>
+  <text x="302.6" y="74.0" fill="#6b665c" font-size="12" text-anchor="end">0.31</text>
+  <text x="595.5" y="74.0" fill="#6b665c" font-size="12" text-anchor="start">0.80</text>
+  <text x="20.0" y="130.0" fill="#1c1a17" font-size="13" text-anchor="start">1,000 below the line</text>
+  <text x="20.0" y="148.0" fill="#6b665c" font-size="12" text-anchor="start">flagged posts known</text>
+  <path d="M371.7 132.0 L554.0 132.0" fill="none" stroke="#1c1a17" stroke-width="5" stroke-linejoin="round"/>
+  <circle cx="460.7" cy="132.0" r="6" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.5"/>
+  <text x="363.7" y="136.0" fill="#6b665c" font-size="12" text-anchor="end">0.42</text>
+  <text x="562.0" y="136.0" fill="#6b665c" font-size="12" text-anchor="start">0.74</text>
+  <text x="20.0" y="192.0" fill="#1c1a17" font-size="13" text-anchor="start">1,000 by band</text>
+  <text x="20.0" y="210.0" fill="#6b665c" font-size="12" text-anchor="start">weighted by band</text>
+  <path d="M381.2 194.0 L543.7 194.0" fill="none" stroke="#7a2340" stroke-width="5" stroke-linejoin="round"/>
+  <circle cx="456.9" cy="194.0" r="6" fill="#f7f4ec" stroke="#7a2340" stroke-width="1.5"/>
+  <text x="373.2" y="198.0" fill="#6b665c" font-size="12" text-anchor="end">0.43</text>
+  <text x="551.7" y="198.0" fill="#6b665c" font-size="12" text-anchor="start">0.72</text>
+</svg>

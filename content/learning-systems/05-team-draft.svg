@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="330" viewBox="0 0 740 330" font-family="ui-monospace, Menlo, monospace">
+  <rect width="740" height="330" fill="#f7f4ec"/>
+  <text x="110.0" y="34.0" fill="#1c1a17" font-size="13" text-anchor="middle">old ranking</text>
+  <rect x="40.0" y="50.0" width="140.0" height="36.0" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.4"/>
+  <text x="54.0" y="73.0" fill="#6b665c" font-size="12" text-anchor="start">1</text>
+  <text x="110.0" y="73.0" fill="#1c1a17" font-size="15" text-anchor="middle">A</text>
+  <rect x="40.0" y="98.0" width="140.0" height="36.0" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.4"/>
+  <text x="54.0" y="121.0" fill="#6b665c" font-size="12" text-anchor="start">2</text>
+  <text x="110.0" y="121.0" fill="#1c1a17" font-size="15" text-anchor="middle">B</text>
+  <rect x="40.0" y="146.0" width="140.0" height="36.0" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.4"/>
+  <text x="54.0" y="169.0" fill="#6b665c" font-size="12" text-anchor="start">3</text>
+  <text x="110.0" y="169.0" fill="#1c1a17" font-size="15" text-anchor="middle">C</text>
+  <rect x="40.0" y="194.0" width="140.0" height="36.0" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.4"/>
+  <text x="54.0" y="217.0" fill="#6b665c" font-size="12" text-anchor="start">4</text>
+  <text x="110.0" y="217.0" fill="#1c1a17" font-size="15" text-anchor="middle">D</text>
+  <text x="630.0" y="34.0" fill="#7a2340" font-size="13" text-anchor="middle">new ranking</text>
+  <rect x="560.0" y="50.0" width="140.0" height="36.0" fill="#f7f4ec" stroke="#7a2340" stroke-width="1.4"/>
+  <text x="574.0" y="73.0" fill="#6b665c" font-size="12" text-anchor="start">1</text>
+  <text x="630.0" y="73.0" fill="#7a2340" font-size="15" text-anchor="middle">B</text>
+  <rect x="560.0" y="98.0" width="140.0" height="36.0" fill="#f7f4ec" stroke="#7a2340" stroke-width="1.4"/>
+  <text x="574.0" y="121.0" fill="#6b665c" font-size="12" text-anchor="start">2</text>
+  <text x="630.0" y="121.0" fill="#7a2340" font-size="15" text-anchor="middle">E</text>
+  <rect x="560.0" y="146.0" width="140.0" height="36.0" fill="#f7f4ec" stroke="#7a2340" stroke-width="1.4"/>
+  <text x="574.0" y="169.0" fill="#6b665c" font-size="12" text-anchor="start">3</text>
+  <text x="630.0" y="169.0" fill="#7a2340" font-size="15" text-anchor="middle">A</text>
+  <rect x="560.0" y="194.0" width="140.0" height="36.0" fill="#f7f4ec" stroke="#7a2340" stroke-width="1.4"/>
+  <text x="574.0" y="217.0" fill="#6b665c" font-size="12" text-anchor="start">4</text>
+  <text x="630.0" y="217.0" fill="#7a2340" font-size="15" text-anchor="middle">F</text>
+  <text x="370.0" y="34.0" fill="#1c1a17" font-size="13" text-anchor="middle">what the member sees</text>
+  <rect x="290.0" y="50.0" width="160.0" height="36.0" fill="#efe9dc" stroke="#1c1a17" stroke-width="1.4"/>
+  <text x="304.0" y="73.0" fill="#6b665c" font-size="12" text-anchor="start">1</text>
+  <text x="350.0" y="73.0" fill="#1c1a17" font-size="15" text-anchor="middle">A</text>
+  <text x="440.0" y="73.0" fill="#1c1a17" font-size="12" text-anchor="end">old</text>
+  <rect x="290.0" y="98.0" width="160.0" height="36.0" fill="#f1e1e6" stroke="#7a2340" stroke-width="1.4"/>
+  <text x="304.0" y="121.0" fill="#6b665c" font-size="12" text-anchor="start">2</text>
+  <text x="350.0" y="121.0" fill="#7a2340" font-size="15" text-anchor="middle">B</text>
+  <text x="440.0" y="121.0" fill="#7a2340" font-size="12" text-anchor="end">new</text>
+  <text x="460.0" y="121.0" fill="#7a2340" font-size="12" text-anchor="start">clicked</text>
+  <rect x="290.0" y="146.0" width="160.0" height="36.0" fill="#f1e1e6" stroke="#7a2340" stroke-width="1.4"/>
+  <text x="304.0" y="169.0" fill="#6b665c" font-size="12" text-anchor="start">3</text>
+  <text x="350.0" y="169.0" fill="#7a2340" font-size="15" text-anchor="middle">E</text>
+  <text x="440.0" y="169.0" fill="#7a2340" font-size="12" text-anchor="end">new</text>
+  <text x="460.0" y="169.0" fill="#7a2340" font-size="12" text-anchor="start">clicked</text>
+  <rect x="290.0" y="194.0" width="160.0" height="36.0" fill="#efe9dc" stroke="#1c1a17" stroke-width="1.4"/>
+  <text x="304.0" y="217.0" fill="#6b665c" font-size="12" text-anchor="start">4</text>
+  <text x="350.0" y="217.0" fill="#1c1a17" font-size="15" text-anchor="middle">C</text>
+  <text x="440.0" y="217.0" fill="#1c1a17" font-size="12" text-anchor="end">old</text>
+  <path d="M286.0 144.0 L454.0 144.0" fill="none" stroke="#8a8478" stroke-width="1" stroke-dasharray="3 3" stroke-linejoin="round"/>
+  <text x="280.0" y="96.0" fill="#6b665c" font-size="12" text-anchor="end">round 1</text>
+  <text x="280.0" y="192.0" fill="#6b665c" font-size="12" text-anchor="end">round 2</text>
+  <text x="370.0" y="268.0" fill="#1c1a17" font-size="12" text-anchor="middle">Round 1: the coin says old first. A, then B.</text>
+  <text x="370.0" y="288.0" fill="#1c1a17" font-size="12" text-anchor="middle">Round 2: the coin says new first. B is taken, so E; then old picks C.</text>
+  <text x="370.0" y="312.0" fill="#7a2340" font-size="12" text-anchor="middle">Two clicks for the new ranking, none for the old: this search goes to new.</text>
+</svg>

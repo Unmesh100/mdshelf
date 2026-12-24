@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="350" viewBox="0 0 720 350" font-family="ui-monospace, Menlo, monospace" font-size="13">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#0f5c73" stroke-width="1.6"/></marker></defs>
+  <rect width="720" height="350" fill="#f7f4ec"/>
+  <rect x="110.0" y="120.0" width="500.0" height="50.0" rx="0" fill="#d6e7ec" stroke="none" stroke-width="0"/>
+  <text x="360.0" y="150.0" fill="#0f5c73" text-anchor="middle" font-size="13">Sunday the 31st: 25 hours</text>
+  <path d="M50.0 120.0L690.0 120.0" fill="none" stroke="#1c1a17" stroke-width="1.4"/>
+  <path d="M50.0 170.0L690.0 170.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="50.0" y="112.0" fill="#1c1a17" text-anchor="start" font-size="12">London</text>
+  <text x="50.0" y="190.0" fill="#6b665c" text-anchor="start" font-size="12">UTC</text>
+  <path d="M110.0 120.0L110.0 70.0" fill="none" stroke="#1c1a17" stroke-width="1.4"/>
+  <text x="114.0" y="50.0" fill="#1c1a17" text-anchor="end" font-size="12">first midnight</text>
+  <text x="114.0" y="64.0" fill="#1c1a17" text-anchor="end" font-size="12">00:00</text>
+  <path d="M130.0 120.0L130.0 36.0" fill="none" stroke="#0f5c73" stroke-width="1.4"/>
+  <text x="126.0" y="16.0" fill="#0f5c73" text-anchor="start" font-size="12">form closes: 01:00</text>
+  <text x="126.0" y="30.0" fill="#0f5c73" text-anchor="start" font-size="12"></text>
+  <path d="M150.0 120.0L150.0 90.0" fill="none" stroke="#6b665c" stroke-width="1.4"/>
+  <text x="156.0" y="70.0" fill="#6b665c" text-anchor="start" font-size="12">clocks go back</text>
+  <text x="156.0" y="84.0" fill="#6b665c" text-anchor="start" font-size="12">02:00 to 01:00</text>
+  <path d="M590.0 120.0L590.0 36.0" fill="none" stroke="#0f5c73" stroke-width="1.4"/>
+  <text x="594.0" y="16.0" fill="#0f5c73" text-anchor="end" font-size="12">form closes again: 23:00</text>
+  <text x="594.0" y="30.0" fill="#0f5c73" text-anchor="end" font-size="12"></text>
+  <path d="M610.0 120.0L610.0 90.0" fill="none" stroke="#1c1a17" stroke-width="1.4"/>
+  <text x="608.0" y="70.0" fill="#1c1a17" text-anchor="start" font-size="12">last</text>
+  <text x="608.0" y="84.0" fill="#1c1a17" text-anchor="start" font-size="12">midnight</text>
+  <path d="M110.0 170.0L110.0 176.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="116.0" y="204.0" fill="#6b665c" text-anchor="end" font-size="12">23:00</text>
+  <path d="M150.0 170.0L150.0 176.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <path d="M370.0 170.0L370.0 176.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="370.0" y="204.0" fill="#6b665c" text-anchor="middle" font-size="12">12:00</text>
+  <path d="M610.0 170.0L610.0 176.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="610.0" y="204.0" fill="#6b665c" text-anchor="middle" font-size="12">00:00</text>
+  <text x="370.0" y="190.0" fill="#6b665c" text-anchor="start" font-size="13"></text>
+  <path d="M130.0 170.0L130.0 230.0" fill="none" stroke="#0f5c73" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <text x="136.0" y="240.0" fill="#0f5c73" text-anchor="start" font-size="12">stored as 00:00 UTC on the 31st, an hour</text>
+  <text x="136.0" y="256.0" fill="#0f5c73" text-anchor="start" font-size="12">behind the clocks on the wall</text>
+  <path d="M110.0 290.0L590.0 290.0" fill="none" stroke="#0f5c73" stroke-width="1.4"/>
+  <path d="M110.0 284.0L110.0 296.0" fill="none" stroke="#0f5c73" stroke-width="1.4"/>
+  <path d="M590.0 284.0L590.0 296.0" fill="none" stroke="#0f5c73" stroke-width="1.4"/>
+  <text x="350.0" y="282.0" fill="#0f5c73" text-anchor="middle" font-size="12">24 hours, as counted by the volunteer</text>
+  <path d="M110.0 320.0L610.0 320.0" fill="none" stroke="#1c1a17" stroke-width="1.4"/>
+  <path d="M110.0 314.0L110.0 326.0" fill="none" stroke="#1c1a17" stroke-width="1.4"/>
+  <path d="M610.0 314.0L610.0 326.0" fill="none" stroke="#1c1a17" stroke-width="1.4"/>
+  <text x="360.0" y="340.0" fill="#1c1a17" text-anchor="middle" font-size="12">25 hours, as lived in London</text>
+</svg>

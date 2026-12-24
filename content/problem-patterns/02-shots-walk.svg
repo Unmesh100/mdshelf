@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="246" viewBox="0 0 760 246" font-family="ui-monospace, Menlo, monospace" font-size="14">
+  <rect width="760" height="246" fill="#f7f4ec"/>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2a43c4"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8a8478"/></marker></defs>
+  <rect x="74" y="34" width="48" height="32" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="98" y="55" fill="#1c1a17" font-size="14" text-anchor="middle">H</text>
+  <rect x="122" y="34" width="48" height="32" fill="#ebe6da" stroke="#8a8478" stroke-width="1"/>
+  <text x="146" y="55" fill="#6b665c" font-size="14" text-anchor="middle">c</text>
+  <rect x="170" y="34" width="48" height="32" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="194" y="55" fill="#1c1a17" font-size="14" text-anchor="middle">H</text>
+  <rect x="218" y="34" width="48" height="32" fill="#ebe6da" stroke="#8a8478" stroke-width="1"/>
+  <text x="242" y="55" fill="#6b665c" font-size="14" text-anchor="middle">g</text>
+  <rect x="266" y="34" width="48" height="32" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="290" y="55" fill="#1c1a17" font-size="14" text-anchor="middle">F</text>
+  <rect x="314" y="34" width="48" height="32" fill="#ebe6da" stroke="#8a8478" stroke-width="1"/>
+  <text x="338" y="55" fill="#6b665c" font-size="14" text-anchor="middle">c</text>
+  <rect x="362" y="34" width="48" height="32" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="386" y="55" fill="#1c1a17" font-size="14" text-anchor="middle">F</text>
+  <rect x="410" y="34" width="48" height="32" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="434" y="55" fill="#1c1a17" font-size="14" text-anchor="middle">S</text>
+  <rect x="458" y="34" width="48" height="32" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="482" y="55" fill="#1c1a17" font-size="14" text-anchor="middle">H</text>
+  <rect x="506" y="34" width="48" height="32" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="530" y="55" fill="#1c1a17" font-size="14" text-anchor="middle">F</text>
+  <rect x="554" y="34" width="48" height="32" fill="#ebe6da" stroke="#8a8478" stroke-width="1"/>
+  <text x="578" y="55" fill="#6b665c" font-size="14" text-anchor="middle">g</text>
+  <rect x="602" y="34" width="48" height="32" fill="#ebe6da" stroke="#8a8478" stroke-width="1"/>
+  <text x="626" y="55" fill="#6b665c" font-size="14" text-anchor="middle">c</text>
+  <rect x="650" y="34" width="48" height="32" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="674" y="55" fill="#1c1a17" font-size="14" text-anchor="middle">S</text>
+  <text x="98" y="24" fill="#6b665c" font-size="12" text-anchor="middle">0</text>
+  <text x="146" y="24" fill="#6b665c" font-size="12" text-anchor="middle">1</text>
+  <text x="194" y="24" fill="#6b665c" font-size="12" text-anchor="middle">2</text>
+  <text x="242" y="24" fill="#6b665c" font-size="12" text-anchor="middle">3</text>
+  <text x="290" y="24" fill="#6b665c" font-size="12" text-anchor="middle">4</text>
+  <text x="338" y="24" fill="#6b665c" font-size="12" text-anchor="middle">5</text>
+  <text x="386" y="24" fill="#6b665c" font-size="12" text-anchor="middle">6</text>
+  <text x="434" y="24" fill="#6b665c" font-size="12" text-anchor="middle">7</text>
+  <text x="482" y="24" fill="#6b665c" font-size="12" text-anchor="middle">8</text>
+  <text x="530" y="24" fill="#6b665c" font-size="12" text-anchor="middle">9</text>
+  <text x="578" y="24" fill="#6b665c" font-size="12" text-anchor="middle">10</text>
+  <text x="626" y="24" fill="#6b665c" font-size="12" text-anchor="middle">11</text>
+  <text x="674" y="24" fill="#6b665c" font-size="12" text-anchor="middle">12</text>
+  <line x1="98" y1="92" x2="434" y2="92" stroke="#8a8478" stroke-width="2" marker-end="url(#m)"/>
+  <line x1="434" y1="114" x2="194" y2="114" stroke="#2a43c4" stroke-width="2.5" marker-end="url(#a)"/>
+  <text x="184" y="119" fill="#1c1a17" font-size="13" text-anchor="end">2 to 7, six shots</text>
+  <text x="58" y="97" fill="#6b665c" font-size="12" text-anchor="end">scan</text>
+  <line x1="242" y1="160" x2="674" y2="160" stroke="#8a8478" stroke-width="2" marker-end="url(#m)"/>
+  <line x1="674" y1="182" x2="482" y2="182" stroke="#2a43c4" stroke-width="2.5" marker-end="url(#a)"/>
+  <text x="472" y="187" fill="#1c1a17" font-size="13" text-anchor="end">8 to 12, five shots</text>
+  <text x="58" y="165" fill="#6b665c" font-size="12" text-anchor="end">scan</text>
+  <text x="74" y="226" fill="#6b665c" font-size="13" text-anchor="start">H harbour, F ferry, S sunset; grey arrows scan forwards, blue arrows walk back</text>
+</svg>

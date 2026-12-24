@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="440" viewBox="0 0 720 440" font-family="ui-monospace, Menlo, monospace" font-size="13">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#0f5c73" stroke-width="1.6"/></marker></defs>
+  <rect width="720" height="440" fill="#f7f4ec"/>
+  <rect x="314.0" y="76.0" width="64.0" height="332.0" rx="0" fill="#d6e7ec" stroke="none" stroke-width="0"/>
+  <text x="282.0" y="96.0" fill="#1c1a17" text-anchor="middle" font-size="12">one</text>
+  <text x="282.0" y="112.0" fill="#1c1a17" text-anchor="middle" font-size="12">database</text>
+  <text x="346.0" y="96.0" fill="#0f5c73" text-anchor="middle" font-size="12">row per</text>
+  <text x="346.0" y="112.0" fill="#0f5c73" text-anchor="middle" font-size="12">tool+day</text>
+  <text x="410.0" y="96.0" fill="#1c1a17" text-anchor="middle" font-size="12">grid</text>
+  <text x="410.0" y="112.0" fill="#1c1a17" text-anchor="middle" font-size="12">index</text>
+  <text x="474.0" y="96.0" fill="#1c1a17" text-anchor="middle" font-size="12">notice</text>
+  <text x="474.0" y="112.0" fill="#1c1a17" text-anchor="middle" font-size="12">job</text>
+  <text x="538.0" y="96.0" fill="#1c1a17" text-anchor="middle" font-size="12">loan</text>
+  <text x="538.0" y="112.0" fill="#1c1a17" text-anchor="middle" font-size="12">status</text>
+  <text x="602.0" y="96.0" fill="#1c1a17" text-anchor="middle" font-size="12">nightly</text>
+  <text x="602.0" y="112.0" fill="#1c1a17" text-anchor="middle" font-size="12">delete</text>
+  <text x="666.0" y="96.0" fill="#1c1a17" text-anchor="middle" font-size="12">search</text>
+  <text x="666.0" y="112.0" fill="#1c1a17" text-anchor="middle" font-size="12">server</text>
+  <path d="M20.0 130.0L698.0 130.0" fill="none" stroke="#ddd8ca" stroke-width="1"/>
+  <text x="238.0" y="150.0" fill="#1c1a17" text-anchor="end" font-size="12">one city</text>
+  <circle cx="282.0" cy="145.0" r="6" fill="#1c1a17" stroke="#1c1a17" stroke-width="1.5"/>
+  <path d="M20.0 160.0L698.0 160.0" fill="none" stroke="#ddd8ca" stroke-width="1"/>
+  <text x="238.0" y="180.0" fill="#1c1a17" text-anchor="end" font-size="12">50,000 people</text>
+  <circle cx="282.0" cy="175.0" r="6" fill="#1c1a17" stroke="#1c1a17" stroke-width="1.5"/>
+  <path d="M20.0 190.0L698.0 190.0" fill="none" stroke="#ddd8ca" stroke-width="1"/>
+  <text x="238.0" y="210.0" fill="#0f5c73" text-anchor="end" font-size="12">whole days</text>
+  <circle cx="346.0" cy="205.0" r="6" fill="#0f5c73" stroke="#0f5c73" stroke-width="1.5"/>
+  <path d="M20.0 220.0L698.0 220.0" fill="none" stroke="#ddd8ca" stroke-width="1"/>
+  <text x="238.0" y="240.0" fill="#0f5c73" text-anchor="end" font-size="12">each tool is a single thing</text>
+  <circle cx="346.0" cy="235.0" r="6" fill="#0f5c73" stroke="#0f5c73" stroke-width="1.5"/>
+  <path d="M20.0 250.0L698.0 250.0" fill="none" stroke="#ddd8ca" stroke-width="1"/>
+  <text x="238.0" y="270.0" fill="#1c1a17" text-anchor="end" font-size="12">no payments</text>
+  <circle cx="538.0" cy="265.0" r="6" fill="#1c1a17" stroke="#1c1a17" stroke-width="1.5"/>
+  <path d="M20.0 280.0L698.0 280.0" fill="none" stroke="#ddd8ca" stroke-width="1"/>
+  <text x="238.0" y="300.0" fill="#1c1a17" text-anchor="end" font-size="12">search within 2 km</text>
+  <circle cx="410.0" cy="295.0" r="6" fill="#1c1a17" stroke="#1c1a17" stroke-width="1.5"/>
+  <path d="M20.0 310.0L698.0 310.0" fill="none" stroke="#ddd8ca" stroke-width="1"/>
+  <text x="238.0" y="330.0" fill="#1c1a17" text-anchor="end" font-size="12">approximate locations</text>
+  <circle cx="410.0" cy="325.0" r="6" fill="#1c1a17" stroke="#1c1a17" stroke-width="1.5"/>
+  <path d="M20.0 340.0L698.0 340.0" fill="none" stroke="#ddd8ca" stroke-width="1"/>
+  <text x="238.0" y="360.0" fill="#1c1a17" text-anchor="end" font-size="12">notify within 1 minute</text>
+  <circle cx="474.0" cy="355.0" r="6" fill="#1c1a17" stroke="#1c1a17" stroke-width="1.5"/>
+  <path d="M20.0 370.0L698.0 370.0" fill="none" stroke="#ddd8ca" stroke-width="1"/>
+  <text x="238.0" y="390.0" fill="#1c1a17" text-anchor="end" font-size="12">loans kept 1 year</text>
+  <circle cx="602.0" cy="385.0" r="6" fill="#1c1a17" stroke="#1c1a17" stroke-width="1.5"/>
+  <path d="M20.0 400.0L698.0 400.0" fill="none" stroke="#ddd8ca" stroke-width="1"/>
+  <text x="20.0" y="40.0" fill="#6b665c" text-anchor="start" font-size="12">lines of the sheet, down</text>
+  <text x="20.0" y="58.0" fill="#6b665c" text-anchor="start" font-size="12">decisions, across</text>
+  <text x="346.0" y="424.0" fill="#0f5c73" text-anchor="middle" font-size="12">two changes meet here</text>
+  <text x="704.0" y="424.0" fill="#6b665c" text-anchor="end" font-size="12">rests on nothing</text>
+</svg>

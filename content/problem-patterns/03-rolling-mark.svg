@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="300" viewBox="0 0 760 300" font-family="ui-monospace, Menlo, monospace" font-size="14">
+<rect width="760" height="300" fill="#f7f4ec"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#2a43c4" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+<rect x="62" y="42" width="58" height="54" fill="none" stroke="#8a8478" stroke-width="1.4" />
+<text x="91" y="66" font-size="16" fill="#1c1a17" text-anchor="middle" >K</text>
+<text x="91" y="84" font-size="12" fill="#6b665c" text-anchor="middle" >1</text>
+<text x="91" y="32" font-size="12" fill="#6b665c" text-anchor="middle" >0</text>
+<rect x="120" y="42" width="58" height="54" fill="none" stroke="#8a8478" stroke-width="1.4" />
+<text x="149" y="66" font-size="16" fill="#1c1a17" text-anchor="middle" >P</text>
+<text x="149" y="84" font-size="12" fill="#6b665c" text-anchor="middle" >2</text>
+<text x="149" y="32" font-size="12" fill="#6b665c" text-anchor="middle" >1</text>
+<rect x="178" y="42" width="58" height="54" fill="none" stroke="#8a8478" stroke-width="1.4" />
+<text x="207" y="66" font-size="16" fill="#1c1a17" text-anchor="middle" >K</text>
+<text x="207" y="84" font-size="12" fill="#6b665c" text-anchor="middle" >1</text>
+<text x="207" y="32" font-size="12" fill="#6b665c" text-anchor="middle" >2</text>
+<rect x="236" y="42" width="58" height="54" fill="none" stroke="#8a8478" stroke-width="1.4" />
+<text x="265" y="66" font-size="16" fill="#1c1a17" text-anchor="middle" >T</text>
+<text x="265" y="84" font-size="12" fill="#6b665c" text-anchor="middle" >3</text>
+<text x="265" y="32" font-size="12" fill="#6b665c" text-anchor="middle" >3</text>
+<rect x="294" y="42" width="58" height="54" fill="none" stroke="#8a8478" stroke-width="1.4" />
+<text x="323" y="66" font-size="16" fill="#1c1a17" text-anchor="middle" >P</text>
+<text x="323" y="84" font-size="12" fill="#6b665c" text-anchor="middle" >2</text>
+<text x="323" y="32" font-size="12" fill="#6b665c" text-anchor="middle" >4</text>
+<rect x="352" y="42" width="58" height="54" fill="none" stroke="#8a8478" stroke-width="1.4" />
+<text x="381" y="66" font-size="16" fill="#1c1a17" text-anchor="middle" >K</text>
+<text x="381" y="84" font-size="12" fill="#6b665c" text-anchor="middle" >1</text>
+<text x="381" y="32" font-size="12" fill="#6b665c" text-anchor="middle" >5</text>
+<rect x="410" y="42" width="58" height="54" fill="none" stroke="#8a8478" stroke-width="1.4" />
+<text x="439" y="66" font-size="16" fill="#1c1a17" text-anchor="middle" >P</text>
+<text x="439" y="84" font-size="12" fill="#6b665c" text-anchor="middle" >2</text>
+<text x="439" y="32" font-size="12" fill="#6b665c" text-anchor="middle" >6</text>
+<rect x="468" y="42" width="58" height="54" fill="none" stroke="#8a8478" stroke-width="1.4" />
+<text x="497" y="66" font-size="16" fill="#1c1a17" text-anchor="middle" >K</text>
+<text x="497" y="84" font-size="12" fill="#6b665c" text-anchor="middle" >1</text>
+<text x="497" y="32" font-size="12" fill="#6b665c" text-anchor="middle" >7</text>
+<rect x="526" y="42" width="58" height="54" fill="none" stroke="#8a8478" stroke-width="1.4" />
+<text x="555" y="66" font-size="16" fill="#1c1a17" text-anchor="middle" >T</text>
+<text x="555" y="84" font-size="12" fill="#6b665c" text-anchor="middle" >3</text>
+<text x="555" y="32" font-size="12" fill="#6b665c" text-anchor="middle" >8</text>
+<rect x="584" y="42" width="58" height="54" fill="none" stroke="#8a8478" stroke-width="1.4" />
+<text x="613" y="66" font-size="16" fill="#1c1a17" text-anchor="middle" >K</text>
+<text x="613" y="84" font-size="12" fill="#6b665c" text-anchor="middle" >1</text>
+<text x="613" y="32" font-size="12" fill="#6b665c" text-anchor="middle" >9</text>
+<rect x="642" y="42" width="58" height="54" fill="none" stroke="#8a8478" stroke-width="1.4" />
+<text x="671" y="66" font-size="16" fill="#1c1a17" text-anchor="middle" >K</text>
+<text x="671" y="84" font-size="12" fill="#6b665c" text-anchor="middle" >1</text>
+<text x="671" y="32" font-size="12" fill="#6b665c" text-anchor="middle" >10</text>
+<rect x="66" y="46" width="224" height="46" fill="none" stroke="#8a8478" stroke-width="2.2" stroke-dasharray="6 4"/>
+<rect x="121" y="43" width="230" height="52" fill="none" stroke="#2a43c4" stroke-width="2.4" />
+<text x="91" y="114" font-size="12" fill="#6b665c" text-anchor="middle" >leaves</text>
+<text x="323" y="114" font-size="12" fill="#2a43c4" text-anchor="middle" >enters</text>
+<text x="150" y="146" font-size="17" fill="#2a43c4" text-anchor="end" font-weight="700">1213</text>
+<text x="180" y="146" font-size="13" fill="#1c1a17" text-anchor="start" >KPKT, the block at 0</text>
+<text x="150" y="172" font-size="17" fill="#1c1a17" text-anchor="end" font-weight="700">213</text>
+<text x="180" y="172" font-size="13" fill="#1c1a17" text-anchor="start" >take away 1 x 1000, the K that leaves</text>
+<text x="150" y="198" font-size="17" fill="#1c1a17" text-anchor="end" font-weight="700">2130</text>
+<text x="180" y="198" font-size="13" fill="#1c1a17" text-anchor="start" >times 10: everything moves one place up</text>
+<text x="150" y="224" font-size="17" fill="#2a43c4" text-anchor="end" font-weight="700">2132</text>
+<text x="180" y="224" font-size="13" fill="#1c1a17" text-anchor="start" >add 2, the P that enters: PKTP, the block at 1</text>
+<text x="62" y="270" font-size="13" fill="#6b665c" text-anchor="start" >the block at 5 gives 1213 again, so compare rows 0 to 3 with rows 5 to 8: they agree</text>
+</svg>

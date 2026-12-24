@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="390" viewBox="0 0 740 390" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#bf4f1f" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="390" fill="#f7f4ec"/>
+<text x="134.4" y="24" fill="#1c1a17" font-size="13" text-anchor="middle">16:30</text>
+<text x="357.6" y="24" fill="#1c1a17" font-size="13" text-anchor="middle" font-weight="bold">18:00</text>
+<text x="630.4" y="24" fill="#1c1a17" font-size="13" text-anchor="middle">19:50</text>
+<path d="M357.6 32V68M357.6 176V250M357.6 306V332" fill="none" stroke="#8a8478" stroke-width="1.2" stroke-dasharray="4 4"/>
+<text x="60" y="56" fill="#bf4f1f" font-size="13" text-anchor="start" font-weight="bold">cut where the band changes</text>
+<rect x="134.4" y="68" width="223.2" height="74" rx="4" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+<rect x="357.6" y="68" width="272.8" height="74" rx="4" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="246" y="90" fill="#1c1a17" font-size="12" text-anchor="middle">day band, 90 min</text>
+<text x="246" y="108" fill="#6b665c" font-size="12" text-anchor="middle">20 free, own cap</text>
+<text x="246" y="128" fill="#bf4f1f" font-size="13" text-anchor="middle">2 h x 3.00</text>
+<text x="494" y="90" fill="#1c1a17" font-size="12" text-anchor="middle">evening band, 110 min</text>
+<text x="494" y="108" fill="#6b665c" font-size="12" text-anchor="middle">20 free again, own cap again</text>
+<text x="494" y="128" fill="#bf4f1f" font-size="13" text-anchor="middle">2 h x 1.00</text>
+<text x="134.4" y="164" fill="#6b665c" font-size="12" text-anchor="start">right here by luck: 8.00. For 17:45 to 18:20 it charges nothing.</text>
+<text x="60" y="206" fill="#bf4f1f" font-size="13" text-anchor="start" font-weight="bold">walk the stay in hours</text>
+<rect x="118.4" y="218" width="528" height="116" rx="6" fill="none" stroke="#bf4f1f" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="128.4" y="236" fill="#6b665c" font-size="12" text-anchor="start">one free period, one cap</text>
+<rect x="134.4" y="250" width="148.8" height="56" rx="4" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="208.8" y="272" fill="#6b665c" font-size="12" text-anchor="middle">hour 1</text>
+<text x="208.8" y="294" fill="#bf4f1f" font-size="14" text-anchor="middle" font-weight="bold">3.00</text>
+<text x="134.4" y="326" fill="#1c1a17" font-size="12" text-anchor="start">16:30</text>
+<rect x="283.2" y="250" width="148.8" height="56" rx="4" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="357.6" y="272" fill="#6b665c" font-size="12" text-anchor="middle">hour 2</text>
+<text x="357.6" y="294" fill="#bf4f1f" font-size="14" text-anchor="middle" font-weight="bold">3.00</text>
+<text x="283.2" y="326" fill="#1c1a17" font-size="12" text-anchor="start">17:30</text>
+<rect x="432" y="250" width="148.8" height="56" rx="4" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="506.4" y="272" fill="#6b665c" font-size="12" text-anchor="middle">hour 3</text>
+<text x="506.4" y="294" fill="#bf4f1f" font-size="14" text-anchor="middle" font-weight="bold">1.00</text>
+<text x="432" y="326" fill="#1c1a17" font-size="12" text-anchor="start">18:30</text>
+<rect x="580.8" y="250" width="49.6" height="56" rx="4" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="605.6" y="272" fill="#6b665c" font-size="12" text-anchor="middle">hour 4</text>
+<text x="605.6" y="294" fill="#bf4f1f" font-size="14" text-anchor="middle" font-weight="bold">1.00</text>
+<text x="580.8" y="326" fill="#1c1a17" font-size="12" text-anchor="start">19:30</text>
+<text x="134.4" y="366" fill="#6b665c" font-size="12" text-anchor="start">each hour is priced by the moment it begins: 8.00</text>
+</svg>
