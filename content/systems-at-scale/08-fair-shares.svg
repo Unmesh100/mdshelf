@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="300" viewBox="0 0 720 300" font-family="ui-monospace, Menlo, monospace" font-size="13" text-anchor="middle">
+  <rect width="720" height="300" fill="#f7f4ec"/>
+  <rect x="110.0" y="228.0" width="90.0" height="22.0" rx="0" fill="#d6e7ec" stroke="#d6e7ec" stroke-width="1.2"/>
+  <rect x="110.0" y="228.0" width="90.0" height="22.0" rx="0" fill="none" stroke="#1c1a17" stroke-width="1.4"/>
+  <text x="155.0" y="270.0" fill="#1c1a17" font-size="12">A wants 10</text>
+  <text x="155.0" y="244.0" fill="#0f5c73" font-size="13">10</text>
+  <rect x="250.0" y="184.0" width="90.0" height="66.0" rx="0" fill="#d6e7ec" stroke="#d6e7ec" stroke-width="1.2"/>
+  <rect x="250.0" y="184.0" width="90.0" height="66.0" rx="0" fill="none" stroke="#1c1a17" stroke-width="1.4"/>
+  <text x="295.0" y="270.0" fill="#1c1a17" font-size="12">B wants 30</text>
+  <text x="295.0" y="222.0" fill="#0f5c73" font-size="13">30</text>
+  <rect x="390.0" y="184.0" width="90.0" height="66.0" rx="0" fill="#d6e7ec" stroke="#d6e7ec" stroke-width="1.2"/>
+  <rect x="390.0" y="140.0" width="90.0" height="110.0" rx="0" fill="none" stroke="#8a8478" stroke-width="1.4"/>
+  <text x="435.0" y="270.0" fill="#1c1a17" font-size="12">C wants 50</text>
+  <text x="435.0" y="222.0" fill="#0f5c73" font-size="13">30</text>
+  <rect x="530.0" y="184.0" width="90.0" height="66.0" rx="0" fill="#d6e7ec" stroke="#d6e7ec" stroke-width="1.2"/>
+  <rect x="530.0" y="52.0" width="90.0" height="198.0" rx="0" fill="none" stroke="#8a8478" stroke-width="1.4"/>
+  <text x="575.0" y="270.0" fill="#1c1a17" font-size="12">D wants 90</text>
+  <text x="575.0" y="222.0" fill="#0f5c73" font-size="13">30</text>
+  <path d="M80 184.0H640" fill="none" stroke="#0f5c73" stroke-width="1.6" stroke-dasharray="6 4"/>
+  <text x="650.0" y="188.0" fill="#0f5c73" font-size="12" text-anchor="start">level 30</text>
+  <text x="360.0" y="28.0" fill="#1c1a17" font-size="13">100 units to divide</text>
+  <text x="360.0" y="290.0" fill="#6b665c" font-size="12">10 + 30 + 30 + 30 = 100</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="330" viewBox="0 0 720 330" font-family="ui-monospace, Menlo, monospace" font-size="13" text-anchor="middle">
+  <rect width="720" height="330" fill="#f7f4ec"/>
+  <path d="M40 50V260H700" fill="none" stroke="#1c1a17" stroke-width="1.2"/>
+  <path d="M91.6 260.0L91.6 259.7L98.4 259.3L105.3 258.3L112.2 256.2L119.1 252.3L125.9 246.0L132.8 236.4L139.7 223.0L146.6 205.9L153.4 187.5L160.3 169.8L167.2 153.8L174.1 142.1L180.9 138.4L187.8 142.8L194.7 152.2L201.6 165.6L208.4 182.6L215.3 200.3L222.2 215.9L229.1 228.7L235.9 239.1L242.8 246.8L249.7 252.0L256.6 255.3L263.4 257.4L270.3 258.6L277.2 259.3L284.1 259.7L290.9 259.8L290.9 260.0" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.6"/>
+  <text x="150.9" y="128.4" fill="#0f5c73" font-size="12">ordinary peak</text>
+  <path d="M139.7 260.0L139.7 259.8L146.6 259.5L153.4 258.9L160.3 257.9L167.2 256.1L174.1 253.0L180.9 248.5L187.8 242.2L194.7 233.4L201.6 222.4L208.4 210.0L215.3 197.2L222.2 183.9L229.1 171.5L235.9 163.0L242.8 158.9L249.7 158.1L256.6 160.8L263.4 168.5L270.3 179.5L277.2 191.3L284.1 203.2L290.9 215.2L297.8 226.3L304.7 235.3L311.6 242.4L318.4 248.0L325.3 252.2L332.2 255.0L339.1 256.9L345.9 258.2L352.8 259.0L359.7 259.4L366.6 259.7L373.4 259.8L373.4 260.0" fill="none" stroke="#1c1a17" stroke-width="1.6" stroke-dasharray="5 3"/>
+  <text x="287.0" y="100.1" fill="#1c1a17" font-size="12" text-anchor="end">280 paying apps</text>
+  <path d="M428.4 260.0L428.4 259.9L435.3 259.7L442.2 259.5L449.1 259.2L455.9 258.6L462.8 257.6L469.7 256.2L476.6 254.2L483.4 251.3L490.3 247.5L497.2 242.5L504.1 236.3L510.9 229.0L517.8 220.6L524.7 211.5L531.6 202.3L538.4 193.3L545.3 185.4L552.2 179.1L559.1 174.9L565.9 173.2L572.8 174.2L579.7 177.8L586.6 183.6L593.4 191.2L600.3 199.9L607.2 209.1L614.1 218.1L620.9 226.6L627.8 234.2L634.7 240.7L641.6 245.9L648.4 250.1L655.3 253.2L662.2 255.5L669.1 257.1L675.9 258.2L682.8 258.9L689.7 259.4L696.6 259.6L703.4 259.8L703.4 260.0" fill="#ecd9cd" stroke="#b4552d" stroke-width="1.6"/>
+  <text x="565.9" y="163.2" fill="#b4552d" font-size="12">first morning of term</text>
+  <path d="M293.0 40V260" fill="none" stroke="#1c1a17" stroke-width="1.2" stroke-dasharray="2 3"/>
+  <text x="293.0" y="32.0" fill="#1c1a17" font-size="12">safe: 11,200</text>
+  <path d="M425.0 40V260" fill="none" stroke="#1c1a17" stroke-width="1.2" stroke-dasharray="2 3"/>
+  <text x="425.0" y="32.0" fill="#1c1a17" font-size="12">all it can do: 16,000</text>
+  <path d="M95.0 260v5" fill="none" stroke="#1c1a17" stroke-width="1.2"/>
+  <text x="95.0" y="280.0" fill="#6b665c" font-size="12">4,000</text>
+  <path d="M205.0 260v5" fill="none" stroke="#1c1a17" stroke-width="1.2"/>
+  <text x="205.0" y="280.0" fill="#6b665c" font-size="12">8,000</text>
+  <path d="M315.0 260v5" fill="none" stroke="#1c1a17" stroke-width="1.2"/>
+  <text x="315.0" y="280.0" fill="#6b665c" font-size="12">12,000</text>
+  <path d="M425.0 260v5" fill="none" stroke="#1c1a17" stroke-width="1.2"/>
+  <text x="425.0" y="280.0" fill="#6b665c" font-size="12">16,000</text>
+  <path d="M535.0 260v5" fill="none" stroke="#1c1a17" stroke-width="1.2"/>
+  <text x="535.0" y="280.0" fill="#6b665c" font-size="12">20,000</text>
+  <path d="M645.0 260v5" fill="none" stroke="#1c1a17" stroke-width="1.2"/>
+  <text x="645.0" y="280.0" fill="#6b665c" font-size="12">24,000</text>
+  <text x="370.0" y="304.0" fill="#6b665c" font-size="12">units a second wanted at a busy moment</text>
+  <text x="24" y="155" fill="#6b665c" font-size="12" transform="rotate(-90 24 155)">how likely</text>
+</svg>

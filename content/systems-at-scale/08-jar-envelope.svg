@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="340" viewBox="0 0 720 340" font-family="ui-monospace, Menlo, monospace" font-size="13" text-anchor="middle">
+  <rect width="720" height="340" fill="#f7f4ec"/>
+  <path d="M60 30V280H700" fill="none" stroke="#1c1a17" stroke-width="1.2"/>
+  <text x="52.0" y="284.0" fill="#6b665c" font-size="12" text-anchor="end">0</text>
+  <path d="M60 224.4H700" fill="none" stroke="#8a8478" stroke-width="0.6" stroke-dasharray="2 4"/>
+  <text x="52.0" y="228.4" fill="#6b665c" font-size="12" text-anchor="end">200</text>
+  <path d="M60 168.9H700" fill="none" stroke="#8a8478" stroke-width="0.6" stroke-dasharray="2 4"/>
+  <text x="52.0" y="172.9" fill="#6b665c" font-size="12" text-anchor="end">400</text>
+  <path d="M60 113.3H700" fill="none" stroke="#8a8478" stroke-width="0.6" stroke-dasharray="2 4"/>
+  <text x="52.0" y="117.3" fill="#6b665c" font-size="12" text-anchor="end">600</text>
+  <path d="M60 57.8H700" fill="none" stroke="#8a8478" stroke-width="0.6" stroke-dasharray="2 4"/>
+  <text x="52.0" y="61.8" fill="#6b665c" font-size="12" text-anchor="end">800</text>
+  <path d="M60.0 224.4L700.0 57.8" fill="none" stroke="#0f5c73" stroke-width="2"/>
+  <path d="M60.0 280.0L60.0 280.0L60.0 238.3L156.0 238.3L156.0 230.0L209.3 230.0L209.3 213.3L284.0 213.3L284.0 171.7L316.0 171.7L316.0 166.1L412.0 166.1L412.0 141.1L518.7 141.1L518.7 130.0L614.7 130.0L614.7 96.7L657.3 96.7L657.3 88.3L700.0 88.3" fill="none" stroke="#1c1a17" stroke-width="1.8"/>
+  <text x="380.0" y="107.1" fill="#0f5c73" font-size="13" text-anchor="end">the most a jar allows: 200 + 10t</text>
+  <text x="540.0" y="188.3" fill="#1c1a17" font-size="13" text-anchor="start">what the app used</text>
+  <path d="M60.0 280v5" fill="none" stroke="#1c1a17" stroke-width="1.2"/>
+  <text x="60.0" y="300.0" fill="#6b665c" font-size="12">0</text>
+  <path d="M166.7 280v5" fill="none" stroke="#1c1a17" stroke-width="1.2"/>
+  <text x="166.7" y="300.0" fill="#6b665c" font-size="12">10</text>
+  <path d="M273.3 280v5" fill="none" stroke="#1c1a17" stroke-width="1.2"/>
+  <text x="273.3" y="300.0" fill="#6b665c" font-size="12">20</text>
+  <path d="M380.0 280v5" fill="none" stroke="#1c1a17" stroke-width="1.2"/>
+  <text x="380.0" y="300.0" fill="#6b665c" font-size="12">30</text>
+  <path d="M486.7 280v5" fill="none" stroke="#1c1a17" stroke-width="1.2"/>
+  <text x="486.7" y="300.0" fill="#6b665c" font-size="12">40</text>
+  <path d="M593.3 280v5" fill="none" stroke="#1c1a17" stroke-width="1.2"/>
+  <text x="593.3" y="300.0" fill="#6b665c" font-size="12">50</text>
+  <path d="M700.0 280v5" fill="none" stroke="#1c1a17" stroke-width="1.2"/>
+  <text x="700.0" y="300.0" fill="#6b665c" font-size="12">60</text>
+  <text x="380.0" y="324.0" fill="#6b665c" font-size="12">seconds since the moment you began to measure</text>
+  <text x="66.0" y="22.0" fill="#6b665c" font-size="12" text-anchor="start">units let through</text>
+</svg>

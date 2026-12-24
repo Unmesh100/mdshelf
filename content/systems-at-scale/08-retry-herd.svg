@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="350" viewBox="0 0 720 350" font-family="ui-monospace, Menlo, monospace" font-size="13" text-anchor="middle">
+  <rect width="720" height="350" fill="#f7f4ec"/>
+  <path d="M70 40V290H700" fill="none" stroke="#1c1a17" stroke-width="1.2"/>
+  <text x="62.0" y="294.0" fill="#6b665c" font-size="12" text-anchor="end">1</text>
+  <path d="M70 222.4H700" fill="none" stroke="#8a8478" stroke-width="0.6" stroke-dasharray="2 4"/>
+  <text x="62.0" y="226.4" fill="#6b665c" font-size="12" text-anchor="end">10</text>
+  <path d="M70 154.8H700" fill="none" stroke="#8a8478" stroke-width="0.6" stroke-dasharray="2 4"/>
+  <text x="62.0" y="158.8" fill="#6b665c" font-size="12" text-anchor="end">100</text>
+  <path d="M70 87.2H700" fill="none" stroke="#8a8478" stroke-width="0.6" stroke-dasharray="2 4"/>
+  <text x="62.0" y="91.2" fill="#6b665c" font-size="12" text-anchor="end">1,000</text>
+  <path d="M79.8 55.3L99.5 56.3L119.2 57.4L138.9 58.5L158.6 59.6L178.3 60.8L198.0 62.0L217.7 63.2L237.3 64.6L257.0 66.0L276.7 67.4L296.4 68.9L316.1 70.6L335.8 72.3L355.5 74.1L375.2 76.0L394.8 78.1L414.5 80.3L434.2 82.8L453.9 85.4L473.6 88.3L493.3 91.5L513.0 95.1L532.7 99.2L552.3 104.0L572.0 109.7L591.7 116.8L611.4 126.2L631.1 140.1L650.8 167.5L670.5 290.0" fill="none" stroke="#1c1a17" stroke-width="2"/>
+  <path d="M99.5 122.5L119.2 123.5L138.9 124.5L158.6 125.6L178.3 126.7L198.0 127.8L217.7 129.0L237.3 130.3L257.0 131.6L276.7 132.9L296.4 134.3L316.1 135.8L335.8 137.4L355.5 139.1L375.2 140.8L394.8 142.7L414.5 144.7L434.2 146.9L453.9 149.2L473.6 151.8L493.3 154.5L513.0 157.6L532.7 161.0L552.3 164.9L572.0 169.3L591.7 174.6L611.4 181.0L631.1 189.2L650.8 200.6L670.5 219.6L690.2 290.0" fill="none" stroke="#b4552d" stroke-width="2" stroke-dasharray="5 3"/>
+  <path d="M79.8 222.4L99.5 222.4L119.2 222.4L138.9 222.4L158.6 222.4L178.3 222.4L198.0 222.4L217.7 222.4L237.3 222.4L257.0 222.4L276.7 222.4L296.4 222.4L316.1 222.4L335.8 222.4L355.5 222.4L375.2 222.4L394.8 222.4L414.5 222.4L434.2 222.4L453.9 222.4L473.6 222.4L493.3 222.4L513.0 222.4L532.7 222.4L552.3 222.4L572.0 222.4L591.7 222.4L611.4 222.4L631.1 222.4L650.8 222.4L670.5 269.7" fill="none" stroke="#0f5c73" stroke-width="2"/>
+  <text x="365.3" y="62.8" fill="#1c1a17" font-size="12" text-anchor="start">back exactly when told</text>
+  <text x="365.3" y="133.0" fill="#b4552d" font-size="12" text-anchor="start">in whole seconds</text>
+  <text x="266.9" y="237.4" fill="#0f5c73" font-size="12" text-anchor="start">each told a different time</text>
+  <path d="M70.0 290v5" fill="none" stroke="#1c1a17" stroke-width="1.2"/>
+  <text x="70.0" y="310.0" fill="#6b665c" font-size="12">0</text>
+  <path d="M168.4 290v5" fill="none" stroke="#1c1a17" stroke-width="1.2"/>
+  <text x="168.4" y="310.0" fill="#6b665c" font-size="12">5</text>
+  <path d="M266.9 290v5" fill="none" stroke="#1c1a17" stroke-width="1.2"/>
+  <text x="266.9" y="310.0" fill="#6b665c" font-size="12">10</text>
+  <path d="M365.3 290v5" fill="none" stroke="#1c1a17" stroke-width="1.2"/>
+  <text x="365.3" y="310.0" fill="#6b665c" font-size="12">15</text>
+  <path d="M463.8 290v5" fill="none" stroke="#1c1a17" stroke-width="1.2"/>
+  <text x="463.8" y="310.0" fill="#6b665c" font-size="12">20</text>
+  <path d="M562.2 290v5" fill="none" stroke="#1c1a17" stroke-width="1.2"/>
+  <text x="562.2" y="310.0" fill="#6b665c" font-size="12">25</text>
+  <path d="M660.6 290v5" fill="none" stroke="#1c1a17" stroke-width="1.2"/>
+  <text x="660.6" y="310.0" fill="#6b665c" font-size="12">30</text>
+  <text x="385.0" y="334.0" fill="#6b665c" font-size="12">seconds after the start</text>
+  <text x="76.0" y="28.0" fill="#6b665c" font-size="12" text-anchor="start">requests in each second</text>
+</svg>

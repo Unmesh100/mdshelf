@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="300" viewBox="0 0 740 300" font-family="ui-monospace, Menlo, monospace" font-size="13" text-anchor="middle">
+  <rect width="740" height="300" fill="#f7f4ec"/>
+  <rect x="24.0" y="48.0" width="152.0" height="48.0" rx="4" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.4"/>
+  <text x="100.0" y="77.0" fill="#1c1a17" font-size="14">network edge</text>
+  <path d="M178 72h20m-6 -4l6 4l-6 4" fill="none" stroke="#1c1a17" stroke-width="1.4"/>
+  <text x="100.0" y="134.0" fill="#1c1a17" font-size="12">an address,</text>
+  <text x="100.0" y="152.0" fill="#1c1a17" font-size="12">sheer volume,</text>
+  <text x="100.0" y="170.0" fill="#1c1a17" font-size="12">paths that do</text>
+  <text x="100.0" y="188.0" fill="#1c1a17" font-size="12">not exist</text>
+  <text x="100.0" y="238.0" fill="#0f5c73" font-size="12">nothing</text>
+  <rect x="202.0" y="48.0" width="152.0" height="48.0" rx="4" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.4"/>
+  <text x="278.0" y="77.0" fill="#1c1a17" font-size="14">gateway</text>
+  <path d="M356 72h20m-6 -4l6 4l-6 4" fill="none" stroke="#1c1a17" stroke-width="1.4"/>
+  <text x="278.0" y="134.0" fill="#1c1a17" font-size="12">the key, its plan,</text>
+  <text x="278.0" y="152.0" fill="#1c1a17" font-size="12">rate and quota,</text>
+  <text x="278.0" y="170.0" fill="#1c1a17" font-size="12">the price list</text>
+  <text x="278.0" y="238.0" fill="#0f5c73" font-size="12">a store lookup</text>
+  <rect x="380.0" y="48.0" width="152.0" height="48.0" rx="4" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.4"/>
+  <text x="456.0" y="77.0" fill="#1c1a17" font-size="14">service</text>
+  <path d="M534 72h20m-6 -4l6 4l-6 4" fill="none" stroke="#1c1a17" stroke-width="1.4"/>
+  <text x="456.0" y="134.0" fill="#1c1a17" font-size="12">the person, the</text>
+  <text x="456.0" y="152.0" fill="#1c1a17" font-size="12">real cost, work</text>
+  <text x="456.0" y="170.0" fill="#1c1a17" font-size="12">in progress</text>
+  <text x="456.0" y="238.0" fill="#0f5c73" font-size="12">parsing, sign-in</text>
+  <rect x="558.0" y="48.0" width="152.0" height="48.0" rx="4" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.4"/>
+  <text x="634.0" y="77.0" fill="#1c1a17" font-size="14">database</text>
+  <text x="634.0" y="134.0" fill="#1c1a17" font-size="12">connections,</text>
+  <text x="634.0" y="152.0" fill="#1c1a17" font-size="12">time of</text>
+  <text x="634.0" y="170.0" fill="#1c1a17" font-size="12">one query</text>
+  <text x="634.0" y="238.0" fill="#0f5c73" font-size="12">all of the above</text>
+  <text x="24.0" y="32.0" fill="#6b665c" font-size="12" text-anchor="start">a request comes in</text>
+  <text x="24.0" y="114.0" fill="#6b665c" font-size="12" text-anchor="start">can judge by:</text>
+  <text x="24.0" y="216.0" fill="#6b665c" font-size="12" text-anchor="start">already spent when it refuses:</text>
+  <path d="M24 262H716" fill="none" stroke="#1c1a17" stroke-width="1.2"/>
+  <path d="M716 262l-8 -4M716 262l-8 4" fill="none" stroke="#1c1a17" stroke-width="1.2"/>
+  <text x="370.0" y="284.0" fill="#6b665c" font-size="12">more is known, and more has been paid</text>
+</svg>

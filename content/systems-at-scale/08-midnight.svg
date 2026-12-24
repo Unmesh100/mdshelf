@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="320" viewBox="0 0 720 320" font-family="ui-monospace, Menlo, monospace" font-size="13" text-anchor="middle">
+  <rect width="720" height="320" fill="#f7f4ec"/>
+  <path d="M76 40V260H690" fill="none" stroke="#1c1a17" stroke-width="1.2"/>
+  <text x="68.0" y="264.0" fill="#6b665c" font-size="12" text-anchor="end">0</text>
+  <path d="M76 207.2H690" fill="none" stroke="#8a8478" stroke-width="0.6" stroke-dasharray="2 4"/>
+  <text x="68.0" y="211.2" fill="#6b665c" font-size="12" text-anchor="end">3,000</text>
+  <path d="M76 154.4H690" fill="none" stroke="#8a8478" stroke-width="0.6" stroke-dasharray="2 4"/>
+  <text x="68.0" y="158.4" fill="#6b665c" font-size="12" text-anchor="end">6,000</text>
+  <path d="M76 101.6H690" fill="none" stroke="#8a8478" stroke-width="0.6" stroke-dasharray="2 4"/>
+  <text x="68.0" y="105.6" fill="#6b665c" font-size="12" text-anchor="end">9,000</text>
+  <path d="M76 48.8H690" fill="none" stroke="#8a8478" stroke-width="0.6" stroke-dasharray="2 4"/>
+  <text x="68.0" y="52.8" fill="#6b665c" font-size="12" text-anchor="end">12,000</text>
+  <rect x="76.0" y="101.6" width="35.4" height="158.4" rx="0" fill="#ecd9cd" stroke="#b4552d" stroke-width="1.6"/>
+  <path d="M76.0 250.8L690.0 250.8" fill="none" stroke="#0f5c73" stroke-width="2.4"/>
+  <text x="121.4" y="115.7" fill="#b4552d" font-size="12" text-anchor="start">one midnight for all 900 projects</text>
+  <text x="121.4" y="131.5" fill="#b4552d" font-size="12" text-anchor="start">9,000 a second for 83 minutes</text>
+  <text x="306.2" y="240.6" fill="#0f5c73" font-size="12" text-anchor="start">a midnight for each project: about 520</text>
+  <text x="690.0" y="42.8" fill="#6b665c" font-size="12" text-anchor="end">all the database can do</text>
+  <path d="M76.0 260v5" fill="none" stroke="#1c1a17" stroke-width="1.2"/>
+  <text x="76.0" y="280.0" fill="#6b665c" font-size="12">00:00</text>
+  <path d="M178.3 260v5" fill="none" stroke="#1c1a17" stroke-width="1.2"/>
+  <text x="178.3" y="280.0" fill="#6b665c" font-size="12">04:00</text>
+  <path d="M280.7 260v5" fill="none" stroke="#1c1a17" stroke-width="1.2"/>
+  <text x="280.7" y="280.0" fill="#6b665c" font-size="12">08:00</text>
+  <path d="M383.0 260v5" fill="none" stroke="#1c1a17" stroke-width="1.2"/>
+  <text x="383.0" y="280.0" fill="#6b665c" font-size="12">12:00</text>
+  <path d="M485.3 260v5" fill="none" stroke="#1c1a17" stroke-width="1.2"/>
+  <text x="485.3" y="280.0" fill="#6b665c" font-size="12">16:00</text>
+  <path d="M587.7 260v5" fill="none" stroke="#1c1a17" stroke-width="1.2"/>
+  <text x="587.7" y="280.0" fill="#6b665c" font-size="12">20:00</text>
+  <path d="M690.0 260v5" fill="none" stroke="#1c1a17" stroke-width="1.2"/>
+  <text x="690.0" y="280.0" fill="#6b665c" font-size="12">24:00</text>
+  <text x="388.0" y="304.0" fill="#6b665c" font-size="12">time of day, UTC</text>
+  <text x="82.0" y="28.0" fill="#6b665c" font-size="12" text-anchor="start">units a second</text>
+</svg>

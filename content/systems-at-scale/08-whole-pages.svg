@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="330" viewBox="0 0 720 330" font-family="ui-monospace, Menlo, monospace" font-size="13" text-anchor="middle">
+  <rect width="720" height="330" fill="#f7f4ec"/>
+  <path d="M70 40V270H700" fill="none" stroke="#1c1a17" stroke-width="1.2"/>
+  <text x="62.0" y="274.0" fill="#6b665c" font-size="12" text-anchor="end">0%</text>
+  <path d="M70 212.5H700" fill="none" stroke="#8a8478" stroke-width="0.6" stroke-dasharray="2 4"/>
+  <text x="62.0" y="216.5" fill="#6b665c" font-size="12" text-anchor="end">25%</text>
+  <path d="M70 155.0H700" fill="none" stroke="#8a8478" stroke-width="0.6" stroke-dasharray="2 4"/>
+  <text x="62.0" y="159.0" fill="#6b665c" font-size="12" text-anchor="end">50%</text>
+  <path d="M70 97.5H700" fill="none" stroke="#8a8478" stroke-width="0.6" stroke-dasharray="2 4"/>
+  <text x="62.0" y="101.5" fill="#6b665c" font-size="12" text-anchor="end">75%</text>
+  <path d="M70 40.0H700" fill="none" stroke="#8a8478" stroke-width="0.6" stroke-dasharray="2 4"/>
+  <text x="62.0" y="44.0" fill="#6b665c" font-size="12" text-anchor="end">100%</text>
+  <path d="M70.0 270v5" fill="none" stroke="#1c1a17" stroke-width="1.2"/>
+  <text x="70.0" y="290.0" fill="#6b665c" font-size="12">0%</text>
+  <path d="M196.0 270v5" fill="none" stroke="#1c1a17" stroke-width="1.2"/>
+  <text x="196.0" y="290.0" fill="#6b665c" font-size="12">20%</text>
+  <path d="M322.0 270v5" fill="none" stroke="#1c1a17" stroke-width="1.2"/>
+  <text x="322.0" y="290.0" fill="#6b665c" font-size="12">40%</text>
+  <path d="M448.0 270v5" fill="none" stroke="#1c1a17" stroke-width="1.2"/>
+  <text x="448.0" y="290.0" fill="#6b665c" font-size="12">60%</text>
+  <path d="M574.0 270v5" fill="none" stroke="#1c1a17" stroke-width="1.2"/>
+  <text x="574.0" y="290.0" fill="#6b665c" font-size="12">80%</text>
+  <path d="M700.0 270v5" fill="none" stroke="#1c1a17" stroke-width="1.2"/>
+  <text x="700.0" y="290.0" fill="#6b665c" font-size="12">100%</text>
+  <path d="M70.0 40.0L700.0 270.0" fill="none" stroke="#0f5c73" stroke-width="2"/>
+  <path d="M70.0 40.0L76.3 53.5L82.6 66.3L88.9 78.4L95.2 90.0L101.5 100.9L107.8 111.3L114.1 121.2L120.4 130.5L126.7 139.4L133.0 147.8L139.3 155.7L145.6 163.2L151.9 170.3L158.2 176.9L164.5 183.3L170.8 189.2L177.1 194.8L183.4 200.1L189.7 205.0L196.0 209.7L202.3 214.1L208.6 218.2L214.9 222.1L221.2 225.7L227.5 229.1L233.8 232.2L240.1 235.2L246.4 238.0L252.7 240.5L259.0 242.9L265.3 245.2L271.6 247.3L277.9 249.2L284.2 251.0L290.5 252.7L296.8 254.2L303.1 255.6L309.4 256.9L315.7 258.2L322.0 259.3L328.3 260.3L334.6 261.2L340.9 262.1L347.2 262.9L353.5 263.6L359.8 264.3L366.1 264.9L372.4 265.5L378.7 266.0L385.0 266.4L391.3 266.8L397.6 267.2L403.9 267.5L410.2 267.8L416.5 268.1L422.8 268.3L429.1 268.5L435.4 268.7L441.7 268.9L448.0 269.1L454.3 269.2L460.6 269.3L466.9 269.4L473.2 269.5L479.5 269.6L485.8 269.6L492.1 269.7L498.4 269.8L504.7 269.8L511.0 269.8L517.3 269.9L523.6 269.9L529.9 269.9L536.2 269.9L542.5 269.9L548.8 270.0L555.1 270.0L561.4 270.0L567.7 270.0L574.0 270.0L580.3 270.0L586.6 270.0L592.9 270.0L599.2 270.0L605.5 270.0L611.8 270.0L618.1 270.0L624.4 270.0L630.7 270.0L637.0 270.0L643.3 270.0L649.6 270.0L655.9 270.0L662.2 270.0L668.5 270.0L674.8 270.0L681.1 270.0L687.4 270.0L693.7 270.0L700.0 270.0" fill="none" stroke="#1c1a17" stroke-width="2" stroke-dasharray="6 4"/>
+  <circle cx="196.0" cy="86.0" r="4" fill="#0f5c73"/>
+  <circle cx="196.0" cy="209.7" r="4" fill="#1c1a17"/>
+  <text x="206.0" y="80.0" fill="#0f5c73" font-size="12" text-anchor="start">80% of pages complete</text>
+  <text x="206.0" y="204.2" fill="#1c1a17" font-size="12" text-anchor="start">26% complete</text>
+  <text x="372.4" y="141.2" fill="#0f5c73" font-size="12" text-anchor="start">whole visitors refused</text>
+  <text x="353.5" y="256.2" fill="#1c1a17" font-size="12" text-anchor="start">single requests refused</text>
+  <text x="385.0" y="314.0" fill="#6b665c" font-size="12">share of the load refused</text>
+  <text x="76.0" y="28.0" fill="#6b665c" font-size="12" text-anchor="start">pages that arrive complete</text>
+</svg>
