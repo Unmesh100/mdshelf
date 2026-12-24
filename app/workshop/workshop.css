@@ -1,0 +1,9 @@
+/* The Workshop: code editors, judges and players. */
+
+/* Problem statements and explanations use the book prose styles at a smaller size. */
+.prose.prose-tight { font-size: 1rem; }
+.prose.prose-tight > :first-child { margin-top: 0; }
+.prose.prose-tight p { margin-block: 0.85em; }
+
+.cm-editor { height: 100%; }
+.cm-editor .cm-scroller { overscroll-behavior: contain; }

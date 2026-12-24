@@ -11,8 +11,15 @@ import "./lab/lab.css";
 import { books, getChapters, volumeOf } from "@/lib/content";
 import { bookStyle, count, duration, pad } from "@/lib/format";
 import { SITE } from "@/lib/site";
+import { animations } from "@/lib/workshop/animations";
+import { interviews } from "@/lib/workshop/interviews";
+import { labs as workshopLabs } from "@/lib/workshop/labs";
+import { problems } from "@/lib/workshop/problems";
+import { quizzes } from "@/lib/workshop/quizzes";
 
 export default function HomePage() {
+  const quiet = problems.find((p) => p.id === "quiet-stretch");
+  const quietTests = quiet ? quiet.examples.length + quiet.tests.length : 0;
   const shelf = books.map((b) => {
     const chapters = getChapters(b.slug);
     return {
@@ -198,6 +205,67 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* ------------------------------------------------------------ Workshop */}
+      <section className="border-t border-line" aria-labelledby="workshop">
+        <div className="mx-auto max-w-[100rem] px-5 py-20 sm:px-8 sm:py-28">
+          <div className="reveal grid gap-6 lg:grid-cols-12">
+            <p className="label text-fg-subtle lg:col-span-3">(04) The Workshop</p>
+            <h2 id="workshop" className="display text-[clamp(2.6rem,6vw,5.4rem)] lg:col-span-9">
+              Then write it, <em>and prove it.</em>
+            </h2>
+          </div>
+          <div className="reveal mt-14 grid items-center gap-x-14 gap-y-10 sm:mt-20 lg:grid-cols-12">
+            <Link href="/workshop/problems/" className="min-w-0 lg:col-span-8" aria-label="Open the Workshop problems">
+              <div className="overflow-hidden rounded-2xl border border-line-strong bg-[var(--code-bg)] font-mono text-[0.85rem] leading-7 text-[#e8e2d6] shadow-sm">
+                <div className="flex items-center gap-3 border-b border-white/10 px-5 py-3 text-[0.75rem] text-[#a39d91]">
+                  <span>quiet_stretch.py</span>
+                  <span className="ml-auto rounded-full border border-white/20 px-2.5 py-0.5">Python · ready</span>
+                </div>
+                <pre className="overflow-x-auto px-5 py-4">{`def longest_quiet(levels, limit, allowed):
+    left = loud = best = 0
+    for right, level in enumerate(levels):
+        loud += level > limit
+        while loud > allowed:
+            loud -= levels[left] > limit
+            left += 1
+        best = max(best, right - left + 1)
+    return best`}</pre>
+                <div className="flex flex-wrap items-center gap-x-6 gap-y-1 border-t border-white/10 px-5 py-3 font-sans">
+                  <span className="text-[#6fcf97]">Accepted</span>
+                  <span className="text-[#a39d91]">{quietTests} of {quietTests} tests</span>
+                  <span className="text-[#a39d91]">Growth: about linear, like the best known O(n)</span>
+                </div>
+              </div>
+            </Link>
+            <div className="lg:col-span-4">
+              <p className="max-w-md text-lg leading-relaxed text-fg-muted text-pretty">
+                Python, JavaScript and SQL run in your browser. Solve problems against hidden tests, watch each pattern move step by step, build in multi-file labs, and sit timed mock interviews.
+              </p>
+              <dl className="mt-9 border-t border-line">
+                {[
+                  ["Problems", problems.length],
+                  ["Animations", animations.length],
+                  ["Labs", workshopLabs.length],
+                  ["Quiz questions", quizzes.reduce((n, q) => n + q.questions.length, 0)],
+                  ["Mock interviews", interviews.length],
+                ].map(([k, v]) => (
+                  <div key={k} className="flex items-baseline justify-between border-b border-line py-3">
+                    <dt className="label text-fg-subtle">{k}</dt>
+                    <dd className="font-serif text-[1.7rem] leading-none">{v}</dd>
+                  </div>
+                ))}
+              </dl>
+              <Link href="/workshop/" className="btn-ink mt-9">
+                Open the Workshop
+                <span className="btn-arrow">
+                  <ArrowRight width={16} height={16} />
+                </span>
+              </Link>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* ------------------------------------------------------------ Ticker */}
       <section className="marquee-wrap overflow-hidden border-y border-line py-7 sm:py-9" aria-hidden>
         <div className="marquee">
@@ -217,7 +285,7 @@ export default function HomePage() {
       {/* ------------------------------------------------------------ Index */}
       <section id="index" className="mx-auto max-w-[100rem] px-5 py-20 sm:px-8 sm:py-28" aria-labelledby="index-title">
         <div className="reveal grid gap-6 lg:grid-cols-12">
-          <p className="label text-fg-subtle lg:col-span-3">(04) Index</p>
+          <p className="label text-fg-subtle lg:col-span-3">(05) Index</p>
           <h2 id="index-title" className="display text-[clamp(2.6rem,6vw,5.4rem)] lg:col-span-9">
             Every chapter, <em>at a glance.</em>
           </h2>

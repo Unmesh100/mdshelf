@@ -9,6 +9,8 @@ import { books, getBook, getChapter, getChapters, getImageDir, volumeOf } from "
 import { pad } from "@/lib/format";
 import { labForChapter } from "@/lib/lab/catalog";
 import { renderMarkdown } from "@/lib/markdown";
+import { ChapterEnd } from "@/components/workshop/ChapterEnd";
+import { practiceFor } from "@/lib/workshop/for-chapter";
 
 type Props = { params: Promise<{ book: string; chapter: string }> };
 
@@ -41,6 +43,7 @@ export default async function ChapterPage({ params }: Props) {
   const { html, toc } = await renderMarkdown(source, { book: book.slug, imageDir: getImageDir(book.slug) });
   const sections = toc.filter((t) => t.depth === 2).length;
   const lab = labForChapter(book.slug, meta.slug);
+  const practice = practiceFor(book.slug, meta.slug);
 
   return (
     <>
@@ -99,12 +102,32 @@ export default async function ChapterPage({ params }: Props) {
                   </ul>
                 </div>
               )}
+              {practice.length > 0 && (
+                <div className="fade-up mt-8" style={{ ["--d" as string]: 4 }}>
+                  <p className="label text-fg-subtle">Practise it, in the Workshop</p>
+                  <ul className="mt-3 border-t border-line">
+                    {practice.map((l) => (
+                      <li key={l.href}>
+                        <Link href={l.href} className="group flex items-baseline gap-4 border-b border-line py-3">
+                          <span className="label w-20 shrink-0 text-book">{l.kind}</span>
+                          <span className="min-w-0 flex-1 font-serif text-[1.3rem] leading-tight">
+                            <span className="link-sweep">{l.title}</span>
+                          </span>
+                          <span className="label hidden text-fg-subtle sm:block">{l.detail}</span>
+                          <ArrowUpRight width={15} height={15} className="self-center text-fg-subtle transition-transform duration-500 group-hover:rotate-45" />
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )}
             </header>
 
             <MobileToc toc={toc} />
 
             <div id="article" className="prose" dangerouslySetInnerHTML={{ __html: html }} />
             <ArticleEnhancer containerId="article" />
+            <ChapterEnd book={book.slug} chapter={meta.slug} />
 
             <nav className="mt-28 grid border-t border-line sm:grid-cols-2" aria-label="Chapter navigation">
               {prev ? (

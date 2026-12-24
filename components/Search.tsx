@@ -206,7 +206,7 @@ export function Search() {
                   <Fragment key={`${r.kind}${r.title}${r.href}`}>
                     {(i === 0 || isLab(r) !== isLab(results[i - 1])) && (
                       <li role="presentation" className="label px-3 pb-2 pt-3 text-fg-subtle first:pt-2">
-                        {query ? (isLab(r) ? "In the Lab and the Board" : "In the library") : isLab(r) ? (r.chapter.startsWith("Step") ? "Continue in the Lab" : "Start the Lab") : "Begin a volume"}
+                        {query ? (isLab(r) ? "In the Lab, the Board and the Workshop" : "In the library") : isLab(r) ? (r.chapter.startsWith("Step") ? "Continue in the Lab" : "Start the Lab") : "Begin a volume"}
                       </li>
                     )}
                     <li

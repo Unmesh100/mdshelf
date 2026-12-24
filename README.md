@@ -1,10 +1,11 @@
 # mdshelf
 
-Six original books for software engineers, and a board where you draw the systems yourself. Free, open source, and all in one website.
+Six original books for software engineers, with lessons that move, a board where you draw systems, and a workshop where you write and run code. Free, open source, and all in one website.
 
-- **Read.** 67 short chapters on coding problems, system design, object-oriented design, machine learning, generative AI and mobile apps. The code in them has been run and tested.
+- **Read.** 67 in-depth chapters, about half an hour each, on coding problems, system design, object-oriented design, machine learning, generative AI and mobile apps. The code in them has been run and tested.
 - **Watch.** 42 interactive lessons in the Lab, where a diagram of a real system changes one step at a time, with 23 exercises, 6 blueprints and 12 cheatsheets.
 - **Draw.** 7 system design puzzles on a drag-and-drop board, each with a worked answer to compare with.
+- **Code.** 45 problems judged in your browser, 15 step-by-step animations, 10 multi-file labs, 134 quiz questions and 14 timed mock interviews in the Workshop.
 
 ## The books
 
@@ -145,12 +146,29 @@ Your designs are saved in your browser. Nothing is sent anywhere.
 
 The puzzles: Spread the Load (easy), Short Links (easy), File Drop (easy), Chat for Millions (medium), Pictures Everywhere (medium), A Growing Cache (hard), Live Support Chat (hard).
 
+## The Workshop
+
+Write code and run it, without installing anything or signing up. Python runs through Pyodide, SQL through SQLite compiled to WebAssembly, and JavaScript in a worker, all inside your browser tab.
+
+| Page | What it is |
+| --- | --- |
+| `/workshop/problems/` | 45 problems, three for each of the 15 patterns, in Python and JavaScript. Run the examples, then submit to hidden tests. A growth meter times your code at doubling sizes and estimates how it scales. |
+| `/workshop/patterns/` | 15 animations that play a brute force beside the better way: the line running, the pointers moving, the variables changing. Try your own input. |
+| `/workshop/labs/` | 10 labs with several files, a guide and hidden checks for every task: build a cache, a rate limiter or a job queue, hunt bugs, or fix a report in SQL. Any step downloads as a zip with a script that runs the checks on your machine. |
+| `/workshop/quizzes/` | Two questions for every chapter, with the reason for each answer. Practise, sit a timed exam, draw a mock exam across books, or review your mistakes. |
+| `/workshop/interviews/` | 14 timed rounds: coding, code review, object design and system design, each ending in a debrief. |
+| `/workshop/paths/`, `/workshop/sheets/` | 5 study paths whose steps tick themselves, and lists of problems you can make and share as a link. |
+| `/workshop/duel/` | Race a friend on the same problem. Both results travel in the link. |
+| `/me/` | Streak, badges, chapter notes, certificates for finished paths, and export and import of your progress. |
+
+Progress, code and notes are saved in your browser and nowhere else. An AI helper is off until you add your own Anthropic API key on `/me/`; the key stays in your browser and is sent only to Anthropic.
+
 ## The site
 
 - A cover, colour and chapter navigation for every book
 - Maths (KaTeX), syntax highlighting (Shiki) and language tabs that remember your choice
 - Zoomable figures, interview-style conversations and an "On this page" outline
-- Search across chapters, lessons and puzzles with ⌘K, with synonyms and typo tolerance
+- Search across chapters, lessons, puzzles and the Workshop with ⌘K, with synonyms and typo tolerance
 - Light and dark themes, and support for `prefers-reduced-motion`
 - Works on phones, and exports to plain static files that can be hosted anywhere
 
@@ -173,13 +191,15 @@ npm start        # serve out/
 | `lib/books.json` | Book list: folder, title, description, colour and cover drawing. |
 | `lib/lab/`, `components/lab/` | The Lab: lessons, exercises, blueprints and sheets as typed data, and the animated diagrams. |
 | `lib/board/` | The board's components, puzzles and saved designs. |
+| `lib/workshop/`, `components/workshop/` | The Workshop: problems, animations, labs, quizzes and interviews as typed data, and the rooms that run them. |
+| `public/workshop/` | The workers that run Python, JavaScript and SQL. |
 | `lib/site.ts` | Site name, home page copy and repository link. |
 | `lib/content.ts`, `lib/markdown.ts` | Read the chapters and turn them into pages. |
 | `app/`, `components/` | Pages and interface. |
-| `scripts/sync-assets.mjs` | Copies figures to `public/content/` before `dev` and `build`. |
+| `scripts/` | Run before `dev` and `build`: copy figures to `public/content/` and list the Workshop's content files. |
 
 <details>
-<summary>Adding a chapter, a book or a puzzle</summary>
+<summary>Adding a chapter, a book, a puzzle or a problem</summary>
 
 **A chapter** is a file called `NN_Title.md` in a book's folder, starting with `# 01. Title`. Keep figures beside it. A few conventions:
 
@@ -191,12 +211,14 @@ npm start        # serve out/
 
 **A puzzle** is an entry in `lib/board/puzzles.ts`. Its answer is a list of components with column and row positions, and the connections between them.
 
+**A problem, animation, lab, quiz or interview** is a file in `lib/workshop/content/<kind>/`. The shapes are described in `lib/workshop/types.ts`, and the files already there are the best guide. Give a problem a reference solution in both languages; expected results are computed from its `solve` function.
+
 </details>
 
 ## Contributing
 
-Corrections, new chapters and new puzzles are welcome. Text, code and figures must be your own work. Run `npm run lint` and `npm run build` before you open a pull request.
+Corrections, new chapters, puzzles and problems are welcome. Text, code and figures must be your own work. Run `npm run lint` and `npm run build` before you open a pull request.
 
 ## License
 
-[MIT](LICENSE), covering the code, the books, the lessons and the puzzles. Adapted third-party code is listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+[MIT](LICENSE), covering the code, the books, the lessons, the puzzles and the Workshop. Adapted third-party code is listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

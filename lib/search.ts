@@ -1,10 +1,10 @@
-export type SearchKind = "chapter" | "section" | "lesson" | "step" | "concept" | "exercise" | "blueprint" | "sheet" | "puzzle";
+export type SearchKind = "chapter" | "section" | "lesson" | "step" | "concept" | "exercise" | "blueprint" | "sheet" | "puzzle" | "problem" | "animated" | "practice-lab" | "quiz" | "interview";
 
 export type SearchEntry = {
   kind: SearchKind;
   title: string;
   href: string;
-  /** Volume slug, "lab" or "board". */
+  /** Volume slug, "lab", "board" or "workshop". */
   book: string;
   bookShort: string;
   accent: string;
@@ -14,8 +14,8 @@ export type SearchEntry = {
   words?: string;
 };
 
-/** The interactive parts (the Lab and the Board), shown apart from the books in search results. */
-export const isLab = (entry: SearchEntry) => entry.book === "lab" || entry.book === "board";
+/** The interactive parts (the Lab, the Board and the Workshop), shown apart from the books in search results. */
+export const isLab = (entry: SearchEntry) => entry.book === "lab" || entry.book === "board" || entry.book === "workshop";
 
 export const KIND_LABEL: Record<SearchKind, string> = {
   chapter: "Chapter",
@@ -27,6 +27,11 @@ export const KIND_LABEL: Record<SearchKind, string> = {
   blueprint: "Blueprint",
   sheet: "Cheatsheet",
   puzzle: "Puzzle",
+  problem: "Problem",
+  animated: "Animated",
+  "practice-lab": "Lab",
+  quiz: "Quiz",
+  interview: "Interview",
 };
 
 /** What people type → what it is called here. Checked in addition to the word itself. */
@@ -191,7 +196,7 @@ function nearly(a: string, b: string, max: number): boolean {
   return row[b.length] <= max;
 }
 
-const KIND_BONUS: Record<SearchKind, number> = { chapter: 6, lesson: 6, blueprint: 5, puzzle: 5, sheet: 4, concept: 4, exercise: 2, step: 1, section: 0 };
+const KIND_BONUS: Record<SearchKind, number> = { chapter: 6, lesson: 6, blueprint: 5, puzzle: 5, "practice-lab": 5, interview: 4, animated: 4, problem: 4, quiz: 3, sheet: 4, concept: 4, exercise: 2, step: 1, section: 0 };
 
 type Prepared = { entry: SearchEntry; title: string; words: string[]; stems: string[]; context: string; contextWords: string[] };
 const prepared = new WeakMap<SearchEntry[], Prepared[]>();
