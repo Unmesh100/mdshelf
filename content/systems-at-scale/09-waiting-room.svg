@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="260" viewBox="0 0 760 260" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="middle">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#0f5c73" stroke-width="1.6"/></marker></defs>
+  <rect width="760" height="260" fill="#f7f4ec"/>
+  <text x="95" y="34" fill="#0f5c73" font-size="13">joined before noon</text>
+  <rect x="20" y="50" width="150" height="34" rx="4" fill="none" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="95" y="72" fill="#1c1a17">11:02  ana</text>
+  <rect x="20" y="92" width="150" height="34" rx="4" fill="none" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="95" y="114" fill="#1c1a17">11:40  bo</text>
+  <rect x="20" y="134" width="150" height="34" rx="4" fill="none" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="95" y="156" fill="#1c1a17">11:58  cy</text>
+  <rect x="20" y="176" width="150" height="34" rx="4" fill="none" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="95" y="198" fill="#1c1a17">11:59  di</text>
+  <path d="M172 130H254" fill="none" stroke="#0f5c73" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="213" y="120" fill="#6b665c" font-size="12">shuffle</text>
+  <text x="213" y="148" fill="#6b665c" font-size="12">at 12:00</text>
+  <rect x="260" y="113" width="70" height="34" rx="4" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="295" y="135" fill="#1c1a17">cy</text>
+  <rect x="338" y="113" width="70" height="34" rx="4" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="373" y="135" fill="#1c1a17">ana</text>
+  <rect x="416" y="113" width="70" height="34" rx="4" fill="none" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="451" y="135" fill="#1c1a17">di</text>
+  <rect x="494" y="113" width="70" height="34" rx="4" fill="none" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="529" y="135" fill="#1c1a17">bo</text>
+  <rect x="572" y="113" width="70" height="34" rx="4" fill="none" stroke="#0f5c73" stroke-width="1.5" stroke-dasharray="5 3"/>
+  <text x="607" y="135" fill="#1c1a17">eve</text>
+  <rect x="650" y="113" width="70" height="34" rx="4" fill="none" stroke="#0f5c73" stroke-width="1.5" stroke-dasharray="5 3"/>
+  <text x="685" y="135" fill="#1c1a17">fay</text>
+  <path d="M260 100V94H408V100" fill="none" stroke="#0f5c73" stroke-width="1.2"/>
+  <text x="334" y="86" fill="#0f5c73" font-size="12">admitted: buying now</text>
+  <text x="607" y="104" fill="#6b665c" font-size="12">12:01</text>
+  <text x="685" y="104" fill="#6b665c" font-size="12">12:03</text>
+  <path d="M260 160V166H564V160" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="412" y="184" fill="#6b665c" font-size="12">random order among everyone here by noon</text>
+  <path d="M572 160V166H720V160" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="646" y="184" fill="#6b665c" font-size="12">arrival order</text>
+  <text x="380" y="232" fill="#1c1a17" font-size="12">The front of the line is admitted at the pace checkout can serve, about 250 a minute.</text>
+</svg>
