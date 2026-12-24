@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="750" height="300" viewBox="0 0 750 300" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#9c7420" stroke-width="1.6"/></marker></defs>
+<rect width="750" height="300" fill="#f7f4ec"/>
+<text x="181" y="26" text-anchor="middle" font-size="12" fill="#6b665c">40 characters</text>
+<text x="469" y="26" text-anchor="middle" font-size="12" fill="#6b665c">26</text>
+<text x="667" y="26" text-anchor="middle" font-size="12" fill="#6b665c">17</text>
+<text x="20" y="62" text-anchor="start" font-size="13" fill="#1c1a17" font-weight="bold">cause first</text>
+<rect x="20" y="74" width="322" height="58" rx="10" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5"/>
+<text x="30" y="108" text-anchor="start" font-size="12" fill="#1c1a17">Due to a signal failure near Quarry Halt</text>
+<rect x="358" y="74" width="222" height="58" rx="10" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5"/>
+<text x="368" y="108" text-anchor="start" font-size="12" fill="#1c1a17">Due to a signal failure ne</text>
+<rect x="596" y="74" width="142" height="58" rx="10" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5"/>
+<text x="606" y="108" text-anchor="start" font-size="12" fill="#1c1a17">Due to a signal f</text>
+<text x="20" y="184" text-anchor="start" font-size="13" fill="#1c1a17" font-weight="bold">facts first</text>
+<rect x="20" y="196" width="322" height="58" rx="10" fill="#e7cf94" stroke="#9c7420" stroke-width="1.5"/>
+<text x="30" y="230" text-anchor="start" font-size="12" fill="#1c1a17">18:04, platform 4, 25 min late</text>
+<rect x="358" y="196" width="222" height="58" rx="10" fill="#e7cf94" stroke="#9c7420" stroke-width="1.5"/>
+<text x="368" y="230" text-anchor="start" font-size="12" fill="#1c1a17">18:04, platform 4</text>
+<rect x="596" y="196" width="142" height="58" rx="10" fill="#e7cf94" stroke="#9c7420" stroke-width="1.5"/>
+<text x="606" y="230" text-anchor="start" font-size="12" fill="#1c1a17">18:04, platform 4</text>
+<text x="20" y="286" text-anchor="start" font-size="12" fill="#6b665c">the same news on the lock screen, in a banner and on a watch</text>
+</svg>

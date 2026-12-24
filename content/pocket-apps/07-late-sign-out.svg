@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="750" height="330" viewBox="0 0 750 330" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#9c7420" stroke-width="1.6"/></marker></defs>
+<rect width="750" height="330" fill="#f7f4ec"/>
+<text x="242" y="26" text-anchor="middle" font-size="12" fill="#6b665c">19:02</text>
+<path d="M242 34V316" fill="none" stroke="#8a8478" stroke-width="1" stroke-dasharray="2 5"/>
+<text x="426" y="26" text-anchor="middle" font-size="12" fill="#6b665c">19:04</text>
+<path d="M426 34V316" fill="none" stroke="#8a8478" stroke-width="1" stroke-dasharray="2 5"/>
+<text x="610" y="26" text-anchor="middle" font-size="12" fill="#6b665c">19:06</text>
+<path d="M610 34V316" fill="none" stroke="#8a8478" stroke-width="1" stroke-dasharray="2 5"/>
+<text x="16" y="66" text-anchor="start" font-size="13" fill="#1c1a17" font-weight="bold">tablet T</text>
+<path d="M130 62H734" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+<text x="16" y="160" text-anchor="start" font-size="13" fill="#1c1a17" font-weight="bold">server,</text>
+<text x="16" y="178" text-anchor="start" font-size="13" fill="#1c1a17">entry T</text>
+<circle cx="242" cy="62" r="5" fill="#9c7420" stroke="none" stroke-width="1.5"/>
+<text x="234" y="52" text-anchor="middle" font-size="12" fill="#1c1a17">Ana signs out</text>
+<circle cx="426" cy="62" r="5" fill="#9c7420" stroke="none" stroke-width="1.5"/>
+<text x="426" y="52" text-anchor="middle" font-size="12" fill="#1c1a17">Ben signs in</text>
+<path d="M242 68C272 120 420 104 606 138" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)" stroke-dasharray="5 4"/>
+<text x="252" y="130" text-anchor="start" font-size="12" fill="#6b665c">stuck on the way</text>
+<path d="M426 68V138" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="130" y="144" width="294" height="34" rx="4" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5"/>
+<text x="278" y="166" text-anchor="middle" font-size="13" fill="#1c1a17">Ana</text>
+<rect x="426" y="144" width="184" height="34" rx="4" fill="#e7cf94" stroke="#9c7420" stroke-width="1.5"/>
+<text x="518" y="166" text-anchor="middle" font-size="13" fill="#1c1a17">Ben</text>
+<text x="16" y="226" text-anchor="start" font-size="13" fill="#1c1a17">without</text>
+<text x="16" y="244" text-anchor="start" font-size="13" fill="#1c1a17">a name</text>
+<rect x="610" y="208" width="124" height="34" rx="4" fill="none" stroke="#1c1a17" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="672" y="230" text-anchor="middle" font-size="13" fill="#1c1a17">nobody</text>
+<text x="598" y="230" text-anchor="end" font-size="12" fill="#6b665c">signedOut(T)</text>
+<text x="16" y="286" text-anchor="start" font-size="13" fill="#1c1a17">with</text>
+<text x="16" y="304" text-anchor="start" font-size="13" fill="#1c1a17">a name</text>
+<rect x="610" y="270" width="124" height="34" rx="4" fill="#e7cf94" stroke="#9c7420" stroke-width="1.5"/>
+<text x="672" y="292" text-anchor="middle" font-size="13" fill="#1c1a17">Ben</text>
+<text x="598" y="292" text-anchor="end" font-size="12" fill="#6b665c">signedOut(T, user: ana): not hers any more</text>
+</svg>

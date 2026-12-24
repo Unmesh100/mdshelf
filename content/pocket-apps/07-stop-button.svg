@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="330" viewBox="0 0 740 330" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#9c7420" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="330" fill="#f7f4ec"/>
+<path d="M72 270.0H636.0" fill="none" stroke="#8a8478" stroke-width="0.7"/>
+<text x="66" y="274" text-anchor="end" font-size="12" fill="#6b665c">0</text>
+<path d="M72 241.3H636.0" fill="none" stroke="#8a8478" stroke-width="0.7"/>
+<text x="66" y="245.333" text-anchor="end" font-size="12" fill="#6b665c">12,000</text>
+<path d="M72 55.0H636.0" fill="none" stroke="#8a8478" stroke-width="0.7"/>
+<text x="66" y="59" text-anchor="end" font-size="12" fill="#6b665c">90,000</text>
+<text x="76" y="290" text-anchor="middle" font-size="12" fill="#6b665c">0</text>
+<text x="244" y="290" text-anchor="middle" font-size="12" fill="#6b665c">30</text>
+<text x="300" y="290" text-anchor="middle" font-size="12" fill="#6b665c">40</text>
+<text x="412" y="290" text-anchor="middle" font-size="12" fill="#6b665c">60</text>
+<text x="580" y="290" text-anchor="middle" font-size="12" fill="#6b665c">90</text>
+<text x="356" y="314" text-anchor="middle" font-size="12" fill="#6b665c">seconds after the button</text>
+<text x="16" y="24" text-anchor="start" font-size="12" fill="#6b665c">readers reached</text>
+<path d="M76.0 270.0L244.0 55.0L636.0 55.0" fill="none" stroke="#1c1a17" stroke-width="1.8" stroke-dasharray="6 4"/>
+<path d="M76.0 270.0L636.0 198.3" fill="none" stroke="#8a8478" stroke-width="2"/>
+<path d="M76.0 270.0L77.9 267.6L413.9 267.6L580.0 55.0L636.0 55.0" fill="none" stroke="#9c7420" stroke-width="2.8"/>
+<path d="M300.0 270.0V34" fill="none" stroke="#1c1a17" stroke-width="1.2"/>
+<text x="308" y="40" text-anchor="start" font-size="12" fill="#1c1a17">the editor sees it</text>
+<text x="92.8" y="88.4444" text-anchor="start" font-size="12" fill="#1c1a17">3,000 a</text>
+<text x="92.8" y="105.167" text-anchor="start" font-size="12" fill="#1c1a17">second</text>
+<text x="642" y="202.333" text-anchor="start" font-size="12" fill="#1c1a17">300 a</text>
+<text x="642" y="219.056" text-anchor="start" font-size="12" fill="#1c1a17">second</text>
+<text x="518.4" y="174.444" text-anchor="start" font-size="12" fill="#1c1a17">after a</text>
+<text x="518.4" y="191.167" text-anchor="start" font-size="12" fill="#1c1a17">pause</text>
+<circle cx="300" cy="55" r="4.5" fill="#1c1a17" stroke="none" stroke-width="1.5"/>
+<circle cx="300" cy="241.333" r="4.5" fill="#1c1a17" stroke="none" stroke-width="1.5"/>
+<circle cx="300" cy="267.611" r="4.5" fill="#1c1a17" stroke="none" stroke-width="1.5"/>
+</svg>

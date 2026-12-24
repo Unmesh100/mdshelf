@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="750" height="260" viewBox="0 0 750 260" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#9c7420" stroke-width="1.6"/></marker></defs>
+<rect width="750" height="260" fill="#f7f4ec"/>
+<text x="30" y="238" text-anchor="start" font-size="12" fill="#6b665c">23 Oct</text>
+<path d="M30.0 216V224" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="142" y="238" text-anchor="middle" font-size="12" fill="#6b665c">28 Oct</text>
+<path d="M142.0 216V224" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="254" y="238" text-anchor="middle" font-size="12" fill="#6b665c">2 Nov</text>
+<path d="M254.0 216V224" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="366" y="238" text-anchor="middle" font-size="12" fill="#6b665c">7 Nov</text>
+<path d="M366.0 216V224" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="478" y="238" text-anchor="middle" font-size="12" fill="#6b665c">12 Nov</text>
+<path d="M478.0 216V224" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="590" y="238" text-anchor="middle" font-size="12" fill="#6b665c">17 Nov</text>
+<path d="M590.0 216V224" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="702" y="238" text-anchor="middle" font-size="12" fill="#6b665c">22 Nov</text>
+<path d="M702.0 216V224" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="30" y="58" text-anchor="start" font-size="13" fill="#1c1a17" font-weight="bold">one for each turn</text>
+<rect x="41.2" y="70" width="108.192" height="34" rx="4" fill="#e7cf94" stroke="#9c7420" stroke-width="1.5"/>
+<text x="94.96" y="92" text-anchor="middle" font-size="13" fill="#1c1a17">64 of 218</text>
+<rect x="149.392" y="70" width="560" height="34" rx="4" fill="none" stroke="#1c1a17" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="428.72" y="92" text-anchor="middle" font-size="13" fill="#1c1a17">silence, and nobody is told</text>
+<text x="30" y="146" text-anchor="start" font-size="13" fill="#1c1a17" font-weight="bold">one for each moment</text>
+<rect x="41.2" y="158" width="668.192" height="34" rx="4" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5"/>
+<text x="366" y="180" text-anchor="middle" font-size="13" fill="#1c1a17">38 reminders, all 218 turns</text>
+<text x="709.392" y="146" text-anchor="end" font-size="12" fill="#6b665c">26 of 64 places left over</text>
+</svg>

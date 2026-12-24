@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="356" viewBox="0 0 740 356" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#9c7420" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="356" fill="#f7f4ec"/>
+<path d="M56 250.0H700" fill="none" stroke="#8a8478" stroke-width="0.7"/>
+<text x="50" y="254" text-anchor="end" font-size="12" fill="#6b665c">0</text>
+<path d="M56 163.0H700" fill="none" stroke="#8a8478" stroke-width="0.7"/>
+<text x="50" y="167" text-anchor="end" font-size="12" fill="#6b665c">3,000</text>
+<path d="M56 76.0H700" fill="none" stroke="#8a8478" stroke-width="0.7"/>
+<text x="50" y="80" text-anchor="end" font-size="12" fill="#6b665c">6,000</text>
+<text x="16" y="22" text-anchor="start" font-size="12" fill="#6b665c">purchases since the offers began</text>
+<rect x="74" y="225.147" width="24" height="24.853" rx="4" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5"/>
+<path d="M116 259.8V213.9M110 259.8h12M110 213.9h12" fill="none" stroke="#1c1a17" stroke-width="1.6"/>
+<circle cx="116" cy="236.863" r="5" fill="#9c7420" stroke="none" stroke-width="1.5"/>
+<text x="96" y="322" text-anchor="middle" font-size="12" fill="#6b665c">1</text>
+<rect x="148" y="200.7" width="24" height="49.3" rx="4" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5"/>
+<path d="M190 264.7V199.7M184 264.7h12M184 199.7h12" fill="none" stroke="#1c1a17" stroke-width="1.6"/>
+<circle cx="190" cy="232.194" r="5" fill="#9c7420" stroke="none" stroke-width="1.5"/>
+<text x="170" y="322" text-anchor="middle" font-size="12" fill="#6b665c">2</text>
+<rect x="222" y="175.18" width="24" height="74.82" rx="4" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5"/>
+<path d="M264 280.0V199.6M258 280.0h12M258 199.6h12" fill="none" stroke="#1c1a17" stroke-width="1.6"/>
+<circle cx="264" cy="239.821" r="5" fill="#9c7420" stroke="none" stroke-width="1.5"/>
+<text x="244" y="322" text-anchor="middle" font-size="12" fill="#6b665c">3</text>
+<rect x="296" y="148.384" width="24" height="101.616" rx="4" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5"/>
+<path d="M338 281.3V188.4M332 281.3h12M332 188.4h12" fill="none" stroke="#1c1a17" stroke-width="1.6"/>
+<circle cx="338" cy="234.862" r="5" fill="#9c7420" stroke="none" stroke-width="1.5"/>
+<text x="318" y="322" text-anchor="middle" font-size="12" fill="#6b665c">4</text>
+<rect x="370" y="124.459" width="24" height="125.541" rx="4" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5"/>
+<path d="M412 295.3V191.1M406 295.3h12M406 191.1h12" fill="none" stroke="#1c1a17" stroke-width="1.6"/>
+<circle cx="412" cy="243.185" r="5" fill="#9c7420" stroke="none" stroke-width="1.5"/>
+<text x="392" y="322" text-anchor="middle" font-size="12" fill="#6b665c">5</text>
+<rect x="444" y="101.056" width="24" height="148.944" rx="4" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5"/>
+<path d="M486 287.3V173.7M480 287.3h12M480 173.7h12" fill="none" stroke="#1c1a17" stroke-width="1.6"/>
+<circle cx="486" cy="230.483" r="5" fill="#9c7420" stroke="none" stroke-width="1.5"/>
+<text x="466" y="322" text-anchor="middle" font-size="12" fill="#6b665c">6</text>
+<rect x="518" y="76.145" width="24" height="173.855" rx="4" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5"/>
+<path d="M560 265.9V143.9M554 265.9h12M554 143.9h12" fill="none" stroke="#1c1a17" stroke-width="1.6"/>
+<circle cx="560" cy="204.905" r="5" fill="#9c7420" stroke="none" stroke-width="1.5"/>
+<text x="540" y="322" text-anchor="middle" font-size="12" fill="#6b665c">7</text>
+<rect x="592" y="50.306" width="24" height="199.694" rx="4" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5"/>
+<path d="M634 262.4V131.9M628 262.4h12M628 131.9h12" fill="none" stroke="#1c1a17" stroke-width="1.6"/>
+<circle cx="634" cy="197.162" r="5" fill="#9c7420" stroke="none" stroke-width="1.5"/>
+<text x="614" y="322" text-anchor="middle" font-size="12" fill="#6b665c">8</text>
+<text x="380" y="344" text-anchor="middle" font-size="12" fill="#6b665c">weeks</text>
+<rect x="66" y="34" width="330" height="70" rx="4" fill="#f7f4ec" stroke="none" stroke-width="1.5"/>
+<rect x="76" y="44" width="16" height="14" rx="4" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5"/>
+<text x="100" y="56" text-anchor="start" font-size="12" fill="#1c1a17">bought after opening the offer</text>
+<circle cx="84" cy="76" r="5" fill="#9c7420" stroke="none" stroke-width="1.5"/>
+<text x="100" y="80" text-anchor="start" font-size="12" fill="#1c1a17">extra sales, from the holdout group</text>
+<text x="100" y="97" text-anchor="start" font-size="11" fill="#6b665c">(line: two standard errors each way)</text>
+</svg>

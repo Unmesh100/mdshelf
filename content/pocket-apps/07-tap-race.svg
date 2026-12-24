@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="750" height="330" viewBox="0 0 750 330" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#9c7420" stroke-width="1.6"/></marker></defs>
+<rect width="750" height="330" fill="#f7f4ec"/>
+<text x="170" y="24" text-anchor="middle" font-size="12" fill="#6b665c">17:48:00</text>
+<path d="M170 32V316" fill="none" stroke="#8a8478" stroke-width="1" stroke-dasharray="2 5"/>
+<text x="345" y="24" text-anchor="middle" font-size="12" fill="#6b665c">:01</text>
+<path d="M345 32V316" fill="none" stroke="#8a8478" stroke-width="1" stroke-dasharray="2 5"/>
+<text x="520" y="24" text-anchor="middle" font-size="12" fill="#6b665c">:02</text>
+<path d="M520 32V316" fill="none" stroke="#8a8478" stroke-width="1" stroke-dasharray="2 5"/>
+<text x="695" y="24" text-anchor="middle" font-size="12" fill="#6b665c">:03</text>
+<path d="M695 32V316" fill="none" stroke="#8a8478" stroke-width="1" stroke-dasharray="2 5"/>
+<text x="16" y="74" text-anchor="start" font-size="13" fill="#1c1a17" font-weight="bold">database</text>
+<text x="16" y="154" text-anchor="start" font-size="13" fill="#1c1a17" font-weight="bold">read copy</text>
+<text x="16" y="234" text-anchor="start" font-size="13" fill="#1c1a17" font-weight="bold">Ana's phone</text>
+<rect x="130" y="54" width="40" height="32" rx="4" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+<text x="150" y="75" text-anchor="middle" font-size="12" fill="#1c1a17">v6</text>
+<rect x="170" y="54" width="550" height="32" rx="4" fill="#e7cf94" stroke="#9c7420" stroke-width="1.5"/>
+<text x="186" y="75" text-anchor="start" font-size="13" fill="#1c1a17">platform 4, v7</text>
+<rect x="130" y="134" width="390" height="32" rx="4" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+<text x="244" y="155" text-anchor="start" font-size="13" fill="#1c1a17">platform 2, v6</text>
+<rect x="520" y="134" width="200" height="32" rx="4" fill="#e7cf94" stroke="#9c7420" stroke-width="1.5"/>
+<text x="536" y="155" text-anchor="start" font-size="13" fill="#1c1a17">platform 4, v7</text>
+<path d="M180 88C180 180 257.5 190 337 222" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="176" y="214" text-anchor="start" font-size="12" fill="#1c1a17">push, v7</text>
+<circle cx="345" cy="230" r="5" fill="#9c7420" stroke="none" stroke-width="1.5"/>
+<text x="337" y="254" text-anchor="end" font-size="12" fill="#1c1a17">tap</text>
+<path d="M351 224L397.5 170" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)" stroke-dasharray="4 3"/>
+<path d="M408.0 170L453.5 222" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)" stroke-dasharray="4 3"/>
+<text x="467.5" y="200" text-anchor="start" font-size="12" fill="#1c1a17">answer: v6</text>
+<rect x="453.5" y="230" width="278" height="32" rx="4" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5"/>
+<text x="465.5" y="251" text-anchor="start" font-size="13" fill="#1c1a17">7 > 6: keeps platform 4</text>
+<text x="465.5" y="288" text-anchor="start" font-size="12" fill="#6b665c">asks again after a few seconds</text>
+</svg>
