@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="730" height="310" viewBox="0 0 730 310" font-family="ui-monospace, Menlo, monospace" font-size="15" text-anchor="middle">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#46337f" stroke-width="1.6"/></marker></defs>
+  <rect width="730" height="310" fill="#f7f4ec"/>
+  <rect x="20" y="40" width="150" height="64" rx="4" fill="none" stroke="#46337f" stroke-width="1.5"/>
+  <text x="95" y="67" fill="#1c1a17" font-size="13">customer's</text>
+  <text x="95" y="85" fill="#1c1a17" font-size="13">prompt</text>
+  <rect x="200" y="40" width="150" height="64" rx="4" fill="none" stroke="#46337f" stroke-width="1.5"/>
+  <text x="275" y="67" fill="#1c1a17" font-size="13">prompt</text>
+  <text x="275" y="85" fill="#1c1a17" font-size="13">check</text>
+  <rect x="380" y="40" width="150" height="64" rx="4" fill="none" stroke="#46337f" stroke-width="1.5"/>
+  <text x="455" y="67" fill="#1c1a17" font-size="13">job</text>
+  <text x="455" y="85" fill="#1c1a17" font-size="13">queue</text>
+  <rect x="560" y="40" width="150" height="64" rx="4" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/>
+  <text x="635" y="62" fill="#1c1a17" font-size="13">workers</text>
+  <text x="635" y="79" fill="#6b665c" font-size="11">latent cleaning,</text>
+  <text x="635" y="94" fill="#6b665c" font-size="11">decode, enlarge</text>
+  <path d="M170 72H196" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M350 72H376" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M530 72H556" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="275" y="124" fill="#6b665c" font-size="11">blocked: refuse politely</text>
+  <rect x="560" y="200" width="150" height="64" rx="4" fill="none" stroke="#46337f" stroke-width="1.5"/>
+  <text x="635" y="227" fill="#1c1a17" font-size="13">picture</text>
+  <text x="635" y="245" fill="#1c1a17" font-size="13">check</text>
+  <path d="M635 104V196" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+  <rect x="300" y="200" width="200" height="64" rx="4" fill="none" stroke="#46337f" stroke-width="1.5"/>
+  <text x="400" y="227" fill="#1c1a17" font-size="13">store with</text>
+  <text x="400" y="245" fill="#1c1a17" font-size="12">settings key, seed</text>
+  <path d="M560 232H504" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+  <rect x="20" y="200" width="220" height="64" rx="4" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/>
+  <text x="130" y="227" fill="#1c1a17" font-size="13">customer's page:</text>
+  <text x="130" y="245" fill="#1c1a17" font-size="13">the four options</text>
+  <path d="M300 232H244" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M590 104V150H130V196" fill="none" stroke="#46337f" stroke-width="1.5" stroke-dasharray="3 3" marker-end="url(#a)"/>
+  <text x="360" y="144" fill="#6b665c" font-size="11">progress, and the blurry guess so far</text>
+  <text x="400" y="290" fill="#6b665c" font-size="12">record: model, prompt, seed, steps, guidance, size, sampler</text>
+</svg>

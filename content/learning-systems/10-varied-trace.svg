@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="330" viewBox="0 0 740 330" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="middle">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#7a2340" stroke-width="1.6"/></marker>
+    <marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#6b665c" stroke-width="1.6"/></marker>
+  </defs>
+  <rect width="740" height="330" fill="#f7f4ec"/>
+  <text x="172.0" y="44" fill="#1c1a17" font-size="13" text-anchor="middle">carbonara</text>
+  <text x="296.0" y="44" fill="#1c1a17" font-size="13" text-anchor="middle">arrabbiata</text>
+  <text x="420.0" y="44" fill="#1c1a17" font-size="13" text-anchor="middle">chicken tikka</text>
+  <text x="544.0" y="44" fill="#1c1a17" font-size="13" text-anchor="middle">lentil soup</text>
+  <text x="668.0" y="44" fill="#1c1a17" font-size="13" text-anchor="middle">fish tacos</text>
+  <text x="20" y="86" fill="#6b665c" font-size="13" text-anchor="start">score</text>
+  <text x="172.0" y="86" fill="#6b665c" font-size="13" text-anchor="middle">0.92</text>
+  <text x="296.0" y="86" fill="#6b665c" font-size="13" text-anchor="middle">0.90</text>
+  <text x="420.0" y="86" fill="#6b665c" font-size="13" text-anchor="middle">0.85</text>
+  <text x="544.0" y="86" fill="#6b665c" font-size="13" text-anchor="middle">0.70</text>
+  <text x="668.0" y="86" fill="#6b665c" font-size="13" text-anchor="middle">0.66</text>
+  <path d="M20 102H720" stroke="#8a8478" stroke-width="1" stroke-dasharray="4 4" fill="none"/>
+  <text x="20" y="137" fill="#6b665c" font-size="13" text-anchor="start">round 1</text>
+  <rect x="116" y="114" width="112" height="36" rx="4" fill="#f1e1e6" stroke="#7a2340" stroke-width="2"/>
+  <text x="172" y="136.6" fill="#1c1a17" font-size="13">0.644</text>
+  <rect x="240" y="114" width="112" height="36" rx="4" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="296" y="136.6" fill="#1c1a17" font-size="13">0.630</text>
+  <rect x="364" y="114" width="112" height="36" rx="4" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="420" y="136.6" fill="#1c1a17" font-size="13">0.595</text>
+  <rect x="488" y="114" width="112" height="36" rx="4" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="544" y="136.6" fill="#1c1a17" font-size="13">0.490</text>
+  <rect x="612" y="114" width="112" height="36" rx="4" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="668" y="136.6" fill="#1c1a17" font-size="13">0.462</text>
+  <text x="20" y="183" fill="#6b665c" font-size="13" text-anchor="start">round 2</text>
+  <text x="172.0" y="183" fill="#8a8478" font-size="12" text-anchor="middle">chosen</text>
+  <rect x="240" y="160" width="112" height="36" rx="4" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="296" y="182.6" fill="#1c1a17" font-size="13">0.405</text>
+  <rect x="364" y="160" width="112" height="36" rx="4" fill="#f1e1e6" stroke="#7a2340" stroke-width="2"/>
+  <text x="420" y="182.6" fill="#1c1a17" font-size="13">0.595</text>
+  <rect x="488" y="160" width="112" height="36" rx="4" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="544" y="182.6" fill="#1c1a17" font-size="13">0.490</text>
+  <rect x="612" y="160" width="112" height="36" rx="4" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="668" y="182.6" fill="#1c1a17" font-size="13">0.402</text>
+  <text x="20" y="229" fill="#6b665c" font-size="13" text-anchor="start">round 3</text>
+  <text x="172.0" y="229" fill="#8a8478" font-size="12" text-anchor="middle">chosen</text>
+  <rect x="240" y="206" width="112" height="36" rx="4" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="296" y="228.6" fill="#1c1a17" font-size="13">0.405</text>
+  <text x="420.0" y="229" fill="#8a8478" font-size="12" text-anchor="middle">chosen</text>
+  <rect x="488" y="206" width="112" height="36" rx="4" fill="#f1e1e6" stroke="#7a2340" stroke-width="2"/>
+  <text x="544" y="228.6" fill="#1c1a17" font-size="13">0.490</text>
+  <rect x="612" y="206" width="112" height="36" rx="4" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="668" y="228.6" fill="#1c1a17" font-size="13">0.402</text>
+  <text x="20" y="275" fill="#6b665c" font-size="13" text-anchor="start">round 4</text>
+  <text x="172.0" y="275" fill="#8a8478" font-size="12" text-anchor="middle">chosen</text>
+  <rect x="240" y="252" width="112" height="36" rx="4" fill="#f1e1e6" stroke="#7a2340" stroke-width="2"/>
+  <text x="296" y="274.6" fill="#1c1a17" font-size="13">0.405</text>
+  <text x="420.0" y="275" fill="#8a8478" font-size="12" text-anchor="middle">chosen</text>
+  <text x="544.0" y="275" fill="#8a8478" font-size="12" text-anchor="middle">chosen</text>
+  <rect x="612" y="252" width="112" height="36" rx="4" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="668" y="274.6" fill="#1c1a17" font-size="13">0.402</text>
+  <text x="370" y="316" fill="#6b665c" font-size="13" text-anchor="middle">value = 0.7 × score − 0.3 × similarity to the closest recipe chosen</text>
+</svg>

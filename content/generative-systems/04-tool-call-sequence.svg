@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="404" viewBox="0 0 720 404" font-family="ui-monospace, Menlo, monospace" font-size="15" text-anchor="middle">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#46337f" stroke-width="1.6"/></marker></defs>
+  <rect width="720" height="404" fill="#f7f4ec"/>
+  <rect x="35" y="16" width="150" height="34" rx="4" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/>
+  <text x="110" y="38" fill="#1c1a17" font-size="14">model</text>
+  <path d="M110 50V392" fill="none" stroke="#8a8478" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <rect x="285" y="16" width="150" height="34" rx="4" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/>
+  <text x="360" y="38" fill="#1c1a17" font-size="14">your code</text>
+  <path d="M360 50V392" fill="none" stroke="#8a8478" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <rect x="535" y="16" width="150" height="34" rx="4" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/>
+  <text x="610" y="38" fill="#1c1a17" font-size="14">workshop</text>
+  <path d="M610 50V392" fill="none" stroke="#8a8478" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <path d="M360 92H114" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="235.0" y="70" fill="#1c1a17" font-size="12">instructions, tools,</text>
+  <text x="235.0" y="84" fill="#1c1a17" font-size="12">today's date, question</text>
+  <path d="M110 140H356" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="235.0" y="132" fill="#1c1a17" font-size="12">call find_free_slots</text>
+  <text x="235.0" y="158" fill="#6b665c" font-size="11">{"day": "2026-05-09", ...}</text>
+  <rect x="280" y="172" width="160" height="44" rx="4" fill="#f7f4ec" stroke="#46337f" stroke-width="1.5"/>
+  <text x="360" y="190" fill="#1c1a17" font-size="12">check inputs</text>
+  <text x="360" y="207" fill="#1c1a17" font-size="12">ask the guard</text>
+  <path d="M360 244H606" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="485.0" y="236" fill="#1c1a17" font-size="12">find_free_slots(...)</text>
+  <path d="M610 286H364" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="485.0" y="278" fill="#1c1a17" font-size="12">["09:00", "11:30", ...]</text>
+  <path d="M360 330H114" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="235.0" y="308" fill="#1c1a17" font-size="12">everything so far,</text>
+  <text x="235.0" y="322" fill="#1c1a17" font-size="12">the call and its result</text>
+  <path d="M110 374H356" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="235.0" y="366" fill="#1c1a17" font-size="12">"Saturday has 9:00 ..."</text>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="390" viewBox="0 0 740 390" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="middle">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#7a2340" stroke-width="1.6"/></marker>
+    <marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#6b665c" stroke-width="1.6"/></marker>
+  </defs>
+  <rect width="740" height="390" fill="#f7f4ec"/>
+  <rect x="290" y="24" width="160" height="44" rx="4" fill="#f1e1e6" stroke="#7a2340" stroke-width="1.5"/>
+  <text x="370" y="50.9" fill="#1c1a17" font-size="14">router</text>
+  <rect x="40" y="120" width="200" height="44" rx="4" fill="none" stroke="#7a2340" stroke-width="1.5"/>
+  <text x="140" y="146.6" fill="#1c1a17" font-size="13">triage: unsure</text>
+  <rect x="480" y="120" width="200" height="44" rx="4" fill="none" stroke="#7a2340" stroke-width="1.5"/>
+  <text x="580" y="146.6" fill="#1c1a17" font-size="13">teams: confident</text>
+  <path d="M300 68L190 116" fill="none" stroke="#7a2340" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M440 68L550 116" fill="none" stroke="#7a2340" stroke-width="1.5" marker-end="url(#a)"/>
+  <rect x="270" y="220" width="200" height="44" rx="4" fill="#f1e1e6" stroke="#7a2340" stroke-width="1.5"/>
+  <text x="370" y="246.6" fill="#1c1a17" font-size="13">experts label</text>
+  <rect x="480" y="220" width="200" height="44" rx="4" fill="none" stroke="#7a2340" stroke-width="1.5"/>
+  <text x="580" y="246.6" fill="#1c1a17" font-size="13">closures, moves</text>
+  <path d="M580 164V216" fill="none" stroke="#7a2340" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M170 164L300 216" fill="none" stroke="#7a2340" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="150" y="200" fill="#6b665c" font-size="12" text-anchor="middle">least confident</text>
+  <path d="M500 164L440 216" fill="none" stroke="#6b665c" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#m)"/>
+  <text x="460" y="194" fill="#6b665c" font-size="12" text-anchor="end">random audit</text>
+  <rect x="40" y="320" width="230" height="44" rx="4" fill="none" stroke="#7a2340" stroke-width="1.5"/>
+  <text x="155" y="346.6" fill="#1c1a17" font-size="13">check the promise</text>
+  <rect x="480" y="320" width="200" height="44" rx="4" fill="none" stroke="#7a2340" stroke-width="1.5"/>
+  <text x="580" y="346.6" fill="#1c1a17" font-size="13">training labels</text>
+  <path d="M330 264L200 316" fill="none" stroke="#7a2340" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M410 264L520 316" fill="none" stroke="#7a2340" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M580 264V316" fill="none" stroke="#7a2340" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M680 342H715V46H454" fill="none" stroke="#7a2340" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="706" y="200" fill="#6b665c" font-size="12" text-anchor="end">retrain</text>
+</svg>

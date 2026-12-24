@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="324" viewBox="0 0 720 324" font-family="ui-monospace, Menlo, monospace" font-size="15" text-anchor="middle">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#46337f" stroke-width="1.6"/></marker></defs>
+  <rect width="720" height="324" fill="#f7f4ec"/>
+  <rect x="30" y="40" width="160" height="160" rx="0" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/>
+  <text x="110" y="125.0" fill="#1c1a17" font-size="18">W</text>
+  <text x="215" y="126.0" fill="#1c1a17" font-size="22">+</text>
+  <rect x="240" y="40" width="18" height="160" rx="0" fill="none" stroke="#46337f" stroke-width="1.5"/>
+  <text x="249" y="125.0" fill="#1c1a17" font-size="13">A</text>
+  <text x="283" y="126.0" fill="#1c1a17" font-size="20">×</text>
+  <rect x="308" y="111.0" width="160" height="18" rx="0" fill="none" stroke="#46337f" stroke-width="1.5"/>
+  <text x="388.0" y="125.0" fill="#1c1a17" font-size="13">B</text>
+  <text x="493" y="126.0" fill="#1c1a17" font-size="22">=</text>
+  <rect x="518" y="40" width="160" height="160" rx="0" fill="none" stroke="#46337f" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text x="598.0" y="125.0" fill="#1c1a17" font-size="18">W′</text>
+  <text x="110" y="226" fill="#6b665c" font-size="12">frozen</text>
+  <text x="110" y="244" fill="#6b665c" font-size="12">d × d</text>
+  <text x="249" y="226" fill="#6b665c" font-size="12">trained</text>
+  <text x="249" y="244" fill="#6b665c" font-size="12">d × r</text>
+  <text x="388" y="226" fill="#6b665c" font-size="12">trained</text>
+  <text x="388" y="244" fill="#6b665c" font-size="12">r × d</text>
+  <text x="598" y="226" fill="#6b665c" font-size="12">used to serve</text>
+  <text x="598" y="244" fill="#6b665c" font-size="12">same size as W</text>
+  <text x="360" y="284" fill="#1c1a17" font-size="13">d = 4,096 and r = 16: A and B hold 131,072 numbers;</text>
+  <text x="360" y="304" fill="#1c1a17" font-size="13">W holds 16,777,216</text>
+</svg>

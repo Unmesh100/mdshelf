@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="430" viewBox="0 0 740 430" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="middle">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#7a2340" stroke-width="1.6"/></marker>
+    <marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#6b665c" stroke-width="1.6"/></marker>
+  </defs>
+  <rect width="740" height="430" fill="#f7f4ec"/>
+  <text x="30" y="34" fill="#6b665c" font-size="13" text-anchor="start">intents, predicted by the model</text>
+  <text x="470" y="34" fill="#6b665c" font-size="13" text-anchor="start">teams, from a table</text>
+  <rect x="30" y="54" width="250" height="28" rx="4" fill="none" stroke="#7a2340" stroke-width="1.5"/>
+  <text x="155" y="72.5" fill="#1c1a17" font-size="13">password trouble</text>
+  <rect x="30" y="94" width="250" height="28" rx="4" fill="none" stroke="#7a2340" stroke-width="1.5"/>
+  <text x="155" y="112.5" fill="#1c1a17" font-size="13">change of details</text>
+  <rect x="30" y="134" width="250" height="28" rx="4" fill="none" stroke="#7a2340" stroke-width="1.5"/>
+  <text x="155" y="152.6" fill="#1c1a17" font-size="13">double charge</text>
+  <rect x="30" y="174" width="250" height="28" rx="4" fill="none" stroke="#7a2340" stroke-width="1.5"/>
+  <text x="155" y="192.6" fill="#1c1a17" font-size="13">refund status</text>
+  <rect x="30" y="214" width="250" height="28" rx="4" fill="none" stroke="#7a2340" stroke-width="1.5"/>
+  <text x="155" y="232.6" fill="#1c1a17" font-size="13">late delivery</text>
+  <rect x="30" y="254" width="250" height="28" rx="4" fill="none" stroke="#7a2340" stroke-width="1.5"/>
+  <text x="155" y="272.6" fill="#1c1a17" font-size="13">thermostat offline</text>
+  <rect x="30" y="294" width="250" height="28" rx="4" fill="none" stroke="#7a2340" stroke-width="1.5"/>
+  <text x="155" y="312.6" fill="#1c1a17" font-size="13">lock will not open</text>
+  <rect x="30" y="334" width="250" height="28" rx="4" fill="none" stroke="#7a2340" stroke-width="1.5"/>
+  <text x="155" y="352.6" fill="#1c1a17" font-size="13">pendant not responding</text>
+  <rect x="470" y="72.0" width="180" height="32" rx="4" fill="none" stroke="#7a2340" stroke-width="1.5"/>
+  <text x="560" y="92.5" fill="#1c1a17" font-size="13">Accounts</text>
+  <path d="M280 68L466 88.0" fill="none" stroke="#7a2340" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M280 108L466 88.0" fill="none" stroke="#7a2340" stroke-width="1.5" marker-end="url(#a)"/>
+  <rect x="470" y="152.0" width="180" height="32" rx="4" fill="none" stroke="#7a2340" stroke-width="1.5"/>
+  <text x="560" y="172.6" fill="#1c1a17" font-size="13">Billing</text>
+  <path d="M280 148L466 168.0" fill="none" stroke="#7a2340" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M280 188L466 168.0" fill="none" stroke="#7a2340" stroke-width="1.5" marker-end="url(#a)"/>
+  <rect x="470" y="212.0" width="180" height="32" rx="4" fill="none" stroke="#7a2340" stroke-width="1.5"/>
+  <text x="560" y="232.6" fill="#1c1a17" font-size="13">Orders</text>
+  <path d="M280 228L466 228.0" fill="none" stroke="#7a2340" stroke-width="1.5" marker-end="url(#a)"/>
+  <rect x="470" y="272.0" width="180" height="32" rx="4" fill="none" stroke="#7a2340" stroke-width="1.5"/>
+  <text x="560" y="292.6" fill="#1c1a17" font-size="13">Devices</text>
+  <path d="M280 268L466 288.0" fill="none" stroke="#7a2340" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M280 308L466 288.0" fill="none" stroke="#7a2340" stroke-width="1.5" marker-end="url(#a)"/>
+  <rect x="470" y="332.0" width="180" height="32" rx="4" fill="#f1e1e6" stroke="#7a2340" stroke-width="1.5"/>
+  <text x="560" y="352.6" fill="#1c1a17" font-size="13">Care</text>
+  <path d="M280 348L466 348.0" fill="none" stroke="#7a2340" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="370" y="408" fill="#6b665c" font-size="13" text-anchor="middle">a reorganisation edits the table; the model is not retrained</text>
+</svg>

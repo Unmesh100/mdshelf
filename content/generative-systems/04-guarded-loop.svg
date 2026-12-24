@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="500" viewBox="0 0 720 500" font-family="ui-monospace, Menlo, monospace" font-size="15" text-anchor="middle">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#46337f" stroke-width="1.6"/></marker></defs>
+  <rect width="720" height="500" fill="#f7f4ec"/>
+  <rect x="190" y="24" width="230" height="40" rx="4" fill="none" stroke="#46337f" stroke-width="1.5"/>
+  <text x="305.0" y="49" fill="#1c1a17" font-size="14">model decides</text>
+  <path d="M305.0 64V82" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+  <rect x="190" y="86" width="230" height="40" rx="4" fill="none" stroke="#46337f" stroke-width="1.5"/>
+  <text x="305.0" y="111" fill="#1c1a17" font-size="14">same call a third time?</text>
+  <path d="M305.0 126V144" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+  <rect x="190" y="148" width="230" height="40" rx="4" fill="none" stroke="#46337f" stroke-width="1.5"/>
+  <text x="305.0" y="173" fill="#1c1a17" font-size="14">known tool?</text>
+  <path d="M305.0 188V206" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+  <rect x="190" y="210" width="230" height="40" rx="4" fill="none" stroke="#46337f" stroke-width="1.5"/>
+  <text x="305.0" y="235" fill="#1c1a17" font-size="14">inputs valid?</text>
+  <path d="M305.0 250V268" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+  <rect x="190" y="272" width="230" height="40" rx="4" fill="none" stroke="#46337f" stroke-width="1.5"/>
+  <text x="305.0" y="297" fill="#1c1a17" font-size="14">guard: allow or confirm?</text>
+  <path d="M305.0 312V330" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+  <rect x="190" y="334" width="230" height="40" rx="4" fill="none" stroke="#46337f" stroke-width="1.5"/>
+  <text x="305.0" y="359" fill="#1c1a17" font-size="14">run the tool</text>
+  <path d="M305.0 374V392" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+  <rect x="190" y="396" width="230" height="40" rx="4" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/>
+  <text x="305.0" y="421" fill="#1c1a17" font-size="14">add result to history</text>
+  <text x="317.0" y="80" fill="#6b665c" font-size="11" text-anchor="start">a call</text>
+  <text x="317.0" y="142" fill="#6b665c" font-size="11" text-anchor="start">no</text>
+  <text x="317.0" y="204" fill="#6b665c" font-size="11" text-anchor="start">yes</text>
+  <text x="317.0" y="266" fill="#6b665c" font-size="11" text-anchor="start">yes</text>
+  <text x="317.0" y="328" fill="#6b665c" font-size="11" text-anchor="start">go ahead</text>
+  <rect x="520" y="24" width="170" height="40" rx="4" fill="none" stroke="#46337f" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text x="605" y="49" fill="#1c1a17" font-size="14">answer</text>
+  <path d="M420 44H516" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="470.0" y="38" fill="#6b665c" font-size="11">done</text>
+  <rect x="520" y="86" width="170" height="40" rx="4" fill="none" stroke="#46337f" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text x="605" y="111" fill="#1c1a17" font-size="14">stop: repeating</text>
+  <path d="M420 106H516" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="470.0" y="100" fill="#6b665c" font-size="11">yes</text>
+  <path d="M420 168H470" fill="none" stroke="#46337f" stroke-width="1.5"/>
+  <text x="478" y="172" fill="#6b665c" font-size="11" text-anchor="start">no</text>
+  <path d="M420 230H470" fill="none" stroke="#46337f" stroke-width="1.5"/>
+  <text x="478" y="234" fill="#6b665c" font-size="11" text-anchor="start">no</text>
+  <path d="M420 292H470" fill="none" stroke="#46337f" stroke-width="1.5"/>
+  <text x="478" y="296" fill="#6b665c" font-size="11" text-anchor="start">deny, or person says no</text>
+  <path d="M420 354H470" fill="none" stroke="#46337f" stroke-width="1.5"/>
+  <text x="478" y="358" fill="#6b665c" font-size="11" text-anchor="start">raises</text>
+  <path d="M470 168V416H424" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="478" y="420" fill="#6b665c" font-size="11" text-anchor="start">error text, for the model</text>
+  <path d="M190 416H120V44H186" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="112" y="200.0" fill="#6b665c" font-size="11" text-anchor="end">next</text>
+  <text x="112" y="216.0" fill="#6b665c" font-size="11" text-anchor="end">step</text>
+  <rect x="20" y="452" width="150" height="34" rx="4" fill="none" stroke="#46337f" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text x="95" y="474" fill="#1c1a17" font-size="13">stop: step limit</text>
+  <path d="M120 416V448" fill="none" stroke="#46337f" stroke-width="1.5" stroke-dasharray="3 3" marker-end="url(#a)"/>
+</svg>

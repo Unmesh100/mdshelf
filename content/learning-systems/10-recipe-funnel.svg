@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="440" viewBox="0 0 740 440" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="middle">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#7a2340" stroke-width="1.6"/></marker>
+    <marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#6b665c" stroke-width="1.6"/></marker>
+  </defs>
+  <rect width="740" height="440" fill="#f7f4ec"/>
+  <rect x="40" y="24" width="460" height="36" rx="4" fill="none" stroke="#7a2340" stroke-width="1.5"/>
+  <text x="270" y="46.5" fill="#1c1a17" font-size="13">200,000 recipes</text>
+  <rect x="40" y="92" width="106" height="46" rx="4" fill="none" stroke="#7a2340" stroke-width="1.5"/>
+  <text x="93" y="110.7" fill="#1c1a17" font-size="12">people</text>
+  <text x="93" y="127.7" fill="#1c1a17" font-size="12">like you</text>
+  <path d="M93 60V88" fill="none" stroke="#7a2340" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M93 138L164 162" fill="none" stroke="#7a2340" stroke-width="1.5" marker-end="url(#a)"/>
+  <rect x="158" y="92" width="106" height="46" rx="4" fill="none" stroke="#7a2340" stroke-width="1.5"/>
+  <text x="211" y="110.7" fill="#1c1a17" font-size="12">more like</text>
+  <text x="211" y="127.7" fill="#1c1a17" font-size="12">this</text>
+  <path d="M211 60V88" fill="none" stroke="#7a2340" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M211 138L235 162" fill="none" stroke="#7a2340" stroke-width="1.5" marker-end="url(#a)"/>
+  <rect x="276" y="92" width="106" height="46" rx="4" fill="none" stroke="#7a2340" stroke-width="1.5"/>
+  <text x="329" y="110.7" fill="#1c1a17" font-size="12">popular</text>
+  <text x="329" y="127.7" fill="#1c1a17" font-size="12">nearby</text>
+  <path d="M329 60V88" fill="none" stroke="#7a2340" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M329 138L305 162" fill="none" stroke="#7a2340" stroke-width="1.5" marker-end="url(#a)"/>
+  <rect x="394" y="92" width="106" height="46" rx="4" fill="none" stroke="#7a2340" stroke-width="1.5"/>
+  <text x="447" y="110.7" fill="#1c1a17" font-size="12">new</text>
+  <text x="447" y="127.7" fill="#1c1a17" font-size="12">recipes</text>
+  <path d="M447 60V88" fill="none" stroke="#7a2340" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M447 138L376 162" fill="none" stroke="#7a2340" stroke-width="1.5" marker-end="url(#a)"/>
+  <rect x="80" y="166" width="380" height="40" rx="4" fill="none" stroke="#7a2340" stroke-width="1.5"/>
+  <text x="270" y="190.6" fill="#1c1a17" font-size="13">merge 500, filter allergies and diets</text>
+  <rect x="120" y="236" width="300" height="40" rx="4" fill="none" stroke="#7a2340" stroke-width="1.5"/>
+  <text x="270" y="260.6" fill="#1c1a17" font-size="13">rank: person, recipe, moment</text>
+  <rect x="150" y="306" width="240" height="40" rx="4" fill="none" stroke="#7a2340" stroke-width="1.5"/>
+  <text x="270" y="330.6" fill="#1c1a17" font-size="13">varied list, filter again</text>
+  <rect x="200" y="376" width="140" height="40" rx="4" fill="#f1e1e6" stroke="#7a2340" stroke-width="1.5"/>
+  <text x="270" y="400.6" fill="#1c1a17" font-size="13">ten recipes</text>
+  <path d="M270 206V232" fill="none" stroke="#7a2340" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M270 276V302" fill="none" stroke="#7a2340" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M270 346V372" fill="none" stroke="#7a2340" stroke-width="1.5" marker-end="url(#a)"/>
+  <rect x="570" y="24" width="150" height="66" rx="4" fill="none" stroke="#7a2340" stroke-width="1.5"/>
+  <text x="645" y="52.5" fill="#1c1a17" font-size="13">nightly jobs</text>
+  <text x="645" y="70.5" fill="#6b665c" font-size="13">tastes, index</text>
+  <path d="M570 57H532V104H504" fill="none" stroke="#7a2340" stroke-width="1.5" marker-end="url(#a)"/>
+  <rect x="570" y="150" width="150" height="66" rx="4" fill="none" stroke="#7a2340" stroke-width="1.5"/>
+  <text x="645" y="170.2" fill="#1c1a17" font-size="12">event stream</text>
+  <text x="645" y="187.2" fill="#6b665c" font-size="12">popularity,</text>
+  <text x="645" y="204.2" fill="#6b665c" font-size="12">recent actions</text>
+  <path d="M570 168L504 130" fill="none" stroke="#7a2340" stroke-width="1.5" marker-end="url(#a)"/>
+  <rect x="570" y="236" width="150" height="40" rx="4" fill="none" stroke="#7a2340" stroke-width="1.5"/>
+  <text x="645" y="260.6" fill="#1c1a17" font-size="13">feature store</text>
+  <path d="M645 216V232" fill="none" stroke="#7a2340" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M570 256H424" fill="none" stroke="#7a2340" stroke-width="1.5" marker-end="url(#a)"/>
+  <rect x="570" y="356" width="150" height="56" rx="4" fill="none" stroke="#7a2340" stroke-width="1.5"/>
+  <text x="645" y="379.6" fill="#1c1a17" font-size="13">log of every</text>
+  <text x="645" y="397.6" fill="#6b665c" font-size="13">list shown</text>
+  <path d="M340 396H566" fill="none" stroke="#7a2340" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M720 384H731V183H724" fill="none" stroke="#6b665c" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#m)"/>
+</svg>

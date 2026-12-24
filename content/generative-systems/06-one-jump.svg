@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="330" viewBox="0 0 720 330" font-family="ui-monospace, Menlo, monospace" font-size="15" text-anchor="middle">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#46337f" stroke-width="1.6"/></marker></defs>
+  <rect width="720" height="330" fill="#f7f4ec"/>
+  <rect x="70" y="40" width="28" height="28" rx="0" fill="#fbfaf6" stroke="#8a8478" stroke-width="1"/>
+  <rect x="98" y="40" width="28" height="28" rx="0" fill="#fbfaf6" stroke="#8a8478" stroke-width="1"/>
+  <rect x="70" y="68" width="28" height="28" rx="0" fill="#46337f" stroke="#8a8478" stroke-width="1"/>
+  <rect x="98" y="68" width="28" height="28" rx="0" fill="#46337f" stroke="#8a8478" stroke-width="1"/>
+  <text x="98" y="122" fill="#1c1a17" font-size="13">A</text>
+  <rect x="190" y="40" width="28" height="28" rx="0" fill="#fbfaf6" stroke="#8a8478" stroke-width="1"/>
+  <rect x="218" y="40" width="28" height="28" rx="0" fill="#46337f" stroke="#8a8478" stroke-width="1"/>
+  <rect x="190" y="68" width="28" height="28" rx="0" fill="#fbfaf6" stroke="#8a8478" stroke-width="1"/>
+  <rect x="218" y="68" width="28" height="28" rx="0" fill="#46337f" stroke="#8a8478" stroke-width="1"/>
+  <text x="218" y="122" fill="#1c1a17" font-size="13">B</text>
+  <text x="160" y="74" fill="#6b665c" font-size="13">or</text>
+  <path d="M270 68H420" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="345" y="58" fill="#6b665c" font-size="12">one jump</text>
+  <rect x="430" y="40" width="28" height="28" rx="0" fill="#fbfaf6" stroke="#8a8478" stroke-width="1"/>
+  <rect x="458" y="40" width="28" height="28" rx="0" fill="#a096ba" stroke="#8a8478" stroke-width="1"/>
+  <rect x="430" y="68" width="28" height="28" rx="0" fill="#a096ba" stroke="#8a8478" stroke-width="1"/>
+  <rect x="458" y="68" width="28" height="28" rx="0" fill="#46337f" stroke="#8a8478" stroke-width="1"/>
+  <text x="458" y="122" fill="#1c1a17" font-size="12">their average:</text>
+  <text x="458" y="138" fill="#1c1a17" font-size="12">a blur</text>
+  <text x="40" y="186" fill="#6b665c" font-size="12" text-anchor="start">five steps, guess at each:</text>
+  <rect x="60" y="204" width="28" height="28" rx="0" fill="#fbfaf6" stroke="#8a8478" stroke-width="1"/>
+  <rect x="88" y="204" width="28" height="28" rx="0" fill="#a197bb" stroke="#8a8478" stroke-width="1"/>
+  <rect x="60" y="232" width="28" height="28" rx="0" fill="#a096ba" stroke="#8a8478" stroke-width="1"/>
+  <rect x="88" y="232" width="28" height="28" rx="0" fill="#46337f" stroke="#8a8478" stroke-width="1"/>
+  <text x="88" y="286" fill="#6b665c" font-size="12">t = 1000</text>
+  <path d="M126 232H182" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+  <rect x="192" y="204" width="28" height="28" rx="0" fill="#fbfaf6" stroke="#8a8478" stroke-width="1"/>
+  <rect x="220" y="204" width="28" height="28" rx="0" fill="#a99fc0" stroke="#8a8478" stroke-width="1"/>
+  <rect x="192" y="232" width="28" height="28" rx="0" fill="#988eb5" stroke="#8a8478" stroke-width="1"/>
+  <rect x="220" y="232" width="28" height="28" rx="0" fill="#46337f" stroke="#8a8478" stroke-width="1"/>
+  <text x="220" y="286" fill="#6b665c" font-size="12">t = 800</text>
+  <path d="M258 232H314" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+  <rect x="324" y="204" width="28" height="28" rx="0" fill="#fbfaf6" stroke="#8a8478" stroke-width="1"/>
+  <rect x="352" y="204" width="28" height="28" rx="0" fill="#bfb8cf" stroke="#8a8478" stroke-width="1"/>
+  <rect x="324" y="232" width="28" height="28" rx="0" fill="#8275a6" stroke="#8a8478" stroke-width="1"/>
+  <rect x="352" y="232" width="28" height="28" rx="0" fill="#46337f" stroke="#8a8478" stroke-width="1"/>
+  <text x="352" y="286" fill="#6b665c" font-size="12">t = 600</text>
+  <path d="M390 232H446" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+  <rect x="456" y="204" width="28" height="28" rx="0" fill="#fbfaf6" stroke="#8a8478" stroke-width="1"/>
+  <rect x="484" y="204" width="28" height="28" rx="0" fill="#ece9ec" stroke="#8a8478" stroke-width="1"/>
+  <rect x="456" y="232" width="28" height="28" rx="0" fill="#554489" stroke="#8a8478" stroke-width="1"/>
+  <rect x="484" y="232" width="28" height="28" rx="0" fill="#46337f" stroke="#8a8478" stroke-width="1"/>
+  <text x="484" y="286" fill="#6b665c" font-size="12">t = 400</text>
+  <path d="M522 232H578" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+  <rect x="588" y="204" width="28" height="28" rx="0" fill="#fbfaf6" stroke="#8a8478" stroke-width="1"/>
+  <rect x="616" y="204" width="28" height="28" rx="0" fill="#fbfaf6" stroke="#8a8478" stroke-width="1"/>
+  <rect x="588" y="232" width="28" height="28" rx="0" fill="#46337f" stroke="#8a8478" stroke-width="1"/>
+  <rect x="616" y="232" width="28" height="28" rx="0" fill="#46337f" stroke="#8a8478" stroke-width="1"/>
+  <text x="616" y="286" fill="#6b665c" font-size="12">t = 200</text>
+  <text x="616" y="304" fill="#46337f" font-size="12">= A</text>
+</svg>

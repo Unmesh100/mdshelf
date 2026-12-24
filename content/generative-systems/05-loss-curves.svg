@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="360" viewBox="0 0 720 360" font-family="ui-monospace, Menlo, monospace" font-size="15" text-anchor="middle">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#46337f" stroke-width="1.6"/></marker></defs>
+  <rect width="720" height="360" fill="#f7f4ec"/>
+  <path d="M70 300H630" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+  <path d="M70 300V40" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="62" y="304.0" fill="#6b665c" font-size="11" text-anchor="end">0.4</text>
+  <path d="M66 300.0H70" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="62" y="241.5" fill="#6b665c" font-size="11" text-anchor="end">0.8</text>
+  <path d="M66 237.5H70" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="62" y="179.0" fill="#6b665c" font-size="11" text-anchor="end">1.2</text>
+  <path d="M66 175.0H70" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="62" y="116.49999999999997" fill="#6b665c" font-size="11" text-anchor="end">1.6</text>
+  <path d="M66 112.49999999999997H70" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="62" y="54.0" fill="#6b665c" font-size="11" text-anchor="end">2.0</text>
+  <path d="M66 50.0H70" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="100" y="320" fill="#6b665c" font-size="12">1</text>
+  <text x="200" y="320" fill="#6b665c" font-size="12">2</text>
+  <text x="300" y="320" fill="#6b665c" font-size="12">3</text>
+  <text x="400" y="320" fill="#6b665c" font-size="12">4</text>
+  <text x="500" y="320" fill="#6b665c" font-size="12">5</text>
+  <text x="600" y="320" fill="#6b665c" font-size="12">6</text>
+  <text x="350.0" y="342" fill="#6b665c" font-size="12">epoch</text>
+  <text x="30" y="170" fill="#6b665c" font-size="12">loss</text>
+  <path d="M400 40V300" fill="none" stroke="#8a8478" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <path d="M100 57.8L200 171.9L300 209.4L400 231.2L500 251.6L600 268.8" fill="none" stroke="#6b665c" stroke-width="2"/>
+  <path d="M100 62.5L200 157.8L300 187.5L400 193.8L500 189.1L600 176.6" fill="none" stroke="#46337f" stroke-width="2"/>
+  <circle cx="100" cy="62.5" r="3" fill="#46337f"/>
+  <circle cx="200" cy="157.8" r="3" fill="#46337f"/>
+  <circle cx="300" cy="187.5" r="3" fill="#46337f"/>
+  <circle cx="400" cy="193.8" r="5" fill="#46337f"/>
+  <circle cx="500" cy="189.1" r="3" fill="#46337f"/>
+  <circle cx="600" cy="176.6" r="3" fill="#46337f"/>
+  <circle cx="100" cy="57.8" r="3" fill="#6b665c"/>
+  <circle cx="200" cy="171.9" r="3" fill="#6b665c"/>
+  <circle cx="300" cy="209.4" r="3" fill="#6b665c"/>
+  <circle cx="400" cy="231.2" r="3" fill="#6b665c"/>
+  <circle cx="500" cy="251.6" r="3" fill="#6b665c"/>
+  <circle cx="600" cy="268.8" r="3" fill="#6b665c"/>
+  <text x="408" y="56" fill="#46337f" font-size="13" text-anchor="start">keep epoch 4</text>
+  <text x="610" y="180.56250000000003" fill="#46337f" font-size="12" text-anchor="start">validation</text>
+  <text x="610" y="272.75" fill="#6b665c" font-size="12" text-anchor="start">training</text>
+</svg>

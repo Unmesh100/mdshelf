@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="400" viewBox="0 0 740 400" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="middle">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#7a2340" stroke-width="1.6"/></marker>
+    <marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#6b665c" stroke-width="1.6"/></marker>
+  </defs>
+  <rect width="740" height="400" fill="#f7f4ec"/>
+  <text x="20" y="24" fill="#6b665c" font-size="13" text-anchor="start">each message, well under a second</text>
+  <rect x="20" y="52" width="140" height="76" rx="4" fill="none" stroke="#7a2340" stroke-width="1.5"/>
+  <text x="90" y="76.5" fill="#1c1a17" font-size="13">email</text>
+  <text x="90" y="94.5" fill="#1c1a17" font-size="13">web form</text>
+  <text x="90" y="112.5" fill="#1c1a17" font-size="13">chat</text>
+  <rect x="195" y="52" width="150" height="76" rx="4" fill="none" stroke="#7a2340" stroke-width="1.5"/>
+  <text x="270" y="76.5" fill="#1c1a17" font-size="13">intake</text>
+  <text x="270" y="94.5" fill="#6b665c" font-size="12">clean, mask,</text>
+  <text x="270" y="112.5" fill="#6b665c" font-size="12">language</text>
+  <rect x="380" y="34" width="170" height="112" rx="4" fill="#f1e1e6" stroke="#7a2340" stroke-width="1.5"/>
+  <text x="465" y="58.5" fill="#1c1a17" font-size="13">router</text>
+  <text x="465" y="76.5" fill="#6b665c" font-size="12">rules</text>
+  <text x="465" y="94.5" fill="#6b665c" font-size="12">team model</text>
+  <text x="465" y="112.5" fill="#6b665c" font-size="12">urgency model</text>
+  <text x="465" y="130.6" fill="#6b665c" font-size="12">two lines</text>
+  <rect x="590" y="34" width="130" height="48" rx="4" fill="none" stroke="#7a2340" stroke-width="1.5"/>
+  <text x="655" y="62.5" fill="#1c1a17" font-size="13">team queues</text>
+  <rect x="590" y="98" width="130" height="48" rx="4" fill="none" stroke="#7a2340" stroke-width="1.5"/>
+  <text x="655" y="117.5" fill="#1c1a17" font-size="13">triage, with</text>
+  <text x="655" y="135.6" fill="#1c1a17" font-size="13">suggestions</text>
+  <path d="M160 90H191" fill="none" stroke="#7a2340" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M345 90H376" fill="none" stroke="#7a2340" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M550 58H586" fill="none" stroke="#7a2340" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M550 122H586" fill="none" stroke="#7a2340" stroke-width="1.5" marker-end="url(#a)"/>
+  <rect x="380" y="186" width="170" height="40" rx="4" fill="none" stroke="#7a2340" stroke-width="1.5"/>
+  <text x="465" y="210.6" fill="#1c1a17" font-size="13">decision log</text>
+  <path d="M465 146V182" fill="none" stroke="#7a2340" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M20 248H720" fill="none" stroke="#8a8478" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="20" y="384" fill="#6b665c" font-size="13" text-anchor="start">the learning loop, weekly</text>
+  <rect x="590" y="270" width="130" height="56" rx="4" fill="none" stroke="#7a2340" stroke-width="1.5"/>
+  <text x="655" y="293.6" fill="#1c1a17" font-size="13">staff move</text>
+  <text x="655" y="311.6" fill="#1c1a17" font-size="13">and close</text>
+  <path d="M655 146V266" fill="none" stroke="#7a2340" stroke-width="1.5" marker-end="url(#a)"/>
+  <rect x="380" y="270" width="170" height="56" rx="4" fill="none" stroke="#7a2340" stroke-width="1.5"/>
+  <text x="465" y="302.6" fill="#1c1a17" font-size="13">label store</text>
+  <path d="M590 298H554" fill="none" stroke="#7a2340" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M465 226V266" fill="none" stroke="#7a2340" stroke-width="1.5" marker-end="url(#a)"/>
+  <rect x="110" y="262" width="220" height="72" rx="4" fill="#f1e1e6" stroke="#7a2340" stroke-width="1.5"/>
+  <text x="220" y="284.6" fill="#1c1a17" font-size="13">weekly job</text>
+  <text x="220" y="302.6" fill="#6b665c" font-size="12">retrain, choose</text>
+  <text x="220" y="320.6" fill="#6b665c" font-size="12">lines on test set</text>
+  <path d="M380 298H334" fill="none" stroke="#7a2340" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M220 262V172H420V150" fill="none" stroke="#6b665c" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#m)"/>
+  <text x="228" y="166" fill="#6b665c" font-size="12" text-anchor="start">new model and lines</text>
+</svg>
