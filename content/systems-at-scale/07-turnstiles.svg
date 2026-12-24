@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="390" viewBox="0 0 740 390" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#0f5c73" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="390" fill="#f7f4ec"/>
+<rect x="270.0" y="16.0" width="200.0" height="36.0" fill="none" stroke="#8a8478" stroke-width="1.5" rx="4" stroke-dasharray="5 4"/>
+<text x="370.0" y="38.5" fill="#6b665c" text-anchor="middle" font-size="13">ticket office</text>
+<rect x="45.0" y="110.0" width="110.0" height="40.0" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.5" rx="4"/>
+<text x="100.0" y="126.5" fill="#1c1a17" text-anchor="middle" font-size="12">computer</text>
+<text x="100.0" y="142.5" fill="#1c1a17" text-anchor="middle" font-size="12">of the stand</text>
+<line x1="370.0" y1="52.0" x2="100.0" y2="110.0" stroke="#8a8478" stroke-width="1.2" stroke-dasharray="4 5"/>
+<rect x="20.0" y="190.0" width="13.0" height="30.0" fill="none" stroke="#0f5c73" stroke-width="1.5" rx="2"/>
+<line x1="26.5" y1="190.0" x2="100.0" y2="150.0" stroke="#0f5c73" stroke-width="1"/>
+<rect x="38.0" y="190.0" width="13.0" height="30.0" fill="none" stroke="#0f5c73" stroke-width="1.5" rx="2"/>
+<line x1="44.5" y1="190.0" x2="100.0" y2="150.0" stroke="#0f5c73" stroke-width="1"/>
+<rect x="56.0" y="190.0" width="13.0" height="30.0" fill="#0f5c73" stroke="#0f5c73" stroke-width="1.5" rx="2"/>
+<line x1="62.5" y1="190.0" x2="100.0" y2="150.0" stroke="#0f5c73" stroke-width="1"/>
+<rect x="74.0" y="190.0" width="13.0" height="30.0" fill="none" stroke="#0f5c73" stroke-width="1.5" rx="2"/>
+<line x1="80.5" y1="190.0" x2="100.0" y2="150.0" stroke="#0f5c73" stroke-width="1"/>
+<rect x="92.0" y="190.0" width="13.0" height="30.0" fill="none" stroke="#0f5c73" stroke-width="1.5" rx="2"/>
+<line x1="98.5" y1="190.0" x2="100.0" y2="150.0" stroke="#0f5c73" stroke-width="1"/>
+<rect x="110.0" y="190.0" width="13.0" height="30.0" fill="none" stroke="#0f5c73" stroke-width="1.5" rx="2"/>
+<line x1="116.5" y1="190.0" x2="100.0" y2="150.0" stroke="#0f5c73" stroke-width="1"/>
+<rect x="128.0" y="190.0" width="13.0" height="30.0" fill="#0f5c73" stroke="#0f5c73" stroke-width="1.5" rx="2"/>
+<line x1="134.5" y1="190.0" x2="100.0" y2="150.0" stroke="#0f5c73" stroke-width="1"/>
+<rect x="146.0" y="190.0" width="13.0" height="30.0" fill="none" stroke="#0f5c73" stroke-width="1.5" rx="2"/>
+<line x1="152.5" y1="190.0" x2="100.0" y2="150.0" stroke="#0f5c73" stroke-width="1"/>
+<rect x="164.0" y="190.0" width="13.0" height="30.0" fill="none" stroke="#0f5c73" stroke-width="1.5" rx="2"/>
+<line x1="170.5" y1="190.0" x2="100.0" y2="150.0" stroke="#0f5c73" stroke-width="1"/>
+<text x="100.0" y="242.0" fill="#1c1a17" text-anchor="middle" font-size="13" font-weight="600">North</text>
+<rect x="225.0" y="110.0" width="110.0" height="40.0" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.5" rx="4"/>
+<text x="280.0" y="126.5" fill="#1c1a17" text-anchor="middle" font-size="12">computer</text>
+<text x="280.0" y="142.5" fill="#1c1a17" text-anchor="middle" font-size="12">of the stand</text>
+<line x1="370.0" y1="52.0" x2="280.0" y2="110.0" stroke="#8a8478" stroke-width="1.2" stroke-dasharray="4 5"/>
+<rect x="200.0" y="190.0" width="13.0" height="30.0" fill="none" stroke="#0f5c73" stroke-width="1.5" rx="2"/>
+<line x1="206.5" y1="190.0" x2="280.0" y2="150.0" stroke="#0f5c73" stroke-width="1"/>
+<rect x="218.0" y="190.0" width="13.0" height="30.0" fill="none" stroke="#0f5c73" stroke-width="1.5" rx="2"/>
+<line x1="224.5" y1="190.0" x2="280.0" y2="150.0" stroke="#0f5c73" stroke-width="1"/>
+<rect x="236.0" y="190.0" width="13.0" height="30.0" fill="none" stroke="#0f5c73" stroke-width="1.5" rx="2"/>
+<line x1="242.5" y1="190.0" x2="280.0" y2="150.0" stroke="#0f5c73" stroke-width="1"/>
+<rect x="254.0" y="190.0" width="13.0" height="30.0" fill="none" stroke="#0f5c73" stroke-width="1.5" rx="2"/>
+<line x1="260.5" y1="190.0" x2="280.0" y2="150.0" stroke="#0f5c73" stroke-width="1"/>
+<rect x="272.0" y="190.0" width="13.0" height="30.0" fill="none" stroke="#0f5c73" stroke-width="1.5" rx="2"/>
+<line x1="278.5" y1="190.0" x2="280.0" y2="150.0" stroke="#0f5c73" stroke-width="1"/>
+<rect x="290.0" y="190.0" width="13.0" height="30.0" fill="none" stroke="#0f5c73" stroke-width="1.5" rx="2"/>
+<line x1="296.5" y1="190.0" x2="280.0" y2="150.0" stroke="#0f5c73" stroke-width="1"/>
+<rect x="308.0" y="190.0" width="13.0" height="30.0" fill="none" stroke="#0f5c73" stroke-width="1.5" rx="2"/>
+<line x1="314.5" y1="190.0" x2="280.0" y2="150.0" stroke="#0f5c73" stroke-width="1"/>
+<rect x="326.0" y="190.0" width="13.0" height="30.0" fill="none" stroke="#0f5c73" stroke-width="1.5" rx="2"/>
+<line x1="332.5" y1="190.0" x2="280.0" y2="150.0" stroke="#0f5c73" stroke-width="1"/>
+<rect x="344.0" y="190.0" width="13.0" height="30.0" fill="none" stroke="#0f5c73" stroke-width="1.5" rx="2"/>
+<line x1="350.5" y1="190.0" x2="280.0" y2="150.0" stroke="#0f5c73" stroke-width="1"/>
+<text x="280.0" y="242.0" fill="#1c1a17" text-anchor="middle" font-size="13" font-weight="600">East</text>
+<rect x="405.0" y="110.0" width="110.0" height="40.0" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.5" rx="4"/>
+<text x="460.0" y="126.5" fill="#1c1a17" text-anchor="middle" font-size="12">computer</text>
+<text x="460.0" y="142.5" fill="#1c1a17" text-anchor="middle" font-size="12">of the stand</text>
+<line x1="370.0" y1="52.0" x2="460.0" y2="110.0" stroke="#8a8478" stroke-width="1.2" stroke-dasharray="4 5"/>
+<rect x="380.0" y="190.0" width="13.0" height="30.0" fill="none" stroke="#0f5c73" stroke-width="1.5" rx="2"/>
+<line x1="386.5" y1="190.0" x2="460.0" y2="150.0" stroke="#0f5c73" stroke-width="1"/>
+<rect x="398.0" y="190.0" width="13.0" height="30.0" fill="none" stroke="#0f5c73" stroke-width="1.5" rx="2"/>
+<line x1="404.5" y1="190.0" x2="460.0" y2="150.0" stroke="#0f5c73" stroke-width="1"/>
+<rect x="416.0" y="190.0" width="13.0" height="30.0" fill="none" stroke="#0f5c73" stroke-width="1.5" rx="2"/>
+<line x1="422.5" y1="190.0" x2="460.0" y2="150.0" stroke="#0f5c73" stroke-width="1"/>
+<rect x="434.0" y="190.0" width="13.0" height="30.0" fill="none" stroke="#0f5c73" stroke-width="1.5" rx="2"/>
+<line x1="440.5" y1="190.0" x2="460.0" y2="150.0" stroke="#0f5c73" stroke-width="1"/>
+<rect x="452.0" y="190.0" width="13.0" height="30.0" fill="none" stroke="#0f5c73" stroke-width="1.5" rx="2"/>
+<line x1="458.5" y1="190.0" x2="460.0" y2="150.0" stroke="#0f5c73" stroke-width="1"/>
+<rect x="470.0" y="190.0" width="13.0" height="30.0" fill="none" stroke="#0f5c73" stroke-width="1.5" rx="2"/>
+<line x1="476.5" y1="190.0" x2="460.0" y2="150.0" stroke="#0f5c73" stroke-width="1"/>
+<rect x="488.0" y="190.0" width="13.0" height="30.0" fill="none" stroke="#0f5c73" stroke-width="1.5" rx="2"/>
+<line x1="494.5" y1="190.0" x2="460.0" y2="150.0" stroke="#0f5c73" stroke-width="1"/>
+<rect x="506.0" y="190.0" width="13.0" height="30.0" fill="none" stroke="#0f5c73" stroke-width="1.5" rx="2"/>
+<line x1="512.5" y1="190.0" x2="460.0" y2="150.0" stroke="#0f5c73" stroke-width="1"/>
+<rect x="524.0" y="190.0" width="13.0" height="30.0" fill="none" stroke="#0f5c73" stroke-width="1.5" rx="2"/>
+<line x1="530.5" y1="190.0" x2="460.0" y2="150.0" stroke="#0f5c73" stroke-width="1"/>
+<text x="460.0" y="242.0" fill="#1c1a17" text-anchor="middle" font-size="13" font-weight="600">South</text>
+<rect x="585.0" y="110.0" width="110.0" height="40.0" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.5" rx="4"/>
+<text x="640.0" y="126.5" fill="#1c1a17" text-anchor="middle" font-size="12">computer</text>
+<text x="640.0" y="142.5" fill="#1c1a17" text-anchor="middle" font-size="12">of the stand</text>
+<line x1="370.0" y1="52.0" x2="640.0" y2="110.0" stroke="#8a8478" stroke-width="1.2" stroke-dasharray="4 5"/>
+<rect x="560.0" y="190.0" width="13.0" height="30.0" fill="none" stroke="#0f5c73" stroke-width="1.5" rx="2"/>
+<line x1="566.5" y1="190.0" x2="640.0" y2="150.0" stroke="#0f5c73" stroke-width="1"/>
+<rect x="578.0" y="190.0" width="13.0" height="30.0" fill="none" stroke="#0f5c73" stroke-width="1.5" rx="2"/>
+<line x1="584.5" y1="190.0" x2="640.0" y2="150.0" stroke="#0f5c73" stroke-width="1"/>
+<rect x="596.0" y="190.0" width="13.0" height="30.0" fill="none" stroke="#0f5c73" stroke-width="1.5" rx="2"/>
+<line x1="602.5" y1="190.0" x2="640.0" y2="150.0" stroke="#0f5c73" stroke-width="1"/>
+<rect x="614.0" y="190.0" width="13.0" height="30.0" fill="none" stroke="#0f5c73" stroke-width="1.5" rx="2"/>
+<line x1="620.5" y1="190.0" x2="640.0" y2="150.0" stroke="#0f5c73" stroke-width="1"/>
+<rect x="632.0" y="190.0" width="13.0" height="30.0" fill="none" stroke="#0f5c73" stroke-width="1.5" rx="2"/>
+<line x1="638.5" y1="190.0" x2="640.0" y2="150.0" stroke="#0f5c73" stroke-width="1"/>
+<rect x="650.0" y="190.0" width="13.0" height="30.0" fill="none" stroke="#0f5c73" stroke-width="1.5" rx="2"/>
+<line x1="656.5" y1="190.0" x2="640.0" y2="150.0" stroke="#0f5c73" stroke-width="1"/>
+<rect x="668.0" y="190.0" width="13.0" height="30.0" fill="none" stroke="#0f5c73" stroke-width="1.5" rx="2"/>
+<line x1="674.5" y1="190.0" x2="640.0" y2="150.0" stroke="#0f5c73" stroke-width="1"/>
+<rect x="686.0" y="190.0" width="13.0" height="30.0" fill="none" stroke="#0f5c73" stroke-width="1.5" rx="2"/>
+<line x1="692.5" y1="190.0" x2="640.0" y2="150.0" stroke="#0f5c73" stroke-width="1"/>
+<rect x="704.0" y="190.0" width="13.0" height="30.0" fill="none" stroke="#0f5c73" stroke-width="1.5" rx="2"/>
+<line x1="710.5" y1="190.0" x2="640.0" y2="150.0" stroke="#0f5c73" stroke-width="1"/>
+<text x="640.0" y="242.0" fill="#1c1a17" text-anchor="middle" font-size="13" font-weight="600">West</text>
+<line x1="362.0" y1="68.0" x2="378.0" y2="84.0" stroke="#1c1a17" stroke-width="2"/>
+<line x1="362.0" y1="84.0" x2="378.0" y2="68.0" stroke="#1c1a17" stroke-width="2"/>
+<text x="484.0" y="38.0" fill="#1c1a17" text-anchor="start" font-size="12">line cut</text>
+<text x="20.0" y="290.0" fill="#1c1a17" text-anchor="start" font-size="12">ticket "North, seat 114" shown at turnstile 3</text>
+<text x="420.0" y="290.0" fill="#0f5c73" text-anchor="start" font-size="12">signature good, not seen before: enter</text>
+<text x="20.0" y="314.0" fill="#1c1a17" text-anchor="start" font-size="12">the same code, on another phone, at turnstile 7</text>
+<text x="420.0" y="314.0" fill="#0f5c73" text-anchor="start" font-size="12">already used at 14:21: refused</text>
+<text x="20.0" y="338.0" fill="#1c1a17" text-anchor="start" font-size="12">the same code at the East stand</text>
+<text x="420.0" y="338.0" fill="#0f5c73" text-anchor="start" font-size="12">wrong stand: refused, no memory needed</text>
+<text x="20.0" y="372.0" fill="#6b665c" text-anchor="start" font-size="12">nothing in these three answers came from the ticket office</text>
+</svg>

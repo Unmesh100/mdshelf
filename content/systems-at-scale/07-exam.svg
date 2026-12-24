@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="380" viewBox="0 0 740 380" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#0f5c73" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="380" fill="#f7f4ec"/>
+<text x="150.0" y="28.0" fill="#1c1a17" text-anchor="middle" font-size="13">day before</text>
+<line x1="150.0" y1="38.0" x2="150.0" y2="350.0" stroke="#8a8478" stroke-width="1" stroke-dasharray="3 5"/>
+<text x="330.0" y="28.0" fill="#1c1a17" text-anchor="middle" font-size="13" font-weight="600">09:00</text>
+<line x1="330.0" y1="38.0" x2="330.0" y2="350.0" stroke="#8a8478" stroke-width="1" stroke-dasharray="3 5"/>
+<text x="520.0" y="28.0" fill="#1c1a17" text-anchor="middle" font-size="13" font-weight="600">11:00</text>
+<line x1="520.0" y1="38.0" x2="520.0" y2="350.0" stroke="#8a8478" stroke-width="1" stroke-dasharray="3 5"/>
+<text x="700.0" y="28.0" fill="#1c1a17" text-anchor="middle" font-size="13">day after</text>
+<line x1="700.0" y1="38.0" x2="700.0" y2="350.0" stroke="#8a8478" stroke-width="1" stroke-dasharray="3 5"/>
+<text x="20.0" y="64.0" fill="#1c1a17" text-anchor="start" font-size="13" font-weight="600">first</text>
+<text x="20.0" y="80.0" fill="#1c1a17" text-anchor="start" font-size="13" font-weight="600">design</text>
+<text x="20.0" y="224.0" fill="#1c1a17" text-anchor="start" font-size="13" font-weight="600">last</text>
+<text x="20.0" y="240.0" fill="#1c1a17" text-anchor="start" font-size="13" font-weight="600">design</text>
+<rect x="246.0" y="54.0" width="168.0" height="50.0" fill="#0f5c73" stroke="#0f5c73" stroke-width="1.5" rx="4"/>
+<text x="330.0" y="75.0" fill="#ffffff" text-anchor="middle" font-size="12">sign-in, 240 GB of</text>
+<text x="330.0" y="93.0" fill="#ffffff" text-anchor="middle" font-size="12">papers, the site</text>
+<rect x="436.0" y="54.0" width="168.0" height="50.0" fill="#0f5c73" stroke="#0f5c73" stroke-width="1.5" rx="4"/>
+<text x="520.0" y="75.0" fill="#ffffff" text-anchor="middle" font-size="12">all answers saved</text>
+<text x="520.0" y="93.0" fill="#ffffff" text-anchor="middle" font-size="12">at the centre</text>
+<rect x="336.0" y="118.0" width="178.0" height="28.0" fill="none" stroke="#0f5c73" stroke-width="1.5" rx="4"/>
+<text x="425.0" y="137.0" fill="#1c1a17" text-anchor="middle" font-size="12">every save needs it</text>
+<rect x="75.0" y="214.0" width="150.0" height="50.0" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.5" rx="4"/>
+<text x="150.0" y="235.0" fill="#1c1a17" text-anchor="middle" font-size="12">locked papers,</text>
+<text x="150.0" y="253.0" fill="#1c1a17" text-anchor="middle" font-size="12">at any hour</text>
+<rect x="265.0" y="214.0" width="130.0" height="50.0" fill="#0f5c73" stroke="#0f5c73" stroke-width="1.5" rx="4"/>
+<text x="330.0" y="235.0" fill="#ffffff" text-anchor="middle" font-size="12">a key of</text>
+<text x="330.0" y="253.0" fill="#ffffff" text-anchor="middle" font-size="12">32 bytes</text>
+<rect x="450.0" y="214.0" width="140.0" height="50.0" fill="#0f5c73" stroke="#0f5c73" stroke-width="1.5" rx="4"/>
+<text x="520.0" y="235.0" fill="#ffffff" text-anchor="middle" font-size="12">a fingerprint of</text>
+<text x="520.0" y="253.0" fill="#ffffff" text-anchor="middle" font-size="12">32 bytes</text>
+<rect x="600.0" y="214.0" width="110.0" height="50.0" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.5" rx="4"/>
+<text x="655.0" y="235.0" fill="#1c1a17" text-anchor="middle" font-size="12">the sealed</text>
+<text x="655.0" y="253.0" fill="#1c1a17" text-anchor="middle" font-size="12">files</text>
+<rect x="336.0" y="280.0" width="178.0" height="28.0" fill="none" stroke="#0f5c73" stroke-width="1.5" rx="4"/>
+<text x="425.0" y="299.0" fill="#1c1a17" text-anchor="middle" font-size="12">saved on own disk</text>
+<text x="20.0" y="370.0" fill="#6b665c" text-anchor="start" font-size="12">dark: must work at that minute, for all 60,000. Pale: has a day to succeed</text>
+</svg>

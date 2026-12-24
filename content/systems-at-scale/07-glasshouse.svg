@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="370" viewBox="0 0 740 370" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#0f5c73" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="370" fill="#f7f4ec"/>
+<text x="20.0" y="40.0" fill="#1c1a17" text-anchor="start" font-size="13" font-weight="600">commands</text>
+<text x="20.0" y="215.0" fill="#1c1a17" text-anchor="start" font-size="13" font-weight="600">plans</text>
+<rect x="202.0" y="24.0" width="322.0" height="300.0" fill="#e7e2d5"/>
+<text x="363.0" y="20.0" fill="#6b665c" text-anchor="middle" font-size="12">line down</text>
+<circle cx="210.0" cy="88.0" r="3.5" fill="#8a8478"/>
+<circle cx="221.3" cy="88.0" r="3.5" fill="#8a8478"/>
+<circle cx="232.7" cy="88.0" r="3.5" fill="#8a8478"/>
+<circle cx="244.0" cy="88.0" r="3.5" fill="#8a8478"/>
+<circle cx="255.3" cy="88.0" r="3.5" fill="#8a8478"/>
+<circle cx="266.7" cy="88.0" r="3.5" fill="#8a8478"/>
+<circle cx="278.0" cy="88.0" r="3.5" fill="#8a8478"/>
+<circle cx="289.3" cy="88.0" r="3.5" fill="#8a8478"/>
+<circle cx="300.7" cy="88.0" r="3.5" fill="#8a8478"/>
+<circle cx="312.0" cy="88.0" r="3.5" fill="#8a8478"/>
+<circle cx="323.3" cy="88.0" r="3.5" fill="#8a8478"/>
+<circle cx="334.7" cy="88.0" r="3.5" fill="#8a8478"/>
+<circle cx="346.0" cy="88.0" r="3.5" fill="#8a8478"/>
+<circle cx="357.3" cy="88.0" r="3.5" fill="#8a8478"/>
+<circle cx="368.7" cy="88.0" r="3.5" fill="#8a8478"/>
+<circle cx="380.0" cy="88.0" r="3.5" fill="#8a8478"/>
+<circle cx="391.3" cy="88.0" r="3.5" fill="#8a8478"/>
+<circle cx="402.7" cy="88.0" r="3.5" fill="#8a8478"/>
+<circle cx="414.0" cy="88.0" r="3.5" fill="#8a8478"/>
+<circle cx="425.3" cy="88.0" r="3.5" fill="#8a8478"/>
+<circle cx="436.7" cy="88.0" r="3.5" fill="#8a8478"/>
+<circle cx="448.0" cy="88.0" r="3.5" fill="#8a8478"/>
+<circle cx="459.3" cy="88.0" r="3.5" fill="#8a8478"/>
+<circle cx="470.7" cy="88.0" r="3.5" fill="#8a8478"/>
+<circle cx="482.0" cy="88.0" r="3.5" fill="#8a8478"/>
+<circle cx="493.3" cy="88.0" r="3.5" fill="#8a8478"/>
+<circle cx="504.7" cy="88.0" r="3.5" fill="#8a8478"/>
+<circle cx="516.0" cy="88.0" r="3.5" fill="#8a8478"/>
+<text x="363.0" y="70.0" fill="#1c1a17" text-anchor="middle" font-size="12">212 commands wait in the queue</text>
+<line x1="524.0" y1="88.0" x2="524.0" y2="127.0" stroke="#0f5c73" stroke-width="1.8" marker-end="url(#a)"/>
+<text x="540.0" y="96.0" fill="#1c1a17" text-anchor="start" font-size="12">06:00: all of them,</text>
+<text x="540.0" y="112.0" fill="#1c1a17" text-anchor="start" font-size="12">in order</text>
+<rect x="110.0" y="130.0" width="414.0" height="24.0" fill="none" stroke="#8a8478" stroke-width="1.5" rx="3"/>
+<text x="317.0" y="147.0" fill="#6b665c" text-anchor="middle" font-size="12">vents where they last were</text>
+<rect x="524.0" y="130.0" width="206.0" height="24.0" fill="#0f5c73" stroke="#0f5c73" stroke-width="1.5" rx="3"/>
+<text x="627.0" y="147.0" fill="#ffffff" text-anchor="middle" font-size="12">vents open wide</text>
+<text x="20.0" y="147.0" fill="#6b665c" text-anchor="start" font-size="12">house</text>
+<text x="20.0" y="292.0" fill="#6b665c" text-anchor="start" font-size="12">house</text>
+<rect x="110.0" y="232.0" width="620.0" height="6.0" fill="#d6e7ec"/>
+<rect x="142.2" y="240.4" width="587.8" height="6.0" fill="#d6e7ec"/>
+<rect x="174.4" y="248.8" width="555.6" height="6.0" fill="#4f8a9c"/>
+<text x="214.0" y="268.0" fill="#1c1a17" text-anchor="start" font-size="12">last plan received, good for 24 hours</text>
+<rect x="110.0" y="275.0" width="414.0" height="24.0" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.5" rx="3"/>
+<text x="317.0" y="292.0" fill="#1c1a17" text-anchor="middle" font-size="12">follows it, by its own thermometer</text>
+<rect x="524.0" y="275.0" width="206.0" height="24.0" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.5" rx="3"/>
+<text x="627.0" y="292.0" fill="#1c1a17" text-anchor="middle" font-size="12">newest plan replaces it</text>
+<text x="110.0" y="345.0" fill="#6b665c" text-anchor="middle" font-size="12">21:00</text>
+<line x1="110.0" y1="324.0" x2="110.0" y2="330.0" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="202.0" y="345.0" fill="#6b665c" text-anchor="middle" font-size="12">23:00</text>
+<line x1="202.0" y1="324.0" x2="202.0" y2="330.0" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="386.0" y="345.0" fill="#6b665c" text-anchor="middle" font-size="12">03:00</text>
+<line x1="386.0" y1="324.0" x2="386.0" y2="330.0" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="524.0" y="345.0" fill="#6b665c" text-anchor="middle" font-size="12">06:00</text>
+<line x1="524.0" y1="324.0" x2="524.0" y2="330.0" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="662.0" y="345.0" fill="#6b665c" text-anchor="middle" font-size="12">09:00</text>
+<line x1="662.0" y1="324.0" x2="662.0" y2="330.0" stroke="#1c1a17" stroke-width="1.5"/>
+<line x1="110.0" y1="324.0" x2="730.0" y2="324.0" stroke="#1c1a17" stroke-width="1.2"/>
+</svg>

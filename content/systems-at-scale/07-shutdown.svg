@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="330" viewBox="0 0 740 330" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#0f5c73" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="330" fill="#f7f4ec"/>
+<text x="20.0" y="28.0" fill="#1c1a17" text-anchor="start" font-size="13" font-weight="600">careless</text>
+<text x="20.0" y="158.0" fill="#1c1a17" text-anchor="start" font-size="13" font-weight="600">careful</text>
+<text x="20.0" y="61.0" fill="#6b665c" text-anchor="start" font-size="12">process</text>
+<text x="20.0" y="101.0" fill="#6b665c" text-anchor="start" font-size="12">balancer</text>
+<rect x="130.0" y="40.0" width="116.0" height="32.0" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.5"/>
+<text x="188.0" y="61.0" fill="#1c1a17" text-anchor="middle" font-size="12">serving</text>
+<text x="254.0" y="61.0" fill="#6b665c" text-anchor="start" font-size="12">gone</text>
+<rect x="130.0" y="80.0" width="232.0" height="32.0" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.5"/>
+<text x="246.0" y="101.0" fill="#1c1a17" text-anchor="middle" font-size="12"></text>
+<text x="304.0" y="101.0" fill="#1c1a17" text-anchor="middle" font-size="12">sends calls</text>
+<rect x="246.0" y="40.0" width="116.0" height="72.0" fill="none" stroke="#1c1a17" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text x="372.0" y="81.0" fill="#1c1a17" text-anchor="start" font-size="12">2 s of refused calls</text>
+<text x="20.0" y="191.0" fill="#6b665c" text-anchor="start" font-size="12">process</text>
+<text x="20.0" y="231.0" fill="#6b665c" text-anchor="start" font-size="12">balancer</text>
+<rect x="130.0" y="170.0" width="116.0" height="32.0" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.5"/>
+<text x="188.0" y="191.0" fill="#1c1a17" text-anchor="middle" font-size="12">serving</text>
+<rect x="246.0" y="170.0" width="290.0" height="32.0" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.5"/>
+<text x="391.0" y="191.0" fill="#1c1a17" text-anchor="middle" font-size="12">"not ready", still serving</text>
+<rect x="536.0" y="170.0" width="116.0" height="32.0" fill="#0f5c73" stroke="#0f5c73" stroke-width="1.5"/>
+<text x="594.0" y="191.0" fill="#ffffff" text-anchor="middle" font-size="12">finishing</text>
+<text x="660.0" y="191.0" fill="#6b665c" text-anchor="start" font-size="12">exit</text>
+<rect x="130.0" y="210.0" width="232.0" height="32.0" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.5"/>
+<text x="246.0" y="231.0" fill="#1c1a17" text-anchor="middle" font-size="12"></text>
+<text x="304.0" y="231.0" fill="#1c1a17" text-anchor="middle" font-size="12">sends calls</text>
+<text x="372.0" y="231.0" fill="#6b665c" text-anchor="start" font-size="12">stopped sending</text>
+<line x1="130.0" y1="270.0" x2="710.0" y2="270.0" stroke="#1c1a17" stroke-width="1.2"/>
+<line x1="130.0" y1="270.0" x2="130.0" y2="275.0" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="130.0" y="290.0" fill="#6b665c" text-anchor="middle" font-size="12">-2 s</text>
+<line x1="246.0" y1="270.0" x2="246.0" y2="275.0" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="246.0" y="290.0" fill="#6b665c" text-anchor="middle" font-size="12">0</text>
+<line x1="362.0" y1="270.0" x2="362.0" y2="275.0" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="362.0" y="290.0" fill="#6b665c" text-anchor="middle" font-size="12">2 s</text>
+<line x1="478.0" y1="270.0" x2="478.0" y2="275.0" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="478.0" y="290.0" fill="#6b665c" text-anchor="middle" font-size="12">4 s</text>
+<line x1="594.0" y1="270.0" x2="594.0" y2="275.0" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="594.0" y="290.0" fill="#6b665c" text-anchor="middle" font-size="12">6 s</text>
+<line x1="710.0" y1="270.0" x2="710.0" y2="275.0" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="710.0" y="290.0" fill="#6b665c" text-anchor="middle" font-size="12">8 s</text>
+<line x1="246.0" y1="30.0" x2="246.0" y2="270.0" stroke="#8a8478" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="252.0" y="312.0" fill="#6b665c" text-anchor="middle" font-size="12">told to stop</text>
+</svg>

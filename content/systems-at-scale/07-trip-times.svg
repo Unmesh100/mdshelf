@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="380" viewBox="0 0 740 380" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#0f5c73" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="380" fill="#f7f4ec"/>
+<rect x="90.0" y="40.0" width="271.1" height="270.0" fill="#d6e7ec"/>
+<line x1="90.0" y1="310.0" x2="700.0" y2="310.0" stroke="#d9d4c7" stroke-width="1"/>
+<text x="82.0" y="314.0" fill="#6b665c" text-anchor="end" font-size="12">0.1 s</text>
+<line x1="90.0" y1="256.0" x2="700.0" y2="256.0" stroke="#d9d4c7" stroke-width="1"/>
+<text x="82.0" y="260.0" fill="#6b665c" text-anchor="end" font-size="12">1 s</text>
+<line x1="90.0" y1="202.0" x2="700.0" y2="202.0" stroke="#d9d4c7" stroke-width="1"/>
+<text x="82.0" y="206.0" fill="#6b665c" text-anchor="end" font-size="12">10 s</text>
+<line x1="90.0" y1="160.0" x2="700.0" y2="160.0" stroke="#d9d4c7" stroke-width="1"/>
+<text x="82.0" y="164.0" fill="#6b665c" text-anchor="end" font-size="12">1 min</text>
+<line x1="90.0" y1="106.0" x2="700.0" y2="106.0" stroke="#d9d4c7" stroke-width="1"/>
+<text x="82.0" y="110.0" fill="#6b665c" text-anchor="end" font-size="12">10 min</text>
+<line x1="90.0" y1="64.0" x2="700.0" y2="64.0" stroke="#d9d4c7" stroke-width="1"/>
+<text x="82.0" y="68.0" fill="#6b665c" text-anchor="end" font-size="12">1 hour</text>
+<line x1="90.0" y1="310.0" x2="90.0" y2="315.0" stroke="#8a8478" stroke-width="1.5"/>
+<text x="90.0" y="330.0" fill="#6b665c" text-anchor="middle" font-size="12">10%</text>
+<line x1="157.8" y1="310.0" x2="157.8" y2="315.0" stroke="#8a8478" stroke-width="1.5"/>
+<text x="157.8" y="330.0" fill="#6b665c" text-anchor="middle" font-size="12">20%</text>
+<line x1="225.6" y1="310.0" x2="225.6" y2="315.0" stroke="#8a8478" stroke-width="1.5"/>
+<text x="225.6" y="330.0" fill="#6b665c" text-anchor="middle" font-size="12">30%</text>
+<line x1="293.3" y1="310.0" x2="293.3" y2="315.0" stroke="#8a8478" stroke-width="1.5"/>
+<text x="293.3" y="330.0" fill="#6b665c" text-anchor="middle" font-size="12">40%</text>
+<line x1="361.1" y1="310.0" x2="361.1" y2="315.0" stroke="#8a8478" stroke-width="1.5"/>
+<text x="361.1" y="330.0" fill="#6b665c" text-anchor="middle" font-size="12">50%</text>
+<line x1="428.9" y1="310.0" x2="428.9" y2="315.0" stroke="#8a8478" stroke-width="1.5"/>
+<text x="428.9" y="330.0" fill="#6b665c" text-anchor="middle" font-size="12">60%</text>
+<line x1="496.7" y1="310.0" x2="496.7" y2="315.0" stroke="#8a8478" stroke-width="1.5"/>
+<text x="496.7" y="330.0" fill="#6b665c" text-anchor="middle" font-size="12">70%</text>
+<line x1="564.4" y1="310.0" x2="564.4" y2="315.0" stroke="#8a8478" stroke-width="1.5"/>
+<text x="564.4" y="330.0" fill="#6b665c" text-anchor="middle" font-size="12">80%</text>
+<line x1="632.2" y1="310.0" x2="632.2" y2="315.0" stroke="#8a8478" stroke-width="1.5"/>
+<text x="632.2" y="330.0" fill="#6b665c" text-anchor="middle" font-size="12">90%</text>
+<line x1="700.0" y1="310.0" x2="700.0" y2="315.0" stroke="#8a8478" stroke-width="1.5"/>
+<text x="700.0" y="330.0" fill="#6b665c" text-anchor="middle" font-size="12">100%</text>
+<text x="395.0" y="354.0" fill="#6b665c" text-anchor="middle" font-size="12">share of calls failing</text>
+<polyline points="90.0,75.3 96.8,86.2 103.6,96.1 110.3,105.2 117.1,113.7 123.9,121.5 130.7,128.8 137.4,135.6 144.2,142.0 151.0,148.1 157.8,153.8 164.6,159.2 171.3,164.4 178.1,169.3 184.9,174.0 191.7,178.5 198.4,182.8 205.2,186.9 212.0,190.8 218.8,194.6 225.6,198.3 232.3,201.8 239.1,205.2 245.9,208.4 252.7,211.6 259.4,214.7 266.2,217.6 273.0,220.5 279.8,223.3 286.6,226.0 293.3,228.6 300.1,231.1 306.9,233.6 313.7,235.9 320.4,238.3 327.2,240.5 334.0,242.7 340.8,244.9 347.6,246.9 354.3,249.0 361.1,251.0 367.9,252.9 374.7,254.8 381.4,256.6 388.2,258.4 395.0,260.1 401.8,261.8 408.6,263.5 415.3,265.1 422.1,266.7 428.9,268.3 435.7,269.8 442.4,271.3 449.2,272.7 456.0,274.1 462.8,275.5 469.6,276.9 476.3,278.2 483.1,279.5 489.9,280.8 496.7,282.0 503.4,283.2 510.2,284.4 517.0,285.6 523.8,286.7 530.6,287.9 537.3,289.0 544.1,290.0 550.9,291.1 557.7,292.1 564.4,293.1 571.2,294.1 578.0,295.1 584.8,296.1 591.6,297.0 598.3,297.9 605.1,298.9 611.9,299.7 618.7,300.6 625.4,301.5 632.2,302.3 639.0,303.2 645.8,304.0 652.6,304.8 659.3,305.6 666.1,306.3 672.9,307.1 679.7,307.8 686.4,308.6 693.2,309.3 700.0,310.0" fill="none" stroke="#8a8478" stroke-width="2.5" stroke-linejoin="round"/>
+<polyline points="361.1,201.7 395.0,204.0 428.9,206.1 462.8,208.1 496.7,209.9 530.6,211.3 564.4,212.9 598.3,214.5 632.2,215.6 666.1,217.1 700.0,218.3" fill="none" stroke="#0f5c73" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="237.6" y="194.3" fill="#1c1a17" text-anchor="start" font-size="13">five in a row</text>
+<text x="544.1" y="198.1" fill="#0f5c73" text-anchor="middle" font-size="13">half of the last 10 s</text>
+</svg>

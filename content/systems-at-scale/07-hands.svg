@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="300" viewBox="0 0 740 300" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#0f5c73" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="300" fill="#f7f4ec"/>
+<text x="222.0" y="34.0" fill="#6b665c" text-anchor="middle" font-size="12">1</text>
+<text x="264.0" y="34.0" fill="#6b665c" text-anchor="middle" font-size="12">2</text>
+<text x="306.0" y="34.0" fill="#6b665c" text-anchor="middle" font-size="12">3</text>
+<text x="348.0" y="34.0" fill="#6b665c" text-anchor="middle" font-size="12">4</text>
+<text x="390.0" y="34.0" fill="#6b665c" text-anchor="middle" font-size="12">5</text>
+<text x="432.0" y="34.0" fill="#6b665c" text-anchor="middle" font-size="12">6</text>
+<text x="474.0" y="34.0" fill="#6b665c" text-anchor="middle" font-size="12">7</text>
+<text x="516.0" y="34.0" fill="#6b665c" text-anchor="middle" font-size="12">8</text>
+<text x="558.0" y="34.0" fill="#6b665c" text-anchor="middle" font-size="12">9</text>
+<text x="600.0" y="34.0" fill="#6b665c" text-anchor="middle" font-size="12">10</text>
+<text x="642.0" y="34.0" fill="#6b665c" text-anchor="middle" font-size="12">11</text>
+<text x="684.0" y="34.0" fill="#6b665c" text-anchor="middle" font-size="12">12</text>
+<text x="20.0" y="34.0" fill="#6b665c" text-anchor="start" font-size="12">worker</text>
+<text x="20.0" y="75.0" fill="#1c1a17" text-anchor="start" font-size="13">the bad partner</text>
+<rect x="205.0" y="50.0" width="34.0" height="40.0" fill="none" stroke="#cfc9ba" stroke-width="1" rx="4"/>
+<rect x="247.0" y="50.0" width="34.0" height="40.0" fill="#e7e2d5" stroke="#1c1a17" stroke-width="1.5" rx="4"/>
+<line x1="257.0" y1="63.0" x2="271.0" y2="77.0" stroke="#1c1a17" stroke-width="2"/>
+<line x1="257.0" y1="77.0" x2="271.0" y2="63.0" stroke="#1c1a17" stroke-width="2"/>
+<rect x="289.0" y="50.0" width="34.0" height="40.0" fill="none" stroke="#cfc9ba" stroke-width="1" rx="4"/>
+<rect x="331.0" y="50.0" width="34.0" height="40.0" fill="none" stroke="#cfc9ba" stroke-width="1" rx="4"/>
+<rect x="373.0" y="50.0" width="34.0" height="40.0" fill="#e7e2d5" stroke="#1c1a17" stroke-width="1.5" rx="4"/>
+<line x1="383.0" y1="63.0" x2="397.0" y2="77.0" stroke="#1c1a17" stroke-width="2"/>
+<line x1="383.0" y1="77.0" x2="397.0" y2="63.0" stroke="#1c1a17" stroke-width="2"/>
+<rect x="415.0" y="50.0" width="34.0" height="40.0" fill="none" stroke="#cfc9ba" stroke-width="1" rx="4"/>
+<rect x="457.0" y="50.0" width="34.0" height="40.0" fill="none" stroke="#cfc9ba" stroke-width="1" rx="4"/>
+<rect x="499.0" y="50.0" width="34.0" height="40.0" fill="none" stroke="#cfc9ba" stroke-width="1" rx="4"/>
+<rect x="541.0" y="50.0" width="34.0" height="40.0" fill="#e7e2d5" stroke="#1c1a17" stroke-width="1.5" rx="4"/>
+<line x1="551.0" y1="63.0" x2="565.0" y2="77.0" stroke="#1c1a17" stroke-width="2"/>
+<line x1="551.0" y1="77.0" x2="565.0" y2="63.0" stroke="#1c1a17" stroke-width="2"/>
+<rect x="583.0" y="50.0" width="34.0" height="40.0" fill="none" stroke="#cfc9ba" stroke-width="1" rx="4"/>
+<rect x="625.0" y="50.0" width="34.0" height="40.0" fill="none" stroke="#cfc9ba" stroke-width="1" rx="4"/>
+<rect x="667.0" y="50.0" width="34.0" height="40.0" fill="none" stroke="#cfc9ba" stroke-width="1" rx="4"/>
+<text x="20.0" y="131.0" fill="#1c1a17" text-anchor="start" font-size="13">shares none</text>
+<rect x="205.0" y="106.0" width="34.0" height="40.0" fill="#0f5c73" stroke="#0f5c73" stroke-width="1.5" rx="4"/>
+<rect x="247.0" y="106.0" width="34.0" height="40.0" fill="none" stroke="#cfc9ba" stroke-width="1" rx="4"/>
+<rect x="289.0" y="106.0" width="34.0" height="40.0" fill="none" stroke="#cfc9ba" stroke-width="1" rx="4"/>
+<rect x="331.0" y="106.0" width="34.0" height="40.0" fill="none" stroke="#cfc9ba" stroke-width="1" rx="4"/>
+<rect x="373.0" y="106.0" width="34.0" height="40.0" fill="none" stroke="#cfc9ba" stroke-width="1" rx="4"/>
+<rect x="415.0" y="106.0" width="34.0" height="40.0" fill="none" stroke="#cfc9ba" stroke-width="1" rx="4"/>
+<rect x="457.0" y="106.0" width="34.0" height="40.0" fill="#0f5c73" stroke="#0f5c73" stroke-width="1.5" rx="4"/>
+<rect x="499.0" y="106.0" width="34.0" height="40.0" fill="none" stroke="#cfc9ba" stroke-width="1" rx="4"/>
+<rect x="541.0" y="106.0" width="34.0" height="40.0" fill="none" stroke="#cfc9ba" stroke-width="1" rx="4"/>
+<rect x="583.0" y="106.0" width="34.0" height="40.0" fill="none" stroke="#cfc9ba" stroke-width="1" rx="4"/>
+<rect x="625.0" y="106.0" width="34.0" height="40.0" fill="none" stroke="#cfc9ba" stroke-width="1" rx="4"/>
+<rect x="667.0" y="106.0" width="34.0" height="40.0" fill="#0f5c73" stroke="#0f5c73" stroke-width="1.5" rx="4"/>
+<text x="20.0" y="187.0" fill="#1c1a17" text-anchor="start" font-size="13">shares one</text>
+<rect x="205.0" y="162.0" width="34.0" height="40.0" fill="none" stroke="#cfc9ba" stroke-width="1" rx="4"/>
+<rect x="247.0" y="162.0" width="34.0" height="40.0" fill="none" stroke="#cfc9ba" stroke-width="1" rx="4"/>
+<rect x="289.0" y="162.0" width="34.0" height="40.0" fill="none" stroke="#cfc9ba" stroke-width="1" rx="4"/>
+<rect x="331.0" y="162.0" width="34.0" height="40.0" fill="#0f5c73" stroke="#0f5c73" stroke-width="1.5" rx="4"/>
+<rect x="373.0" y="162.0" width="34.0" height="40.0" fill="#e7e2d5" stroke="#1c1a17" stroke-width="1.5" rx="4"/>
+<line x1="383.0" y1="175.0" x2="397.0" y2="189.0" stroke="#1c1a17" stroke-width="2"/>
+<line x1="383.0" y1="189.0" x2="397.0" y2="175.0" stroke="#1c1a17" stroke-width="2"/>
+<rect x="415.0" y="162.0" width="34.0" height="40.0" fill="none" stroke="#cfc9ba" stroke-width="1" rx="4"/>
+<rect x="457.0" y="162.0" width="34.0" height="40.0" fill="none" stroke="#cfc9ba" stroke-width="1" rx="4"/>
+<rect x="499.0" y="162.0" width="34.0" height="40.0" fill="none" stroke="#cfc9ba" stroke-width="1" rx="4"/>
+<rect x="541.0" y="162.0" width="34.0" height="40.0" fill="none" stroke="#cfc9ba" stroke-width="1" rx="4"/>
+<rect x="583.0" y="162.0" width="34.0" height="40.0" fill="none" stroke="#cfc9ba" stroke-width="1" rx="4"/>
+<rect x="625.0" y="162.0" width="34.0" height="40.0" fill="#0f5c73" stroke="#0f5c73" stroke-width="1.5" rx="4"/>
+<rect x="667.0" y="162.0" width="34.0" height="40.0" fill="none" stroke="#cfc9ba" stroke-width="1" rx="4"/>
+<text x="20.0" y="243.0" fill="#1c1a17" text-anchor="start" font-size="13">shares two</text>
+<rect x="205.0" y="218.0" width="34.0" height="40.0" fill="none" stroke="#cfc9ba" stroke-width="1" rx="4"/>
+<rect x="247.0" y="218.0" width="34.0" height="40.0" fill="#e7e2d5" stroke="#1c1a17" stroke-width="1.5" rx="4"/>
+<line x1="257.0" y1="231.0" x2="271.0" y2="245.0" stroke="#1c1a17" stroke-width="2"/>
+<line x1="257.0" y1="245.0" x2="271.0" y2="231.0" stroke="#1c1a17" stroke-width="2"/>
+<rect x="289.0" y="218.0" width="34.0" height="40.0" fill="none" stroke="#cfc9ba" stroke-width="1" rx="4"/>
+<rect x="331.0" y="218.0" width="34.0" height="40.0" fill="none" stroke="#cfc9ba" stroke-width="1" rx="4"/>
+<rect x="373.0" y="218.0" width="34.0" height="40.0" fill="none" stroke="#cfc9ba" stroke-width="1" rx="4"/>
+<rect x="415.0" y="218.0" width="34.0" height="40.0" fill="none" stroke="#cfc9ba" stroke-width="1" rx="4"/>
+<rect x="457.0" y="218.0" width="34.0" height="40.0" fill="none" stroke="#cfc9ba" stroke-width="1" rx="4"/>
+<rect x="499.0" y="218.0" width="34.0" height="40.0" fill="#0f5c73" stroke="#0f5c73" stroke-width="1.5" rx="4"/>
+<rect x="541.0" y="218.0" width="34.0" height="40.0" fill="#e7e2d5" stroke="#1c1a17" stroke-width="1.5" rx="4"/>
+<line x1="551.0" y1="231.0" x2="565.0" y2="245.0" stroke="#1c1a17" stroke-width="2"/>
+<line x1="551.0" y1="245.0" x2="565.0" y2="231.0" stroke="#1c1a17" stroke-width="2"/>
+<rect x="583.0" y="218.0" width="34.0" height="40.0" fill="none" stroke="#cfc9ba" stroke-width="1" rx="4"/>
+<rect x="625.0" y="218.0" width="34.0" height="40.0" fill="none" stroke="#cfc9ba" stroke-width="1" rx="4"/>
+<rect x="667.0" y="218.0" width="34.0" height="40.0" fill="none" stroke="#cfc9ba" stroke-width="1" rx="4"/>
+<text x="20.0" y="288.0" fill="#6b665c" text-anchor="start" font-size="12">filled: a worker in this partner's hand. Crossed: stopped by the bad partner</text>
+</svg>
