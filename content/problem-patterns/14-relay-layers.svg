@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="236" viewBox="0 0 760 236" font-family="ui-monospace, Menlo, monospace" font-size="15" text-anchor="middle">
+  <rect width="760" height="236" fill="#f7f4ec"/>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2a43c4"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8a8478"/></marker></defs>
+  <rect x="60" y="120" width="66" height="44" rx="6" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.8"/>
+  <text x="93.0" y="140" fill="#1c1a17" font-size="14">tower 0</text>
+  <text x="93.0" y="157" fill="#6b665c" font-size="12">reach 2</text>
+  <rect x="140" y="120" width="66" height="44" rx="6" fill="none" stroke="#2a43c4" stroke-width="1.2"/>
+  <text x="173.0" y="140" fill="#1c1a17" font-size="14">tower 1</text>
+  <text x="173.0" y="157" fill="#6b665c" font-size="12">reach 0</text>
+  <rect x="220" y="120" width="66" height="44" rx="6" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.8"/>
+  <text x="253.0" y="140" fill="#1c1a17" font-size="14">tower 2</text>
+  <text x="253.0" y="157" fill="#6b665c" font-size="12">reach 3</text>
+  <rect x="300" y="120" width="66" height="44" rx="6" fill="none" stroke="#2a43c4" stroke-width="1.2"/>
+  <text x="333.0" y="140" fill="#1c1a17" font-size="14">tower 3</text>
+  <text x="333.0" y="157" fill="#6b665c" font-size="12">reach 1</text>
+  <rect x="380" y="120" width="66" height="44" rx="6" fill="none" stroke="#2a43c4" stroke-width="1.2"/>
+  <text x="413.0" y="140" fill="#1c1a17" font-size="14">tower 4</text>
+  <text x="413.0" y="157" fill="#6b665c" font-size="12">reach 0</text>
+  <rect x="460" y="120" width="66" height="44" rx="6" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.8"/>
+  <text x="493.0" y="140" fill="#1c1a17" font-size="14">tower 5</text>
+  <text x="493.0" y="157" fill="#6b665c" font-size="12">reach 2</text>
+  <rect x="540" y="120" width="66" height="44" rx="6" fill="none" stroke="#2a43c4" stroke-width="1.2"/>
+  <text x="573.0" y="140" fill="#1c1a17" font-size="14">tower 6</text>
+  <text x="573.0" y="157" fill="#6b665c" font-size="12">reach 1</text>
+  <rect x="620" y="120" width="66" height="44" rx="6" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.8"/>
+  <text x="653.0" y="140" fill="#1c1a17" font-size="14">tower 7</text>
+  <text x="653.0" y="157" fill="#6b665c" font-size="12">reach 0</text>
+  <path d="M93.0 116C93.0 60,253.0 60,253.0 114" fill="none" stroke="#2a43c4" stroke-width="1.8" marker-end="url(#a)"/>
+  <path d="M253.0 116C253.0 60,493.0 60,493.0 114" fill="none" stroke="#2a43c4" stroke-width="1.8" marker-end="url(#a)"/>
+  <path d="M493.0 116C493.0 60,653.0 60,653.0 114" fill="none" stroke="#2a43c4" stroke-width="1.8" marker-end="url(#a)"/>
+  <text x="380" y="34" fill="#1c1a17" font-size="14">best route: 0, 2, 5, 7</text>
+  <path d="M64 176v10H122v-10" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="93.0" y="208" fill="#6b665c" font-size="13">start</text>
+  <path d="M144 176v10H282v-10" fill="none" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="213.0" y="208" fill="#2a43c4" font-size="13">1 hop</text>
+  <path d="M304 176v10H522v-10" fill="none" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="413.0" y="208" fill="#2a43c4" font-size="13">2 hops</text>
+  <path d="M544 176v10H682v-10" fill="none" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="613.0" y="208" fill="#2a43c4" font-size="13">3 hops</text>
+</svg>

@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="306" viewBox="0 0 760 306" font-family="ui-monospace, Menlo, monospace" font-size="15" text-anchor="middle">
+  <rect width="760" height="306" fill="#f7f4ec"/>
+  <text x="140" y="30" fill="#1c1a17" font-size="14">all tickets</text>
+  <text x="62" y="84" fill="#1c1a17" font-size="15" text-anchor="end">6</text>
+  <rect x="80" y="66" width="26" height="26" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="93.0" y="84" fill="#1c1a17" font-size="14">0</text>
+  <rect x="106" y="66" width="26" height="26" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.8"/>
+  <text x="119.0" y="84" fill="#1c1a17" font-size="14">1</text>
+  <rect x="132" y="66" width="26" height="26" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="145.0" y="84" fill="#1c1a17" font-size="14">1</text>
+  <rect x="158" y="66" width="26" height="26" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="171.0" y="84" fill="#1c1a17" font-size="14">0</text>
+  <text x="62" y="118" fill="#1c1a17" font-size="15" text-anchor="end">9</text>
+  <rect x="80" y="100" width="26" height="26" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="93.0" y="118" fill="#1c1a17" font-size="14">1</text>
+  <rect x="106" y="100" width="26" height="26" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.8"/>
+  <text x="119.0" y="118" fill="#1c1a17" font-size="14">0</text>
+  <rect x="132" y="100" width="26" height="26" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="145.0" y="118" fill="#1c1a17" font-size="14">0</text>
+  <rect x="158" y="100" width="26" height="26" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="171.0" y="118" fill="#1c1a17" font-size="14">1</text>
+  <text x="62" y="152" fill="#1c1a17" font-size="15" text-anchor="end">3</text>
+  <rect x="80" y="134" width="26" height="26" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="93.0" y="152" fill="#1c1a17" font-size="14">0</text>
+  <rect x="106" y="134" width="26" height="26" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.8"/>
+  <text x="119.0" y="152" fill="#1c1a17" font-size="14">0</text>
+  <rect x="132" y="134" width="26" height="26" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="145.0" y="152" fill="#1c1a17" font-size="14">1</text>
+  <rect x="158" y="134" width="26" height="26" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="171.0" y="152" fill="#1c1a17" font-size="14">1</text>
+  <text x="62" y="186" fill="#1c1a17" font-size="15" text-anchor="end">6</text>
+  <rect x="80" y="168" width="26" height="26" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="93.0" y="186" fill="#1c1a17" font-size="14">0</text>
+  <rect x="106" y="168" width="26" height="26" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.8"/>
+  <text x="119.0" y="186" fill="#1c1a17" font-size="14">1</text>
+  <rect x="132" y="168" width="26" height="26" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="145.0" y="186" fill="#1c1a17" font-size="14">1</text>
+  <rect x="158" y="168" width="26" height="26" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="171.0" y="186" fill="#1c1a17" font-size="14">0</text>
+  <text x="62" y="220" fill="#1c1a17" font-size="15" text-anchor="end">13</text>
+  <rect x="80" y="202" width="26" height="26" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="93.0" y="220" fill="#1c1a17" font-size="14">1</text>
+  <rect x="106" y="202" width="26" height="26" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.8"/>
+  <text x="119.0" y="220" fill="#1c1a17" font-size="14">1</text>
+  <rect x="132" y="202" width="26" height="26" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="145.0" y="220" fill="#1c1a17" font-size="14">0</text>
+  <rect x="158" y="202" width="26" height="26" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="171.0" y="220" fill="#1c1a17" font-size="14">1</text>
+  <text x="62" y="254" fill="#1c1a17" font-size="15" text-anchor="end">3</text>
+  <rect x="80" y="236" width="26" height="26" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="93.0" y="254" fill="#1c1a17" font-size="14">0</text>
+  <rect x="106" y="236" width="26" height="26" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.8"/>
+  <text x="119.0" y="254" fill="#1c1a17" font-size="14">0</text>
+  <rect x="132" y="236" width="26" height="26" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="145.0" y="254" fill="#1c1a17" font-size="14">1</text>
+  <rect x="158" y="236" width="26" height="26" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="171.0" y="254" fill="#1c1a17" font-size="14">1</text>
+  <text x="119.0" y="290" fill="#2a43c4" font-size="12">bit 2</text>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2a43c4"/></marker></defs>
+  <path d="M200 168C260 168,260 100,324 100" fill="none" stroke="#2a43c4" stroke-width="1.5" marker-end="url(#a)"/>
+  <rect x="330" y="70" width="390" height="60" rx="8" fill="none" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="344" y="94" fill="#6b665c" font-size="13" text-anchor="start">bit 2 set</text>
+  <text x="344" y="116" fill="#1c1a17" font-size="15" text-anchor="start">6 ^ 6 ^ 13 = 13</text>
+  <text x="706" y="116" fill="#2a43c4" font-size="15" text-anchor="end">lost: 13</text>
+  <path d="M200 168C260 168,260 230,324 230" fill="none" stroke="#2a43c4" stroke-width="1.5" marker-end="url(#a)"/>
+  <rect x="330" y="200" width="390" height="60" rx="8" fill="none" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="344" y="224" fill="#6b665c" font-size="13" text-anchor="start">bit 2 clear</text>
+  <text x="344" y="246" fill="#1c1a17" font-size="15" text-anchor="start">9 ^ 3 ^ 3 = 9</text>
+  <text x="706" y="246" fill="#2a43c4" font-size="15" text-anchor="end">lost: 9</text>
+  <text x="525" y="30" fill="#1c1a17" font-size="14">9 ^ 13 = 0100, so split on bit 2</text>
+</svg>
