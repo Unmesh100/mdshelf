@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="372" viewBox="0 0 740 372" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#bf4f1f" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="372" fill="#f7f4ec"/>
+<path d="M96 310.0H516.0" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<path d="M96 280.9H516.0" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<path d="M96 251.8H516.0" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<path d="M96 222.7H516.0" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<path d="M96 193.6H516.0" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<path d="M96 164.4H516.0" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<path d="M96 135.3H516.0" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<path d="M96 106.2H516.0" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<path d="M96 77.1H516.0" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<path d="M96 48.0H516.0" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<text x="88" y="314" fill="#6b665c" font-size="12" text-anchor="end">10</text>
+<text x="88" y="255.778" fill="#6b665c" font-size="12" text-anchor="end">1,000</text>
+<text x="88" y="197.556" fill="#6b665c" font-size="12" text-anchor="end">100,000</text>
+<text x="88" y="139.333" fill="#6b665c" font-size="12" text-anchor="end">10 million</text>
+<text x="88" y="81.1111" fill="#6b665c" font-size="12" text-anchor="end">1 billion</text>
+<text x="96" y="332" fill="#6b665c" font-size="12" text-anchor="middle">10</text>
+<text x="176.156" y="332" fill="#6b665c" font-size="12" text-anchor="middle">30</text>
+<text x="264" y="332" fill="#6b665c" font-size="12" text-anchor="middle">100</text>
+<text x="344.156" y="332" fill="#6b665c" font-size="12" text-anchor="middle">300</text>
+<text x="432" y="332" fill="#6b665c" font-size="12" text-anchor="middle">1,000</text>
+<text x="512.156" y="332" fill="#6b665c" font-size="12" text-anchor="middle">3,000</text>
+<text x="300" y="358" fill="#6b665c" font-size="12" text-anchor="middle">classes in the term</text>
+<text x="20" y="28" fill="#6b665c" font-size="12" text-anchor="start">comparisons</text>
+<path d="M96 310H516.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<path d="M96.0 274.6L104.4 270.2L112.8 265.8L121.2 261.4L129.6 257.0L138.0 252.6L146.4 248.3L154.8 243.9L163.2 239.5L171.6 235.1L180.0 230.8L188.4 226.4L196.8 222.0L205.2 217.7L213.6 213.3L222.0 208.9L230.4 204.6L238.8 200.2L247.2 195.8L255.6 191.5L264.0 187.1L272.4 182.7L280.8 178.4L289.2 174.0L297.6 169.6L306.0 165.3L314.4 160.9L322.8 156.5L331.2 152.2L339.6 147.8L348.0 143.4L356.4 139.1L364.8 134.7L373.2 130.3L381.6 126.0L390.0 121.6L398.4 117.2L406.8 112.9L415.2 108.5L423.6 104.1L432.0 99.8L440.4 95.4L448.8 91.0L457.2 86.7L465.6 82.3L474.0 77.9L482.4 73.6L490.8 69.2L499.2 64.8L507.6 60.5L516.0 56.1" fill="none" stroke="#bf4f1f" stroke-width="2.6"/>
+<text x="528" y="58.0973" fill="#1c1a17" font-size="12" text-anchor="start">a new timetable</text>
+<text x="528" y="74.0973" fill="#1c1a17" font-size="12" text-anchor="start">for every class</text>
+<path d="M96.0 282.2L104.4 279.2L112.8 276.1L121.2 273.1L129.6 270.1L138.0 267.1L146.4 264.1L154.8 261.1L163.2 258.1L171.6 255.1L180.0 252.2L188.4 249.2L196.8 246.3L205.2 243.3L213.6 240.4L222.0 237.4L230.4 234.5L238.8 231.6L247.2 228.6L255.6 225.7L264.0 222.8L272.4 219.9L280.8 216.9L289.2 214.0L297.6 211.1L306.0 208.2L314.4 205.3L322.8 202.3L331.2 199.4L339.6 196.5L348.0 193.6L356.4 190.7L364.8 187.8L373.2 184.9L381.6 181.9L390.0 179.0L398.4 176.1L406.8 173.2L415.2 170.3L423.6 167.4L432.0 164.5L440.4 161.5L448.8 158.6L457.2 155.7L465.6 152.8L474.0 149.9L482.4 147.0L490.8 144.1L499.2 141.2L507.6 138.2L516.0 135.3" fill="none" stroke="#1c1a17" stroke-width="2"/>
+<text x="528" y="137.337" fill="#1c1a17" font-size="12" text-anchor="start">builder, then the</text>
+<text x="528" y="153.337" fill="#1c1a17" font-size="12" text-anchor="start">constructor</text>
+<path d="M96.0 302.6L104.4 301.0L112.8 299.4L121.2 297.8L129.6 296.2L138.0 294.7L146.4 293.2L154.8 291.6L163.2 290.1L171.6 288.6L180.0 287.1L188.4 285.6L196.8 284.1L205.2 282.6L213.6 281.1L222.0 279.6L230.4 278.1L238.8 276.7L247.2 275.2L255.6 273.7L264.0 272.3L272.4 270.8L280.8 269.3L289.2 267.8L297.6 266.4L306.0 264.9L314.4 263.5L322.8 262.0L331.2 260.5L339.6 259.1L348.0 257.6L356.4 256.2L364.8 254.7L373.2 253.2L381.6 251.8L390.0 250.3L398.4 248.9L406.8 247.4L415.2 245.9L423.6 244.5L432.0 243.0L440.4 241.6L448.8 240.1L457.2 238.7L465.6 237.2L474.0 235.7L482.4 234.3L490.8 232.8L499.2 231.4L507.6 229.9L516.0 228.5" fill="none" stroke="#8a8478" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="528" y="230.463" fill="#1c1a17" font-size="12" text-anchor="start">neighbours only,</text>
+<text x="528" y="246.463" fill="#1c1a17" font-size="12" text-anchor="start">after sorting</text>
+<circle cx="96.0" cy="274.6" r="4.5" fill="#f7f4ec" stroke="#bf4f1f" stroke-width="2"/>
+<circle cx="96.0" cy="282.2" r="4.5" fill="#f7f4ec" stroke="#1c1a17" stroke-width="2"/>
+<circle cx="176.2" cy="232.8" r="4.5" fill="#f7f4ec" stroke="#bf4f1f" stroke-width="2"/>
+<circle cx="176.2" cy="253.5" r="4.5" fill="#f7f4ec" stroke="#1c1a17" stroke-width="2"/>
+<circle cx="264.0" cy="187.1" r="4.5" fill="#f7f4ec" stroke="#bf4f1f" stroke-width="2"/>
+<circle cx="264.0" cy="222.8" r="4.5" fill="#f7f4ec" stroke="#1c1a17" stroke-width="2"/>
+</svg>

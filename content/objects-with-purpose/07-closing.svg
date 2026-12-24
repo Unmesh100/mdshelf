@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="384" viewBox="0 0 740 384" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#bf4f1f" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="384" fill="#f7f4ec"/>
+<text x="330" y="26" fill="#1c1a17" font-size="13" text-anchor="middle" font-weight="bold">camera</text>
+<text x="440" y="26" fill="#1c1a17" font-size="13" text-anchor="middle" font-weight="bold">telescope</text>
+<text x="550" y="26" fill="#1c1a17" font-size="13" text-anchor="middle" font-weight="bold">roof</text>
+<text x="660" y="26" fill="#1c1a17" font-size="13" text-anchor="middle" font-weight="bold">power</text>
+<text x="20" y="52" fill="#bf4f1f" font-size="13" text-anchor="start" font-weight="bold">the telescope will not park</text>
+<text x="20" y="84" fill="#1c1a17" font-size="12" text-anchor="start">carry on whatever happens</text>
+<rect x="280" y="66" width="100" height="28" rx="4" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.4"/>
+<text x="330" y="84" fill="#1c1a17" font-size="12" text-anchor="middle">safe</text>
+<rect x="390" y="66" width="100" height="28" rx="4" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.4"/>
+<text x="440" y="84" fill="#bf4f1f" font-size="12" text-anchor="middle">stuck</text>
+<rect x="500" y="66" width="100" height="28" rx="4" fill="#bf4f1f" stroke="#bf4f1f" stroke-width="1.4"/>
+<text x="550" y="84" fill="#ffffff" font-size="12" text-anchor="middle" font-weight="bold">hits it</text>
+<rect x="610" y="66" width="100" height="28" rx="4" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.4"/>
+<text x="660" y="84" fill="#1c1a17" font-size="12" text-anchor="middle">safe</text>
+<text x="20" y="124" fill="#1c1a17" font-size="12" text-anchor="start">stop at the first failure</text>
+<rect x="280" y="106" width="100" height="28" rx="4" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.4"/>
+<text x="330" y="124" fill="#1c1a17" font-size="12" text-anchor="middle">safe</text>
+<rect x="390" y="106" width="100" height="28" rx="4" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.4"/>
+<text x="440" y="124" fill="#bf4f1f" font-size="12" text-anchor="middle">stuck</text>
+<rect x="500" y="106" width="100" height="28" rx="4" fill="none" stroke="#bf4f1f" stroke-width="1.4" stroke-dasharray="4 3"/>
+<text x="550" y="124" fill="#bf4f1f" font-size="12" text-anchor="middle">left open</text>
+<rect x="610" y="106" width="100" height="28" rx="4" fill="none" stroke="#bf4f1f" stroke-width="1.4" stroke-dasharray="4 3"/>
+<text x="660" y="124" fill="#bf4f1f" font-size="12" text-anchor="middle">left on</text>
+<text x="20" y="164" fill="#1c1a17" font-size="12" text-anchor="start">wait only for what is named</text>
+<rect x="280" y="146" width="100" height="28" rx="4" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.4"/>
+<text x="330" y="164" fill="#1c1a17" font-size="12" text-anchor="middle">safe</text>
+<rect x="390" y="146" width="100" height="28" rx="4" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.4"/>
+<text x="440" y="164" fill="#bf4f1f" font-size="12" text-anchor="middle">stuck</text>
+<rect x="500" y="146" width="100" height="28" rx="4" fill="none" stroke="#bf4f1f" stroke-width="1.4" stroke-dasharray="4 3"/>
+<text x="550" y="164" fill="#bf4f1f" font-size="12" text-anchor="middle">left open</text>
+<rect x="610" y="146" width="100" height="28" rx="4" fill="none" stroke="#bf4f1f" stroke-width="1.4" stroke-dasharray="4 3"/>
+<text x="660" y="164" fill="#bf4f1f" font-size="12" text-anchor="middle">left on</text>
+<text x="20" y="216" fill="#bf4f1f" font-size="13" text-anchor="start" font-weight="bold">the camera will not warm up</text>
+<text x="20" y="248" fill="#1c1a17" font-size="12" text-anchor="start">carry on whatever happens</text>
+<rect x="280" y="230" width="100" height="28" rx="4" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.4"/>
+<text x="330" y="248" fill="#bf4f1f" font-size="12" text-anchor="middle">stuck</text>
+<rect x="390" y="230" width="100" height="28" rx="4" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.4"/>
+<text x="440" y="248" fill="#1c1a17" font-size="12" text-anchor="middle">safe</text>
+<rect x="500" y="230" width="100" height="28" rx="4" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.4"/>
+<text x="550" y="248" fill="#1c1a17" font-size="12" text-anchor="middle">safe</text>
+<rect x="610" y="230" width="100" height="28" rx="4" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.4"/>
+<text x="660" y="248" fill="#1c1a17" font-size="12" text-anchor="middle">safe</text>
+<text x="20" y="288" fill="#1c1a17" font-size="12" text-anchor="start">stop at the first failure</text>
+<rect x="280" y="270" width="100" height="28" rx="4" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.4"/>
+<text x="330" y="288" fill="#bf4f1f" font-size="12" text-anchor="middle">stuck</text>
+<rect x="390" y="270" width="100" height="28" rx="4" fill="none" stroke="#bf4f1f" stroke-width="1.4" stroke-dasharray="4 3"/>
+<text x="440" y="288" fill="#bf4f1f" font-size="12" text-anchor="middle">left up</text>
+<rect x="500" y="270" width="100" height="28" rx="4" fill="none" stroke="#bf4f1f" stroke-width="1.4" stroke-dasharray="4 3"/>
+<text x="550" y="288" fill="#bf4f1f" font-size="12" text-anchor="middle">left open</text>
+<rect x="610" y="270" width="100" height="28" rx="4" fill="none" stroke="#bf4f1f" stroke-width="1.4" stroke-dasharray="4 3"/>
+<text x="660" y="288" fill="#bf4f1f" font-size="12" text-anchor="middle">left on</text>
+<text x="20" y="328" fill="#1c1a17" font-size="12" text-anchor="start">wait only for what is named</text>
+<rect x="280" y="310" width="100" height="28" rx="4" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.4"/>
+<text x="330" y="328" fill="#bf4f1f" font-size="12" text-anchor="middle">stuck</text>
+<rect x="390" y="310" width="100" height="28" rx="4" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.4"/>
+<text x="440" y="328" fill="#1c1a17" font-size="12" text-anchor="middle">safe</text>
+<rect x="500" y="310" width="100" height="28" rx="4" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.4"/>
+<text x="550" y="328" fill="#1c1a17" font-size="12" text-anchor="middle">safe</text>
+<rect x="610" y="310" width="100" height="28" rx="4" fill="none" stroke="#bf4f1f" stroke-width="1.4" stroke-dasharray="4 3"/>
+<text x="660" y="328" fill="#bf4f1f" font-size="12" text-anchor="middle">left on</text>
+<text x="20" y="368" fill="#6b665c" font-size="12" text-anchor="start">rain on an open roof is bad; a roof on a telescope is worse</text>
+</svg>

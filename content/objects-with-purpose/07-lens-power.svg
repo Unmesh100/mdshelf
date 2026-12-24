@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="340" viewBox="0 0 740 340" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#bf4f1f" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="340" fill="#f7f4ec"/>
+<path d="M70 270.0H550.0" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<path d="M70 215.0H550.0" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<path d="M70 160.0H550.0" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<path d="M70 105.0H550.0" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<path d="M70 50.0H550.0" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<text x="60" y="274" fill="#6b665c" font-size="12" text-anchor="end">+0.75</text>
+<text x="60" y="219" fill="#6b665c" font-size="12" text-anchor="end">+1.00</text>
+<text x="60" y="164" fill="#6b665c" font-size="12" text-anchor="end">+1.25</text>
+<text x="60" y="109" fill="#6b665c" font-size="12" text-anchor="end">+1.50</text>
+<text x="60" y="54" fill="#6b665c" font-size="12" text-anchor="end">+1.75</text>
+<path d="M70 270.0H556.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<path d="M70 270.0V40" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="70" y="292" fill="#6b665c" font-size="12" text-anchor="middle">0</text>
+<text x="150" y="292" fill="#6b665c" font-size="12" text-anchor="middle">30</text>
+<text x="230" y="292" fill="#6b665c" font-size="12" text-anchor="middle">60</text>
+<text x="310" y="292" fill="#6b665c" font-size="12" text-anchor="middle">90</text>
+<text x="390" y="292" fill="#6b665c" font-size="12" text-anchor="middle">120</text>
+<text x="470" y="292" fill="#6b665c" font-size="12" text-anchor="middle">150</text>
+<text x="550" y="292" fill="#6b665c" font-size="12" text-anchor="middle">180</text>
+<text x="310" y="316" fill="#6b665c" font-size="12" text-anchor="middle">direction across the lens, in degrees</text>
+<text x="70" y="28" fill="#6b665c" font-size="12" text-anchor="start">power in dioptres</text>
+<path d="M70.0 105.0L78.0 105.3L86.0 106.2L94.0 107.7L102.0 109.8L110.0 112.4L118.0 115.5L126.0 119.1L134.0 123.2L142.0 127.7L150.0 132.5L158.0 137.6L166.0 143.0L174.0 148.6L182.0 154.3L190.0 160.0L198.0 165.7L206.0 171.4L214.0 177.0L222.0 182.4L230.0 187.5L238.0 192.3L246.0 196.8L254.0 200.9L262.0 204.5L270.0 207.6L278.0 210.2L286.0 212.3L294.0 213.8L302.0 214.7L310.0 215.0L318.0 214.7L326.0 213.8L334.0 212.3L342.0 210.2L350.0 207.6L358.0 204.5L366.0 200.9L374.0 196.8L382.0 192.3L390.0 187.5L398.0 182.4L406.0 177.0L414.0 171.4L422.0 165.7L430.0 160.0L438.0 154.3L446.0 148.6L454.0 143.0L462.0 137.6L470.0 132.5L478.0 127.7L486.0 123.2L494.0 119.1L502.0 115.5L510.0 112.4L518.0 109.8L526.0 107.7L534.0 106.2L542.0 105.3L550.0 105.0" fill="none" stroke="#e2a585" stroke-width="7"/>
+<path d="M70.0 105.0L78.0 105.3L86.0 106.2L94.0 107.7L102.0 109.8L110.0 112.4L118.0 115.5L126.0 119.1L134.0 123.2L142.0 127.7L150.0 132.5L158.0 137.6L166.0 143.0L174.0 148.6L182.0 154.3L190.0 160.0L198.0 165.7L206.0 171.4L214.0 177.0L222.0 182.4L230.0 187.5L238.0 192.3L246.0 196.8L254.0 200.9L262.0 204.5L270.0 207.6L278.0 210.2L286.0 212.3L294.0 213.8L302.0 214.7L310.0 215.0L318.0 214.7L326.0 213.8L334.0 212.3L342.0 210.2L350.0 207.6L358.0 204.5L366.0 200.9L374.0 196.8L382.0 192.3L390.0 187.5L398.0 182.4L406.0 177.0L414.0 171.4L422.0 165.7L430.0 160.0L438.0 154.3L446.0 148.6L454.0 143.0L462.0 137.6L470.0 132.5L478.0 127.7L486.0 123.2L494.0 119.1L502.0 115.5L510.0 112.4L518.0 109.8L526.0 107.7L534.0 106.2L542.0 105.3L550.0 105.0" fill="none" stroke="#1c1a17" stroke-width="1.8" stroke-dasharray="6 4"/>
+<text x="310" y="247" fill="#1c1a17" font-size="12" text-anchor="middle">weakest: +1.00</text>
+<text x="86" y="93" fill="#1c1a17" font-size="12" text-anchor="start">strongest: +1.50</text>
+<path d="M566 105h26" fill="none" stroke="#e2a585" stroke-width="7"/>
+<text x="566" y="129" fill="#1c1a17" font-size="12" text-anchor="start">+1.00 / +0.50 x 90</text>
+<text x="566" y="146" fill="#6b665c" font-size="12" text-anchor="start">from the weakest up</text>
+<path d="M566 186h26" fill="none" stroke="#1c1a17" stroke-width="1.8" stroke-dasharray="6 4"/>
+<text x="566" y="210.4" fill="#1c1a17" font-size="12" text-anchor="start">+1.50 / -0.50 x 180</text>
+<text x="566" y="227.4" fill="#6b665c" font-size="12" text-anchor="start">from the strongest</text>
+<text x="566" y="243.4" fill="#6b665c" font-size="12" text-anchor="start">down</text>
+</svg>

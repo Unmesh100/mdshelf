@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="330" viewBox="0 0 740 330" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#bf4f1f" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="330" fill="#f7f4ec"/>
+<path d="M372 16V314" fill="none" stroke="#8a8478" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="186" y="30" fill="#1c1a17" font-size="13" text-anchor="middle" font-weight="bold">asked twice, made twice</text>
+<text x="90" y="58" fill="#6b665c" font-size="12" text-anchor="middle">caller A</text>
+<text x="270" y="58" fill="#6b665c" font-size="12" text-anchor="middle">caller B</text>
+<path d="M90 66V262" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<path d="M270 66V262" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="558" y="30" fill="#1c1a17" font-size="13" text-anchor="middle" font-weight="bold">asked twice, made once</text>
+<text x="462" y="58" fill="#6b665c" font-size="12" text-anchor="middle">caller A</text>
+<text x="642" y="58" fill="#6b665c" font-size="12" text-anchor="middle">caller B</text>
+<path d="M462 66V262" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<path d="M642 66V262" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<rect x="15" y="78" width="150" height="26" rx="4" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.4"/><text x="90" y="95" fill="#1c1a17" font-size="12" text-anchor="middle">is there one? no</text>
+<rect x="195" y="112" width="150" height="26" rx="4" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.4"/><text x="270" y="129" fill="#1c1a17" font-size="12" text-anchor="middle">is there one? no</text>
+<rect x="15" y="146" width="150" height="60" rx="4" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.4"/><text x="90" y="163" fill="#1c1a17" font-size="12" text-anchor="middle">makes pool 1</text>
+<rect x="195" y="164" width="150" height="60" rx="4" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.4"/><text x="270" y="181" fill="#1c1a17" font-size="12" text-anchor="middle">makes pool 2</text>
+<rect x="15" y="218" width="150" height="26" rx="4" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.4"/><text x="90" y="235" fill="#1c1a17" font-size="12" text-anchor="middle">keeps pool 1</text>
+<rect x="195" y="236" width="150" height="26" rx="4" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.4"/><text x="270" y="253" fill="#1c1a17" font-size="12" text-anchor="middle">keeps pool 2</text>
+<text x="186" y="288" fill="#bf4f1f" font-size="12" text-anchor="middle">pool 1 is forgotten,</text>
+<text x="186" y="304" fill="#bf4f1f" font-size="12" text-anchor="middle">its connections stay open</text>
+<rect x="387" y="78" width="150" height="26" rx="4" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.4"/><text x="462" y="95" fill="#1c1a17" font-size="12" text-anchor="middle">is there one? no</text>
+<rect x="387" y="112" width="150" height="26" rx="4" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.4"/><text x="462" y="129" fill="#1c1a17" font-size="12" text-anchor="middle">keeps the promise</text>
+<rect x="567" y="146" width="150" height="26" rx="4" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.4"/><text x="642" y="163" fill="#1c1a17" font-size="12" text-anchor="middle">is there one? yes</text>
+<rect x="387" y="164" width="150" height="60" rx="4" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.4"/><text x="462" y="181" fill="#1c1a17" font-size="12" text-anchor="middle">makes the pool</text>
+<rect x="567" y="180" width="150" height="44" rx="4" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.4"/><text x="642" y="197" fill="#1c1a17" font-size="12" text-anchor="middle">waits for it</text>
+<rect x="437" y="244" width="230" height="26" rx="4" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.4"/><text x="552" y="261" fill="#1c1a17" font-size="12" text-anchor="middle">both get the same pool</text>
+<path d="M462 224V242" fill="none" stroke="#bf4f1f" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M642 224V242" fill="none" stroke="#bf4f1f" stroke-width="1.4" marker-end="url(#a)"/>
+<text x="558" y="294" fill="#6b665c" font-size="12" text-anchor="middle">what is kept is the act of making,</text>
+<text x="558" y="310" fill="#6b665c" font-size="12" text-anchor="middle">before it has finished</text>
+</svg>

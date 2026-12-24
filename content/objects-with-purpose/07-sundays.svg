@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="306" viewBox="0 0 740 306" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#bf4f1f" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="306" fill="#f7f4ec"/>
+<rect x="66" y="36.6" width="640" height="82.4" rx="0" fill="#f6e2d6" stroke="none" stroke-width="0"/>
+<text x="72" y="150.76" fill="#6b665c" font-size="12" text-anchor="start">the second Sunday is a shaded day</text>
+<path d="M66 191.8H706" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<path d="M66 112.0H706" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<path d="M66 43.6H706" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<text x="58" y="195.8" fill="#6b665c" font-size="12" text-anchor="end">1 June</text>
+<text x="58" y="116" fill="#6b665c" font-size="12" text-anchor="end">8 June</text>
+<text x="58" y="47.6" fill="#6b665c" font-size="12" text-anchor="end">14 June</text>
+<text x="90" y="270" fill="#6b665c" font-size="12" text-anchor="middle">2026</text>
+<text x="140" y="270" fill="#6b665c" font-size="12" text-anchor="middle">2027</text>
+<text x="190" y="270" fill="#6b665c" font-size="12" text-anchor="middle">2028</text>
+<text x="240" y="270" fill="#6b665c" font-size="12" text-anchor="middle">2029</text>
+<text x="290" y="270" fill="#6b665c" font-size="12" text-anchor="middle">2030</text>
+<text x="340" y="270" fill="#6b665c" font-size="12" text-anchor="middle">2031</text>
+<text x="390" y="270" fill="#6b665c" font-size="12" text-anchor="middle">2032</text>
+<text x="440" y="270" fill="#6b665c" font-size="12" text-anchor="middle">2033</text>
+<text x="490" y="270" fill="#6b665c" font-size="12" text-anchor="middle">2034</text>
+<text x="540" y="270" fill="#6b665c" font-size="12" text-anchor="middle">2035</text>
+<text x="590" y="270" fill="#6b665c" font-size="12" text-anchor="middle">2036</text>
+<text x="640" y="270" fill="#6b665c" font-size="12" text-anchor="middle">2037</text>
+<text x="690" y="270" fill="#6b665c" font-size="12" text-anchor="middle">2038</text>
+<path d="M90.0 43.6L140.0 55.0L190.0 77.8L240.0 89.2L290.0 100.6L340.0 112.0L390.0 55.0L440.0 66.4L490.0 77.8L540.0 89.2L590.0 112.0L640.0 43.6L690.0 55.0" fill="none" stroke="#8a8478" stroke-width="1.4" stroke-dasharray="2 4"/>
+<path d="M90.0 43.6L140.0 55.0L190.0 77.8L240.0 89.2L290.0 100.6L340.0 112.0L390.0 134.8L440.0 146.2L490.0 157.6L540.0 169.0L590.0 191.8L640.0 203.2L690.0 214.6" fill="none" stroke="#bf4f1f" stroke-width="1.4"/>
+<circle cx="90.0" cy="43.6" r="6" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.6"/>
+<circle cx="140.0" cy="55.0" r="6" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.6"/>
+<circle cx="190.0" cy="77.8" r="6" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.6"/>
+<circle cx="240.0" cy="89.2" r="6" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.6"/>
+<circle cx="290.0" cy="100.6" r="6" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.6"/>
+<circle cx="340.0" cy="112.0" r="6" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.6"/>
+<circle cx="390.0" cy="55.0" r="6" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.6"/>
+<circle cx="440.0" cy="66.4" r="6" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.6"/>
+<circle cx="490.0" cy="77.8" r="6" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.6"/>
+<circle cx="540.0" cy="89.2" r="6" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.6"/>
+<circle cx="590.0" cy="112.0" r="6" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.6"/>
+<circle cx="640.0" cy="43.6" r="6" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.6"/>
+<circle cx="690.0" cy="55.0" r="6" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.6"/>
+<circle cx="90.0" cy="43.6" r="3.2" fill="#bf4f1f"/>
+<circle cx="140.0" cy="55.0" r="3.2" fill="#bf4f1f"/>
+<circle cx="190.0" cy="77.8" r="3.2" fill="#bf4f1f"/>
+<circle cx="240.0" cy="89.2" r="3.2" fill="#bf4f1f"/>
+<circle cx="290.0" cy="100.6" r="3.2" fill="#bf4f1f"/>
+<circle cx="340.0" cy="112.0" r="3.2" fill="#bf4f1f"/>
+<circle cx="390.0" cy="134.8" r="3.2" fill="#bf4f1f"/>
+<circle cx="440.0" cy="146.2" r="3.2" fill="#bf4f1f"/>
+<circle cx="490.0" cy="157.6" r="3.2" fill="#bf4f1f"/>
+<circle cx="540.0" cy="169.0" r="3.2" fill="#bf4f1f"/>
+<circle cx="590.0" cy="191.8" r="3.2" fill="#bf4f1f"/>
+<circle cx="640.0" cy="203.2" r="3.2" fill="#bf4f1f"/>
+<circle cx="690.0" cy="214.6" r="3.2" fill="#bf4f1f"/>
+<circle cx="92" cy="26" r="6" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.6"/>
+<text x="106" y="30" fill="#1c1a17" font-size="12" text-anchor="start">the second Sunday</text>
+<circle cx="262" cy="26" r="3.2" fill="#bf4f1f"/>
+<text x="274" y="30" fill="#1c1a17" font-size="12" text-anchor="start">14 June 2026 plus 52 weeks each year</text>
+<text x="390" y="292" fill="#bf4f1f" font-size="12" text-anchor="middle">wrong from here on</text>
+</svg>
