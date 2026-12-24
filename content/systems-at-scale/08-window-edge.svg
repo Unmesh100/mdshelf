@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="290" viewBox="0 0 720 290" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="middle">
+  <rect width="720" height="290" fill="#f7f4ec"/>
+  <text x="360" y="28" fill="#1c1a17" font-size="13">limit: 100 requests in each clock minute</text>
+  <rect x="60.0" y="50" width="300.0" height="120" rx="2" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <rect x="360.0" y="50" width="300.0" height="120" rx="2" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="210.0" y="72" fill="#6b665c" font-size="12">window 12:00</text>
+  <text x="510.0" y="72" fill="#6b665c" font-size="12">window 12:01</text>
+  <text x="210.0" y="158" fill="#1c1a17" font-size="12">100 allowed: within limit</text>
+  <text x="510.0" y="158" fill="#1c1a17" font-size="12">100 allowed: within limit</text>
+  <path d="M355.0 92V140" fill="none" stroke="#0f5c73" stroke-width="1"/>
+  <path d="M360.0 92V140" fill="none" stroke="#0f5c73" stroke-width="1"/>
+  <path d="M355.2 92V140" fill="none" stroke="#0f5c73" stroke-width="1"/>
+  <path d="M360.2 92V140" fill="none" stroke="#0f5c73" stroke-width="1"/>
+  <path d="M355.5 92V140" fill="none" stroke="#0f5c73" stroke-width="1"/>
+  <path d="M360.5 92V140" fill="none" stroke="#0f5c73" stroke-width="1"/>
+  <path d="M355.8 92V140" fill="none" stroke="#0f5c73" stroke-width="1"/>
+  <path d="M360.8 92V140" fill="none" stroke="#0f5c73" stroke-width="1"/>
+  <path d="M356.0 92V140" fill="none" stroke="#0f5c73" stroke-width="1"/>
+  <path d="M361.0 92V140" fill="none" stroke="#0f5c73" stroke-width="1"/>
+  <path d="M356.2 92V140" fill="none" stroke="#0f5c73" stroke-width="1"/>
+  <path d="M361.2 92V140" fill="none" stroke="#0f5c73" stroke-width="1"/>
+  <path d="M356.5 92V140" fill="none" stroke="#0f5c73" stroke-width="1"/>
+  <path d="M361.5 92V140" fill="none" stroke="#0f5c73" stroke-width="1"/>
+  <path d="M356.8 92V140" fill="none" stroke="#0f5c73" stroke-width="1"/>
+  <path d="M361.8 92V140" fill="none" stroke="#0f5c73" stroke-width="1"/>
+  <path d="M357.0 92V140" fill="none" stroke="#0f5c73" stroke-width="1"/>
+  <path d="M362.0 92V140" fill="none" stroke="#0f5c73" stroke-width="1"/>
+  <path d="M357.2 92V140" fill="none" stroke="#0f5c73" stroke-width="1"/>
+  <path d="M362.2 92V140" fill="none" stroke="#0f5c73" stroke-width="1"/>
+  <path d="M357.5 92V140" fill="none" stroke="#0f5c73" stroke-width="1"/>
+  <path d="M362.5 92V140" fill="none" stroke="#0f5c73" stroke-width="1"/>
+  <path d="M357.8 92V140" fill="none" stroke="#0f5c73" stroke-width="1"/>
+  <path d="M362.8 92V140" fill="none" stroke="#0f5c73" stroke-width="1"/>
+  <path d="M358.0 92V140" fill="none" stroke="#0f5c73" stroke-width="1"/>
+  <path d="M363.0 92V140" fill="none" stroke="#0f5c73" stroke-width="1"/>
+  <path d="M358.2 92V140" fill="none" stroke="#0f5c73" stroke-width="1"/>
+  <path d="M363.2 92V140" fill="none" stroke="#0f5c73" stroke-width="1"/>
+  <path d="M358.5 92V140" fill="none" stroke="#0f5c73" stroke-width="1"/>
+  <path d="M363.5 92V140" fill="none" stroke="#0f5c73" stroke-width="1"/>
+  <path d="M358.8 92V140" fill="none" stroke="#0f5c73" stroke-width="1"/>
+  <path d="M363.8 92V140" fill="none" stroke="#0f5c73" stroke-width="1"/>
+  <path d="M359.0 92V140" fill="none" stroke="#0f5c73" stroke-width="1"/>
+  <path d="M364.0 92V140" fill="none" stroke="#0f5c73" stroke-width="1"/>
+  <path d="M359.2 92V140" fill="none" stroke="#0f5c73" stroke-width="1"/>
+  <path d="M364.2 92V140" fill="none" stroke="#0f5c73" stroke-width="1"/>
+  <path d="M359.5 92V140" fill="none" stroke="#0f5c73" stroke-width="1"/>
+  <path d="M364.5 92V140" fill="none" stroke="#0f5c73" stroke-width="1"/>
+  <path d="M359.8 92V140" fill="none" stroke="#0f5c73" stroke-width="1"/>
+  <path d="M364.8 92V140" fill="none" stroke="#0f5c73" stroke-width="1"/>
+  <path d="M355.0 186v8H365.0v-8" fill="none" stroke="#0f5c73" stroke-width="1.6"/>
+  <text x="360.0" y="214" fill="#0f5c73" font-size="13">200 requests within 2 seconds</text>
+  <text x="360.0" y="232" fill="#0f5c73" font-size="12">twice the intended rate</text>
+  <path d="M60.0 252H660.0" fill="none" stroke="#1c1a17" stroke-width="1.2"/>
+  <path d="M60.0 248V256" fill="none" stroke="#1c1a17" stroke-width="1.2"/>
+  <path d="M355.0 248V256" fill="none" stroke="#1c1a17" stroke-width="1.2"/>
+  <path d="M365.0 248V256" fill="none" stroke="#1c1a17" stroke-width="1.2"/>
+  <path d="M660.0 248V256" fill="none" stroke="#1c1a17" stroke-width="1.2"/>
+  <text x="60.0" y="274" fill="#6b665c" font-size="12">12:00:00</text>
+  <text x="345.0" y="274" fill="#6b665c" font-size="12" text-anchor="end">12:00:59</text>
+  <text x="375.0" y="274" fill="#6b665c" font-size="12" text-anchor="start">12:01:00</text>
+  <text x="660.0" y="274" fill="#6b665c" font-size="12">12:02:00</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="330" viewBox="0 0 720 330" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="middle">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#0f5c73" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+  <rect width="720" height="330" fill="#f7f4ec"/>
+  <rect x="75" y="85" width="150" height="50" rx="25" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="150" y="115" fill="#1c1a17">closed</text>
+  <rect x="495" y="85" width="150" height="50" rx="25" fill="none" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="570" y="115" fill="#1c1a17">open</text>
+  <rect x="285" y="235" width="150" height="50" rx="25" fill="none" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="360" y="265" fill="#1c1a17">half-open</text>
+  <path d="M225 104H495" fill="none" stroke="#0f5c73" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="360" y="96" fill="#1c1a17" font-size="12">fifth failure in a row</text>
+  <path d="M120 85C105 40 195 40 180 85" fill="none" stroke="#0f5c73" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="150" y="36" fill="#6b665c" font-size="12">success: count back to 0</text>
+  <path d="M540 85C525 40 615 40 600 85" fill="none" stroke="#0f5c73" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="570" y="36" fill="#6b665c" font-size="12">calls refused at once</text>
+  <path d="M590 135C600 210 500 255 437 258" fill="none" stroke="#0f5c73" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="600" y="205" fill="#1c1a17" font-size="12" text-anchor="start">cool-off over:</text>
+  <text x="600" y="221" fill="#1c1a17" font-size="12" text-anchor="start">one trial call</text>
+  <path d="M410 236C450 190 500 150 540 134" fill="none" stroke="#0f5c73" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="462" y="176" fill="#1c1a17" font-size="12" text-anchor="end">trial fails</text>
+  <path d="M285 258C200 255 130 210 135 137" fill="none" stroke="#0f5c73" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="118" y="205" fill="#1c1a17" font-size="12" text-anchor="end">trial</text>
+  <text x="118" y="221" fill="#1c1a17" font-size="12" text-anchor="end">succeeds</text>
+  <text x="360" y="314" fill="#6b665c" font-size="12">a trial that never reports back: another trial after a further cool-off</text>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="330" viewBox="0 0 720 330" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="middle">
+  <rect width="720" height="330" fill="#f7f4ec"/>
+  <text x="360" y="26" fill="#1c1a17" font-size="13">a request arrives with 400 ms left; 100 ms is kept for rendering</text>
+  <text x="20" y="80" fill="#1c1a17" font-size="13" text-anchor="start">timetable</text>
+  <text x="20" y="128" fill="#1c1a17" font-size="13" text-anchor="start">live</text>
+  <text x="20" y="176" fill="#1c1a17" font-size="13" text-anchor="start">fares</text>
+  <text x="20" y="224" fill="#1c1a17" font-size="13" text-anchor="start">render</text>
+  <text x="20" y="280" fill="#6b665c" font-size="13" text-anchor="start">no deadline</text>
+  <rect x="420.0" y="48" width="90.0" height="194" fill="#d6e7ec" opacity="0.6"/>
+  <path d="M510.0 44V242" fill="none" stroke="#0f5c73" stroke-width="1.6" stroke-dasharray="5 4"/>
+  <text x="510.0" y="42" fill="#0f5c73" font-size="12">deadline</text>
+  <rect x="150.0" y="62" width="270.0" height="26" rx="4" fill="none" stroke="#8a8478" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <rect x="150.0" y="62" width="72.0" height="26" rx="4" fill="#0f5c73" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="230.0" y="80" fill="#1c1a17" font-size="12" text-anchor="start">answer at 80 ms</text>
+  <text x="231.0" y="56" fill="#6b665c" font-size="12" text-anchor="start">budget 300 ms</text>
+  <rect x="222.0" y="110" width="198.0" height="26" rx="4" fill="none" stroke="#8a8478" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <path d="M222.0 123H420.0" fill="none" stroke="#0f5c73" stroke-width="2"/>
+  <path d="M414.0 117l12 12M426.0 117l-12 12" fill="none" stroke="#0f5c73" stroke-width="2"/>
+  <text x="231.0" y="104" fill="#6b665c" font-size="12" text-anchor="start">budget 220 ms; gave up at 300 ms</text>
+  <text x="412.0" y="176" fill="#1c1a17" font-size="12" text-anchor="end">budget 0: skipped, cached fares used</text>
+  <rect x="420.0" y="206" width="36.0" height="26" rx="4" fill="#0f5c73" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="412.0" y="224" fill="#1c1a17" font-size="12" text-anchor="end">page sent at 340 ms</text>
+  <rect x="150.0" y="262" width="72.0" height="26" rx="4" fill="#8a8478" stroke="#8a8478" stroke-width="1.5"/>
+  <rect x="222.0" y="262" width="360.0" height="26" rx="4" fill="none" stroke="#8a8478" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <text x="402.0" y="280" fill="#6b665c" font-size="12">live, its full 400 ms</text>
+  <rect x="582.0" y="262" width="13.5" height="26" rx="1" fill="#8a8478" stroke="#8a8478" stroke-width="1.5"/>
+  <rect x="595.5" y="262" width="36.0" height="26" rx="4" fill="#8a8478" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="690.0" y="256" fill="#6b665c" font-size="12" text-anchor="end">page at 535 ms: too late</text>
+  <path d="M150.0 304H690.0" fill="none" stroke="#1c1a17" stroke-width="1.2"/>
+  <path d="M150.0 300V308" fill="none" stroke="#1c1a17" stroke-width="1.2"/>
+  <text x="150.0" y="323" fill="#6b665c" font-size="12">0</text>
+  <path d="M240.0 300V308" fill="none" stroke="#1c1a17" stroke-width="1.2"/>
+  <text x="240.0" y="323" fill="#6b665c" font-size="12">100</text>
+  <path d="M330.0 300V308" fill="none" stroke="#1c1a17" stroke-width="1.2"/>
+  <text x="330.0" y="323" fill="#6b665c" font-size="12">200</text>
+  <path d="M420.0 300V308" fill="none" stroke="#1c1a17" stroke-width="1.2"/>
+  <text x="420.0" y="323" fill="#6b665c" font-size="12">300</text>
+  <path d="M510.0 300V308" fill="none" stroke="#1c1a17" stroke-width="1.2"/>
+  <text x="510.0" y="323" fill="#6b665c" font-size="12">400</text>
+  <path d="M600.0 300V308" fill="none" stroke="#1c1a17" stroke-width="1.2"/>
+  <text x="600.0" y="323" fill="#6b665c" font-size="12">500</text>
+  <path d="M690.0 300V308" fill="none" stroke="#1c1a17" stroke-width="1.2"/>
+  <text x="690.0" y="323" fill="#6b665c" font-size="12">600</text>
+  <text x="40" y="323" fill="#6b665c" font-size="12" text-anchor="start">ms</text>
+</svg>
