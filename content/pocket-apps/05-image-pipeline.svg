@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="210" viewBox="0 0 740 210" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="middle">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#9c7420" stroke-width="1.6"/></marker></defs>
+  <rect width="740" height="210" fill="#f7f4ec"/>
+  <rect x="20" y="70" width="110" height="60" rx="4" fill="none" stroke="#9c7420" stroke-width="1.5"/><text x="75" y="105" fill="#1c1a17">a row</text>
+  <rect x="210" y="70" width="120" height="60" rx="4" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5"/><text x="270" y="105" fill="#1c1a17">memory</text>
+  <rect x="410" y="70" width="120" height="60" rx="4" fill="none" stroke="#9c7420" stroke-width="1.5"/><text x="470" y="105" fill="#1c1a17">disk</text>
+  <rect x="600" y="70" width="120" height="60" rx="4" fill="none" stroke="#9c7420" stroke-width="1.5"/><text x="660" y="105" fill="#1c1a17">network</text>
+  <path d="M130 84H206" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/><path d="M330 84H406" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/><path d="M530 84H596" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="168" y="74" fill="#6b665c" font-size="12">ask</text>
+  <text x="368" y="74" fill="#6b665c" font-size="12">miss</text>
+  <text x="565" y="74" fill="#6b665c" font-size="12">miss</text>
+  <path d="M210 116H134" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/><path d="M410 116H334" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/><path d="M600 116H534" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="170" y="142" fill="#6b665c" font-size="12">picture</text>
+  <text x="370" y="142" fill="#6b665c" font-size="12">decode</text>
+  <text x="565" y="142" fill="#6b665c" font-size="12">save</text>
+  <text x="270" y="172" fill="#1c1a17" font-size="13">under 1 ms</text>
+  <text x="470" y="172" fill="#1c1a17" font-size="13">2–10 ms</text>
+  <text x="660" y="172" fill="#1c1a17" font-size="13">0.1–3 s</text>
+  <text x="270" y="194" fill="#6b665c" font-size="12">50 MB, bitmaps</text>
+  <text x="470" y="194" fill="#6b665c" font-size="12">200 MB, files</text>
+  <text x="660" y="194" fill="#6b665c" font-size="12">everything</text>
+  <text x="370" y="30" fill="#6b665c" font-size="13">each place is slower and larger than the one before</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="250" viewBox="0 0 740 250" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="middle">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#9c7420" stroke-width="1.6"/></marker></defs>
+  <rect width="740" height="250" fill="#f7f4ec"/>
+  <text x="12" y="86" text-anchor="start" fill="#1c1a17">row shows</text>
+  <text x="12" y="130" text-anchor="start" fill="#1c1a17">row wants</text>
+  <text x="12" y="174" text-anchor="start" fill="#1c1a17">answers</text>
+  <rect x="150" y="64" width="210" height="34" fill="none" stroke="#9c7420" stroke-width="1.5"/><text x="255" y="86" fill="#1c1a17" font-size="13">Ana, placeholder</text>
+  <rect x="360" y="64" width="280" height="34" fill="none" stroke="#9c7420" stroke-width="1.5"/><text x="500" y="86" fill="#1c1a17" font-size="13">Ben, placeholder</text>
+  <rect x="640" y="64" width="70" height="34" fill="#e7cf94" stroke="#9c7420" stroke-width="1.5"/><text x="675" y="86" fill="#1c1a17" font-size="13">photo</text>
+  <text x="255" y="130" fill="#1c1a17">ana</text>
+  <text x="500" y="130" fill="#1c1a17">ben</text>
+  <path d="M360 56V184" fill="none" stroke="#8a8478" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="360" y="46" fill="#6b665c" font-size="12">reused for Ben</text>
+  <path d="M150 170H710" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <circle cx="465" cy="170" r="5" fill="#9c7420"/>
+  <text x="465" y="148" fill="#9c7420" font-size="16">×</text>
+  <text x="465" y="196" fill="#1c1a17" font-size="12">Ana's photo: ignored</text>
+  <circle cx="640" cy="170" r="5" fill="#9c7420"/>
+  <path d="M640 164V102" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="640" y="196" fill="#1c1a17" font-size="12">Ben's photo</text>
+  <path d="M150 214H710" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <path d="M150 210V218M360 210V218M465 210V218M640 210V218" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="150" y="236" fill="#6b665c" font-size="12">0 ms</text>
+  <text x="360" y="236" fill="#6b665c" font-size="12">300</text>
+  <text x="465" y="236" fill="#6b665c" font-size="12">450</text>
+  <text x="640" y="236" fill="#6b665c" font-size="12">700</text>
+</svg>

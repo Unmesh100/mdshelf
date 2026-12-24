@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="250" viewBox="0 0 740 250" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="middle">
+  <rect width="740" height="250" fill="#f7f4ec"/>
+  <text x="46" y="40" text-anchor="start" fill="#1c1a17" font-size="13">first run, 23:10: given 2 steps of time</text>
+  <rect x="46" y="52" width="124" height="44" rx="4" fill="#e7cf94" stroke="#9c7420" stroke-width="1.5"/>
+  <text x="108" y="79" fill="#1c1a17" font-size="12">refresh list</text>
+  <rect x="182" y="52" width="124" height="44" rx="4" fill="#e7cf94" stroke="#9c7420" stroke-width="1.5"/>
+  <text x="244" y="79" fill="#1c1a17" font-size="12">hand over 212</text>
+  <rect x="318" y="52" width="124" height="44" rx="4" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="380" y="79" fill="#6b665c" font-size="12">hand over 213</text>
+  <rect x="454" y="52" width="124" height="44" rx="4" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="516" y="79" fill="#6b665c" font-size="12">delete finished</text>
+  <rect x="590" y="52" width="124" height="44" rx="4" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="652" y="79" fill="#6b665c" font-size="12">rebuild index</text>
+  <path d="M312 48V108" fill="none" stroke="#9c7420" stroke-width="2.5"/>
+  <text x="312" y="126" fill="#9c7420" font-size="12">time is up; saved: 2</text>
+  <text x="46" y="160" text-anchor="start" fill="#1c1a17" font-size="13">second run, 01:40: starts at step 3</text>
+  <rect x="46" y="172" width="124" height="44" rx="4" fill="none" stroke="#8a8478" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text x="108" y="199" fill="#6b665c" font-size="12">refresh list</text>
+  <rect x="182" y="172" width="124" height="44" rx="4" fill="none" stroke="#8a8478" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text x="244" y="199" fill="#6b665c" font-size="12">hand over 212</text>
+  <rect x="318" y="172" width="124" height="44" rx="4" fill="#e7cf94" stroke="#9c7420" stroke-width="1.5"/>
+  <text x="380" y="199" fill="#1c1a17" font-size="12">hand over 213</text>
+  <rect x="454" y="172" width="124" height="44" rx="4" fill="#e7cf94" stroke="#9c7420" stroke-width="1.5"/>
+  <text x="516" y="199" fill="#1c1a17" font-size="12">delete finished</text>
+  <rect x="590" y="172" width="124" height="44" rx="4" fill="#e7cf94" stroke="#9c7420" stroke-width="1.5"/>
+  <text x="652" y="199" fill="#1c1a17" font-size="12">rebuild index</text>
+  <text x="714" y="238" text-anchor="end" fill="#6b665c" font-size="12">saved: 5, finished</text>
+  <text x="176" y="238" fill="#6b665c" font-size="12">already done, skipped</text>
+</svg>

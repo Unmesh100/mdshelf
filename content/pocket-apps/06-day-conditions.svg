@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="260" viewBox="0 0 740 260" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="middle">
+  <rect width="740" height="260" fill="#f7f4ec"/>
+  <text x="12" y="76" text-anchor="start" fill="#1c1a17">charging</text>
+  <text x="12" y="116" text-anchor="start" fill="#1c1a17">Wi-Fi</text>
+  <rect x="152" y="60" width="164.5" height="24" fill="#e7cf94" stroke="#9c7420" stroke-width="1"/>
+  <rect x="692.5" y="60" width="23.5" height="24" fill="#e7cf94" stroke="#9c7420" stroke-width="1"/>
+  <rect x="152" y="100" width="182.125" height="24" fill="#efe4c8" stroke="#9c7420" stroke-width="1"/>
+  <rect x="363.5" y="100" width="199.75" height="24" fill="#efe4c8" stroke="#9c7420" stroke-width="1"/>
+  <rect x="580.875" y="100" width="135.125" height="24" fill="#efe4c8" stroke="#9c7420" stroke-width="1"/>
+  <path d="M575 48V222" fill="none" stroke="#8a8478" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="575" y="40" fill="#6b665c" font-size="12">episodes published</text>
+  <text x="12" y="157" text-anchor="start" fill="#1c1a17" font-size="13">no conditions</text>
+  <path d="M152 152H716" fill="none" stroke="#8a8478" stroke-width="0.6" stroke-dasharray="2 4"/>
+  <circle cx="575" cy="152" r="6" fill="#9c7420"/>
+  <text x="586.75" y="157" text-anchor="start" fill="#1c1a17" font-size="12">18:00, mobile data</text>
+  <text x="12" y="187" text-anchor="start" fill="#1c1a17" font-size="13">Wi-Fi</text>
+  <path d="M152 182H716" fill="none" stroke="#8a8478" stroke-width="0.6" stroke-dasharray="2 4"/>
+  <circle cx="580.875" cy="182" r="6" fill="#9c7420"/>
+  <text x="592.625" y="187" text-anchor="start" fill="#1c1a17" font-size="12">18:15</text>
+  <text x="12" y="217" text-anchor="start" fill="#1c1a17" font-size="13">Wi-Fi + charging</text>
+  <path d="M152 212H716" fill="none" stroke="#8a8478" stroke-width="0.6" stroke-dasharray="2 4"/>
+  <circle cx="692.5" cy="212" r="6" fill="#9c7420"/>
+  <text x="680.75" y="217" text-anchor="end" fill="#1c1a17" font-size="12">23:00</text>
+  <path d="M152 232H716" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <path d="M152 228V236" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="152" y="252" fill="#6b665c" font-size="12">00:00</text>
+  <path d="M293 228V236" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="293" y="252" fill="#6b665c" font-size="12">06:00</text>
+  <path d="M434 228V236" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="434" y="252" fill="#6b665c" font-size="12">12:00</text>
+  <path d="M575 228V236" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="575" y="252" fill="#6b665c" font-size="12">18:00</text>
+  <path d="M716 228V236" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="716" y="252" fill="#6b665c" font-size="12">24:00</text>
+</svg>
