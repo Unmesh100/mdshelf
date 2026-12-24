@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="355" viewBox="0 0 720 355" font-family="ui-monospace, Menlo, monospace" font-size="13" text-anchor="middle">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#9c7420" stroke-width="1.6"/></marker></defs>
+  <rect width="720" height="355" fill="#f7f4ec"/>
+  <rect x="15" y="15" width="475" height="325" rx="8" fill="none" stroke="#8a8478" stroke-width="1" stroke-dasharray="5 4"/>
+  <text x="30" y="38" text-anchor="start" fill="#6b665c">the phone</text>
+  <rect x="510" y="15" width="195" height="325" rx="8" fill="none" stroke="#8a8478" stroke-width="1" stroke-dasharray="5 4"/>
+  <text x="525" y="38" text-anchor="start" fill="#6b665c">the service</text>
+  <rect x="35" y="52" width="125" height="44" rx="4" fill="none" stroke="#9c7420" stroke-width="1.5"/>
+  <text x="97" y="71" fill="#1c1a17">screens</text>
+  <text x="97" y="88" font-size="12" fill="#6b665c">map, player</text>
+  <rect x="180" y="52" width="135" height="44" rx="4" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5"/>
+  <text x="247" y="71" fill="#1c1a17">package store</text>
+  <text x="247" y="88" font-size="12" fill="#6b665c">by fingerprint</text>
+  <rect x="340" y="52" width="130" height="44" rx="4" fill="none" stroke="#9c7420" stroke-width="1.5"/>
+  <text x="405" y="71" fill="#1c1a17">downloader</text>
+  <text x="405" y="88" font-size="12" fill="#6b665c">Wi-Fi only</text>
+  <rect x="35" y="130" width="85" height="46" rx="4" fill="none" stroke="#9c7420" stroke-width="1.5"/>
+  <text x="77" y="150" fill="#1c1a17">location</text>
+  <text x="77" y="167" font-size="12" fill="#6b665c">system</text>
+  <rect x="140" y="130" width="100" height="46" rx="4" fill="none" stroke="#9c7420" stroke-width="1.5"/>
+  <text x="190" y="150" fill="#1c1a17">jump filter</text>
+  <text x="190" y="167" font-size="12" fill="#6b665c">drops leaps</text>
+  <rect x="260" y="130" width="85" height="46" rx="4" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5"/>
+  <text x="302" y="150" fill="#1c1a17">guide</text>
+  <text x="302" y="167" font-size="12" fill="#6b665c">two rings</text>
+  <rect x="365" y="130" width="105" height="46" rx="4" fill="none" stroke="#9c7420" stroke-width="1.5"/>
+  <text x="417" y="150" fill="#1c1a17">narrator</text>
+  <text x="417" y="167" font-size="12" fill="#6b665c">audio rules</text>
+  <rect x="140" y="210" width="205" height="44" rx="4" fill="none" stroke="#9c7420" stroke-width="1.5"/>
+  <text x="242" y="229" fill="#1c1a17">watch plan</text>
+  <text x="242" y="246" font-size="12" fill="#6b665c">rough or precise</text>
+  <rect x="365" y="210" width="105" height="44" rx="4" fill="none" stroke="#9c7420" stroke-width="1.5"/>
+  <text x="417" y="229" fill="#1c1a17">walk log</text>
+  <text x="417" y="246" font-size="12" fill="#6b665c">counts</text>
+  <rect x="365" y="280" width="105" height="44" rx="4" fill="none" stroke="#9c7420" stroke-width="1.5"/>
+  <text x="417" y="299" fill="#1c1a17">count sender</text>
+  <text x="417" y="316" font-size="12" fill="#6b665c">when online</text>
+  <rect x="525" y="52" width="165" height="44" rx="4" fill="none" stroke="#9c7420" stroke-width="1.5"/>
+  <text x="607" y="71" fill="#1c1a17">delivery network</text>
+  <text x="607" y="88" font-size="12" fill="#6b665c">files by fingerprint</text>
+  <rect x="525" y="120" width="165" height="44" rx="4" fill="none" stroke="#9c7420" stroke-width="1.5"/>
+  <text x="607" y="139" fill="#1c1a17">tours API</text>
+  <text x="607" y="156" font-size="12" fill="#6b665c">catalogue, manifests</text>
+  <rect x="525" y="200" width="165" height="44" rx="4" fill="none" stroke="#9c7420" stroke-width="1.5"/>
+  <text x="607" y="219" fill="#1c1a17">writers' tools</text>
+  <text x="607" y="236" font-size="12" fill="#6b665c">build, read counts</text>
+  <rect x="525" y="280" width="165" height="44" rx="4" fill="none" stroke="#9c7420" stroke-width="1.5"/>
+  <text x="607" y="299" fill="#1c1a17">count collector</text>
+  <text x="607" y="316" font-size="12" fill="#6b665c">20 walks or more</text>
+  <path d="M340 74H319" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M247 96L294 126" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M290 96L398 126" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M120 153H136" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M240 153H256" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M345 153H361" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M302 176V206" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M140 232L84 181" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M417 176V206" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M417 254V276" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M525 74H474" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M525 135L474 92" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M470 302H521" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M607 280V248" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M607 200V168" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+</svg>

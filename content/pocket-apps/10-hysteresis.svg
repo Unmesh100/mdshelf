@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="340" viewBox="0 0 720 340" font-family="ui-monospace, Menlo, monospace" font-size="13" text-anchor="middle">
+  <rect width="720" height="340" fill="#f7f4ec"/>
+  <circle cx="250" cy="175" r="120" fill="none" stroke="#9c7420" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <circle cx="250" cy="175" r="72" fill="#9c7420" fill-opacity="0.08" stroke="#9c7420" stroke-width="2"/>
+  <rect x="245" y="170" width="10" height="10" fill="#9c7420"/>
+  <text x="250" y="198" font-size="12" fill="#1c1a17">bridge</text>
+  <text x="250" y="268" font-size="12" fill="#9c7420">enter 30 m</text>
+  <text x="250" y="315" font-size="12" fill="#9c7420">leave 50 m</text>
+  <polyline points="58,175 165,126 216,117 265,90 359,146 384,211 301,236" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <circle cx="58" cy="175" r="4" fill="#1c1a17"/><text x="58" y="162" font-size="12" fill="#1c1a17">1</text>
+  <circle cx="165" cy="126" r="4" fill="#1c1a17"/><text x="158" y="114" font-size="12" fill="#1c1a17">2</text>
+  <circle cx="216" cy="117" r="5.5" fill="#9c7420"/><text x="212" y="104" font-size="12" fill="#9c7420">3</text>
+  <circle cx="265" cy="90" r="4" fill="#1c1a17"/><text x="265" y="76" font-size="12" fill="#1c1a17">4</text>
+  <circle cx="291" cy="134" r="4" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.2"/><text x="284" y="139" text-anchor="end" font-size="12" fill="#6b665c">5</text>
+  <circle cx="359" cy="146" r="4" fill="#1c1a17"/><text x="369" y="140" font-size="12" fill="#1c1a17">6</text>
+  <circle cx="384" cy="211" r="4" fill="#1c1a17"/><text x="396" y="216" font-size="12" fill="#1c1a17">7</text>
+  <circle cx="301" cy="236" r="4" fill="#1c1a17"/><text x="313" y="248" font-size="12" fill="#1c1a17">8</text>
+  <text x="470" y="50" text-anchor="start" font-size="12" fill="#6b665c">#</text>
+  <text x="500" y="50" text-anchor="start" font-size="12" fill="#6b665c">distance</text>
+  <text x="580" y="50" text-anchor="start" font-size="12" fill="#6b665c">the guide</text>
+  <path d="M465 60H705" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="470" y="84" text-anchor="start" fill="#1c1a17">1</text><text x="500" y="84" text-anchor="start" fill="#1c1a17">80 m</text><text x="580" y="84" text-anchor="start" fill="#1c1a17">outside</text>
+  <text x="470" y="110" text-anchor="start" fill="#1c1a17">2</text><text x="500" y="110" text-anchor="start" fill="#1c1a17">41 m</text><text x="580" y="110" text-anchor="start" fill="#1c1a17">outside</text>
+  <text x="470" y="136" text-anchor="start" fill="#9c7420">3</text><text x="500" y="136" text-anchor="start" fill="#9c7420">28 m</text><text x="580" y="136" text-anchor="start" fill="#9c7420">enters: play</text>
+  <text x="470" y="162" text-anchor="start" fill="#1c1a17">4</text><text x="500" y="162" text-anchor="start" fill="#1c1a17">36 m</text><text x="580" y="162" text-anchor="start" fill="#1c1a17">inside</text>
+  <text x="470" y="188" text-anchor="start" fill="#6b665c">5</text><text x="500" y="188" text-anchor="start" fill="#6b665c">24 m</text><text x="580" y="188" text-anchor="start" fill="#6b665c">&#177;55 m: ignored</text>
+  <text x="470" y="214" text-anchor="start" fill="#1c1a17">6</text><text x="500" y="214" text-anchor="start" fill="#1c1a17">47 m</text><text x="580" y="214" text-anchor="start" fill="#1c1a17">inside</text>
+  <text x="470" y="240" text-anchor="start" fill="#1c1a17">7</text><text x="500" y="240" text-anchor="start" fill="#1c1a17">58 m</text><text x="580" y="240" text-anchor="start" fill="#1c1a17">leaves</text>
+  <text x="470" y="266" text-anchor="start" fill="#1c1a17">8</text><text x="500" y="266" text-anchor="start" fill="#1c1a17">33 m</text><text x="580" y="266" text-anchor="start" fill="#1c1a17">outside, played</text>
+</svg>

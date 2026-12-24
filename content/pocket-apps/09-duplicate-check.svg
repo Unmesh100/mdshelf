@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="330" viewBox="0 0 720 330" font-family="ui-monospace, Menlo, monospace" font-size="13" text-anchor="middle">
+  <rect width="720" height="330" fill="#f7f4ec"/>
+  <text x="180" y="30" fill="#1c1a17">two records, two circles</text>
+  <circle cx="135" cy="150" r="60" fill="#9c7420" fill-opacity="0.08" stroke="#9c7420" stroke-width="1.5"/>
+  <circle cx="220" cy="150" r="45" fill="#9c7420" fill-opacity="0.08" stroke="#9c7420" stroke-width="1.5"/>
+  <circle cx="135" cy="150" r="3.5" fill="#1c1a17"/>
+  <circle cx="220" cy="150" r="3.5" fill="#1c1a17"/>
+  <text x="135" y="80" fill="#1c1a17">Ana</text>
+  <text x="220" y="95" fill="#1c1a17">Ben</text>
+  <path d="M135 150H75" fill="none" stroke="#6b665c" stroke-width="1"/>
+  <text x="105" y="143" font-size="12" fill="#6b665c">12 m</text>
+  <path d="M220 150H265" fill="none" stroke="#6b665c" stroke-width="1"/>
+  <text x="243" y="143" font-size="12" fill="#6b665c">9 m</text>
+  <path d="M135 218V232M220 218V232M135 225H220" fill="none" stroke="#1c1a17" stroke-width="1"/>
+  <text x="177" y="248" font-size="12" fill="#1c1a17">17 m</text>
+  <text x="180" y="276" fill="#1c1a17">17 m &#8804; 12 m + 9 m</text>
+  <text x="180" y="296" font-size="12" fill="#6b665c">same species, girths 212 and 205 cm</text>
+  <text x="180" y="316" font-size="12" fill="#6b665c">so: show both photos to a scientist</text>
+  <text x="545" y="30" font-size="12" fill="#6b665c">cells at least 2 &#215; worst accuracy wide</text>
+  <path d="M420 50V300M470 50V300M520 50V300M570 50V300M620 50V300M670 50V300M420 50H670M420 100H670M420 150H670M420 200H670M420 250H670M420 300H670" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <rect x="470" y="100" width="150" height="150" fill="none" stroke="#9c7420" stroke-width="2.5"/>
+  <rect x="520" y="150" width="50" height="50" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5"/>
+  <circle cx="545" cy="172" r="5.5" fill="#9c7420"/>
+  <circle cx="487" cy="118" r="3.5" fill="#1c1a17"/>
+  <circle cx="598" cy="128" r="3.5" fill="#1c1a17"/>
+  <circle cx="503" cy="232" r="3.5" fill="#1c1a17"/>
+  <circle cx="603" cy="217" r="3.5" fill="#1c1a17"/>
+  <circle cx="558" cy="190" r="3.5" fill="#1c1a17"/>
+  <circle cx="440" cy="70" r="3.5" fill="#8a8478"/>
+  <circle cx="652" cy="84" r="3.5" fill="#8a8478"/>
+  <circle cx="446" cy="281" r="3.5" fill="#8a8478"/>
+  <circle cx="641" cy="272" r="3.5" fill="#8a8478"/>
+  <circle cx="655" cy="178" r="3.5" fill="#8a8478"/>
+  <circle cx="437" cy="165" r="3.5" fill="#8a8478"/>
+  <text x="545" y="322" fill="#1c1a17">compare only inside the 3 &#215; 3 block</text>
+</svg>

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="385" viewBox="0 0 720 385" font-family="ui-monospace, Menlo, monospace" font-size="13" text-anchor="middle">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#9c7420" stroke-width="1.6"/></marker></defs>
+  <rect width="720" height="385" fill="#f7f4ec"/>
+  <rect x="15" y="15" width="465" height="355" rx="8" fill="none" stroke="#8a8478" stroke-width="1" stroke-dasharray="5 4"/>
+  <text x="30" y="38" text-anchor="start" fill="#6b665c">the ranger's phone</text>
+  <rect x="500" y="15" width="205" height="355" rx="8" fill="none" stroke="#8a8478" stroke-width="1" stroke-dasharray="5 4"/>
+  <text x="515" y="38" text-anchor="start" fill="#6b665c">the service</text>
+  <rect x="35" y="52" width="255" height="38" rx="4" fill="none" stroke="#9c7420" stroke-width="1.5"/>
+  <text x="162" y="76" fill="#1c1a17">screens: form, map, all in?</text>
+  <rect x="35" y="112" width="255" height="150" rx="4" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5"/>
+  <text x="162" y="136" font-size="14" fill="#1c1a17">local database</text>
+  <text x="162" y="160" font-size="12" fill="#6b665c">records with field stamps</text>
+  <text x="162" y="180" font-size="12" fill="#6b665c">outbox</text>
+  <text x="162" y="200" font-size="12" fill="#6b665c">photo list</text>
+  <text x="162" y="220" font-size="12" fill="#6b665c">species list</text>
+  <text x="162" y="240" font-size="12" fill="#6b665c">map areas</text>
+  <rect x="35" y="300" width="120" height="50" rx="4" fill="none" stroke="#9c7420" stroke-width="1.5"/>
+  <text x="95" y="322" fill="#1c1a17">location</text>
+  <text x="95" y="340" font-size="12" fill="#6b665c">per tree</text>
+  <rect x="170" y="300" width="120" height="50" rx="4" fill="none" stroke="#9c7420" stroke-width="1.5"/>
+  <text x="230" y="322" fill="#1c1a17">photo files</text>
+  <text x="230" y="340" font-size="12" fill="#6b665c">support folder</text>
+  <rect x="325" y="60" width="140" height="50" rx="4" fill="none" stroke="#9c7420" stroke-width="1.5"/>
+  <text x="395" y="82" fill="#1c1a17">list updates</text>
+  <text x="395" y="100" font-size="12" fill="#6b665c">species, maps</text>
+  <rect x="325" y="135" width="140" height="50" rx="4" fill="none" stroke="#9c7420" stroke-width="1.5"/>
+  <text x="395" y="157" fill="#1c1a17">record sender</text>
+  <text x="395" y="175" font-size="12" fill="#6b665c">any signal</text>
+  <rect x="325" y="210" width="140" height="50" rx="4" fill="none" stroke="#9c7420" stroke-width="1.5"/>
+  <text x="395" y="232" fill="#1c1a17">peer exchange</text>
+  <text x="395" y="250" font-size="12" fill="#6b665c">other rangers</text>
+  <rect x="325" y="300" width="140" height="50" rx="4" fill="none" stroke="#9c7420" stroke-width="1.5"/>
+  <text x="395" y="322" fill="#1c1a17">photo uploader</text>
+  <text x="395" y="340" font-size="12" fill="#6b665c">Wi-Fi, background</text>
+  <rect x="515" y="60" width="175" height="50" rx="4" fill="none" stroke="#9c7420" stroke-width="1.5"/>
+  <text x="602" y="82" fill="#1c1a17">lists and maps</text>
+  <text x="602" y="100" font-size="12" fill="#6b665c">versioned packages</text>
+  <rect x="515" y="135" width="175" height="50" rx="4" fill="none" stroke="#9c7420" stroke-width="1.5"/>
+  <text x="602" y="157" fill="#1c1a17">records API</text>
+  <text x="602" y="175" font-size="12" fill="#6b665c">merge, check, keep</text>
+  <rect x="515" y="210" width="175" height="50" rx="4" fill="none" stroke="#9c7420" stroke-width="1.5"/>
+  <text x="602" y="232" fill="#1c1a17">duplicate finder</text>
+  <text x="602" y="250" font-size="12" fill="#6b665c">for scientists' review</text>
+  <rect x="515" y="300" width="175" height="50" rx="4" fill="none" stroke="#9c7420" stroke-width="1.5"/>
+  <text x="602" y="322" fill="#1c1a17">upload service</text>
+  <text x="602" y="340" font-size="12" fill="#6b665c">check fingerprint</text>
+  <path d="M162 90V108" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M95 300V266" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M325 95L294 125" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M290 160H321" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M294 235H321" fill="none" stroke="#9c7420" stroke-width="1.5" marker-start="url(#a)" marker-end="url(#a)"/>
+  <path d="M290 325H321" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M515 85H469" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M465 160H511" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M465 325H511" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M602 185V206" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+</svg>

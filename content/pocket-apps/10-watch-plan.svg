@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="220" viewBox="0 0 720 220" font-family="ui-monospace, Menlo, monospace" font-size="13" text-anchor="middle">
+  <rect width="720" height="220" fill="#f7f4ec"/>
+  <text x="40" y="28" text-anchor="start" font-size="12" fill="#6b665c">distance to the next unplayed stop, walking at 1.4 m/s</text>
+  <text x="162" y="58" font-size="12" fill="#1c1a17">107 s</text>
+  <text x="275" y="58" font-size="12" fill="#1c1a17">57 s</text>
+  <text x="335" y="58" font-size="12" fill="#1c1a17">30 s</text>
+  <text x="441" y="58" font-size="12" fill="#1c1a17">every 10 s</text>
+  <path d="M89.2 66V88M235.9 66V88M314.7 66V88M356.1 66V88M378.7 66V88M392.5 66V88M406.3 66V88M420.1 66V88M433.8 66V88M447.6 66V88M461.4 66V88M475.2 66V88M489 66V88" fill="none" stroke="#9c7420" stroke-width="1.5"/>
+  <rect x="89.2" y="90" width="413.6" height="30" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5"/>
+  <rect x="502.8" y="90" width="147.7" height="30" fill="#e7cf94" stroke="#9c7420" stroke-width="1.5"/>
+  <rect x="650.5" y="90" width="29.5" height="30" fill="#9c7420" stroke="#9c7420" stroke-width="1.5"/>
+  <text x="296" y="110" fill="#1c1a17">rough positions</text>
+  <text x="576" y="110" fill="#1c1a17">precise</text>
+  <path d="M40 135H690M89.2 130V140M502.8 130V140M650.5 130V140M680 130V140" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="89" y="154" font-size="12" fill="#1c1a17">600 m</text>
+  <text x="503" y="154" font-size="12" fill="#1c1a17">180 m</text>
+  <text x="646" y="154" font-size="12" fill="#1c1a17">30 m</text>
+  <text x="684" y="154" font-size="12" fill="#1c1a17">0</text>
+  <text x="89" y="174" font-size="12" fill="#6b665c">bridge story starts</text>
+  <text x="650" y="174" font-size="12" fill="#6b665c">market story</text>
+  <text x="360" y="205" font-size="12" fill="#6b665c">each check is due before the walker could reach the precise zone</text>
+</svg>
