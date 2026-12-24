@@ -49,4 +49,4 @@ The `accent` colour is used for the cover, active links and reading progress. Th
 
 `npm run build` writes a fully static site to `out/`, which any static host can serve.
 
-> Only publish writing you own or have permission to share. The licence on this project covers its code and this sample book, not the books you add.
+> Only publish writing you own or have permission to share. The licence on this project covers its code and the books that come with it, not the books you add.

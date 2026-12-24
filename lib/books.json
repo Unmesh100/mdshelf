@@ -1,10 +1,19 @@
 [
   {
+    "slug": "problem-patterns",
+    "folder": "problem-patterns",
+    "title": "Problem Patterns",
+    "short": "Problem Patterns",
+    "description": "Fifteen short chapters on the ideas behind common coding problems, from two indices to dynamic programming, with tested Python and JavaScript.",
+    "accent": "#2a43c4",
+    "motif": "arrays"
+  },
+  {
     "slug": "handbook",
     "folder": "handbook",
     "title": "The Handbook",
     "short": "Handbook",
-    "description": "A short sample book that shows how to add chapters, what the markdown can do, and how a worked example reads.",
+    "description": "How to use mdshelf: adding books, what the markdown can do, and how a worked example reads.",
     "accent": "#1d5a46",
     "motif": "network"
   }

@@ -5,7 +5,7 @@ export const SITE = {
   wordmark: ["md", "shelf"],
   tagline: "The Markdown Library",
   description:
-    "Turn folders of markdown into a quiet, book-like reading site, with maths, tabbed code, transcripts and instant search.",
+    "Open source books on programming, and the site that turns folders of markdown into a quiet place to read them.",
   /** Phrases the home page headline morphs between. */
   headlines: ["The Markdown Library", "mdshelf", "Made for reading"],
 };

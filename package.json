@@ -1,7 +1,7 @@
 {
   "name": "mdshelf",
   "version": "1.0.0",
-  "description": "Turn folders of markdown into a static, book-like reading site.",
+  "description": "Open source programming books, and the static site that turns folders of markdown into a book-like library.",
   "private": true,
   "license": "MIT",
   "scripts": {
@@ -49,5 +49,8 @@
     "postcss": "^8.5.29",
     "tailwindcss": "^4.3.3",
     "typescript": "^7.0.2"
+  },
+  "overrides": {
+    "katex": "$katex"
   }
 }

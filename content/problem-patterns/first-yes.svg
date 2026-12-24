@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="200" viewBox="0 0 720 200" font-family="ui-monospace, Menlo, monospace" font-size="18" text-anchor="middle">
+  <rect width="720" height="200" fill="#f7f4ec"/>
+  <rect x="80" y="60" width="70" height="56" fill="none" stroke="#2a43c4" stroke-width="1.5"/><text x="115.0" y="94.0" fill="#1c1a17">no</text>
+  <rect x="150" y="60" width="70" height="56" fill="none" stroke="#2a43c4" stroke-width="1.5"/><text x="185.0" y="94.0" fill="#1c1a17">no</text>
+  <rect x="220" y="60" width="70" height="56" fill="none" stroke="#2a43c4" stroke-width="1.5"/><text x="255.0" y="94.0" fill="#1c1a17">no</text>
+  <rect x="290" y="60" width="70" height="56" fill="none" stroke="#2a43c4" stroke-width="1.5"/><text x="325.0" y="94.0" fill="#1c1a17">no</text>
+  <rect x="360" y="60" width="70" height="56" fill="none" stroke="#2a43c4" stroke-width="1.5"/><text x="395.0" y="94.0" fill="#1c1a17">no</text>
+  <rect x="430" y="60" width="70" height="56" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.5"/><text x="465.0" y="94.0" fill="#1c1a17">yes</text>
+  <rect x="500" y="60" width="70" height="56" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.5"/><text x="535.0" y="94.0" fill="#1c1a17">yes</text>
+  <rect x="570" y="60" width="70" height="56" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.5"/><text x="605.0" y="94.0" fill="#1c1a17">yes</text>
+  <path d="M465 150V124M459 132l6-8 6 8" fill="none" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="465" y="170" fill="#2a43c4" font-size="14">first yes</text>
+</svg>

@@ -1,6 +1,38 @@
 # mdshelf
 
-Turn folders of markdown into a static, book-like reading site. Built with Next.js (App Router) and TypeScript.
+Open source programming books, and the site that turns folders of markdown into a book-like library. Built with Next.js (App Router) and TypeScript.
+
+## The books
+
+| Book | What is inside |
+| --- | --- |
+| [Problem Patterns](content/problem-patterns) | Fifteen chapters on the ideas behind common coding problems. Each has worked problems in Python and JavaScript, the reasoning and cost, and exercises. |
+| [The Handbook](content/handbook) | How to use mdshelf: adding books, what the markdown can do, and a worked example. |
+
+<details>
+<summary>Chapters in Problem Patterns</summary>
+
+1. [Two Indices](content/problem-patterns/01_Two_Indices.md)
+2. [Sliding Windows](content/problem-patterns/02_Sliding_Windows.md)
+3. [Hash Lookups](content/problem-patterns/03_Hash_Lookups.md)
+4. [Running Totals](content/problem-patterns/04_Running_Totals.md)
+5. [Intervals](content/problem-patterns/05_Intervals.md)
+6. [Binary Search](content/problem-patterns/06_Binary_Search.md)
+7. [Stacks](content/problem-patterns/07_Stacks.md)
+8. [Heaps](content/problem-patterns/08_Heaps.md)
+9. [Linked Lists](content/problem-patterns/09_Linked_Lists.md)
+10. [Trees and Tries](content/problem-patterns/10_Trees_And_Tries.md)
+11. [Graphs](content/problem-patterns/11_Graphs.md)
+12. [Backtracking](content/problem-patterns/12_Backtracking.md)
+13. [Dynamic Programming](content/problem-patterns/13_Dynamic_Programming.md)
+14. [Greedy Choices](content/problem-patterns/14_Greedy_Choices.md)
+15. [Bits and Numbers](content/problem-patterns/15_Bits_And_Numbers.md)
+
+</details>
+
+You can read the chapters on GitHub or run the site for the full layout.
+
+## Features
 
 - Each folder is a book with its own colour, cover and chapter navigation
 - Maths (KaTeX), syntax highlighting (Shiki) and language tabs that remember the reader's choice
@@ -26,7 +58,7 @@ npm start        # serve out/
 2. Add the book to `lib/books.json`.
 3. Set the site name, home page copy and repository link in `lib/site.ts`.
 
-The sample book in `content/handbook/` covers the details. Only publish content you own or have permission to share.
+[The Handbook](content/handbook) covers the details. Only publish content you own or have permission to share.
 
 ## How it works
 
@@ -54,8 +86,8 @@ The sample book in `content/handbook/` covers the details. Only publish content 
 
 ## Contributing
 
-Issues and pull requests are welcome. Run `npm run lint` and `npm run build` before opening a pull request.
+Issues and pull requests are welcome, for the code and for the books. Text, code and figures must be your own work. Run `npm run lint` and `npm run build` before opening a pull request.
 
 ## License
 
-[MIT](LICENSE), covering the code and the sample book. Adapted third-party code is listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+[MIT](LICENSE), covering the code and the books in `content/`. Adapted third-party code is listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
