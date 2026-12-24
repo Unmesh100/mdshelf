@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="340" viewBox="0 0 740 340" font-family="ui-monospace, Menlo, monospace">
+  <rect width="740" height="340" fill="#f7f4ec"/>
+  <path d="M70.0 30.0 L70.0 280.0 L540.0 280.0" fill="none" stroke="#8a8478" stroke-width="1" stroke-linejoin="round"/>
+  <text x="62.0" y="255.3" fill="#6b665c" font-size="12" text-anchor="end">5</text>
+  <path d="M66.0 251.3 L70.0 251.3" fill="none" stroke="#8a8478" stroke-width="1" stroke-linejoin="round"/>
+  <text x="62.0" y="220.6" fill="#6b665c" font-size="12" text-anchor="end">6</text>
+  <path d="M66.0 216.6 L70.0 216.6" fill="none" stroke="#8a8478" stroke-width="1" stroke-linejoin="round"/>
+  <text x="62.0" y="165.9" fill="#6b665c" font-size="12" text-anchor="end">8</text>
+  <path d="M66.0 161.9 L70.0 161.9" fill="none" stroke="#8a8478" stroke-width="1" stroke-linejoin="round"/>
+  <text x="62.0" y="123.4" fill="#6b665c" font-size="12" text-anchor="end">10</text>
+  <path d="M66.0 119.4 L70.0 119.4" fill="none" stroke="#8a8478" stroke-width="1" stroke-linejoin="round"/>
+  <text x="62.0" y="88.7" fill="#6b665c" font-size="12" text-anchor="end">12</text>
+  <path d="M66.0 84.7 L70.0 84.7" fill="none" stroke="#8a8478" stroke-width="1" stroke-linejoin="round"/>
+  <text x="62.0" y="34.0" fill="#6b665c" font-size="12" text-anchor="end">16</text>
+  <path d="M66.0 30.0 L70.0 30.0" fill="none" stroke="#8a8478" stroke-width="1" stroke-linejoin="round"/>
+  <text x="70.0" y="298.0" fill="#6b665c" font-size="12" text-anchor="middle">50</text>
+  <text x="139.6" y="298.0" fill="#6b665c" font-size="12" text-anchor="middle">100</text>
+  <text x="209.3" y="298.0" fill="#6b665c" font-size="12" text-anchor="middle">200</text>
+  <text x="301.4" y="298.0" fill="#6b665c" font-size="12" text-anchor="middle">500</text>
+  <text x="371.0" y="298.0" fill="#6b665c" font-size="12" text-anchor="middle">1,000</text>
+  <text x="463.1" y="298.0" fill="#6b665c" font-size="12" text-anchor="middle">2,500</text>
+  <text x="540.0" y="298.0" fill="#6b665c" font-size="12" text-anchor="middle">5,376</text>
+  <text x="70.0" y="20.0" fill="#6b665c" font-size="12" text-anchor="start">validation MAE, logarithmic scale</text>
+  <text x="305.0" y="322.0" fill="#6b665c" font-size="12" text-anchor="middle">training trips, drawn at random</text>
+  <path d="M70.0 272.9 L540.0 272.9" fill="none" stroke="#8a8478" stroke-width="1.2" stroke-dasharray="5 4" stroke-linejoin="round"/>
+  <path d="M70.0 110.6 L139.6 142.8 L209.3 153.6 L301.4 161.2 L371.0 162.8 L463.1 164.8 L540.0 164.9" fill="none" stroke="#8a8478" stroke-width="2" stroke-linejoin="round"/>
+  <text x="552.0" y="169.0" fill="#6b665c" font-size="12" text-anchor="start">linear, one-hot</text>
+  <path d="M70.0 53.7 L139.6 76.4 L209.3 119.8 L301.4 181.6 L371.0 217.6 L463.1 249.2 L540.0 253.9" fill="none" stroke="#1c1a17" stroke-width="2" stroke-linejoin="round"/>
+  <text x="552.0" y="242.0" fill="#1c1a17" font-size="12" text-anchor="start">average</text>
+  <path d="M70.0 123.7 L139.6 155.4 L209.3 198.6 L301.4 229.7 L371.0 245.3 L463.1 261.3 L540.0 263.7" fill="none" stroke="#1c1a17" stroke-width="2" stroke-dasharray="6 4" stroke-linejoin="round"/>
+  <text x="552.0" y="270.9" fill="#1c1a17" font-size="12" text-anchor="start">boosted trees</text>
+  <path d="M70.0 123.5 L139.6 169.1 L209.3 212.1 L301.4 247.7 L371.0 253.1 L463.1 255.9 L540.0 258.1" fill="none" stroke="#c08a9b" stroke-width="2" stroke-linejoin="round"/>
+  <text x="552.0" y="258.3" fill="#96566a" font-size="12" text-anchor="start">one number a route</text>
+  <path d="M70.0 39.0 L139.6 82.0 L209.3 167.3 L301.4 238.9 L371.0 259.7 L463.1 268.8 L540.0 271.3" fill="none" stroke="#7a2340" stroke-width="2" stroke-linejoin="round"/>
+  <text x="552.0" y="286.4" fill="#7a2340" font-size="12" text-anchor="start">two numbers a route</text>
+  <text x="80.0" y="266.9" fill="#6b665c" font-size="12" text-anchor="start">noise floor</text>
+</svg>

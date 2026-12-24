@@ -1,0 +1,239 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="330" viewBox="0 0 740 330" font-family="ui-monospace, Menlo, monospace">
+  <rect width="740" height="330" fill="#f7f4ec"/>
+  <text x="84.0" y="34.0" fill="#1c1a17" font-size="13" text-anchor="start">left over after one number per route</text>
+  <text x="76.0" y="59.0" fill="#6b665c" font-size="12" text-anchor="end">route 0</text>
+  <rect x="84.0" y="46.0" width="33.0" height="15.0" fill="#f1e9e6" stroke="none" stroke-width="1.2"/>
+  <rect x="118.0" y="46.0" width="33.0" height="15.0" fill="#f3ebe8" stroke="none" stroke-width="1.2"/>
+  <rect x="152.0" y="46.0" width="33.0" height="15.0" fill="#d6dad8" stroke="none" stroke-width="1.2"/>
+  <rect x="186.0" y="46.0" width="33.0" height="15.0" fill="#f8f3ef" stroke="none" stroke-width="1.2"/>
+  <rect x="220.0" y="46.0" width="33.0" height="15.0" fill="#f9f7f3" stroke="none" stroke-width="1.2"/>
+  <rect x="254.0" y="46.0" width="33.0" height="15.0" fill="#f8f6f2" stroke="none" stroke-width="1.2"/>
+  <rect x="288.0" y="46.0" width="33.0" height="15.0" fill="#f3ece9" stroke="none" stroke-width="1.2"/>
+  <rect x="322.0" y="46.0" width="33.0" height="15.0" fill="#f9f7f2" stroke="none" stroke-width="1.2"/>
+  <rect x="356.0" y="46.0" width="33.0" height="15.0" fill="#f4edea" stroke="none" stroke-width="1.2"/>
+  <rect x="390.0" y="46.0" width="33.0" height="15.0" fill="#c4caca" stroke="none" stroke-width="1.2"/>
+  <rect x="424.0" y="46.0" width="33.0" height="15.0" fill="#f0e6e4" stroke="none" stroke-width="1.2"/>
+  <rect x="458.0" y="46.0" width="33.0" height="15.0" fill="#f6f1ed" stroke="none" stroke-width="1.2"/>
+  <rect x="492.0" y="46.0" width="33.0" height="15.0" fill="#ebdfde" stroke="none" stroke-width="1.2"/>
+  <rect x="526.0" y="46.0" width="33.0" height="15.0" fill="#f1f1ed" stroke="none" stroke-width="1.2"/>
+  <rect x="560.0" y="46.0" width="33.0" height="15.0" fill="#faf8f3" stroke="none" stroke-width="1.2"/>
+  <rect x="594.0" y="46.0" width="33.0" height="15.0" fill="#f9f8f3" stroke="none" stroke-width="1.2"/>
+  <text x="76.0" y="75.0" fill="#6b665c" font-size="12" text-anchor="end">route 1</text>
+  <rect x="84.0" y="62.0" width="33.0" height="15.0" fill="#f7f5f1" stroke="none" stroke-width="1.2"/>
+  <rect x="118.0" y="62.0" width="33.0" height="15.0" fill="#bac2c3" stroke="none" stroke-width="1.2"/>
+  <text x="134.5" y="74.0" fill="#1c1a17" font-size="11" text-anchor="middle">-4</text>
+  <rect x="152.0" y="62.0" width="33.0" height="15.0" fill="#8f465d" stroke="none" stroke-width="1.2"/>
+  <text x="168.5" y="74.0" fill="#ffffff" font-size="11" text-anchor="middle">+10</text>
+  <rect x="186.0" y="62.0" width="33.0" height="15.0" fill="#cdd2d1" stroke="none" stroke-width="1.2"/>
+  <rect x="220.0" y="62.0" width="33.0" height="15.0" fill="#d0d5d4" stroke="none" stroke-width="1.2"/>
+  <rect x="254.0" y="62.0" width="33.0" height="15.0" fill="#e0e2df" stroke="none" stroke-width="1.2"/>
+  <rect x="288.0" y="62.0" width="33.0" height="15.0" fill="#e4e6e3" stroke="none" stroke-width="1.2"/>
+  <rect x="322.0" y="62.0" width="33.0" height="15.0" fill="#e8e9e6" stroke="none" stroke-width="1.2"/>
+  <rect x="356.0" y="62.0" width="33.0" height="15.0" fill="#c7cdcd" stroke="none" stroke-width="1.2"/>
+  <rect x="390.0" y="62.0" width="33.0" height="15.0" fill="#7f2b47" stroke="none" stroke-width="1.2"/>
+  <text x="406.5" y="74.0" fill="#ffffff" font-size="11" text-anchor="middle">+12</text>
+  <rect x="424.0" y="62.0" width="33.0" height="15.0" fill="#d4d8d7" stroke="none" stroke-width="1.2"/>
+  <rect x="458.0" y="62.0" width="33.0" height="15.0" fill="#d2d7d5" stroke="none" stroke-width="1.2"/>
+  <rect x="492.0" y="62.0" width="33.0" height="15.0" fill="#e8e9e6" stroke="none" stroke-width="1.2"/>
+  <rect x="526.0" y="62.0" width="33.0" height="15.0" fill="#f5f4ef" stroke="none" stroke-width="1.2"/>
+  <rect x="560.0" y="62.0" width="33.0" height="15.0" fill="#f3f2ee" stroke="none" stroke-width="1.2"/>
+  <rect x="594.0" y="62.0" width="33.0" height="15.0" fill="#f5f4f0" stroke="none" stroke-width="1.2"/>
+  <text x="76.0" y="91.0" fill="#6b665c" font-size="12" text-anchor="end">route 2</text>
+  <rect x="84.0" y="78.0" width="33.0" height="15.0" fill="#f4edea" stroke="none" stroke-width="1.2"/>
+  <rect x="118.0" y="78.0" width="33.0" height="15.0" fill="#f7f5f1" stroke="none" stroke-width="1.2"/>
+  <rect x="152.0" y="78.0" width="33.0" height="15.0" fill="#97a4a8" stroke="none" stroke-width="1.2"/>
+  <text x="168.5" y="90.0" fill="#ffffff" font-size="11" text-anchor="middle">-6</text>
+  <rect x="186.0" y="78.0" width="33.0" height="15.0" fill="#e2d0d1" stroke="none" stroke-width="1.2"/>
+  <rect x="220.0" y="78.0" width="33.0" height="15.0" fill="#f0e7e5" stroke="none" stroke-width="1.2"/>
+  <rect x="254.0" y="78.0" width="33.0" height="15.0" fill="#f5f0ec" stroke="none" stroke-width="1.2"/>
+  <rect x="288.0" y="78.0" width="33.0" height="15.0" fill="#f4eeeb" stroke="none" stroke-width="1.2"/>
+  <rect x="322.0" y="78.0" width="33.0" height="15.0" fill="#ebdedd" stroke="none" stroke-width="1.2"/>
+  <rect x="356.0" y="78.0" width="33.0" height="15.0" fill="#f4edea" stroke="none" stroke-width="1.2"/>
+  <rect x="390.0" y="78.0" width="33.0" height="15.0" fill="#a3afb2" stroke="none" stroke-width="1.2"/>
+  <text x="406.5" y="90.0" fill="#1c1a17" font-size="11" text-anchor="middle">-6</text>
+  <rect x="424.0" y="78.0" width="33.0" height="15.0" fill="#efe5e4" stroke="none" stroke-width="1.2"/>
+  <rect x="458.0" y="78.0" width="33.0" height="15.0" fill="#dfcacc" stroke="none" stroke-width="1.2"/>
+  <rect x="492.0" y="78.0" width="33.0" height="15.0" fill="#f9f6f1" stroke="none" stroke-width="1.2"/>
+  <rect x="526.0" y="78.0" width="33.0" height="15.0" fill="#f5f4ef" stroke="none" stroke-width="1.2"/>
+  <rect x="560.0" y="78.0" width="33.0" height="15.0" fill="#f0e7e5" stroke="none" stroke-width="1.2"/>
+  <rect x="594.0" y="78.0" width="33.0" height="15.0" fill="#f9f8f3" stroke="none" stroke-width="1.2"/>
+  <text x="76.0" y="107.0" fill="#6b665c" font-size="12" text-anchor="end">route 3</text>
+  <rect x="84.0" y="94.0" width="33.0" height="15.0" fill="#efefeb" stroke="none" stroke-width="1.2"/>
+  <rect x="118.0" y="94.0" width="33.0" height="15.0" fill="#bdc4c5" stroke="none" stroke-width="1.2"/>
+  <rect x="152.0" y="94.0" width="33.0" height="15.0" fill="#aa7383" stroke="none" stroke-width="1.2"/>
+  <text x="168.5" y="106.0" fill="#ffffff" font-size="11" text-anchor="middle">+8</text>
+  <rect x="186.0" y="94.0" width="33.0" height="15.0" fill="#e9eae6" stroke="none" stroke-width="1.2"/>
+  <rect x="220.0" y="94.0" width="33.0" height="15.0" fill="#e3e5e2" stroke="none" stroke-width="1.2"/>
+  <rect x="254.0" y="94.0" width="33.0" height="15.0" fill="#f6f1ed" stroke="none" stroke-width="1.2"/>
+  <rect x="288.0" y="94.0" width="33.0" height="15.0" fill="#efe4e3" stroke="none" stroke-width="1.2"/>
+  <rect x="322.0" y="94.0" width="33.0" height="15.0" fill="#f7f5f1" stroke="none" stroke-width="1.2"/>
+  <rect x="356.0" y="94.0" width="33.0" height="15.0" fill="#f4edea" stroke="none" stroke-width="1.2"/>
+  <rect x="390.0" y="94.0" width="33.0" height="15.0" fill="#9f6174" stroke="none" stroke-width="1.2"/>
+  <text x="406.5" y="106.0" fill="#ffffff" font-size="11" text-anchor="middle">+9</text>
+  <rect x="424.0" y="94.0" width="33.0" height="15.0" fill="#ebece8" stroke="none" stroke-width="1.2"/>
+  <rect x="458.0" y="94.0" width="33.0" height="15.0" fill="#c4cbca" stroke="none" stroke-width="1.2"/>
+  <rect x="492.0" y="94.0" width="33.0" height="15.0" fill="#cfd4d3" stroke="none" stroke-width="1.2"/>
+  <rect x="526.0" y="94.0" width="33.0" height="15.0" fill="#f4eeeb" stroke="none" stroke-width="1.2"/>
+  <rect x="560.0" y="94.0" width="33.0" height="15.0" fill="#e7e8e5" stroke="none" stroke-width="1.2"/>
+  <rect x="594.0" y="94.0" width="33.0" height="15.0" fill="#faf8f3" stroke="none" stroke-width="1.2"/>
+  <text x="76.0" y="123.0" fill="#6b665c" font-size="12" text-anchor="end">route 4</text>
+  <rect x="84.0" y="110.0" width="33.0" height="15.0" fill="#eee4e2" stroke="none" stroke-width="1.2"/>
+  <rect x="118.0" y="110.0" width="33.0" height="15.0" fill="#f5f4ef" stroke="none" stroke-width="1.2"/>
+  <rect x="152.0" y="110.0" width="33.0" height="15.0" fill="#b58593" stroke="none" stroke-width="1.2"/>
+  <text x="168.5" y="122.0" fill="#ffffff" font-size="11" text-anchor="middle">+6</text>
+  <rect x="186.0" y="110.0" width="33.0" height="15.0" fill="#e3e5e2" stroke="none" stroke-width="1.2"/>
+  <rect x="220.0" y="110.0" width="33.0" height="15.0" fill="#faf7f3" stroke="none" stroke-width="1.2"/>
+  <rect x="254.0" y="110.0" width="33.0" height="15.0" fill="#f5efec" stroke="none" stroke-width="1.2"/>
+  <rect x="288.0" y="110.0" width="33.0" height="15.0" fill="#f9f6f2" stroke="none" stroke-width="1.2"/>
+  <rect x="322.0" y="110.0" width="33.0" height="15.0" fill="#eeeeea" stroke="none" stroke-width="1.2"/>
+  <rect x="356.0" y="110.0" width="33.0" height="15.0" fill="#eaebe7" stroke="none" stroke-width="1.2"/>
+  <rect x="390.0" y="110.0" width="33.0" height="15.0" fill="#cfb0b6" stroke="none" stroke-width="1.2"/>
+  <text x="406.5" y="122.0" fill="#1c1a17" font-size="11" text-anchor="middle">+4</text>
+  <rect x="424.0" y="110.0" width="33.0" height="15.0" fill="#dadddb" stroke="none" stroke-width="1.2"/>
+  <rect x="458.0" y="110.0" width="33.0" height="15.0" fill="#d1d5d4" stroke="none" stroke-width="1.2"/>
+  <rect x="492.0" y="110.0" width="33.0" height="15.0" fill="#eaeae7" stroke="none" stroke-width="1.2"/>
+  <rect x="526.0" y="110.0" width="33.0" height="15.0" fill="#e4e6e3" stroke="none" stroke-width="1.2"/>
+  <rect x="560.0" y="110.0" width="33.0" height="15.0" fill="#f1f0ec" stroke="none" stroke-width="1.2"/>
+  <rect x="594.0" y="110.0" width="33.0" height="15.0" fill="#edeeea" stroke="none" stroke-width="1.2"/>
+  <text x="76.0" y="139.0" fill="#6b665c" font-size="12" text-anchor="end">route 5</text>
+  <rect x="84.0" y="126.0" width="33.0" height="15.0" fill="#ebebe8" stroke="none" stroke-width="1.2"/>
+  <rect x="118.0" y="126.0" width="33.0" height="15.0" fill="#c9a6ae" stroke="none" stroke-width="1.2"/>
+  <text x="134.5" y="138.0" fill="#1c1a17" font-size="11" text-anchor="middle">+5</text>
+  <rect x="152.0" y="126.0" width="33.0" height="15.0" fill="#4a636e" stroke="none" stroke-width="1.2"/>
+  <text x="168.5" y="138.0" fill="#ffffff" font-size="11" text-anchor="middle">-11</text>
+  <rect x="186.0" y="126.0" width="33.0" height="15.0" fill="#e7d7d8" stroke="none" stroke-width="1.2"/>
+  <rect x="220.0" y="126.0" width="33.0" height="15.0" fill="#ebdfde" stroke="none" stroke-width="1.2"/>
+  <rect x="254.0" y="126.0" width="33.0" height="15.0" fill="#f7f5f1" stroke="none" stroke-width="1.2"/>
+  <rect x="288.0" y="126.0" width="33.0" height="15.0" fill="#edede9" stroke="none" stroke-width="1.2"/>
+  <rect x="322.0" y="126.0" width="33.0" height="15.0" fill="#f6f1ed" stroke="none" stroke-width="1.2"/>
+  <rect x="356.0" y="126.0" width="33.0" height="15.0" fill="#eee3e1" stroke="none" stroke-width="1.2"/>
+  <rect x="390.0" y="126.0" width="33.0" height="15.0" fill="#556c77" stroke="none" stroke-width="1.2"/>
+  <text x="406.5" y="138.0" fill="#ffffff" font-size="11" text-anchor="middle">-11</text>
+  <rect x="424.0" y="126.0" width="33.0" height="15.0" fill="#e1ced0" stroke="none" stroke-width="1.2"/>
+  <rect x="458.0" y="126.0" width="33.0" height="15.0" fill="#cfb0b6" stroke="none" stroke-width="1.2"/>
+  <text x="474.5" y="138.0" fill="#1c1a17" font-size="11" text-anchor="middle">+4</text>
+  <rect x="492.0" y="126.0" width="33.0" height="15.0" fill="#ddc7ca" stroke="none" stroke-width="1.2"/>
+  <rect x="526.0" y="126.0" width="33.0" height="15.0" fill="#efe5e3" stroke="none" stroke-width="1.2"/>
+  <rect x="560.0" y="126.0" width="33.0" height="15.0" fill="#efe5e3" stroke="none" stroke-width="1.2"/>
+  <rect x="594.0" y="126.0" width="33.0" height="15.0" fill="#f2ebe8" stroke="none" stroke-width="1.2"/>
+  <text x="84.0" y="174.0" fill="#1c1a17" font-size="13" text-anchor="start">left over after two</text>
+  <text x="76.0" y="199.0" fill="#6b665c" font-size="12" text-anchor="end">route 0</text>
+  <rect x="84.0" y="186.0" width="33.0" height="15.0" fill="#f1e8e6" stroke="none" stroke-width="1.2"/>
+  <rect x="118.0" y="186.0" width="33.0" height="15.0" fill="#f8f6f2" stroke="none" stroke-width="1.2"/>
+  <rect x="152.0" y="186.0" width="33.0" height="15.0" fill="#f6f0ed" stroke="none" stroke-width="1.2"/>
+  <rect x="186.0" y="186.0" width="33.0" height="15.0" fill="#f6f4f0" stroke="none" stroke-width="1.2"/>
+  <rect x="220.0" y="186.0" width="33.0" height="15.0" fill="#f2f1ed" stroke="none" stroke-width="1.2"/>
+  <rect x="254.0" y="186.0" width="33.0" height="15.0" fill="#f7f5f1" stroke="none" stroke-width="1.2"/>
+  <rect x="288.0" y="186.0" width="33.0" height="15.0" fill="#f3ede9" stroke="none" stroke-width="1.2"/>
+  <rect x="322.0" y="186.0" width="33.0" height="15.0" fill="#f9f8f3" stroke="none" stroke-width="1.2"/>
+  <rect x="356.0" y="186.0" width="33.0" height="15.0" fill="#f8f4f0" stroke="none" stroke-width="1.2"/>
+  <rect x="390.0" y="186.0" width="33.0" height="15.0" fill="#f1f0ec" stroke="none" stroke-width="1.2"/>
+  <rect x="424.0" y="186.0" width="33.0" height="15.0" fill="#f6f1ed" stroke="none" stroke-width="1.2"/>
+  <rect x="458.0" y="186.0" width="33.0" height="15.0" fill="#f3f2ee" stroke="none" stroke-width="1.2"/>
+  <rect x="492.0" y="186.0" width="33.0" height="15.0" fill="#f2eae7" stroke="none" stroke-width="1.2"/>
+  <rect x="526.0" y="186.0" width="33.0" height="15.0" fill="#f0efeb" stroke="none" stroke-width="1.2"/>
+  <rect x="560.0" y="186.0" width="33.0" height="15.0" fill="#f8f6f2" stroke="none" stroke-width="1.2"/>
+  <rect x="594.0" y="186.0" width="33.0" height="15.0" fill="#f7f6f1" stroke="none" stroke-width="1.2"/>
+  <text x="76.0" y="215.0" fill="#6b665c" font-size="12" text-anchor="end">route 1</text>
+  <rect x="84.0" y="202.0" width="33.0" height="15.0" fill="#f6f4f0" stroke="none" stroke-width="1.2"/>
+  <rect x="118.0" y="202.0" width="33.0" height="15.0" fill="#f2f2ed" stroke="none" stroke-width="1.2"/>
+  <rect x="152.0" y="202.0" width="33.0" height="15.0" fill="#f5f4ef" stroke="none" stroke-width="1.2"/>
+  <rect x="186.0" y="202.0" width="33.0" height="15.0" fill="#f3f2ee" stroke="none" stroke-width="1.2"/>
+  <rect x="220.0" y="202.0" width="33.0" height="15.0" fill="#ebebe8" stroke="none" stroke-width="1.2"/>
+  <rect x="254.0" y="202.0" width="33.0" height="15.0" fill="#e4e6e3" stroke="none" stroke-width="1.2"/>
+  <rect x="288.0" y="202.0" width="33.0" height="15.0" fill="#e5e6e3" stroke="none" stroke-width="1.2"/>
+  <rect x="322.0" y="202.0" width="33.0" height="15.0" fill="#f6f5f0" stroke="none" stroke-width="1.2"/>
+  <rect x="356.0" y="202.0" width="33.0" height="15.0" fill="#dfe1df" stroke="none" stroke-width="1.2"/>
+  <rect x="390.0" y="202.0" width="33.0" height="15.0" fill="#f0e6e4" stroke="none" stroke-width="1.2"/>
+  <rect x="424.0" y="202.0" width="33.0" height="15.0" fill="#f8f6f1" stroke="none" stroke-width="1.2"/>
+  <rect x="458.0" y="202.0" width="33.0" height="15.0" fill="#f1e8e6" stroke="none" stroke-width="1.2"/>
+  <rect x="492.0" y="202.0" width="33.0" height="15.0" fill="#f0e7e4" stroke="none" stroke-width="1.2"/>
+  <rect x="526.0" y="202.0" width="33.0" height="15.0" fill="#fbf9f4" stroke="none" stroke-width="1.2"/>
+  <rect x="560.0" y="202.0" width="33.0" height="15.0" fill="#f5f0ec" stroke="none" stroke-width="1.2"/>
+  <rect x="594.0" y="202.0" width="33.0" height="15.0" fill="#faf7f3" stroke="none" stroke-width="1.2"/>
+  <text x="76.0" y="231.0" fill="#6b665c" font-size="12" text-anchor="end">route 2</text>
+  <rect x="84.0" y="218.0" width="33.0" height="15.0" fill="#f3ece9" stroke="none" stroke-width="1.2"/>
+  <rect x="118.0" y="218.0" width="33.0" height="15.0" fill="#d9dddb" stroke="none" stroke-width="1.2"/>
+  <rect x="152.0" y="218.0" width="33.0" height="15.0" fill="#edede9" stroke="none" stroke-width="1.2"/>
+  <rect x="186.0" y="218.0" width="33.0" height="15.0" fill="#f0e6e4" stroke="none" stroke-width="1.2"/>
+  <rect x="220.0" y="218.0" width="33.0" height="15.0" fill="#faf7f2" stroke="none" stroke-width="1.2"/>
+  <rect x="254.0" y="218.0" width="33.0" height="15.0" fill="#f7f2ee" stroke="none" stroke-width="1.2"/>
+  <rect x="288.0" y="218.0" width="33.0" height="15.0" fill="#f4eeeb" stroke="none" stroke-width="1.2"/>
+  <rect x="322.0" y="218.0" width="33.0" height="15.0" fill="#f0e6e4" stroke="none" stroke-width="1.2"/>
+  <rect x="356.0" y="218.0" width="33.0" height="15.0" fill="#faf8f3" stroke="none" stroke-width="1.2"/>
+  <rect x="390.0" y="218.0" width="33.0" height="15.0" fill="#f9f7f3" stroke="none" stroke-width="1.2"/>
+  <rect x="424.0" y="218.0" width="33.0" height="15.0" fill="#faf8f3" stroke="none" stroke-width="1.2"/>
+  <rect x="458.0" y="218.0" width="33.0" height="15.0" fill="#f2ebe8" stroke="none" stroke-width="1.2"/>
+  <rect x="492.0" y="218.0" width="33.0" height="15.0" fill="#ecece8" stroke="none" stroke-width="1.2"/>
+  <rect x="526.0" y="218.0" width="33.0" height="15.0" fill="#f2f1ed" stroke="none" stroke-width="1.2"/>
+  <rect x="560.0" y="218.0" width="33.0" height="15.0" fill="#f6f1ed" stroke="none" stroke-width="1.2"/>
+  <rect x="594.0" y="218.0" width="33.0" height="15.0" fill="#f5f4f0" stroke="none" stroke-width="1.2"/>
+  <text x="76.0" y="247.0" fill="#6b665c" font-size="12" text-anchor="end">route 3</text>
+  <rect x="84.0" y="234.0" width="33.0" height="15.0" fill="#eeeeea" stroke="none" stroke-width="1.2"/>
+  <rect x="118.0" y="234.0" width="33.0" height="15.0" fill="#e9eae7" stroke="none" stroke-width="1.2"/>
+  <rect x="152.0" y="234.0" width="33.0" height="15.0" fill="#efefeb" stroke="none" stroke-width="1.2"/>
+  <rect x="186.0" y="234.0" width="33.0" height="15.0" fill="#f3ebe9" stroke="none" stroke-width="1.2"/>
+  <rect x="220.0" y="234.0" width="33.0" height="15.0" fill="#f9f7f2" stroke="none" stroke-width="1.2"/>
+  <rect x="254.0" y="234.0" width="33.0" height="15.0" fill="#f4edea" stroke="none" stroke-width="1.2"/>
+  <rect x="288.0" y="234.0" width="33.0" height="15.0" fill="#eee4e2" stroke="none" stroke-width="1.2"/>
+  <rect x="322.0" y="234.0" width="33.0" height="15.0" fill="#f6f1ed" stroke="none" stroke-width="1.2"/>
+  <rect x="356.0" y="234.0" width="33.0" height="15.0" fill="#e7d8d8" stroke="none" stroke-width="1.2"/>
+  <rect x="390.0" y="234.0" width="33.0" height="15.0" fill="#f8f5f0" stroke="none" stroke-width="1.2"/>
+  <rect x="424.0" y="234.0" width="33.0" height="15.0" fill="#f3ebe9" stroke="none" stroke-width="1.2"/>
+  <rect x="458.0" y="234.0" width="33.0" height="15.0" fill="#f0f0ec" stroke="none" stroke-width="1.2"/>
+  <rect x="492.0" y="234.0" width="33.0" height="15.0" fill="#ebebe8" stroke="none" stroke-width="1.2"/>
+  <rect x="526.0" y="234.0" width="33.0" height="15.0" fill="#f1e8e6" stroke="none" stroke-width="1.2"/>
+  <rect x="560.0" y="234.0" width="33.0" height="15.0" fill="#f4f3ee" stroke="none" stroke-width="1.2"/>
+  <rect x="594.0" y="234.0" width="33.0" height="15.0" fill="#f6f1ed" stroke="none" stroke-width="1.2"/>
+  <text x="76.0" y="263.0" fill="#6b665c" font-size="12" text-anchor="end">route 4</text>
+  <rect x="84.0" y="250.0" width="33.0" height="15.0" fill="#efe5e3" stroke="none" stroke-width="1.2"/>
+  <rect x="118.0" y="250.0" width="33.0" height="15.0" fill="#ebdedd" stroke="none" stroke-width="1.2"/>
+  <rect x="152.0" y="250.0" width="33.0" height="15.0" fill="#f1e9e6" stroke="none" stroke-width="1.2"/>
+  <rect x="186.0" y="250.0" width="33.0" height="15.0" fill="#f7f6f1" stroke="none" stroke-width="1.2"/>
+  <rect x="220.0" y="250.0" width="33.0" height="15.0" fill="#f0e7e5" stroke="none" stroke-width="1.2"/>
+  <rect x="254.0" y="250.0" width="33.0" height="15.0" fill="#f3ece9" stroke="none" stroke-width="1.2"/>
+  <rect x="288.0" y="250.0" width="33.0" height="15.0" fill="#f9f6f1" stroke="none" stroke-width="1.2"/>
+  <rect x="322.0" y="250.0" width="33.0" height="15.0" fill="#f5f4f0" stroke="none" stroke-width="1.2"/>
+  <rect x="356.0" y="250.0" width="33.0" height="15.0" fill="#f7f5f1" stroke="none" stroke-width="1.2"/>
+  <rect x="390.0" y="250.0" width="33.0" height="15.0" fill="#e4e6e3" stroke="none" stroke-width="1.2"/>
+  <rect x="424.0" y="250.0" width="33.0" height="15.0" fill="#ededea" stroke="none" stroke-width="1.2"/>
+  <rect x="458.0" y="250.0" width="33.0" height="15.0" fill="#eeeeea" stroke="none" stroke-width="1.2"/>
+  <rect x="492.0" y="250.0" width="33.0" height="15.0" fill="#faf7f3" stroke="none" stroke-width="1.2"/>
+  <rect x="526.0" y="250.0" width="33.0" height="15.0" fill="#e8e9e5" stroke="none" stroke-width="1.2"/>
+  <rect x="560.0" y="250.0" width="33.0" height="15.0" fill="#f9f7f3" stroke="none" stroke-width="1.2"/>
+  <rect x="594.0" y="250.0" width="33.0" height="15.0" fill="#f1f1ed" stroke="none" stroke-width="1.2"/>
+  <text x="76.0" y="279.0" fill="#6b665c" font-size="12" text-anchor="end">route 5</text>
+  <rect x="84.0" y="266.0" width="33.0" height="15.0" fill="#ecece9" stroke="none" stroke-width="1.2"/>
+  <rect x="118.0" y="266.0" width="33.0" height="15.0" fill="#f2ebe8" stroke="none" stroke-width="1.2"/>
+  <rect x="152.0" y="266.0" width="33.0" height="15.0" fill="#fbf8f4" stroke="none" stroke-width="1.2"/>
+  <rect x="186.0" y="266.0" width="33.0" height="15.0" fill="#f0f0ec" stroke="none" stroke-width="1.2"/>
+  <rect x="220.0" y="266.0" width="33.0" height="15.0" fill="#f5f4f0" stroke="none" stroke-width="1.2"/>
+  <rect x="254.0" y="266.0" width="33.0" height="15.0" fill="#f2f1ed" stroke="none" stroke-width="1.2"/>
+  <rect x="288.0" y="266.0" width="33.0" height="15.0" fill="#edede9" stroke="none" stroke-width="1.2"/>
+  <rect x="322.0" y="266.0" width="33.0" height="15.0" fill="#f3f2ee" stroke="none" stroke-width="1.2"/>
+  <rect x="356.0" y="266.0" width="33.0" height="15.0" fill="#f5f4f0" stroke="none" stroke-width="1.2"/>
+  <rect x="390.0" y="266.0" width="33.0" height="15.0" fill="#f3ebe9" stroke="none" stroke-width="1.2"/>
+  <rect x="424.0" y="266.0" width="33.0" height="15.0" fill="#fbf9f4" stroke="none" stroke-width="1.2"/>
+  <rect x="458.0" y="266.0" width="33.0" height="15.0" fill="#f8f4f0" stroke="none" stroke-width="1.2"/>
+  <rect x="492.0" y="266.0" width="33.0" height="15.0" fill="#f7f2ee" stroke="none" stroke-width="1.2"/>
+  <rect x="526.0" y="266.0" width="33.0" height="15.0" fill="#f4edea" stroke="none" stroke-width="1.2"/>
+  <rect x="560.0" y="266.0" width="33.0" height="15.0" fill="#fbf9f4" stroke="none" stroke-width="1.2"/>
+  <rect x="594.0" y="266.0" width="33.0" height="15.0" fill="#f8f4ef" stroke="none" stroke-width="1.2"/>
+  <text x="100.5" y="298.0" fill="#6b665c" font-size="12" text-anchor="middle">06</text>
+  <text x="134.5" y="298.0" fill="#6b665c" font-size="12" text-anchor="middle">07</text>
+  <text x="168.5" y="298.0" fill="#6b665c" font-size="12" text-anchor="middle">08</text>
+  <text x="202.5" y="298.0" fill="#6b665c" font-size="12" text-anchor="middle">09</text>
+  <text x="236.5" y="298.0" fill="#6b665c" font-size="12" text-anchor="middle">10</text>
+  <text x="270.5" y="298.0" fill="#6b665c" font-size="12" text-anchor="middle">11</text>
+  <text x="304.5" y="298.0" fill="#6b665c" font-size="12" text-anchor="middle">12</text>
+  <text x="338.5" y="298.0" fill="#6b665c" font-size="12" text-anchor="middle">13</text>
+  <text x="372.5" y="298.0" fill="#6b665c" font-size="12" text-anchor="middle">14</text>
+  <text x="406.5" y="298.0" fill="#6b665c" font-size="12" text-anchor="middle">15</text>
+  <text x="440.5" y="298.0" fill="#6b665c" font-size="12" text-anchor="middle">16</text>
+  <text x="474.5" y="298.0" fill="#6b665c" font-size="12" text-anchor="middle">17</text>
+  <text x="508.5" y="298.0" fill="#6b665c" font-size="12" text-anchor="middle">18</text>
+  <text x="542.5" y="298.0" fill="#6b665c" font-size="12" text-anchor="middle">19</text>
+  <text x="576.5" y="298.0" fill="#6b665c" font-size="12" text-anchor="middle">20</text>
+  <text x="610.5" y="298.0" fill="#6b665c" font-size="12" text-anchor="middle">21</text>
+  <text x="356.0" y="318.0" fill="#6b665c" font-size="12" text-anchor="middle">hour, weekdays in term</text>
+</svg>

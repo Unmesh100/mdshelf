@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="320" viewBox="0 0 740 320" font-family="ui-monospace, Menlo, monospace">
+  <rect width="740" height="320" fill="#f7f4ec"/>
+  <path d="M70.0 30.0 L70.0 260.0 L550.0 260.0" fill="none" stroke="#8a8478" stroke-width="1" stroke-linejoin="round"/>
+  <text x="62.0" y="264.0" fill="#6b665c" font-size="12" text-anchor="end">4</text>
+  <path d="M66.0 260.0 L70.0 260.0" fill="none" stroke="#8a8478" stroke-width="1" stroke-linejoin="round"/>
+  <text x="62.0" y="233.0" fill="#6b665c" font-size="12" text-anchor="end">5</text>
+  <path d="M66.0 229.0 L70.0 229.0" fill="none" stroke="#8a8478" stroke-width="1" stroke-linejoin="round"/>
+  <text x="62.0" y="207.8" fill="#6b665c" font-size="12" text-anchor="end">6</text>
+  <path d="M66.0 203.8 L70.0 203.8" fill="none" stroke="#8a8478" stroke-width="1" stroke-linejoin="round"/>
+  <text x="62.0" y="167.9" fill="#6b665c" font-size="12" text-anchor="end">8</text>
+  <path d="M66.0 163.9 L70.0 163.9" fill="none" stroke="#8a8478" stroke-width="1" stroke-linejoin="round"/>
+  <text x="62.0" y="136.9" fill="#6b665c" font-size="12" text-anchor="end">10</text>
+  <path d="M66.0 132.9 L70.0 132.9" fill="none" stroke="#8a8478" stroke-width="1" stroke-linejoin="round"/>
+  <text x="62.0" y="80.7" fill="#6b665c" font-size="12" text-anchor="end">15</text>
+  <path d="M66.0 76.7 L70.0 76.7" fill="none" stroke="#8a8478" stroke-width="1" stroke-linejoin="round"/>
+  <text x="62.0" y="40.8" fill="#6b665c" font-size="12" text-anchor="end">20</text>
+  <path d="M66.0 36.8 L70.0 36.8" fill="none" stroke="#8a8478" stroke-width="1" stroke-linejoin="round"/>
+  <text x="80.0" y="278.0" fill="#6b665c" font-size="12" text-anchor="middle">1</text>
+  <text x="175.7" y="278.0" fill="#6b665c" font-size="12" text-anchor="middle">2</text>
+  <text x="231.7" y="278.0" fill="#6b665c" font-size="12" text-anchor="middle">3</text>
+  <text x="302.2" y="278.0" fill="#6b665c" font-size="12" text-anchor="middle">5</text>
+  <text x="348.6" y="278.0" fill="#6b665c" font-size="12" text-anchor="middle">7</text>
+  <text x="444.3" y="278.0" fill="#6b665c" font-size="12" text-anchor="middle">14</text>
+  <text x="540.0" y="278.0" fill="#6b665c" font-size="12" text-anchor="middle">28</text>
+  <text x="70.0" y="20.0" fill="#6b665c" font-size="12" text-anchor="start">MAE on the new route, logarithmic scale</text>
+  <text x="310.0" y="302.0" fill="#6b665c" font-size="12" text-anchor="middle">days of history of the new route</text>
+  <path d="M70.0 170.2 L550.0 170.2" fill="none" stroke="#8a8478" stroke-width="1.2" stroke-dasharray="2 4" stroke-linejoin="round"/>
+  <text x="562.0" y="174.2" fill="#6b665c" font-size="12" text-anchor="start">average of others</text>
+  <path d="M70.0 230.6 L550.0 230.6" fill="none" stroke="#8a8478" stroke-width="1.2" stroke-dasharray="5 4" stroke-linejoin="round"/>
+  <text x="562.0" y="244.6" fill="#6b665c" font-size="12" text-anchor="start">noise floor</text>
+  <path d="M80.0 36.5 L175.7 51.2 L231.7 170.1 L271.4 180.4 L302.2 193.6 L348.6 196.7 L397.9 203.2 L444.3 206.9 L500.3 208.9 L540.0 211.1" fill="none" stroke="#1c1a17" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M80.0 207.3 L175.7 215.2 L231.7 223.7 L271.4 225.6 L302.2 226.2 L348.6 226.6 L397.9 227.0 L444.3 227.3 L500.3 227.5 L540.0 227.8" fill="none" stroke="#7a2340" stroke-width="2.2" stroke-linejoin="round"/>
+  <circle cx="80.0" cy="36.5" r="3" fill="#1c1a17" stroke="none" stroke-width="1.5"/>
+  <circle cx="80.0" cy="207.3" r="3" fill="#7a2340" stroke="none" stroke-width="1.5"/>
+  <circle cx="175.7" cy="51.2" r="3" fill="#1c1a17" stroke="none" stroke-width="1.5"/>
+  <circle cx="175.7" cy="215.2" r="3" fill="#7a2340" stroke="none" stroke-width="1.5"/>
+  <circle cx="231.7" cy="170.1" r="3" fill="#1c1a17" stroke="none" stroke-width="1.5"/>
+  <circle cx="231.7" cy="223.7" r="3" fill="#7a2340" stroke="none" stroke-width="1.5"/>
+  <circle cx="271.4" cy="180.4" r="3" fill="#1c1a17" stroke="none" stroke-width="1.5"/>
+  <circle cx="271.4" cy="225.6" r="3" fill="#7a2340" stroke="none" stroke-width="1.5"/>
+  <circle cx="302.2" cy="193.6" r="3" fill="#1c1a17" stroke="none" stroke-width="1.5"/>
+  <circle cx="302.2" cy="226.2" r="3" fill="#7a2340" stroke="none" stroke-width="1.5"/>
+  <circle cx="348.6" cy="196.7" r="3" fill="#1c1a17" stroke="none" stroke-width="1.5"/>
+  <circle cx="348.6" cy="226.6" r="3" fill="#7a2340" stroke="none" stroke-width="1.5"/>
+  <circle cx="397.9" cy="203.2" r="3" fill="#1c1a17" stroke="none" stroke-width="1.5"/>
+  <circle cx="397.9" cy="227.0" r="3" fill="#7a2340" stroke="none" stroke-width="1.5"/>
+  <circle cx="444.3" cy="206.9" r="3" fill="#1c1a17" stroke="none" stroke-width="1.5"/>
+  <circle cx="444.3" cy="227.3" r="3" fill="#7a2340" stroke="none" stroke-width="1.5"/>
+  <circle cx="500.3" cy="208.9" r="3" fill="#1c1a17" stroke="none" stroke-width="1.5"/>
+  <circle cx="500.3" cy="227.5" r="3" fill="#7a2340" stroke="none" stroke-width="1.5"/>
+  <circle cx="540.0" cy="211.1" r="3" fill="#1c1a17" stroke="none" stroke-width="1.5"/>
+  <circle cx="540.0" cy="227.8" r="3" fill="#7a2340" stroke="none" stroke-width="1.5"/>
+  <text x="562.0" y="207.1" fill="#1c1a17" font-size="12" text-anchor="start">its own averages</text>
+  <text x="562.0" y="222.8" fill="#7a2340" font-size="12" text-anchor="start">two numbers</text>
+</svg>

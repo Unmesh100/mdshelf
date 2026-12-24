@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="300" viewBox="0 0 740 300" font-family="ui-monospace, Menlo, monospace">
+  <rect width="740" height="300" fill="#f7f4ec"/>
+  <text x="230.0" y="24.0" fill="#6b665c" font-size="12" text-anchor="start">squared error beyond the noise floor</text>
+  <rect x="500.0" y="14.0" width="12.0" height="12.0" fill="#1c1a17" stroke="none" stroke-width="1.2"/>
+  <text x="518.0" y="24.0" fill="#1c1a17" font-size="12" text-anchor="start">bias</text>
+  <rect x="566.0" y="14.0" width="12.0" height="12.0" fill="#7a2340" stroke="none" stroke-width="1.2"/>
+  <text x="584.0" y="24.0" fill="#7a2340" font-size="12" text-anchor="start">variance</text>
+  <text x="220.0" y="57.0" fill="#1c1a17" font-size="12" text-anchor="end">one constant</text>
+  <rect x="230.0" y="44.0" width="410.0" height="17.0" fill="#1c1a17" stroke="none" stroke-width="1.2"/>
+  <path d="M600.0 41.0 L608.0 64.0" fill="none" stroke="#f7f4ec" stroke-width="4" stroke-linejoin="round"/>
+  <text x="648.0" y="57.0" fill="#1c1a17" font-size="12" text-anchor="start">405.8</text>
+  <text x="220.0" y="81.0" fill="#1c1a17" font-size="12" text-anchor="end">linear, one-hot</text>
+  <rect x="230.0" y="68.0" width="410.0" height="17.0" fill="#1c1a17" stroke="none" stroke-width="1.2"/>
+  <path d="M600.0 65.0 L608.0 88.0" fill="none" stroke="#f7f4ec" stroke-width="4" stroke-linejoin="round"/>
+  <text x="648.0" y="81.0" fill="#1c1a17" font-size="12" text-anchor="start">77.4</text>
+  <text x="220.0" y="105.0" fill="#1c1a17" font-size="12" text-anchor="end">average, 288 groups</text>
+  <rect x="230.0" y="92.0" width="107.2" height="17.0" fill="#1c1a17" stroke="none" stroke-width="1.2"/>
+  <rect x="337.2" y="92.0" width="29.4" height="17.0" fill="#7a2340" stroke="none" stroke-width="1.2"/>
+  <text x="374.6" y="105.0" fill="#1c1a17" font-size="12" text-anchor="start">8.0</text>
+  <text x="220.0" y="129.0" fill="#1c1a17" font-size="12" text-anchor="end">average, 768 groups</text>
+  <rect x="230.0" y="116.0" width="0.6" height="17.0" fill="#1c1a17" stroke="none" stroke-width="1.2"/>
+  <rect x="230.6" y="116.0" width="65.8" height="17.0" fill="#7a2340" stroke="none" stroke-width="1.2"/>
+  <text x="304.4" y="129.0" fill="#1c1a17" font-size="12" text-anchor="start">3.9</text>
+  <text x="220.0" y="153.0" fill="#1c1a17" font-size="12" text-anchor="end">average, 1,824 groups</text>
+  <rect x="230.0" y="140.0" width="25.7" height="17.0" fill="#1c1a17" stroke="none" stroke-width="1.2"/>
+  <rect x="255.7" y="140.0" width="342.7" height="17.0" fill="#7a2340" stroke="none" stroke-width="1.2"/>
+  <text x="606.4" y="153.0" fill="#1c1a17" font-size="12" text-anchor="start">21.6</text>
+  <text x="220.0" y="177.0" fill="#1c1a17" font-size="12" text-anchor="end">one deep tree</text>
+  <rect x="230.0" y="164.0" width="7.5" height="17.0" fill="#1c1a17" stroke="none" stroke-width="1.2"/>
+  <rect x="237.5" y="164.0" width="111.2" height="17.0" fill="#7a2340" stroke="none" stroke-width="1.2"/>
+  <text x="356.7" y="177.0" fill="#1c1a17" font-size="12" text-anchor="start">6.9</text>
+  <text x="220.0" y="201.0" fill="#1c1a17" font-size="12" text-anchor="end">20 deep trees</text>
+  <rect x="230.0" y="188.0" width="3.9" height="17.0" fill="#1c1a17" stroke="none" stroke-width="1.2"/>
+  <rect x="233.9" y="188.0" width="82.4" height="17.0" fill="#7a2340" stroke="none" stroke-width="1.2"/>
+  <text x="324.4" y="201.0" fill="#1c1a17" font-size="12" text-anchor="start">5.1</text>
+  <text x="220.0" y="225.0" fill="#1c1a17" font-size="12" text-anchor="end">boosted trees</text>
+  <rect x="230.0" y="212.0" width="23.5" height="17.0" fill="#1c1a17" stroke="none" stroke-width="1.2"/>
+  <rect x="253.5" y="212.0" width="27.8" height="17.0" fill="#7a2340" stroke="none" stroke-width="1.2"/>
+  <text x="289.3" y="225.0" fill="#1c1a17" font-size="12" text-anchor="start">3.0</text>
+  <text x="220.0" y="249.0" fill="#1c1a17" font-size="12" text-anchor="end">small network</text>
+  <rect x="230.0" y="236.0" width="6.6" height="17.0" fill="#1c1a17" stroke="none" stroke-width="1.2"/>
+  <rect x="236.6" y="236.0" width="46.6" height="17.0" fill="#7a2340" stroke="none" stroke-width="1.2"/>
+  <text x="291.2" y="249.0" fill="#1c1a17" font-size="12" text-anchor="start">3.1</text>
+  <text x="220.0" y="273.0" fill="#1c1a17" font-size="12" text-anchor="end">two numbers a route</text>
+  <rect x="230.0" y="260.0" width="1.2" height="17.0" fill="#1c1a17" stroke="none" stroke-width="1.2"/>
+  <rect x="231.2" y="260.0" width="11.9" height="17.0" fill="#7a2340" stroke="none" stroke-width="1.2"/>
+  <text x="251.1" y="273.0" fill="#1c1a17" font-size="12" text-anchor="start">0.8</text>
+</svg>

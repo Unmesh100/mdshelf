@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="340" viewBox="0 0 740 340" font-family="ui-monospace, Menlo, monospace">
+  <rect width="740" height="340" fill="#f7f4ec"/>
+  <path d="M70.0 30.0 L70.0 280.0 L560.0 280.0" fill="none" stroke="#8a8478" stroke-width="1" stroke-linejoin="round"/>
+  <text x="62.0" y="284.0" fill="#6b665c" font-size="12" text-anchor="end">0</text>
+  <path d="M66.0 280.0 L70.0 280.0" fill="none" stroke="#8a8478" stroke-width="1" stroke-linejoin="round"/>
+  <text x="62.0" y="221.5" fill="#6b665c" font-size="12" text-anchor="end">25</text>
+  <path d="M66.0 217.5 L70.0 217.5" fill="none" stroke="#8a8478" stroke-width="1" stroke-linejoin="round"/>
+  <text x="62.0" y="159.0" fill="#6b665c" font-size="12" text-anchor="end">50</text>
+  <path d="M66.0 155.0 L70.0 155.0" fill="none" stroke="#8a8478" stroke-width="1" stroke-linejoin="round"/>
+  <text x="62.0" y="96.5" fill="#6b665c" font-size="12" text-anchor="end">75</text>
+  <path d="M66.0 92.5 L70.0 92.5" fill="none" stroke="#8a8478" stroke-width="1" stroke-linejoin="round"/>
+  <text x="62.0" y="34.0" fill="#6b665c" font-size="12" text-anchor="end">100</text>
+  <path d="M66.0 30.0 L70.0 30.0" fill="none" stroke="#8a8478" stroke-width="1" stroke-linejoin="round"/>
+  <text x="70.0" y="298.0" fill="#6b665c" font-size="12" text-anchor="middle">06:00</text>
+  <text x="135.3" y="298.0" fill="#6b665c" font-size="12" text-anchor="middle">08:00</text>
+  <text x="200.7" y="298.0" fill="#6b665c" font-size="12" text-anchor="middle">10:00</text>
+  <text x="266.0" y="298.0" fill="#6b665c" font-size="12" text-anchor="middle">12:00</text>
+  <text x="331.3" y="298.0" fill="#6b665c" font-size="12" text-anchor="middle">14:00</text>
+  <text x="396.7" y="298.0" fill="#6b665c" font-size="12" text-anchor="middle">16:00</text>
+  <text x="462.0" y="298.0" fill="#6b665c" font-size="12" text-anchor="middle">18:00</text>
+  <text x="527.3" y="298.0" fill="#6b665c" font-size="12" text-anchor="middle">20:00</text>
+  <text x="70.0" y="20.0" fill="#6b665c" font-size="12" text-anchor="start">peak load, passengers</text>
+  <text x="315.0" y="322.0" fill="#6b665c" font-size="12" text-anchor="middle">trip, dry Monday in term</text>
+  <path d="M70.0 192.5 L102.7 80.0 L135.3 42.5 L168.0 130.0 L200.7 155.0 L233.3 155.0 L266.0 155.0 L298.7 155.0 L331.3 155.0 L364.0 130.0 L396.7 92.5 L429.3 55.0 L462.0 117.5 L494.7 180.0 L527.3 205.0 L560.0 217.5" fill="none" stroke="#1c1a17" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M70.0 173.4 L102.7 121.3 L135.3 88.6 L168.0 136.6 L200.7 146.6 L233.3 145.0 L266.0 145.4 L298.7 145.6 L331.3 143.7 L364.0 120.2 L396.7 117.6 L429.3 99.5 L462.0 132.9 L494.7 162.2 L527.3 175.9 L560.0 184.9" fill="none" stroke="#7a2340" stroke-width="2" stroke-dasharray="6 4" stroke-linejoin="round"/>
+  <path d="M70.0 255.5 L102.7 224.0 L135.3 213.5 L168.0 238.0 L200.7 245.0 L233.3 245.0 L266.0 245.0 L298.7 245.0 L331.3 245.0 L364.0 238.0 L396.7 227.5 L429.3 217.0 L462.0 234.5 L494.7 252.0 L527.3 259.0 L560.0 262.5" fill="none" stroke="#1c1a17" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M70.0 268.6 L102.7 216.5 L135.3 183.8 L168.0 231.8 L200.7 241.8 L233.3 240.2 L266.0 240.6 L298.7 240.8 L331.3 238.9 L364.0 215.4 L396.7 212.7 L429.3 194.7 L462.0 228.1 L494.7 257.4 L527.3 271.1 L560.0 280.0" fill="none" stroke="#7a2340" stroke-width="2" stroke-dasharray="6 4" stroke-linejoin="round"/>
+  <text x="572.0" y="221.5" fill="#1c1a17" font-size="12" text-anchor="start">busy route, true</text>
+  <text x="572.0" y="183.0" fill="#7a2340" font-size="12" text-anchor="start">busy route, linear</text>
+  <text x="572.0" y="259.5" fill="#1c1a17" font-size="12" text-anchor="start">quiet route, true</text>
+  <text x="572.0" y="286.0" fill="#7a2340" font-size="12" text-anchor="start">quiet route, linear</text>
+  <path d="M135.3 45.0 L135.3 86.2" fill="none" stroke="#8a8478" stroke-width="1.2" stroke-linejoin="round"/>
+  <text x="143.3" y="60.0" fill="#6b665c" font-size="12" text-anchor="start">18 short</text>
+  <path d="M135.3 210.0 L135.3 186.2" fill="none" stroke="#8a8478" stroke-width="1.2" stroke-linejoin="round"/>
+  <text x="143.3" y="181.0" fill="#6b665c" font-size="12" text-anchor="start">12 over</text>
+</svg>
