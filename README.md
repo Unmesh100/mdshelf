@@ -193,10 +193,6 @@ npm start        # serve out/
 
 </details>
 
-## Credits
-
-The idea of teaching system design with a diagram that changes step by step comes from [Designed to Scale](https://designed-to-scale.vercel.app/) by Dilum Sanjaya. The Lab's code, artwork and text were written for this project. The Board grew out of [UnmeshSD](https://github.com/Unmesh100/UnmeshSD).
-
 ## Contributing
 
 Corrections, new chapters and new puzzles are welcome. Text, code and figures must be your own work. Run `npm run lint` and `npm run build` before you open a pull request.
