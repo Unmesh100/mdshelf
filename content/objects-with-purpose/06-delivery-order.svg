@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="320" viewBox="0 0 740 320" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="middle">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#bf4f1f" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+  <rect width="740" height="320" fill="#f7f4ec"/>
+  <text x="190" y="26" fill="#8a8478" font-size="13">Bulletin: depth-first</text>
+  <text x="555" y="26" fill="#8a8478" font-size="13">QueuedBulletin: breadth-first</text>
+  <path d="M370 12V300" stroke="#8a8478" stroke-width="1" stroke-dasharray="4 4"/>
+  <rect x="30" y="44" width="318" height="24" rx="5" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="40" y="61" fill="#1c1a17" font-size="12" text-anchor="start">1. announce sale_completed</text>
+  <rect x="52" y="76" width="296" height="24" rx="5" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="62" y="93" fill="#1c1a17" font-size="12" text-anchor="start">2. StockBook.on_sale</text>
+  <rect x="74" y="108" width="274" height="24" rx="5" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.2"/>
+  <text x="84" y="125" fill="#1c1a17" font-size="12" text-anchor="start">3. announce stock_ran_low</text>
+  <rect x="96" y="140" width="252" height="24" rx="5" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.2"/>
+  <text x="106" y="157" fill="#1c1a17" font-size="12" text-anchor="start">4. ReorderList.on_low</text>
+  <rect x="96" y="172" width="252" height="24" rx="5" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.2"/>
+  <text x="106" y="189" fill="#1c1a17" font-size="12" text-anchor="start">5. day log: Rock Pools ran low</text>
+  <rect x="52" y="204" width="296" height="24" rx="5" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="62" y="221" fill="#1c1a17" font-size="12" text-anchor="start">6. Takings, Receipts, Loyalty</text>
+  <rect x="52" y="236" width="296" height="24" rx="5" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="62" y="253" fill="#1c1a17" font-size="12" text-anchor="start">7. day log: sale 1 completed</text>
+  <rect x="395" y="44" width="318" height="24" rx="5" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="405" y="61" fill="#1c1a17" font-size="12" text-anchor="start">1. announce sale_completed</text>
+  <rect x="417" y="76" width="296" height="24" rx="5" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="427" y="93" fill="#1c1a17" font-size="12" text-anchor="start">2. StockBook.on_sale: queues it</text>
+  <rect x="417" y="108" width="296" height="24" rx="5" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="427" y="125" fill="#1c1a17" font-size="12" text-anchor="start">3. Takings, Receipts, Loyalty</text>
+  <rect x="417" y="140" width="296" height="24" rx="5" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="427" y="157" fill="#1c1a17" font-size="12" text-anchor="start">4. day log: sale 1 completed</text>
+  <rect x="395" y="172" width="318" height="24" rx="5" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.2"/>
+  <text x="405" y="189" fill="#1c1a17" font-size="12" text-anchor="start">5. announce stock_ran_low</text>
+  <rect x="417" y="204" width="296" height="24" rx="5" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.2"/>
+  <text x="427" y="221" fill="#1c1a17" font-size="12" text-anchor="start">6. ReorderList.on_low</text>
+  <rect x="417" y="236" width="296" height="24" rx="5" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.2"/>
+  <text x="427" y="253" fill="#1c1a17" font-size="12" text-anchor="start">7. day log: Rock Pools ran low</text>
+  <text x="190" y="286" fill="#bf4f1f" font-size="12">the day log reads backwards</text>
+  <text x="555" y="286" fill="#bf4f1f" font-size="12">cause first, then consequence</text>
+</svg>

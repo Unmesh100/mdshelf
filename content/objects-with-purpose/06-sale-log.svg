@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="260" viewBox="0 0 740 260" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="middle">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#bf4f1f" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+  <rect width="740" height="260" fill="#f7f4ec"/>
+  <rect x="20" y="48" width="110" height="34" rx="6" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="75" y="70" fill="#1c1a17" font-size="14" font-weight="bold">Till</text>
+  <path d="M132 65L218 65" fill="none" stroke="#bf4f1f" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="175" y="57" fill="#8a8478" font-size="12">records</text>
+  <text x="312" y="36" fill="#8a8478" font-size="12">sale log: one row per sale</text>
+  <rect x="220" y="48" width="46" height="34" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.3"/>
+  <text x="243" y="70" fill="#1c1a17" font-size="13">1</text>
+  <rect x="266" y="48" width="46" height="34" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.3"/>
+  <text x="289" y="70" fill="#1c1a17" font-size="13">2</text>
+  <rect x="312" y="48" width="46" height="34" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.3"/>
+  <text x="335" y="70" fill="#8a8478" font-size="13">3</text>
+  <rect x="358" y="48" width="46" height="34" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.3"/>
+  <text x="381" y="70" fill="#8a8478" font-size="13">4</text>
+  <rect x="200" y="130" width="170" height="46" rx="6" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="285" y="150" fill="#1c1a17" font-size="13" font-weight="bold">Follower</text>
+  <text x="285" y="168" fill="#1c1a17" font-size="12">position = 2</text>
+  <path d="M335 128L335 85" fill="none" stroke="#bf4f1f" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="345" y="110" fill="#8a8478" font-size="12" text-anchor="start">next</text>
+  <path d="M372 153L418 153" fill="none" stroke="#bf4f1f" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="395" y="145" fill="#8a8478" font-size="11">handle</text>
+  <rect x="420" y="130" width="214" height="46" rx="6" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="527" y="150" fill="#1c1a17" font-size="13" font-weight="bold">ReceiptSender</text>
+  <text x="527" y="168" fill="#1c1a17" font-size="11">skips sales already sent</text>
+  <path d="M636 153L662 153" fill="none" stroke="#bf4f1f" stroke-width="1.5" marker-end="url(#a)"/>
+  <rect x="664" y="130" width="66" height="46" rx="6" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="697" y="158" fill="#1c1a17" font-size="13">email</text>
+  <text x="20" y="214" fill="#8a8478" font-size="12" text-anchor="start">email down: handle raises, the position stays, the sale is tried again later</text>
+  <text x="20" y="238" fill="#8a8478" font-size="12" text-anchor="start">crash before the position is saved: the sale comes round again, and the sender skips it</text>
+</svg>

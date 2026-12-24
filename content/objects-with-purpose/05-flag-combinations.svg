@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="330" viewBox="0 0 740 330" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="middle">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#bf4f1f" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+  <rect width="740" height="330" fill="#f7f4ec"/>
+  <text x="460" y="22" fill="#8a8478" font-size="13">sent / cancelled</text>
+  <text x="105" y="48" fill="#8a8478" font-size="13">paid / packed</text>
+  <text x="265.0" y="48" fill="#1c1a17" font-size="12">no / no</text>
+  <text x="395.0" y="48" fill="#1c1a17" font-size="12">yes / no</text>
+  <text x="525.0" y="48" fill="#1c1a17" font-size="12">no / yes</text>
+  <text x="655.0" y="48" fill="#1c1a17" font-size="12">yes / yes</text>
+  <text x="105" y="89" fill="#1c1a17" font-size="12">no / no</text>
+  <rect x="203" y="63" width="124" height="42" rx="5" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="265.0" y="89" fill="#bf4f1f" font-size="13" font-weight="bold">placed</text>
+  <rect x="333" y="63" width="124" height="42" rx="5" fill="#f7f4ec" stroke="#8a8478" stroke-width="1"/>
+  <text x="395.0" y="89" fill="#8a8478" font-size="12">x</text>
+  <rect x="463" y="63" width="124" height="42" rx="5" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="525.0" y="89" fill="#bf4f1f" font-size="13" font-weight="bold">cancelled</text>
+  <rect x="593" y="63" width="124" height="42" rx="5" fill="#f7f4ec" stroke="#8a8478" stroke-width="1"/>
+  <text x="655.0" y="89" fill="#8a8478" font-size="12">x</text>
+  <text x="105" y="137" fill="#1c1a17" font-size="12">yes / no</text>
+  <rect x="203" y="111" width="124" height="42" rx="5" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="265.0" y="137" fill="#bf4f1f" font-size="13" font-weight="bold">paid</text>
+  <rect x="333" y="111" width="124" height="42" rx="5" fill="#f7f4ec" stroke="#8a8478" stroke-width="1"/>
+  <text x="395.0" y="137" fill="#8a8478" font-size="12">x</text>
+  <rect x="463" y="111" width="124" height="42" rx="5" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="525.0" y="137" fill="#1c1a17" font-size="13">refunded?</text>
+  <rect x="593" y="111" width="124" height="42" rx="5" fill="#f7f4ec" stroke="#8a8478" stroke-width="1"/>
+  <text x="655.0" y="137" fill="#8a8478" font-size="12">x</text>
+  <text x="105" y="185" fill="#1c1a17" font-size="12">no / yes</text>
+  <rect x="203" y="159" width="124" height="42" rx="5" fill="#f7f4ec" stroke="#8a8478" stroke-width="1"/>
+  <text x="265.0" y="185" fill="#8a8478" font-size="12">x</text>
+  <rect x="333" y="159" width="124" height="42" rx="5" fill="#f7f4ec" stroke="#8a8478" stroke-width="1"/>
+  <text x="395.0" y="185" fill="#8a8478" font-size="12">x</text>
+  <rect x="463" y="159" width="124" height="42" rx="5" fill="#f7f4ec" stroke="#8a8478" stroke-width="1"/>
+  <text x="525.0" y="185" fill="#8a8478" font-size="12">x</text>
+  <rect x="593" y="159" width="124" height="42" rx="5" fill="#f7f4ec" stroke="#8a8478" stroke-width="1"/>
+  <text x="655.0" y="185" fill="#8a8478" font-size="12">x</text>
+  <text x="105" y="233" fill="#1c1a17" font-size="12">yes / yes</text>
+  <rect x="203" y="207" width="124" height="42" rx="5" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="265.0" y="233" fill="#bf4f1f" font-size="13" font-weight="bold">packed</text>
+  <rect x="333" y="207" width="124" height="42" rx="5" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="395.0" y="233" fill="#bf4f1f" font-size="13" font-weight="bold">sent</text>
+  <rect x="463" y="207" width="124" height="42" rx="5" fill="#f7f4ec" stroke="#8a8478" stroke-width="1"/>
+  <text x="525.0" y="233" fill="#8a8478" font-size="12">x</text>
+  <rect x="593" y="207" width="124" height="42" rx="5" fill="#f7f4ec" stroke="#8a8478" stroke-width="1"/>
+  <text x="655.0" y="233" fill="#8a8478" font-size="12">x</text>
+  <text x="370" y="278" fill="#bf4f1f" font-size="13">5 real states, 1 ambiguous, 10 that should never happen</text>
+  <text x="370" y="302" fill="#8a8478" font-size="12">paid and cancelled: has the refund gone out? the flags cannot say</text>
+</svg>

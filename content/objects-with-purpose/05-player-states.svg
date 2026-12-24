@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="370" viewBox="0 0 740 370" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="middle">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#bf4f1f" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+  <rect width="740" height="370" fill="#f7f4ec"/>
+  <defs><marker id="t" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M1 1L11 6L1 11z" fill="#f7f4ec" stroke="#bf4f1f" stroke-width="1.4"/></marker></defs>
+  <rect x="20" y="20" width="260" height="128" rx="6" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+  <rect x="20" y="20" width="260" height="28" rx="6" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="150.0" y="39" fill="#1c1a17" font-size="14" font-weight="bold">Player</text>
+  <text x="30" y="66" fill="#1c1a17" font-size="12" text-anchor="start">track, position</text>
+  <text x="30" y="84" fill="#1c1a17" font-size="12" text-anchor="start">press_play(), press_pause()</text>
+  <text x="30" y="102" fill="#1c1a17" font-size="12" text-anchor="start">press_stop(), press_next()</text>
+  <text x="30" y="120" fill="#1c1a17" font-size="12" text-anchor="start">tick(seconds)</text>
+  <text x="30" y="138" fill="#1c1a17" font-size="12" text-anchor="start">rewind(), skip(), advance(s)</text>
+  <rect x="420" y="20" width="300" height="128" rx="6" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+  <rect x="420" y="20" width="300" height="28" rx="6" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="570.0" y="39" fill="#1c1a17" font-size="14" font-weight="bold">PlayerState (defaults)</text>
+  <text x="430" y="66" fill="#1c1a17" font-size="12" text-anchor="start">play: ignore</text>
+  <text x="430" y="84" fill="#1c1a17" font-size="12" text-anchor="start">pause: ignore</text>
+  <text x="430" y="102" fill="#1c1a17" font-size="12" text-anchor="start">stop: rewind, go to STOPPED</text>
+  <text x="430" y="120" fill="#1c1a17" font-size="12" text-anchor="start">next: skip, stay as you are</text>
+  <text x="430" y="138" fill="#1c1a17" font-size="12" text-anchor="start">tick: ignore</text>
+  <rect x="16" y="230" width="226" height="56" rx="6" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+  <rect x="16" y="230" width="226" height="28" rx="6" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="129.0" y="249" fill="#1c1a17" font-size="14" font-weight="bold">Stopped</text>
+  <text x="26" y="276" fill="#1c1a17" font-size="12" text-anchor="start">play: go to PLAYING</text>
+  <rect x="257" y="230" width="226" height="92" rx="6" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+  <rect x="257" y="230" width="226" height="28" rx="6" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="370.0" y="249" fill="#1c1a17" font-size="14" font-weight="bold">Playing</text>
+  <text x="267" y="276" fill="#1c1a17" font-size="12" text-anchor="start">pause: go to PAUSED</text>
+  <text x="267" y="294" fill="#1c1a17" font-size="12" text-anchor="start">tick: advance(seconds);</text>
+  <text x="267" y="312" fill="#1c1a17" font-size="12" text-anchor="start">STOPPED when album ends</text>
+  <rect x="498" y="230" width="226" height="56" rx="6" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+  <rect x="498" y="230" width="226" height="28" rx="6" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="611.0" y="249" fill="#1c1a17" font-size="14" font-weight="bold">Paused</text>
+  <text x="508" y="276" fill="#1c1a17" font-size="12" text-anchor="start">play: go to PLAYING</text>
+  <path d="M280 62l10-7 10 7-10 7z" fill="#bf4f1f"/>
+  <path d="M300 62L418 62" fill="none" stroke="#bf4f1f" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="359" y="54" fill="#8a8478" font-size="12">current</text>
+  <text x="400" y="80" fill="#8a8478" font-size="12">1</text>
+  <path d="M129 228L530 150" fill="none" stroke="#bf4f1f" stroke-width="1.3" marker-end="url(#t)"/>
+  <path d="M370 228L570 150" fill="none" stroke="#bf4f1f" stroke-width="1.3" marker-end="url(#t)"/>
+  <path d="M611 228L610 150" fill="none" stroke="#bf4f1f" stroke-width="1.3" marker-end="url(#t)"/>
+  <text x="150" y="174" fill="#8a8478" font-size="12">press_play(): state = state.play(self)</text>
+  <text x="370" y="352" fill="#bf4f1f" font-size="12">a state returns the next state; states hold no data, so one object each is enough</text>
+</svg>

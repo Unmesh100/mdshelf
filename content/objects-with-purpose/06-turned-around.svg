@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="300" viewBox="0 0 740 300" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="middle">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#bf4f1f" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+  <rect width="740" height="300" fill="#f7f4ec"/>
+  <text x="190" y="24" fill="#8a8478" font-size="13">before: the till calls everyone</text>
+  <text x="555" y="24" fill="#8a8478" font-size="13">after: the till only announces</text>
+  <path d="M370 12V288" stroke="#8a8478" stroke-width="1" stroke-dasharray="4 4"/>
+  <rect x="40" y="128" width="110" height="36" rx="6" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="95" y="151" fill="#1c1a17" font-size="14" font-weight="bold">Till</text>
+  <rect x="230" y="40" width="120" height="34" rx="6" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="290" y="62" fill="#1c1a17" font-size="13">stock</text>
+  <path d="M152 146L227 57" fill="none" stroke="#bf4f1f" stroke-width="1.5" marker-end="url(#a)"/>
+  <rect x="230" y="100" width="120" height="34" rx="6" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="290" y="122" fill="#1c1a17" font-size="13">mailer</text>
+  <path d="M152 146L227 117" fill="none" stroke="#bf4f1f" stroke-width="1.5" marker-end="url(#a)"/>
+  <rect x="230" y="160" width="120" height="34" rx="6" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="290" y="182" fill="#1c1a17" font-size="13">takings</text>
+  <path d="M152 146L227 177" fill="none" stroke="#bf4f1f" stroke-width="1.5" marker-end="url(#a)"/>
+  <rect x="230" y="220" width="120" height="34" rx="6" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="290" y="242" fill="#1c1a17" font-size="13">loyalty</text>
+  <path d="M152 146L227 237" fill="none" stroke="#bf4f1f" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="190" y="280" fill="#bf4f1f" font-size="12">four dependencies, called in a fixed order</text>
+  <rect x="490" y="40" width="140" height="34" rx="6" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="560" y="62" fill="#1c1a17" font-size="14" font-weight="bold">Till</text>
+  <path d="M560 76L560 122" fill="none" stroke="#bf4f1f" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="570" y="104" fill="#8a8478" font-size="12" text-anchor="start">announces</text>
+  <rect x="490" y="125" width="140" height="36" rx="6" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="560" y="148" fill="#1c1a17" font-size="14" font-weight="bold">Bulletin</text>
+  <rect x="385" y="220" width="76" height="34" rx="6" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="423" y="242" fill="#1c1a17" font-size="13">stock</text>
+  <path d="M560 163L423 217" fill="none" stroke="#8a8478" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#m)"/>
+  <rect x="470" y="220" width="76" height="34" rx="6" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="508" y="242" fill="#1c1a17" font-size="13">takings</text>
+  <path d="M560 163L508 217" fill="none" stroke="#8a8478" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#m)"/>
+  <rect x="555" y="220" width="76" height="34" rx="6" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="593" y="242" fill="#1c1a17" font-size="13">receipts</text>
+  <path d="M560 163L593 217" fill="none" stroke="#8a8478" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#m)"/>
+  <rect x="640" y="220" width="76" height="34" rx="6" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="678" y="242" fill="#1c1a17" font-size="13">loyalty</text>
+  <path d="M560 163L678 217" fill="none" stroke="#8a8478" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#m)"/>
+  <text x="690" y="196" fill="#8a8478" font-size="12">calls</text>
+  <text x="555" y="280" fill="#bf4f1f" font-size="12">open_shop registers the listeners</text>
+</svg>

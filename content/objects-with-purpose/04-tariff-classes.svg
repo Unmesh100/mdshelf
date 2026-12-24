@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="540" viewBox="0 0 740 540" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="middle">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#bf4f1f" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+  <rect width="740" height="540" fill="#f7f4ec"/>
+  <defs><marker id="t" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M1 1L11 6L1 11z" fill="#f7f4ec" stroke="#bf4f1f" stroke-width="1.4"/></marker></defs>
+  <rect x="20" y="20" width="230" height="92" rx="6" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+  <rect x="20" y="20" width="230" height="28" rx="6" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="135.0" y="39" fill="#1c1a17" font-size="14" font-weight="bold">TariffBook</text>
+  <text x="30" y="66" fill="#1c1a17" font-size="12" text-anchor="start">add(starts_on, tariff)</text>
+  <text x="30" y="84" fill="#1c1a17" font-size="12" text-anchor="start">in_force(on)</text>
+  <text x="30" y="102" fill="#1c1a17" font-size="12" text-anchor="start">quote(stay)</text>
+  <rect x="290" y="20" width="200" height="92" rx="6" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+  <rect x="290" y="20" width="200" height="28" rx="6" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="390.0" y="39" fill="#1c1a17" font-size="14" font-weight="bold">Tariff</text>
+  <text x="300" y="66" fill="#1c1a17" font-size="12" text-anchor="start">name</text>
+  <text x="300" y="84" fill="#1c1a17" font-size="12" text-anchor="start">band_for(stay)</text>
+  <text x="300" y="102" fill="#1c1a17" font-size="12" text-anchor="start">quote(stay)</text>
+  <rect x="550" y="20" width="180" height="92" rx="6" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+  <rect x="550" y="20" width="180" height="28" rx="6" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="640.0" y="39" fill="#1c1a17" font-size="14" font-weight="bold">Quote</text>
+  <text x="560" y="66" fill="#1c1a17" font-size="12" text-anchor="start">tariff, band</text>
+  <text x="560" y="84" fill="#1c1a17" font-size="12" text-anchor="start">cents, terms</text>
+  <text x="560" y="102" fill="#1c1a17" font-size="12" text-anchor="start">receipt_line()</text>
+  <rect x="20" y="180" width="200" height="74" rx="6" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+  <rect x="20" y="180" width="200" height="28" rx="6" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="120.0" y="199" fill="#1c1a17" font-size="14" font-weight="bold">Stay</text>
+  <text x="30" y="226" fill="#1c1a17" font-size="12" text-anchor="start">on, arrived, minutes</text>
+  <text x="30" y="244" fill="#1c1a17" font-size="12" text-anchor="start">weekday()</text>
+  <rect x="290" y="180" width="200" height="74" rx="6" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+  <rect x="290" y="180" width="200" height="28" rx="6" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="390.0" y="199" fill="#1c1a17" font-size="14" font-weight="bold">Band</text>
+  <text x="300" y="226" fill="#1c1a17" font-size="12" text-anchor="start">name, days, starts</text>
+  <text x="300" y="244" fill="#1c1a17" font-size="12" text-anchor="start">rule</text>
+  <rect x="540" y="180" width="192" height="74" rx="6" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+  <rect x="540" y="180" width="192" height="28" rx="6" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="636.0" y="199" fill="#1c1a17" font-size="14" font-weight="bold">builders</text>
+  <text x="550" y="226" fill="#1c1a17" font-size="12" text-anchor="start">build_tariff(settings)</text>
+  <text x="550" y="244" fill="#1c1a17" font-size="12" text-anchor="start">build_rule(settings)</text>
+  <rect x="290" y="300" width="200" height="74" rx="6" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+  <rect x="290" y="300" width="200" height="28" rx="6" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="390.0" y="319" fill="#1c1a17" font-size="14" font-weight="bold">Rule (interface)</text>
+  <text x="300" y="346" fill="#1c1a17" font-size="12" text-anchor="start">price(stay) -&gt; cents</text>
+  <text x="300" y="364" fill="#1c1a17" font-size="12" text-anchor="start">describe() -&gt; text</text>
+  <rect x="20" y="430" width="160" height="56" rx="6" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+  <rect x="20" y="430" width="160" height="28" rx="6" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="100.0" y="449" fill="#1c1a17" font-size="14" font-weight="bold">HourlyRate</text>
+  <text x="30" y="476" fill="#1c1a17" font-size="12" text-anchor="start">cents</text>
+  <rect x="200" y="430" width="160" height="56" rx="6" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+  <rect x="200" y="430" width="160" height="28" rx="6" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="280.0" y="449" fill="#1c1a17" font-size="14" font-weight="bold">FlatRate</text>
+  <text x="210" y="476" fill="#1c1a17" font-size="12" text-anchor="start">cents</text>
+  <rect x="380" y="430" width="160" height="74" rx="6" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+  <rect x="380" y="430" width="160" height="28" rx="6" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="460.0" y="449" fill="#1c1a17" font-size="14" font-weight="bold">FreePeriod</text>
+  <text x="390" y="476" fill="#1c1a17" font-size="12" text-anchor="start">minutes</text>
+  <text x="390" y="494" fill="#1c1a17" font-size="12" text-anchor="start">rule</text>
+  <rect x="560" y="430" width="160" height="74" rx="6" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+  <rect x="560" y="430" width="160" height="28" rx="6" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="640.0" y="449" fill="#1c1a17" font-size="14" font-weight="bold">PriceCap</text>
+  <text x="570" y="476" fill="#1c1a17" font-size="12" text-anchor="start">cents</text>
+  <text x="570" y="494" fill="#1c1a17" font-size="12" text-anchor="start">rule</text>
+  <path d="M250 56l10-7 10 7-10 7z" fill="#bf4f1f"/>
+  <path d="M270 56L288 56" fill="none" stroke="#bf4f1f" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="270" y="76" fill="#8a8478" font-size="12">1..*</text>
+  <path d="M492 56L548 56" fill="none" stroke="#bf4f1f" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#a)"/>
+  <text x="520" y="48" fill="#8a8478" font-size="11">makes</text>
+  <path d="M390 112l7 10-7 10-7-10z" fill="#bf4f1f"/>
+  <path d="M390 132L390 178" fill="none" stroke="#bf4f1f" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="398" y="164" fill="#8a8478" font-size="12" text-anchor="start">1..*</text>
+  <path d="M538 217L492 217" fill="none" stroke="#bf4f1f" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#a)"/>
+  <text x="515" y="209" fill="#8a8478" font-size="11">builds</text>
+  <path d="M390 254l7 10-7 10-7-10z" fill="#bf4f1f"/>
+  <path d="M390 274L390 298" fill="none" stroke="#bf4f1f" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="398" y="292" fill="#8a8478" font-size="12" text-anchor="start">1</text>
+  <path d="M288 340L122 256" fill="none" stroke="#bf4f1f" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#a)"/>
+  <text x="205" y="336" fill="#8a8478" font-size="11" text-anchor="end">price(stay)</text>
+  <path d="M100 428L345 376" fill="none" stroke="#bf4f1f" stroke-width="1.3" stroke-dasharray="5 4" marker-end="url(#t)"/>
+  <path d="M280 428L375 376" fill="none" stroke="#bf4f1f" stroke-width="1.3" stroke-dasharray="5 4" marker-end="url(#t)"/>
+  <path d="M460 428L405 376" fill="none" stroke="#bf4f1f" stroke-width="1.3" stroke-dasharray="5 4" marker-end="url(#t)"/>
+  <path d="M640 428L435 376" fill="none" stroke="#bf4f1f" stroke-width="1.3" stroke-dasharray="5 4" marker-end="url(#t)"/>
+  <path d="M525 410l7 10-7 10-7-10z" fill="#bf4f1f"/>
+  <path d="M525 410V352H494" fill="none" stroke="#bf4f1f" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M705 410l7 10-7 10-7-10z" fill="#bf4f1f"/>
+  <path d="M705 410V336H494" fill="none" stroke="#bf4f1f" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="615" y="328" fill="#8a8478" font-size="12">each wraps one Rule</text>
+  <text x="370" y="528" fill="#8a8478" font-size="12">diamond: holds; hollow triangle: implements; dashed: makes or uses</text>
+</svg>
