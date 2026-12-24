@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="330" viewBox="0 0 720 330" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="middle">
+  <rect width="720" height="330" fill="#f7f4ec"/>
+  <text x="460" y="28" fill="#1c1a17">without a voucher, the subscriber...</text>
+  <text x="340" y="56" fill="#6b665c" font-size="13">leaves</text>
+  <text x="580" y="56" fill="#6b665c" font-size="13">stays</text>
+  <text x="70" y="182" fill="#1c1a17">with a</text><text x="70" y="200" fill="#1c1a17">voucher...</text>
+  <text x="175" y="135" fill="#6b665c" font-size="13">stays</text>
+  <text x="175" y="255" fill="#6b665c" font-size="13">leaves</text>
+  <rect x="220" y="70" width="240" height="120" fill="#e9cdd6" stroke="#7a2340" stroke-width="1.5"/>
+  <text x="340" y="124" fill="#7a2340" font-size="15">persuadable</text><text x="340" y="148" fill="#1c1a17" font-size="13">the voucher works</text>
+  <rect x="460" y="70" width="240" height="120" fill="none" stroke="#7a2340" stroke-width="1.5"/>
+  <text x="580" y="124" fill="#1c1a17" font-size="15">sure thing</text><text x="580" y="148" fill="#6b665c" font-size="13">the voucher is wasted</text>
+  <rect x="220" y="190" width="240" height="120" fill="none" stroke="#7a2340" stroke-width="1.5"/>
+  <text x="340" y="244" fill="#1c1a17" font-size="15">lost cause</text><text x="340" y="268" fill="#6b665c" font-size="13">the voucher is wasted</text>
+  <rect x="460" y="190" width="240" height="120" fill="none" stroke="#7a2340" stroke-width="1.5"/>
+  <text x="580" y="244" fill="#1c1a17" font-size="15">do not disturb</text><text x="580" y="268" fill="#6b665c" font-size="13">the voucher does harm</text>
+</svg>

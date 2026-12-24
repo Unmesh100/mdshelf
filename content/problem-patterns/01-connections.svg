@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="230" viewBox="0 0 760 230" font-family="ui-monospace, Menlo, monospace" font-size="15" text-anchor="middle">
+  <rect width="760" height="230" fill="#f7f4ec"/>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#2a43c4" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+  <path d="M70 80H720" stroke="#8a8478" stroke-width="1.2"/>
+  <path d="M70 170H720" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="36" y="85" fill="#6b665c" font-size="13">bus</text>
+  <text x="36" y="175" fill="#6b665c" font-size="13">train</text>
+  <text x="720" y="28" fill="#6b665c" font-size="13" text-anchor="end">change time: 5 min</text>
+  <circle cx="94" cy="80" r="6" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.5"/>
+  <text x="94" y="64" fill="#1c1a17" font-size="13">06:40</text>
+  <circle cx="226" cy="80" r="6" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.5"/>
+  <text x="226" y="64" fill="#1c1a17" font-size="13">07:35</text>
+  <circle cx="406" cy="80" r="6" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.5"/>
+  <text x="406" y="64" fill="#1c1a17" font-size="13">08:50</text>
+  <circle cx="598" cy="80" r="6" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.5"/>
+  <text x="598" y="64" fill="#1c1a17" font-size="13">10:10</text>
+  <circle cx="142" cy="170" r="6" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.5"/>
+  <text x="142" y="196" fill="#1c1a17" font-size="13">07:00</text>
+  <circle cx="262" cy="170" r="6" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.5"/>
+  <text x="262" y="196" fill="#1c1a17" font-size="13">07:50</text>
+  <circle cx="286" cy="170" r="6" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="286" y="214" fill="#6b665c" font-size="13">08:00</text>
+  <circle cx="574" cy="170" r="6" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.5"/>
+  <text x="574" y="196" fill="#1c1a17" font-size="13">10:00</text>
+  <circle cx="670" cy="170" r="6" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.5"/>
+  <text x="670" y="196" fill="#1c1a17" font-size="13">10:40</text>
+  <path d="M94 87L142 162" fill="none" stroke="#8a8478" stroke-width="1.4" marker-end="url(#m)"/>
+  <text x="132" y="130" fill="#1c1a17" font-size="13" text-anchor="start">20 min</text>
+  <path d="M226 87L262 162" fill="none" stroke="#2a43c4" stroke-width="2.2" marker-end="url(#a)"/>
+  <text x="258" y="130" fill="#2a43c4" font-size="13" text-anchor="start">15 min</text>
+  <path d="M406 87L574 162" fill="none" stroke="#8a8478" stroke-width="1.4" marker-end="url(#m)"/>
+  <text x="504" y="130" fill="#1c1a17" font-size="13" text-anchor="start">70 min</text>
+  <path d="M598 87L670 162" fill="none" stroke="#8a8478" stroke-width="1.4" marker-end="url(#m)"/>
+  <text x="648" y="130" fill="#1c1a17" font-size="13" text-anchor="start">30 min</text>
+</svg>

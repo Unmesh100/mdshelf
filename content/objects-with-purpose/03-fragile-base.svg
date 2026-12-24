@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="370" viewBox="0 0 740 370" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="middle">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#bf4f1f" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+  <rect width="740" height="370" fill="#f7f4ec"/>
+  <text x="190" y="30" fill="#8a8478" font-size="13">release 1: add_round calls add</text>
+  <text x="550" y="30" fill="#8a8478" font-size="13">release 2: add_round extends the list</text>
+  <path d="M370 18V350" stroke="#8a8478" stroke-width="1" stroke-dasharray="4 4"/>
+  <rect x="50" y="50" width="280" height="34" rx="6" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="190" y="72" fill="#1c1a17" font-size="13">tab.add_round([latte] x 3)</text>
+  <path d="M190 86L190 110" fill="none" stroke="#bf4f1f" stroke-width="1.5" marker-end="url(#a)"/>
+  <rect x="50" y="112" width="280" height="34" rx="6" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="190" y="134" fill="#1c1a17" font-size="13">Tab.add_round, inherited</text>
+  <path d="M190 148L190 172" fill="none" stroke="#bf4f1f" stroke-width="1.5" marker-end="url(#a)"/>
+  <rect x="50" y="174" width="280" height="34" rx="6" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="190" y="196" fill="#1c1a17" font-size="13">self.add(drink), three times</text>
+  <path d="M190 210L190 234" fill="none" stroke="#bf4f1f" stroke-width="1.5" marker-end="url(#a)"/>
+  <rect x="50" y="236" width="280" height="34" rx="6" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="190" y="258" fill="#1c1a17" font-size="13">StampedTab.add: stamps += 1</text>
+  <text x="190" y="318" fill="#bf4f1f" font-size="15" font-weight="bold">3 stamps</text>
+  <rect x="410" y="50" width="280" height="34" rx="6" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="550" y="72" fill="#1c1a17" font-size="13">tab.add_round([latte] x 3)</text>
+  <path d="M550 86L550 110" fill="none" stroke="#bf4f1f" stroke-width="1.5" marker-end="url(#a)"/>
+  <rect x="410" y="112" width="280" height="34" rx="6" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="550" y="134" fill="#1c1a17" font-size="13">Tab.add_round, new release</text>
+  <path d="M550 148L550 172" fill="none" stroke="#bf4f1f" stroke-width="1.5" marker-end="url(#a)"/>
+  <rect x="410" y="174" width="280" height="34" rx="6" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="550" y="196" fill="#1c1a17" font-size="13">self._drinks.extend(drinks)</text>
+  <path d="M550 210L550 234" fill="none" stroke="#8a8478" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#m)"/>
+  <rect x="410" y="236" width="280" height="34" rx="6" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="550" y="258" fill="#8a8478" font-size="13">StampedTab.add: never called</text>
+  <text x="550" y="318" fill="#1c1a17" font-size="15" font-weight="bold">0 stamps</text>
+  <text x="550" y="342" fill="#8a8478" font-size="12">the bill is still right; the stamps are lost</text>
+  <text x="190" y="342" fill="#8a8478" font-size="12">works only because of an internal detail</text>
+</svg>

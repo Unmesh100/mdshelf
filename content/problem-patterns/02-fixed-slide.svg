@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="240" viewBox="0 0 760 240" font-family="ui-monospace, Menlo, monospace" font-size="15" text-anchor="middle">
+  <rect width="760" height="240" fill="#f7f4ec"/>
+  <text x="60" y="73" fill="#6b665c" font-size="13">before</text>
+  <rect x="110" y="44" width="56" height="46" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="138" y="73" fill="#1c1a17">4</text>
+  <rect x="166" y="44" width="56" height="46" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="194" y="73" fill="#1c1a17">9</text>
+  <rect x="222" y="44" width="56" height="46" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="250" y="73" fill="#1c1a17">2</text>
+  <rect x="278" y="44" width="56" height="46" fill="none" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="306" y="73" fill="#1c1a17">7</text>
+  <rect x="334" y="44" width="56" height="46" fill="none" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="362" y="73" fill="#1c1a17">8</text>
+  <rect x="390" y="44" width="56" height="46" fill="none" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="418" y="73" fill="#1c1a17">1</text>
+  <rect x="446" y="44" width="56" height="46" fill="none" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="474" y="73" fill="#1c1a17">6</text>
+  <rect x="502" y="44" width="56" height="46" fill="none" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="530" y="73" fill="#1c1a17">5</text>
+  <path d="M113 38v-8H275v8" fill="none" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="582" y="73" fill="#1c1a17" font-size="14" text-anchor="start">total 15</text>
+  <text x="60" y="183" fill="#6b665c" font-size="13">after</text>
+  <rect x="110" y="154" width="56" height="46" fill="none" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="138" y="183" fill="#1c1a17">4</text>
+  <rect x="166" y="154" width="56" height="46" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="194" y="183" fill="#1c1a17">9</text>
+  <rect x="222" y="154" width="56" height="46" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="250" y="183" fill="#1c1a17">2</text>
+  <rect x="278" y="154" width="56" height="46" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="306" y="183" fill="#1c1a17">7</text>
+  <rect x="334" y="154" width="56" height="46" fill="none" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="362" y="183" fill="#1c1a17">8</text>
+  <rect x="390" y="154" width="56" height="46" fill="none" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="418" y="183" fill="#1c1a17">1</text>
+  <rect x="446" y="154" width="56" height="46" fill="none" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="474" y="183" fill="#1c1a17">6</text>
+  <rect x="502" y="154" width="56" height="46" fill="none" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="530" y="183" fill="#1c1a17">5</text>
+  <path d="M169 148v-8H331v8" fill="none" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="582" y="183" fill="#2a43c4" font-size="14" text-anchor="start">15 - 4 + 7 = 18</text>
+  <text x="138" y="222" fill="#6b665c" font-size="13">leaves: -4</text>
+  <text x="306" y="222" fill="#2a43c4" font-size="13">enters: +7</text>
+  <rect x="112" y="156" width="52" height="42" fill="none" stroke="#8a8478" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <rect x="280" y="156" width="52" height="42" fill="none" stroke="#2a43c4" stroke-width="2.5"/>
+</svg>

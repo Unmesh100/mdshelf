@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="290" viewBox="0 0 740 290" font-family="ui-monospace, Menlo, monospace" font-size="13" text-anchor="middle">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#6b665c" stroke-width="1.6"/></marker></defs>
+  <rect width="740" height="290" fill="#f7f4ec"/>
+  <rect x="436" y="72" width="284" height="133" fill="#8a8478" fill-opacity="0.13"/>
+  <text x="590" y="92" fill="#6b665c">not yet known at checkout</text>
+  <rect x="114" y="160" width="322" height="40" fill="#f1e1e6" stroke="#7a2340" stroke-width="1.2"/>
+  <text x="275" y="152" fill="#1c1a17">7 days before checkout</text>
+  <path d="M40 200H720" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="73" y="220" fill="#6b665c" font-size="12">M</text>
+  <text x="119" y="220" fill="#6b665c" font-size="12">T</text>
+  <text x="165" y="220" fill="#6b665c" font-size="12">W</text>
+  <text x="211" y="220" fill="#6b665c" font-size="12">T</text>
+  <text x="257" y="220" fill="#6b665c" font-size="12">F</text>
+  <text x="303" y="220" fill="#6b665c" font-size="12">S</text>
+  <text x="349" y="220" fill="#6b665c" font-size="12">S</text>
+  <text x="395" y="220" fill="#6b665c" font-size="12">M</text>
+  <text x="441" y="220" fill="#6b665c" font-size="12">T</text>
+  <text x="487" y="220" fill="#6b665c" font-size="12">W</text>
+  <text x="533" y="220" fill="#6b665c" font-size="12">T</text>
+  <text x="579" y="220" fill="#6b665c" font-size="12">F</text>
+  <text x="625" y="220" fill="#6b665c" font-size="12">S</text>
+  <text x="671" y="220" fill="#6b665c" font-size="12">S</text>
+  <text x="211" y="240" fill="#6b665c" font-size="12">week 1</text>
+  <text x="533" y="240" fill="#6b665c" font-size="12">week 2</text>
+  <circle cx="73" cy="180" r="6" fill="#7a2340"/>
+  <circle cx="165" cy="180" r="6" fill="#7a2340"/>
+  <circle cx="395" cy="180" r="6" fill="#7a2340"/>
+  <rect x="573" y="174" width="12" height="12" fill="#6b665c"/>
+  <text x="591" y="184" fill="#1c1a17" text-anchor="start">return recorded</text>
+  <path d="M571 175C549 112 420 112 401 172" fill="none" stroke="#6b665c" stroke-width="1.4" stroke-dasharray="5 4" marker-end="url(#a)"/>
+  <text x="600" y="140" fill="#6b665c" font-size="12" text-anchor="start">describes</text>
+  <text x="600" y="156" fill="#6b665c" font-size="12" text-anchor="start">Monday's order</text>
+  <path d="M436 72V205" fill="none" stroke="#7a2340" stroke-width="2"/>
+  <text x="436" y="62" fill="#7a2340" font-size="14">checkout, Tuesday</text>
+  <circle cx="250" cy="268" r="6" fill="#7a2340"/><text x="262" y="272" fill="#1c1a17" text-anchor="start">order</text>
+  <rect x="384" y="262" width="12" height="12" fill="#6b665c"/><text x="404" y="272" fill="#1c1a17" text-anchor="start">return</text>
+</svg>

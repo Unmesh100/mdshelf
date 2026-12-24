@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="280" viewBox="0 0 720 280" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="middle">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#7a2340" stroke-width="1.6"/></marker></defs>
+  <rect width="720" height="280" fill="#f7f4ec"/>
+  <rect x="30" y="40" width="120" height="70" fill="#f1e1e6" stroke="#7a2340" stroke-width="1.5"/><text x="90" y="70" fill="#1c1a17">fold 1</text><text x="90" y="92" fill="#6b665c" font-size="12">learn from</text>
+  <rect x="165" y="40" width="120" height="70" fill="#f1e1e6" stroke="#7a2340" stroke-width="1.5"/><text x="225" y="70" fill="#1c1a17">fold 2</text><text x="225" y="92" fill="#6b665c" font-size="12">learn from</text>
+  <rect x="300" y="40" width="120" height="70" fill="#7a2340" stroke="#7a2340" stroke-width="1.5"/><text x="360" y="70" fill="#f7f4ec">fold 3</text><text x="360" y="92" fill="#f7f4ec" font-size="12">encode</text>
+  <rect x="435" y="40" width="120" height="70" fill="#f1e1e6" stroke="#7a2340" stroke-width="1.5"/><text x="495" y="70" fill="#1c1a17">fold 4</text><text x="495" y="92" fill="#6b665c" font-size="12">learn from</text>
+  <rect x="570" y="40" width="120" height="70" fill="#f1e1e6" stroke="#7a2340" stroke-width="1.5"/><text x="630" y="70" fill="#1c1a17">fold 5</text><text x="630" y="92" fill="#6b665c" font-size="12">learn from</text>
+  <rect x="230" y="180" width="260" height="56" rx="4" fill="none" stroke="#7a2340" stroke-width="1.5"/>
+  <text x="360" y="203" fill="#1c1a17">steadied averages</text><text x="360" y="223" fill="#1c1a17">from folds 1, 2, 4, 5</text>
+  <path d="M90 110L246 176" fill="none" stroke="#7a2340" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M225 110L292 176" fill="none" stroke="#7a2340" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M495 110L428 176" fill="none" stroke="#7a2340" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M630 110L474 176" fill="none" stroke="#7a2340" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M360 180V114" fill="none" stroke="#7a2340" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="360" y="262" fill="#6b665c" font-size="12">then each other fold takes its turn</text>
+</svg>

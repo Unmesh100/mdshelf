@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="330" viewBox="0 0 720 330" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="middle">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#9c7420" stroke-width="1.6"/></marker></defs>
+  <rect width="720" height="330" fill="#f7f4ec"/>
+  <rect x="20" y="20" width="100" height="36" rx="4" fill="none" stroke="#9c7420" stroke-width="1.5"/><text x="70" y="43" fill="#1c1a17">screen</text>
+  <rect x="170" y="20" width="100" height="36" rx="4" fill="none" stroke="#9c7420" stroke-width="1.5"/><text x="220" y="43" fill="#1c1a17">model</text>
+  <rect x="315" y="20" width="110" height="36" rx="4" fill="none" stroke="#9c7420" stroke-width="1.5"/><text x="370" y="43" fill="#1c1a17">repository</text>
+  <rect x="470" y="20" width="100" height="36" rx="4" fill="none" stroke="#9c7420" stroke-width="1.5"/><text x="520" y="43" fill="#1c1a17">server</text>
+  <rect x="600" y="20" width="100" height="36" rx="4" fill="none" stroke="#9c7420" stroke-width="1.5"/><text x="650" y="43" fill="#1c1a17">store</text>
+  <path d="M70 56V315M220 56V315M370 56V315M520 56V315M650 56V315" fill="none" stroke="#8a8478" stroke-width="1" stroke-dasharray="4 4"/>
+  <g font-size="12" fill="#1c1a17">
+    <path d="M70 85H216" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+    <text x="145" y="78">renewTapped(b7)</text>
+    <path d="M220 115H74" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+    <text x="145" y="108">row shows spinner</text>
+    <path d="M220 145H366" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+    <text x="295" y="138">renew(b7)</text>
+    <path d="M370 175H516" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+    <text x="445" y="168">POST renew</text>
+    <path d="M520 205H374" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+    <text x="445" y="198">200, loan JSON</text>
+    <path d="M370 235H646" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+    <text x="588" y="228">save loan</text>
+    <path d="M370 265H224" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+    <text x="295" y="258">.renewed(loan)</text>
+    <path d="M220 295H74" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+    <text x="145" y="288">new date + banner</text>
+  </g>
+</svg>

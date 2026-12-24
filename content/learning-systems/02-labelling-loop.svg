@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="380" viewBox="0 0 740 380" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="middle">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#7a2340" stroke-width="1.6"/></marker></defs>
+  <rect width="740" height="380" fill="#f7f4ec"/>
+  <rect x="40" y="30" width="260" height="60" rx="4" fill="none" stroke="#7a2340" stroke-width="1.5"/>
+  <text x="170" y="55" fill="#1c1a17">write or revise</text><text x="170" y="75" fill="#1c1a17">the labelling guide</text>
+  <rect x="430" y="30" width="280" height="60" rx="4" fill="none" stroke="#7a2340" stroke-width="1.5"/>
+  <text x="570" y="55" fill="#1c1a17">two people label</text><text x="570" y="75" fill="#1c1a17">the same 200 items</text>
+  <rect x="430" y="170" width="280" height="60" rx="4" fill="none" stroke="#7a2340" stroke-width="1.5"/>
+  <text x="570" y="195" fill="#1c1a17">measure agreement:</text><text x="570" y="215" fill="#1c1a17">kappa, confused pairs</text>
+  <rect x="40" y="170" width="260" height="60" rx="4" fill="none" stroke="#7a2340" stroke-width="1.5"/>
+  <text x="170" y="195" fill="#1c1a17">read the disagreements</text><text x="170" y="215" fill="#1c1a17">together</text>
+  <rect x="430" y="300" width="280" height="60" rx="4" fill="#f1e1e6" stroke="#7a2340" stroke-width="1.5"/>
+  <text x="570" y="325" fill="#1c1a17">label at scale, with</text><text x="570" y="345" fill="#1c1a17">gold items mixed in</text>
+  <path d="M300 60H426" fill="none" stroke="#7a2340" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M570 90V166" fill="none" stroke="#7a2340" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M430 200H304" fill="none" stroke="#7a2340" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="367" y="192" fill="#6b665c" font-size="12">too low</text>
+  <path d="M170 170V94" fill="none" stroke="#7a2340" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="180" y="136" fill="#6b665c" font-size="12" text-anchor="start">new version</text>
+  <path d="M570 230V296" fill="none" stroke="#7a2340" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="580" y="268" fill="#6b665c" font-size="12" text-anchor="start">good enough</text>
+</svg>

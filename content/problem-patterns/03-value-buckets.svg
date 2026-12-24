@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="210" viewBox="0 0 760 210" font-family="ui-monospace, Menlo, monospace" font-size="15" text-anchor="middle">
+  <rect width="760" height="210" fill="#f7f4ec"/>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#2a43c4" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+  <rect x="79.5" y="80" width="143" height="80" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="151.0" y="68" fill="#6b665c" font-size="13">bucket 80</text>
+  <text x="151.0" y="180" fill="#6b665c" font-size="13">880-890</text>
+  <rect x="222.5" y="80" width="143" height="80" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2"/>
+  <text x="294.0" y="68" fill="#2a43c4" font-size="13">bucket 81</text>
+  <text x="294.0" y="180" fill="#6b665c" font-size="13">891-901</text>
+  <rect x="365.5" y="80" width="143" height="80" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2"/>
+  <text x="437.0" y="68" fill="#2a43c4" font-size="13">bucket 82</text>
+  <text x="437.0" y="180" fill="#6b665c" font-size="13">902-912</text>
+  <rect x="508.5" y="80" width="143" height="80" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2"/>
+  <text x="580.0" y="68" fill="#2a43c4" font-size="13">bucket 83</text>
+  <text x="580.0" y="180" fill="#6b665c" font-size="13">913-923</text>
+  <path d="M60 120H671" stroke="#1c1a17" stroke-width="1.2"/>
+  <path d="M86 115.0v10" stroke="#8a8478" stroke-width="1"/>
+  <path d="M99 117.0v6" stroke="#8a8478" stroke-width="1"/>
+  <path d="M112 117.0v6" stroke="#8a8478" stroke-width="1"/>
+  <path d="M125 117.0v6" stroke="#8a8478" stroke-width="1"/>
+  <path d="M138 117.0v6" stroke="#8a8478" stroke-width="1"/>
+  <path d="M151 115.0v10" stroke="#8a8478" stroke-width="1"/>
+  <path d="M164 117.0v6" stroke="#8a8478" stroke-width="1"/>
+  <path d="M177 117.0v6" stroke="#8a8478" stroke-width="1"/>
+  <path d="M190 117.0v6" stroke="#8a8478" stroke-width="1"/>
+  <path d="M203 117.0v6" stroke="#8a8478" stroke-width="1"/>
+  <path d="M216 115.0v10" stroke="#8a8478" stroke-width="1"/>
+  <path d="M229 117.0v6" stroke="#8a8478" stroke-width="1"/>
+  <path d="M242 117.0v6" stroke="#8a8478" stroke-width="1"/>
+  <path d="M255 117.0v6" stroke="#8a8478" stroke-width="1"/>
+  <path d="M268 117.0v6" stroke="#8a8478" stroke-width="1"/>
+  <path d="M281 115.0v10" stroke="#8a8478" stroke-width="1"/>
+  <path d="M294 117.0v6" stroke="#8a8478" stroke-width="1"/>
+  <path d="M307 117.0v6" stroke="#8a8478" stroke-width="1"/>
+  <path d="M320 117.0v6" stroke="#8a8478" stroke-width="1"/>
+  <path d="M333 117.0v6" stroke="#8a8478" stroke-width="1"/>
+  <path d="M346 115.0v10" stroke="#8a8478" stroke-width="1"/>
+  <path d="M359 117.0v6" stroke="#8a8478" stroke-width="1"/>
+  <path d="M372 117.0v6" stroke="#8a8478" stroke-width="1"/>
+  <path d="M385 117.0v6" stroke="#8a8478" stroke-width="1"/>
+  <path d="M398 117.0v6" stroke="#8a8478" stroke-width="1"/>
+  <path d="M411 115.0v10" stroke="#8a8478" stroke-width="1"/>
+  <path d="M424 117.0v6" stroke="#8a8478" stroke-width="1"/>
+  <path d="M437 117.0v6" stroke="#8a8478" stroke-width="1"/>
+  <path d="M450 117.0v6" stroke="#8a8478" stroke-width="1"/>
+  <path d="M463 117.0v6" stroke="#8a8478" stroke-width="1"/>
+  <path d="M476 115.0v10" stroke="#8a8478" stroke-width="1"/>
+  <path d="M489 117.0v6" stroke="#8a8478" stroke-width="1"/>
+  <path d="M502 117.0v6" stroke="#8a8478" stroke-width="1"/>
+  <path d="M515 117.0v6" stroke="#8a8478" stroke-width="1"/>
+  <path d="M528 117.0v6" stroke="#8a8478" stroke-width="1"/>
+  <path d="M541 115.0v10" stroke="#8a8478" stroke-width="1"/>
+  <path d="M554 117.0v6" stroke="#8a8478" stroke-width="1"/>
+  <path d="M567 117.0v6" stroke="#8a8478" stroke-width="1"/>
+  <path d="M580 117.0v6" stroke="#8a8478" stroke-width="1"/>
+  <path d="M593 117.0v6" stroke="#8a8478" stroke-width="1"/>
+  <path d="M606 115.0v10" stroke="#8a8478" stroke-width="1"/>
+  <path d="M619 117.0v6" stroke="#8a8478" stroke-width="1"/>
+  <path d="M632 117.0v6" stroke="#8a8478" stroke-width="1"/>
+  <path d="M645 117.0v6" stroke="#8a8478" stroke-width="1"/>
+  <path d="M658 117.0v6" stroke="#8a8478" stroke-width="1"/>
+  <circle cx="333" cy="120" r="6" fill="#2a43c4"/>
+  <text x="333" y="102" fill="#1c1a17" font-size="14">899</text>
+  <circle cx="411" cy="120" r="6" fill="#2a43c4"/>
+  <text x="411" y="102" fill="#1c1a17" font-size="14">905</text>
+  <path d="M333 138H411" fill="none" stroke="#2a43c4" stroke-width="1.5" marker-start="url(#a)" marker-end="url(#a)"/>
+  <rect x="361.0" y="144" width="22" height="14" fill="#dfe3f7"/>
+  <text x="372.0" y="156" fill="#2a43c4" font-size="13">6</text>
+  <text x="60" y="30" fill="#1c1a17" font-size="13" text-anchor="start">t = 10, so each bucket is 11 wide; 905 checks buckets 81, 82 and 83</text>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="296" viewBox="0 0 720 296" font-family="ui-monospace, Menlo, monospace" font-size="15" text-anchor="middle">
+  <rect width="720" height="296" fill="#f7f4ec"/>
+  <path d="M40 236H680" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <rect x="60" y="79.9" width="48" height="156.1" fill="#46337f" fill-opacity="1"/>
+  <text x="84" y="73.9" fill="#1c1a17" font-size="12">0.867</text>
+  <text x="84" y="252" fill="#6b665c" font-size="12">seven</text>
+  <rect x="120" y="214.9" width="48" height="21.1" fill="#46337f" fill-opacity="0.55"/>
+  <text x="144" y="208.9" fill="#1c1a17" font-size="12">0.117</text>
+  <text x="144" y="252" fill="#6b665c" font-size="12">eight</text>
+  <rect x="180" y="233.1" width="48" height="2.9" fill="#46337f" fill-opacity="0.25"/>
+  <text x="204" y="227.1" fill="#1c1a17" font-size="12">0.016</text>
+  <text x="204" y="252" fill="#6b665c" font-size="12">dawn</text>
+  <text x="144" y="278" fill="#1c1a17">T = 0.5</text>
+  <rect x="275" y="116.3" width="48" height="119.7" fill="#46337f" fill-opacity="1"/>
+  <text x="299" y="110.3" fill="#1c1a17" font-size="12">0.665</text>
+  <text x="299" y="252" fill="#6b665c" font-size="12">seven</text>
+  <rect x="335" y="191.9" width="48" height="44.1" fill="#46337f" fill-opacity="0.55"/>
+  <text x="359" y="185.9" fill="#1c1a17" font-size="12">0.245</text>
+  <text x="359" y="252" fill="#6b665c" font-size="12">eight</text>
+  <rect x="395" y="219.8" width="48" height="16.2" fill="#46337f" fill-opacity="0.25"/>
+  <text x="419" y="213.8" fill="#1c1a17" font-size="12">0.090</text>
+  <text x="419" y="252" fill="#6b665c" font-size="12">dawn</text>
+  <text x="359" y="278" fill="#1c1a17">T = 1</text>
+  <rect x="490" y="144.9" width="48" height="91.1" fill="#46337f" fill-opacity="1"/>
+  <text x="514" y="138.9" fill="#1c1a17" font-size="12">0.506</text>
+  <text x="514" y="252" fill="#6b665c" font-size="12">seven</text>
+  <rect x="550" y="180.7" width="48" height="55.3" fill="#46337f" fill-opacity="0.55"/>
+  <text x="574" y="174.7" fill="#1c1a17" font-size="12">0.307</text>
+  <text x="574" y="252" fill="#6b665c" font-size="12">eight</text>
+  <rect x="610" y="202.5" width="48" height="33.5" fill="#46337f" fill-opacity="0.25"/>
+  <text x="634" y="196.5" fill="#1c1a17" font-size="12">0.186</text>
+  <text x="634" y="252" fill="#6b665c" font-size="12">dawn</text>
+  <text x="574" y="278" fill="#1c1a17">T = 2</text>
+</svg>

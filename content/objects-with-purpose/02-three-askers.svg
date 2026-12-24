@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="330" viewBox="0 0 740 330" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="middle">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#bf4f1f" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+  <rect width="740" height="330" fill="#f7f4ec"/>
+  <text x="185" y="32" fill="#8a8478" font-size="13">before: one class</text>
+  <text x="560" y="32" fill="#8a8478" font-size="13">after: three parts</text>
+  <path d="M370 20V300" stroke="#8a8478" stroke-width="1" stroke-dasharray="4 4"/>
+  <rect x="24" y="70" width="130" height="34" rx="17" fill="none" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="89" y="92" fill="#1c1a17" font-size="13">accountant</text>
+  <rect x="24" y="140" width="130" height="34" rx="17" fill="none" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="89" y="162" fill="#1c1a17" font-size="13">designer</text>
+  <rect x="24" y="210" width="130" height="34" rx="17" fill="none" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="89" y="232" fill="#1c1a17" font-size="13">systems</text>
+  <rect x="214" y="78" width="136" height="158" rx="6" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="282" y="104" fill="#1c1a17" font-size="14" font-weight="bold">InvoiceJob</text>
+  <text x="282" y="140" fill="#1c1a17" font-size="13">tax rule</text>
+  <text x="282" y="166" fill="#1c1a17" font-size="13">page layout</text>
+  <text x="282" y="192" fill="#1c1a17" font-size="13">database</text>
+  <path d="M156 87L210 157" fill="none" stroke="#bf4f1f" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M156 157L210 157" fill="none" stroke="#bf4f1f" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M156 227L210 157" fill="none" stroke="#bf4f1f" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="185" y="272" fill="#bf4f1f" font-size="12">one request can break</text>
+  <text x="185" y="290" fill="#bf4f1f" font-size="12">the other two jobs</text>
+  <rect x="392" y="70" width="130" height="34" rx="17" fill="none" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="457" y="92" fill="#1c1a17" font-size="13">accountant</text>
+  <rect x="570" y="70" width="150" height="34" rx="6" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="645" y="92" fill="#1c1a17" font-size="13" font-weight="bold">Invoice, tax_on</text>
+  <path d="M524 87L566 87" fill="none" stroke="#bf4f1f" stroke-width="1.5" marker-end="url(#a)"/>
+  <rect x="392" y="140" width="130" height="34" rx="17" fill="none" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="457" y="162" fill="#1c1a17" font-size="13">designer</text>
+  <rect x="570" y="140" width="150" height="34" rx="6" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="645" y="162" fill="#1c1a17" font-size="13" font-weight="bold">render_invoice</text>
+  <path d="M524 157L566 157" fill="none" stroke="#bf4f1f" stroke-width="1.5" marker-end="url(#a)"/>
+  <rect x="392" y="210" width="130" height="34" rx="17" fill="none" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="457" y="232" fill="#1c1a17" font-size="13">systems</text>
+  <rect x="570" y="210" width="150" height="34" rx="6" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="645" y="232" fill="#1c1a17" font-size="13" font-weight="bold">the stores</text>
+  <path d="M524 227L566 227" fill="none" stroke="#bf4f1f" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="556" y="272" fill="#bf4f1f" font-size="12">each request touches</text>
+  <text x="556" y="290" fill="#bf4f1f" font-size="12">one part</text>
+</svg>

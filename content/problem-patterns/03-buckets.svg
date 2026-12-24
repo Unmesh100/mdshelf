@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="366" viewBox="0 0 760 366" font-family="ui-monospace, Menlo, monospace" font-size="15" text-anchor="middle">
+  <rect width="760" height="366" fill="#f7f4ec"/>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#2a43c4" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+  <text x="56" y="22" fill="#6b665c" font-size="13" text-anchor="start">key</text>
+  <text x="112" y="22" fill="#6b665c" font-size="13" text-anchor="start">letter sum, bucket</text>
+  <rect x="470" y="26" width="60" height="40" fill="none" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="500" y="52" fill="#6b665c" font-size="13">0</text>
+  <rect x="470" y="66" width="60" height="40" fill="none" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="500" y="92" fill="#6b665c" font-size="13">1</text>
+  <rect x="470" y="106" width="60" height="40" fill="none" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="500" y="132" fill="#6b665c" font-size="13">2</text>
+  <rect x="470" y="146" width="60" height="40" fill="none" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="500" y="172" fill="#6b665c" font-size="13">3</text>
+  <rect x="470" y="186" width="60" height="40" fill="none" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="500" y="212" fill="#6b665c" font-size="13">4</text>
+  <rect x="470" y="226" width="60" height="40" fill="none" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="500" y="252" fill="#6b665c" font-size="13">5</text>
+  <rect x="470" y="266" width="60" height="40" fill="none" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="500" y="292" fill="#6b665c" font-size="13">6</text>
+  <rect x="470" y="306" width="60" height="40" fill="none" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="500" y="332" fill="#6b665c" font-size="13">7</text>
+  <text x="56" y="67" fill="#1c1a17" text-anchor="start">ada</text>
+  <text x="112" y="67" fill="#6b665c" font-size="13" text-anchor="start">6, bucket 6</text>
+  <path d="M262 62L464 286" fill="none" stroke="#2a43c4" stroke-width="1.8" marker-end="url(#a)"/>
+  <text x="56" y="127" fill="#1c1a17" text-anchor="start">bo</text>
+  <text x="112" y="127" fill="#6b665c" font-size="13" text-anchor="start">17, bucket 1</text>
+  <path d="M262 122L464 86" fill="none" stroke="#8a8478" stroke-width="1.2" marker-end="url(#m)"/>
+  <text x="56" y="187" fill="#1c1a17" text-anchor="start">cy</text>
+  <text x="112" y="187" fill="#6b665c" font-size="13" text-anchor="start">28, bucket 4</text>
+  <path d="M262 182L464 206" fill="none" stroke="#8a8478" stroke-width="1.2" marker-end="url(#m)"/>
+  <text x="56" y="247" fill="#1c1a17" text-anchor="start">dee</text>
+  <text x="112" y="247" fill="#6b665c" font-size="13" text-anchor="start">14, bucket 6</text>
+  <path d="M262 242L464 286" fill="none" stroke="#2a43c4" stroke-width="1.8" marker-end="url(#a)"/>
+  <text x="56" y="307" fill="#1c1a17" text-anchor="start">eve</text>
+  <text x="112" y="307" fill="#6b665c" font-size="13" text-anchor="start">32, bucket 0</text>
+  <path d="M262 302L464 46" fill="none" stroke="#8a8478" stroke-width="1.2" marker-end="url(#m)"/>
+  <rect x="562" y="272" width="66" height="28" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="595" y="292" fill="#1c1a17" font-size="14">ada</text>
+  <path d="M530 286H560" stroke="#8a8478" stroke-width="1.2"/>
+  <rect x="658" y="272" width="66" height="28" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="691" y="292" fill="#1c1a17" font-size="14">dee</text>
+  <path d="M628 286H654" fill="none" stroke="#2a43c4" stroke-width="1.5" marker-end="url(#a)"/>
+  <rect x="562" y="72" width="66" height="28" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="595" y="92" fill="#1c1a17" font-size="14">bo</text>
+  <path d="M530 86H560" stroke="#8a8478" stroke-width="1.2"/>
+  <rect x="562" y="192" width="66" height="28" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="595" y="212" fill="#1c1a17" font-size="14">cy</text>
+  <path d="M530 206H560" stroke="#8a8478" stroke-width="1.2"/>
+  <rect x="562" y="32" width="66" height="28" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="595" y="52" fill="#1c1a17" font-size="14">eve</text>
+  <path d="M530 46H560" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="696" y="320" fill="#2a43c4" font-size="13">collision</text>
+</svg>

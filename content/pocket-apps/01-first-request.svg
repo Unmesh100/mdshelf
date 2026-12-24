@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="230" viewBox="0 0 720 230" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="middle">
+  <rect width="720" height="230" fill="#f7f4ec"/>
+  <text x="90" y="40" text-anchor="start" fill="#1c1a17">first request, new connection: 3.2 s</text>
+  <rect x="90" y="50" width="72" height="40" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5"/><text x="126" y="75" fill="#1c1a17">DNS</text>
+  <rect x="162" y="50" width="72" height="40" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5"/><text x="198" y="75" fill="#1c1a17">TCP</text>
+  <rect x="234" y="50" width="72" height="40" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5"/><text x="270" y="75" fill="#1c1a17">TLS</text>
+  <rect x="306" y="50" width="72" height="40" fill="none" stroke="#9c7420" stroke-width="1.5"/><text x="342" y="75" fill="#1c1a17">ask</text>
+  <rect x="378" y="50" width="288" height="40" fill="none" stroke="#9c7420" stroke-width="1.5"/><text x="522" y="75" fill="#1c1a17">200 KB at 1 Mbit/s</text>
+  <text x="198" y="108" fill="#6b665c" font-size="12">1.2 s before the question is sent</text>
+  <text x="90" y="140" text-anchor="start" fill="#1c1a17">next request, same connection: 2.0 s</text>
+  <rect x="90" y="150" width="72" height="40" fill="none" stroke="#9c7420" stroke-width="1.5"/><text x="126" y="175" fill="#1c1a17">ask</text>
+  <rect x="162" y="150" width="288" height="40" fill="none" stroke="#9c7420" stroke-width="1.5"/><text x="306" y="175" fill="#1c1a17">200 KB at 1 Mbit/s</text>
+  <path d="M90 202H666" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <path d="M90 198V206M270 198V206M450 198V206M630 198V206" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="90" y="221" fill="#6b665c" font-size="12">0 s</text>
+  <text x="270" y="221" fill="#6b665c" font-size="12">1 s</text>
+  <text x="450" y="221" fill="#6b665c" font-size="12">2 s</text>
+  <text x="630" y="221" fill="#6b665c" font-size="12">3 s</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="260" viewBox="0 0 720 260" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="middle">
+  <rect width="720" height="260" fill="#f7f4ec"/>
+  <text x="20" y="52" text-anchor="start" font-size="13" fill="#1c1a17">page 1, already shown:</text>
+  <text x="20" y="112" text-anchor="start" font-size="13" fill="#1c1a17">the list when page 2 is asked:</text>
+  <text x="20" y="172" text-anchor="start" font-size="13" fill="#1c1a17">skip 3, take 3 gives:</text>
+  <text x="20" y="232" text-anchor="start" font-size="13" fill="#1c1a17">the 3 after p4 give:</text>
+  <rect x="300" y="30" width="50" height="34" rx="3" fill="none" stroke="#9c7420" stroke-width="1.5"/><text x="325" y="52" fill="#1c1a17">p6</text>
+  <rect x="356" y="30" width="50" height="34" rx="3" fill="none" stroke="#9c7420" stroke-width="1.5"/><text x="381" y="52" fill="#1c1a17">p5</text>
+  <rect x="412" y="30" width="50" height="34" rx="3" fill="none" stroke="#9c7420" stroke-width="1.5"/><text x="437" y="52" fill="#1c1a17">p4</text>
+  <rect x="300" y="90" width="50" height="34" rx="3" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5"/><text x="325" y="112" fill="#1c1a17">p7</text>
+  <rect x="356" y="90" width="50" height="34" rx="3" fill="none" stroke="#9c7420" stroke-width="1.5"/><text x="381" y="112" fill="#1c1a17">p6</text>
+  <rect x="412" y="90" width="50" height="34" rx="3" fill="none" stroke="#9c7420" stroke-width="1.5"/><text x="437" y="112" fill="#1c1a17">p5</text>
+  <rect x="468" y="90" width="50" height="34" rx="3" fill="none" stroke="#9c7420" stroke-width="1.5"/><text x="493" y="112" fill="#1c1a17">p4</text>
+  <rect x="524" y="90" width="50" height="34" rx="3" fill="none" stroke="#9c7420" stroke-width="1.5"/><text x="549" y="112" fill="#1c1a17">p3</text>
+  <rect x="580" y="90" width="50" height="34" rx="3" fill="none" stroke="#9c7420" stroke-width="1.5"/><text x="605" y="112" fill="#1c1a17">p2</text>
+  <rect x="636" y="90" width="50" height="34" rx="3" fill="none" stroke="#9c7420" stroke-width="1.5"/><text x="661" y="112" fill="#1c1a17">p1</text>
+  <rect x="468" y="150" width="50" height="34" rx="3" fill="#e7cf94" stroke="#9c7420" stroke-width="2.5"/><text x="493" y="172" fill="#1c1a17">p4</text>
+  <rect x="524" y="150" width="50" height="34" rx="3" fill="none" stroke="#9c7420" stroke-width="1.5"/><text x="549" y="172" fill="#1c1a17">p3</text>
+  <rect x="580" y="150" width="50" height="34" rx="3" fill="none" stroke="#9c7420" stroke-width="1.5"/><text x="605" y="172" fill="#1c1a17">p2</text>
+  <text x="640" y="172" text-anchor="start" font-size="12" fill="#9c7420">p4 again</text>
+  <rect x="524" y="210" width="50" height="34" rx="3" fill="none" stroke="#9c7420" stroke-width="1.5"/><text x="549" y="232" fill="#1c1a17">p3</text>
+  <rect x="580" y="210" width="50" height="34" rx="3" fill="none" stroke="#9c7420" stroke-width="1.5"/><text x="605" y="232" fill="#1c1a17">p2</text>
+  <rect x="636" y="210" width="50" height="34" rx="3" fill="none" stroke="#9c7420" stroke-width="1.5"/><text x="661" y="232" fill="#1c1a17">p1</text>
+  <text x="325" y="140" font-size="12" fill="#6b665c">new</text>
+</svg>

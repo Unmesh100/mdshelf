@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="350" viewBox="0 0 740 350" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="middle">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#7a2340" stroke-width="1.6"/></marker>
+    <marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#6b665c" stroke-width="1.6"/></marker>
+  </defs>
+  <rect width="740" height="350" fill="#f7f4ec"/>
+  <text x="30" y="26" fill="#6b665c" font-size="13" text-anchor="start">two copies</text>
+  <rect x="30" y="66" width="110" height="40" rx="4" fill="none" stroke="#7a2340" stroke-width="1.5"/><text x="85" y="91" fill="#1c1a17">events</text>
+  <rect x="200" y="40" width="180" height="36" rx="4" fill="none" stroke="#7a2340" stroke-width="1.5"/><text x="290" y="63" fill="#1c1a17">nightly report</text>
+  <rect x="200" y="100" width="180" height="36" rx="4" fill="none" stroke="#7a2340" stroke-width="1.5"/><text x="290" y="123" fill="#1c1a17">service code</text>
+  <rect x="450" y="40" width="140" height="36" rx="4" fill="none" stroke="#7a2340" stroke-width="1.5"/><text x="520" y="63" fill="#1c1a17">training</text>
+  <rect x="450" y="100" width="140" height="36" rx="4" fill="none" stroke="#7a2340" stroke-width="1.5"/><text x="520" y="123" fill="#1c1a17">live model</text>
+  <path d="M140 80L196 62" fill="none" stroke="#7a2340" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M140 92L196 112" fill="none" stroke="#7a2340" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M380 58H446" fill="none" stroke="#7a2340" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M380 118H446" fill="none" stroke="#7a2340" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M598 58H608V118H598" fill="none" stroke="#7a2340" stroke-width="1.5"/>
+  <text x="618" y="84" fill="#7a2340" font-size="13" text-anchor="start">values</text>
+  <text x="618" y="102" fill="#7a2340" font-size="13" text-anchor="start">disagree</text>
+  <path d="M20 160H720" fill="none" stroke="#8a8478" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="30" y="186" fill="#6b665c" font-size="13" text-anchor="start">one definition</text>
+  <rect x="30" y="240" width="110" height="40" rx="4" fill="none" stroke="#7a2340" stroke-width="1.5"/><text x="85" y="265" fill="#1c1a17">events</text>
+  <rect x="190" y="236" width="210" height="48" rx="4" fill="#f1e1e6" stroke="#7a2340" stroke-width="1.5"/>
+  <text x="295" y="256" fill="#1c1a17">feature definitions</text><text x="295" y="274" fill="#6b665c" font-size="12">one copy</text>
+  <rect x="460" y="200" width="260" height="40" rx="4" fill="none" stroke="#7a2340" stroke-width="1.5"/><text x="590" y="225" fill="#1c1a17" font-size="13">training, as of each moment</text>
+  <rect x="460" y="290" width="260" height="40" rx="4" fill="none" stroke="#7a2340" stroke-width="1.5"/><text x="590" y="315" fill="#1c1a17" font-size="13">live service, now</text>
+  <path d="M140 260H186" fill="none" stroke="#7a2340" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M400 250L456 224" fill="none" stroke="#7a2340" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M400 270L456 304" fill="none" stroke="#7a2340" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M650 290V244" fill="none" stroke="#6b665c" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#m)"/>
+  <text x="640" y="270" fill="#6b665c" font-size="12" text-anchor="end">log of what was served</text>
+</svg>

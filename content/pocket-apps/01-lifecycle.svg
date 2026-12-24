@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="270" viewBox="0 0 720 270" font-family="ui-monospace, Menlo, monospace" font-size="15" text-anchor="middle">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#9c7420" stroke-width="1.6"/></marker></defs>
+  <rect width="720" height="270" fill="#f7f4ec"/>
+  <rect x="20" y="120" width="130" height="46" rx="23" fill="none" stroke="#9c7420" stroke-width="1.5"/><text x="85" y="148" fill="#1c1a17">not running</text>
+  <rect x="210" y="120" width="110" height="46" rx="23" fill="none" stroke="#9c7420" stroke-width="1.5"/><text x="265" y="148" fill="#1c1a17">active</text>
+  <rect x="210" y="20" width="110" height="46" rx="23" fill="none" stroke="#9c7420" stroke-width="1.5"/><text x="265" y="48" fill="#1c1a17">inactive</text>
+  <rect x="390" y="120" width="130" height="46" rx="23" fill="none" stroke="#9c7420" stroke-width="1.5"/><text x="455" y="148" fill="#1c1a17">background</text>
+  <rect x="580" y="120" width="120" height="46" rx="23" fill="none" stroke="#9c7420" stroke-width="1.5"/><text x="640" y="148" fill="#1c1a17">suspended</text>
+  <path d="M150 136H206" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="180" y="127" fill="#6b665c" font-size="12">launch</text>
+  <path d="M255 120V70" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M275 66V116" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="246" y="98" text-anchor="end" fill="#6b665c" font-size="12">call, alert</text>
+  <path d="M320 136H386" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="353" y="127" fill="#6b665c" font-size="12">leaves</text>
+  <text x="353" y="106" fill="#9c7420" font-size="12">save by here</text>
+  <path d="M390 154H324" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="357" y="172" fill="#6b665c" font-size="12">returns</text>
+  <path d="M520 143H576" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="548" y="135" fill="#6b665c" font-size="12">seconds</text>
+  <path d="M620 166C600 205 290 205 275 170" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="455" y="215" fill="#6b665c" font-size="12">reopened</text>
+  <path d="M660 166C660 262 85 262 85 170" fill="none" stroke="#9c7420" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#a)"/>
+  <text x="372" y="260" fill="#1c1a17" font-size="12">memory needed: removed without warning</text>
+</svg>

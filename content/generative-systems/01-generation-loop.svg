@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="350" viewBox="0 0 720 350" font-family="ui-monospace, Menlo, monospace" font-size="15" text-anchor="middle">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#46337f" stroke-width="1.6"/></marker></defs>
+  <rect width="720" height="350" fill="#f7f4ec"/>
+  <rect x="30" y="40" width="120" height="50" rx="4" fill="none" stroke="#46337f" stroke-width="1.5"/><text x="90.0" y="70.0" fill="#1c1a17">text so far</text>
+  <rect x="210" y="40" width="120" height="50" rx="4" fill="none" stroke="#46337f" stroke-width="1.5"/><text x="270.0" y="70.0" fill="#1c1a17">model</text>
+  <rect x="390" y="40" width="120" height="50" rx="4" fill="none" stroke="#46337f" stroke-width="1.5"/><text x="450.0" y="70.0" fill="#1c1a17">scores</text>
+  <rect x="570" y="40" width="120" height="50" rx="4" fill="none" stroke="#46337f" stroke-width="1.5"/><text x="630.0" y="70.0" fill="#1c1a17">odds</text>
+  <path d="M150 65H206" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M330 65H386" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M510 65H566" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="622" y="116" fill="#6b665c" font-size="12" text-anchor="end">softmax, temperature, top-p</text>
+  <rect x="570" y="160" width="120" height="50" rx="4" fill="none" stroke="#46337f" stroke-width="1.5"/><text x="630.0" y="190.0" fill="#1c1a17">pick one</text>
+  <path d="M630 90V156" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="642" y="128" fill="#6b665c" font-size="12" text-anchor="start">draw</text>
+  <path d="M570 185H90V94" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="330" y="177" fill="#6b665c" font-size="12">add the token to the text and go again</text>
+  <rect x="570" y="280" width="120" height="50" rx="4" fill="none" stroke="#46337f" stroke-width="1.5"/><text x="630.0" y="310.0" fill="#1c1a17">answer</text>
+  <path d="M630 210V276" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="620" y="248" fill="#6b665c" font-size="12" text-anchor="end">stop token, stop sequence or length limit</text>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="310" viewBox="0 0 720 310" font-family="ui-monospace, Menlo, monospace" font-size="13" text-anchor="middle">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#9c7420" stroke-width="1.6"/></marker></defs>
+  <rect width="720" height="310" fill="#f7f4ec"/>
+  <rect x="120" y="20" width="100" height="36" rx="4" fill="none" stroke="#9c7420" stroke-width="1.5"/><text x="170" y="43" font-size="14" fill="#1c1a17">phone</text>
+  <rect x="460" y="20" width="120" height="36" rx="4" fill="none" stroke="#9c7420" stroke-width="1.5"/><text x="520" y="43" font-size="14" fill="#1c1a17">box office</text>
+  <path d="M170 56V300M520 56V300" fill="none" stroke="#8a8478" stroke-width="1" stroke-dasharray="4 4"/>
+  <path d="M170 90H516" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="345" y="83" fill="#1c1a17">buy F12, key k1</text>
+  <rect x="530" y="100" width="170" height="26" rx="3" fill="#efe4c8" stroke="#9c7420" stroke-width="1"/><text x="615" y="118" font-size="12" fill="#1c1a17">sells ticket 1</text>
+  <path d="M520 150H310" fill="none" stroke="#9c7420" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <path d="M294 144L306 156M306 144L294 156" fill="none" stroke="#9c7420" stroke-width="2"/>
+  <text x="415" y="143" fill="#6b665c" font-size="12">answer lost</text>
+  <rect x="20" y="172" width="140" height="26" rx="3" fill="#efe4c8" stroke="#9c7420" stroke-width="1"/><text x="90" y="190" font-size="12" fill="#1c1a17">times out, waits</text>
+  <path d="M170 220H516" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="345" y="213" fill="#1c1a17">buy F12, key k1 (again)</text>
+  <rect x="530" y="230" width="170" height="26" rx="3" fill="#efe4c8" stroke="#9c7420" stroke-width="1"/><text x="615" y="248" font-size="12" fill="#1c1a17">k1 seen: same answer</text>
+  <path d="M520 280H174" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="345" y="273" fill="#1c1a17">ticket 1, seat F12</text>
+</svg>

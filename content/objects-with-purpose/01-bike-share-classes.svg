@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="470" viewBox="0 0 740 470" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="middle">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#bf4f1f" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+  <rect width="740" height="470" fill="#f7f4ec"/>
+  <rect x="270" y="16" width="200" height="74" rx="6" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+  <rect x="270" y="16" width="200" height="28" rx="6" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="370.0" y="35" fill="#1c1a17" font-size="14" font-weight="bold">BikeShare</text>
+  <text x="280" y="62" fill="#1c1a17" font-size="13" text-anchor="start">unlock(...)</text>
+  <text x="280" y="80" fill="#1c1a17" font-size="13" text-anchor="start">return_bike(...)</text>
+  <rect x="20" y="150" width="210" height="110" rx="6" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+  <rect x="20" y="150" width="210" height="28" rx="6" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="125.0" y="169" fill="#1c1a17" font-size="14" font-weight="bold">Member</text>
+  <text x="30" y="196" fill="#1c1a17" font-size="13" text-anchor="start">check_may_start()</text>
+  <text x="30" y="214" fill="#1c1a17" font-size="13" text-anchor="start">start(hire)</text>
+  <text x="30" y="232" fill="#1c1a17" font-size="13" text-anchor="start">finish(charge)</text>
+  <text x="30" y="250" fill="#1c1a17" font-size="13" text-anchor="start">pay(amount)</text>
+  <rect x="265" y="150" width="210" height="110" rx="6" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+  <rect x="265" y="150" width="210" height="28" rx="6" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="370.0" y="169" fill="#1c1a17" font-size="14" font-weight="bold">Station</text>
+  <text x="275" y="196" fill="#1c1a17" font-size="13" text-anchor="start">release_bike()</text>
+  <text x="275" y="214" fill="#1c1a17" font-size="13" text-anchor="start">take_back(bike)</text>
+  <text x="275" y="232" fill="#1c1a17" font-size="13" text-anchor="start">is_full()</text>
+  <text x="275" y="250" fill="#1c1a17" font-size="13" text-anchor="start">bikes_ready()</text>
+  <rect x="540" y="150" width="180" height="56" rx="6" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+  <rect x="540" y="150" width="180" height="28" rx="6" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="630.0" y="169" fill="#1c1a17" font-size="14" font-weight="bold">Tariff</text>
+  <text x="550" y="196" fill="#1c1a17" font-size="13" text-anchor="start">price(minutes)</text>
+  <rect x="20" y="350" width="140" height="74" rx="6" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+  <rect x="20" y="350" width="140" height="28" rx="6" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="90.0" y="369" fill="#1c1a17" font-size="14" font-weight="bold">Ride</text>
+  <text x="30" y="396" fill="#1c1a17" font-size="13" text-anchor="start">end(now)</text>
+  <text x="30" y="414" fill="#1c1a17" font-size="13" text-anchor="start">minutes()</text>
+  <rect x="190" y="350" width="160" height="74" rx="6" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+  <rect x="190" y="350" width="160" height="28" rx="6" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="270.0" y="369" fill="#1c1a17" font-size="14" font-weight="bold">Hire</text>
+  <text x="200" y="396" fill="#1c1a17" font-size="13" text-anchor="start">grant_grace()</text>
+  <text x="200" y="414" fill="#1c1a17" font-size="13" text-anchor="start">finish(now)</text>
+  <rect x="400" y="350" width="145" height="92" rx="6" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+  <rect x="400" y="350" width="145" height="28" rx="6" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="472.5" y="369" fill="#1c1a17" font-size="14" font-weight="bold">Bike</text>
+  <text x="410" y="396" fill="#1c1a17" font-size="13" text-anchor="start">report_fault()</text>
+  <text x="410" y="414" fill="#1c1a17" font-size="13" text-anchor="start">repair()</text>
+  <text x="410" y="432" fill="#1c1a17" font-size="13" text-anchor="start">is_rideable()</text>
+  <rect x="595" y="350" width="135" height="92" rx="6" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+  <rect x="595" y="350" width="135" height="28" rx="6" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="662.5" y="369" fill="#1c1a17" font-size="14" font-weight="bold">Dock</text>
+  <text x="605" y="396" fill="#1c1a17" font-size="13" text-anchor="start">lock(bike)</text>
+  <text x="605" y="414" fill="#1c1a17" font-size="13" text-anchor="start">release()</text>
+  <text x="605" y="432" fill="#1c1a17" font-size="13" text-anchor="start">is_empty()</text>
+  <path d="M300 90L160 148" fill="none" stroke="#bf4f1f" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M370 90L370 148" fill="none" stroke="#bf4f1f" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M440 90L600 148" fill="none" stroke="#bf4f1f" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M150 260L250 348" fill="none" stroke="#bf4f1f" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="222" y="306" fill="#8a8478" font-size="12" text-anchor="start">0..1</text>
+  <path d="M190 380L162 380" fill="none" stroke="#bf4f1f" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="176" y="372" fill="#8a8478" font-size="12">1</text>
+  <path d="M350 380L398 380" fill="none" stroke="#bf4f1f" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="374" y="372" fill="#8a8478" font-size="12">1</text>
+  <path d="M595 380L547 380" fill="none" stroke="#bf4f1f" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="571" y="372" fill="#8a8478" font-size="12">0..1</text>
+  <path d="M440 260L650 348" fill="none" stroke="#bf4f1f" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="565" y="300" fill="#8a8478" font-size="12" text-anchor="start">1..*</text>
+  <text x="370" y="458" fill="#8a8478" font-size="12">arrows point from the holder to what it holds</text>
+</svg>

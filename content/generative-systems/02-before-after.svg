@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="285" viewBox="0 0 720 285" font-family="ui-monospace, Menlo, monospace" font-size="15" text-anchor="middle">
+  <rect width="720" height="285" fill="#f7f4ec"/>
+  <text x="430" y="30" fill="#1c1a17" font-size="14">version 4</text>
+  <text x="340" y="58" fill="#6b665c" font-size="13">pass</text>
+  <text x="520" y="58" fill="#6b665c" font-size="13">fail</text>
+  <text x="110" y="155" fill="#1c1a17" font-size="14">version 3</text>
+  <text x="232" y="115" fill="#6b665c" font-size="13" text-anchor="end">pass</text>
+  <text x="232" y="195" fill="#6b665c" font-size="13" text-anchor="end">fail</text>
+  <text x="660" y="58" fill="#6b665c" font-size="13">total</text>
+  <rect x="250" y="70" width="180" height="80" fill="none" stroke="#46337f" stroke-width="1.5"/>
+  <text x="340.0" y="108" fill="#1c1a17" font-size="22">31</text>
+  <text x="340.0" y="130" fill="#6b665c" font-size="12">still passing</text>
+  <rect x="430" y="70" width="180" height="80" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/>
+  <text x="520.0" y="108" fill="#1c1a17" font-size="22">2</text>
+  <text x="520.0" y="130" fill="#6b665c" font-size="12">broken</text>
+  <rect x="250" y="150" width="180" height="80" fill="none" stroke="#46337f" stroke-width="1.5"/>
+  <text x="340.0" y="188" fill="#1c1a17" font-size="22">5</text>
+  <text x="340.0" y="210" fill="#6b665c" font-size="12">fixed</text>
+  <rect x="430" y="150" width="180" height="80" fill="none" stroke="#46337f" stroke-width="1.5"/>
+  <text x="520.0" y="188" fill="#1c1a17" font-size="22">2</text>
+  <text x="520.0" y="210" fill="#6b665c" font-size="12">still failing</text>
+  <text x="660" y="115" fill="#1c1a17" font-size="14">33</text>
+  <text x="660" y="195" fill="#1c1a17" font-size="14">7</text>
+  <text x="232" y="262" fill="#6b665c" font-size="13" text-anchor="end">total</text>
+  <text x="340" y="262" fill="#1c1a17" font-size="14">36</text>
+  <text x="520" y="262" fill="#1c1a17" font-size="14">4</text>
+</svg>

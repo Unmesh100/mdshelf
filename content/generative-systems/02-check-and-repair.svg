@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="240" viewBox="0 0 720 240" font-family="ui-monospace, Menlo, monospace" font-size="15" text-anchor="middle">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#46337f" stroke-width="1.6"/></marker></defs>
+  <rect width="720" height="240" fill="#f7f4ec"/>
+  <rect x="20" y="40" width="110" height="50" rx="4" fill="none" stroke="#46337f" stroke-width="1.5"/><text x="75.0" y="70.0" fill="#1c1a17">reply</text>
+  <rect x="162" y="40" width="110" height="50" rx="4" fill="none" stroke="#46337f" stroke-width="1.5"/><text x="217.0" y="70.0" fill="#1c1a17">syntax</text>
+  <rect x="304" y="40" width="110" height="50" rx="4" fill="none" stroke="#46337f" stroke-width="1.5"/><text x="359.0" y="70.0" fill="#1c1a17">shape</text>
+  <rect x="446" y="40" width="110" height="50" rx="4" fill="none" stroke="#46337f" stroke-width="1.5"/><text x="501.0" y="70.0" fill="#1c1a17">rules</text>
+  <rect x="588" y="40" width="110" height="50" rx="4" fill="none" stroke="#46337f" stroke-width="1.5"/><text x="643.0" y="70.0" fill="#1c1a17">accept</text>
+  <path d="M130 65H158" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M272 65H300" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M414 65H442" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M556 65H584" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="144" y="30" fill="#6b665c" font-size="12">ok</text>
+  <text x="286" y="30" fill="#6b665c" font-size="12">ok</text>
+  <text x="428" y="30" fill="#6b665c" font-size="12">ok</text>
+  <text x="570" y="30" fill="#6b665c" font-size="12">ok</text>
+  <rect x="289" y="170" width="140" height="50" rx="4" fill="none" stroke="#46337f" stroke-width="1.5"/><text x="359.0" y="200.0" fill="#1c1a17">problems</text>
+  <path d="M217 90L326 166" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M359 90V166" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M501 90L392 166" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="250" y="140" fill="#6b665c" font-size="12">fail</text>
+  <text x="372" y="140" fill="#6b665c" font-size="12" text-anchor="start">fail</text>
+  <text x="470" y="140" fill="#6b665c" font-size="12">fail</text>
+  <rect x="20" y="170" width="110" height="50" rx="4" fill="none" stroke="#46337f" stroke-width="1.5"/><text x="75.0" y="200.0" fill="#1c1a17">ask again</text>
+  <path d="M289 195H134" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="211" y="186" fill="#6b665c" font-size="12">send them back</text>
+  <path d="M75 170V94" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="86" y="136" fill="#6b665c" font-size="12" text-anchor="start">at most twice</text>
+  <rect x="560" y="170" width="140" height="50" rx="4" fill="none" stroke="#46337f" stroke-width="1.5"/><text x="630.0" y="200.0" fill="#1c1a17">a person</text>
+  <path d="M429 195H556" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="492" y="186" fill="#6b665c" font-size="12">limit reached</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="260" viewBox="0 0 720 260" font-family="ui-monospace, Menlo, monospace" font-size="15" text-anchor="middle">
+  <rect width="720" height="260" fill="#f7f4ec"/>
+  <rect x="80" y="120" width="90.0" height="44" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/>
+  <text x="125.00" y="147" fill="#1c1a17" font-size="13">1,200</text>
+  <rect x="170.0" y="120" width="180.0" height="44" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/>
+  <text x="260.00" y="147" fill="#1c1a17" font-size="13">2,400</text>
+  <rect x="350.0" y="120" width="97.5" height="44" fill="none" stroke="#46337f" stroke-width="1.5"/>
+  <text x="398.75" y="147" fill="#1c1a17" font-size="13">1,300</text>
+  <rect x="447.5" y="120" width="45.0" height="44" fill="none" stroke="#46337f" stroke-width="1.5"/>
+  <text x="470.00" y="147" fill="#1c1a17" font-size="13">600</text>
+  <rect x="492.5" y="120" width="60.0" height="44" fill="none" stroke="#46337f" stroke-width="1.5"/>
+  <text x="522.50" y="147" fill="#1c1a17" font-size="13">800</text>
+  <rect x="552.5" y="120" width="26.25" height="44" fill="none" stroke="#46337f" stroke-width="1.5"/>
+  <text x="565.62" y="147" fill="#1c1a17" font-size="11">350</text>
+  <rect x="578.75" y="120" width="26.25" height="44" fill="none" stroke="#8a8478" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <rect x="605.0" y="120" width="75.0" height="44" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/>
+  <text x="642.50" y="147" fill="#1c1a17" font-size="13">1,000</text>
+  <path d="M80 104V96H680V104" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="380" y="88" fill="#1c1a17" font-size="13">8,000-token window</text>
+  <rect x="80" y="34" width="67.5" height="32" fill="none" stroke="#8a8478" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <text x="113.75" y="55" fill="#6b665c" font-size="12">900</text>
+  <rect x="147.5" y="34" width="33.75" height="32" fill="none" stroke="#8a8478" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <text x="164.375" y="55" fill="#6b665c" font-size="12">450</text>
+  <text x="196" y="55" fill="#6b665c" font-size="12" text-anchor="start">two oldest turns, dropped</text>
+  <text x="125.0" y="186" fill="#1c1a17" font-size="12">instructions</text>
+  <text x="260.0" y="186" fill="#1c1a17" font-size="12">passages</text>
+  <text x="464.4" y="186" fill="#1c1a17" font-size="12">newest four turns</text>
+  <text x="643.0" y="186" fill="#1c1a17" font-size="12">answer</text>
+  <text x="592.6" y="206" fill="#6b665c" font-size="12">350 free</text>
+  <path d="M350 216V222H605V216" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="477.5" y="240" fill="#6b665c" font-size="12">history budget 3,400</text>
+</svg>

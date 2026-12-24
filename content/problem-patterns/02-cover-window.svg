@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="232" viewBox="0 0 760 232" font-family="ui-monospace, Menlo, monospace" font-size="15" text-anchor="middle">
+  <rect width="760" height="232" fill="#f7f4ec"/>
+  <rect x="29" y="62" width="78" height="44" fill="none" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="68" y="89" fill="#8a8478" font-size="13">coot</text>
+  <text x="68" y="124" fill="#6b665c" font-size="12">0</text>
+  <rect x="107" y="62" width="78" height="44" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="146" y="89" fill="#1c1a17" font-size="13">heron</text>
+  <text x="146" y="124" fill="#6b665c" font-size="12">1</text>
+  <rect x="185" y="62" width="78" height="44" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="224" y="89" fill="#8a8478" font-size="13">duck</text>
+  <text x="224" y="124" fill="#6b665c" font-size="12">2</text>
+  <rect x="263" y="62" width="78" height="44" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="302" y="89" fill="#1c1a17" font-size="13">kite</text>
+  <text x="302" y="124" fill="#6b665c" font-size="12">3</text>
+  <rect x="341" y="62" width="78" height="44" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="380" y="89" fill="#1c1a17" font-size="13">heron</text>
+  <text x="380" y="124" fill="#6b665c" font-size="12">4</text>
+  <rect x="419" y="62" width="78" height="44" fill="none" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="458" y="89" fill="#8a8478" font-size="13">coot</text>
+  <text x="458" y="124" fill="#6b665c" font-size="12">5</text>
+  <rect x="497" y="62" width="78" height="44" fill="none" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="536" y="89" fill="#8a8478" font-size="13">duck</text>
+  <text x="536" y="124" fill="#6b665c" font-size="12">6</text>
+  <rect x="575" y="62" width="78" height="44" fill="none" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="614" y="89" fill="#1c1a17" font-size="13">heron</text>
+  <text x="614" y="124" fill="#6b665c" font-size="12">7</text>
+  <rect x="653" y="62" width="78" height="44" fill="none" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="692" y="89" fill="#1c1a17" font-size="13">kite</text>
+  <text x="692" y="124" fill="#6b665c" font-size="12">8</text>
+  <path d="M110 54v-10H416v10" fill="none" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="263" y="36" fill="#2a43c4" font-size="13">shortest: minutes 1-4, length 4</text>
+  <path d="M266 146v10H650v-10" fill="none" stroke="#8a8478" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text x="458" y="174" fill="#6b665c" font-size="13">minutes 3-7: also valid, length 5</text>
+  <path d="M344 184v10H728v-10" fill="none" stroke="#8a8478" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text x="536" y="212" fill="#6b665c" font-size="13">minutes 4-8: also valid, length 5</text>
+</svg>

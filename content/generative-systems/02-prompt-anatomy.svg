@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="310" viewBox="0 0 720 310" font-family="ui-monospace, Menlo, monospace" font-size="15" text-anchor="middle">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#46337f" stroke-width="1.6"/></marker></defs>
+  <rect width="720" height="310" fill="#f7f4ec"/>
+  <text x="78" y="57" fill="#1c1a17" font-size="13">instructions</text>
+  <rect x="150" y="30" width="390" height="44" rx="4" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/><text x="345.0" y="57.0" fill="#1c1a17" font-size="14">job · reader · rules with reasons · shape</text>
+  <text x="78" y="111" fill="#1c1a17" font-size="13">examples</text>
+  <rect x="150" y="84" width="390" height="44" rx="4" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/><text x="345.0" y="111.0" fill="#1c1a17" font-size="14">two or three varied examples</text>
+  <text x="78" y="165" fill="#1c1a17" font-size="13">material</text>
+  <rect x="150" y="138" width="390" height="44" rx="4" fill="none" stroke="#46337f" stroke-width="1.5"/><text x="345.0" y="165.0" fill="#1c1a17" font-size="14">&lt;menu&gt; today's menu &lt;/menu&gt;</text>
+  <text x="78" y="219" fill="#1c1a17" font-size="13">input</text>
+  <rect x="150" y="192" width="390" height="44" rx="4" fill="none" stroke="#46337f" stroke-width="1.5"/><text x="345.0" y="219.0" fill="#1c1a17" font-size="14">&lt;message&gt; two teas and a scone &lt;/message&gt;</text>
+  <path d="M556 30h8V128h-8" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="574" y="83" fill="#6b665c" font-size="12" text-anchor="start">same every request</text>
+  <path d="M556 138h8V182h-8" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="574" y="165" fill="#6b665c" font-size="12" text-anchor="start">changes daily</text>
+  <path d="M556 192h8V236h-8" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="574" y="219" fill="#6b665c" font-size="12" text-anchor="start">changes every time</text>
+  <path d="M345 242V270" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="345" y="292" fill="#1c1a17" font-size="13">the model starts writing here</text>
+</svg>

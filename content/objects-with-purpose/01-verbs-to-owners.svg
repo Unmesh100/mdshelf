@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="404" viewBox="0 0 720 404" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="middle">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#bf4f1f" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+  <rect width="720" height="404" fill="#f7f4ec"/>
+  <text x="170" y="36" fill="#8a8478" font-size="13">verb in the script</text>
+  <text x="570" y="36" fill="#8a8478" font-size="13">owner: has the information</text>
+  <rect x="40" y="60" width="260" height="32" rx="6" fill="none" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="170" y="81" fill="#1c1a17" font-size="14">release a bike</text>
+  <rect x="40" y="104" width="260" height="32" rx="6" fill="none" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="170" y="125" fill="#1c1a17" font-size="14">check the member may ride</text>
+  <rect x="40" y="148" width="260" height="32" rx="6" fill="none" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="170" y="169" fill="#1c1a17" font-size="14">add to the balance</text>
+  <rect x="40" y="192" width="260" height="32" rx="6" fill="none" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="170" y="213" fill="#1c1a17" font-size="14">begin and end the ride</text>
+  <rect x="40" y="236" width="260" height="32" rx="6" fill="none" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="170" y="257" fill="#1c1a17" font-size="14">give grace, once</text>
+  <rect x="40" y="280" width="260" height="32" rx="6" fill="none" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="170" y="301" fill="#1c1a17" font-size="14">work out a price</text>
+  <rect x="40" y="324" width="260" height="32" rx="6" fill="none" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="170" y="345" fill="#1c1a17" font-size="14">keep a faulty bike docked</text>
+  <rect x="490" y="60.0" width="160" height="32" rx="6" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="570" y="81.0" fill="#1c1a17" font-size="14" font-weight="bold">Station</text>
+  <rect x="490" y="126.0" width="160" height="32" rx="6" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="570" y="147.0" fill="#1c1a17" font-size="14" font-weight="bold">Member</text>
+  <rect x="490" y="192.0" width="160" height="32" rx="6" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="570" y="213.0" fill="#1c1a17" font-size="14" font-weight="bold">Ride</text>
+  <rect x="490" y="236.0" width="160" height="32" rx="6" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="570" y="257.0" fill="#1c1a17" font-size="14" font-weight="bold">Hire</text>
+  <rect x="490" y="280.0" width="160" height="32" rx="6" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="570" y="301.0" fill="#1c1a17" font-size="14" font-weight="bold">Tariff</text>
+  <rect x="490" y="324.0" width="160" height="32" rx="6" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="570" y="345.0" fill="#1c1a17" font-size="14" font-weight="bold">Bike</text>
+  <path d="M302 76L486 76.0" fill="none" stroke="#bf4f1f" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M302 120L486 142.0" fill="none" stroke="#bf4f1f" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M302 164L486 142.0" fill="none" stroke="#bf4f1f" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M302 208L486 208.0" fill="none" stroke="#bf4f1f" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M302 252L486 252.0" fill="none" stroke="#bf4f1f" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M302 296L486 296.0" fill="none" stroke="#bf4f1f" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M302 340L486 340.0" fill="none" stroke="#bf4f1f" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="360" y="388" fill="#bf4f1f" font-size="13">who has the information needed to do this?</text>
+</svg>
