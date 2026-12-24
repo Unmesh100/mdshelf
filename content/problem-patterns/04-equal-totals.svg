@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="336" viewBox="0 0 760 336" font-family="ui-monospace, Menlo, monospace" font-size="15" text-anchor="middle">
+  <rect width="760" height="336" fill="#f7f4ec"/>
+  <text x="70" y="62" fill="#6b665c" font-size="13">change</text>
+  <text x="70" y="138" fill="#6b665c" font-size="13">total</text>
+  <rect x="156" y="36" width="56" height="40" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="184" y="62" fill="#1c1a17">+2</text>
+  <rect x="220" y="36" width="56" height="40" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="248" y="62" fill="#1c1a17">+1</text>
+  <rect x="284" y="36" width="56" height="40" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="312" y="62" fill="#1c1a17">-3</text>
+  <rect x="348" y="36" width="56" height="40" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="376" y="62" fill="#1c1a17">+4</text>
+  <rect x="412" y="36" width="56" height="40" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="440" y="62" fill="#1c1a17">-2</text>
+  <rect x="476" y="36" width="56" height="40" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="504" y="62" fill="#1c1a17">+1</text>
+  <rect x="540" y="36" width="56" height="40" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="568" y="62" fill="#1c1a17">+1</text>
+  <rect x="604" y="36" width="56" height="40" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="632" y="62" fill="#1c1a17">-1</text>
+  <rect x="124" y="112" width="56" height="40" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="152" y="138" fill="#1c1a17">0</text>
+  <text x="152" y="104" fill="#6b665c" font-size="11">P0</text>
+  <rect x="188" y="112" width="56" height="40" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="216" y="138" fill="#1c1a17">2</text>
+  <text x="216" y="104" fill="#6b665c" font-size="11">P1</text>
+  <rect x="252" y="112" width="56" height="40" fill="#ebe6da" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="280" y="138" fill="#8a8478">3</text>
+  <text x="280" y="104" fill="#6b665c" font-size="11">P2</text>
+  <rect x="316" y="112" width="56" height="40" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="344" y="138" fill="#1c1a17">0</text>
+  <text x="344" y="104" fill="#6b665c" font-size="11">P3</text>
+  <rect x="380" y="112" width="56" height="40" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="408" y="138" fill="#1c1a17">4</text>
+  <text x="408" y="104" fill="#6b665c" font-size="11">P4</text>
+  <rect x="444" y="112" width="56" height="40" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="472" y="138" fill="#1c1a17">2</text>
+  <text x="472" y="104" fill="#6b665c" font-size="11">P5</text>
+  <rect x="508" y="112" width="56" height="40" fill="#ebe6da" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="536" y="138" fill="#8a8478">3</text>
+  <text x="536" y="104" fill="#6b665c" font-size="11">P6</text>
+  <rect x="572" y="112" width="56" height="40" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="600" y="138" fill="#1c1a17">4</text>
+  <text x="600" y="104" fill="#6b665c" font-size="11">P7</text>
+  <rect x="636" y="112" width="56" height="40" fill="#ebe6da" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="664" y="138" fill="#8a8478">3</text>
+  <text x="664" y="104" fill="#6b665c" font-size="11">P8</text>
+  <path d="M152 156C152 196 216 196 216 156" fill="none" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="184" y="201" fill="#2a43c4" font-size="12">day 0</text>
+  <path d="M152 156C152 281 472 281 472 156" fill="none" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="312" y="265" fill="#2a43c4" font-size="12">days 0-4</text>
+  <path d="M216 156C216 239 408 239 408 156" fill="none" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="312" y="233" fill="#2a43c4" font-size="12">days 1-3</text>
+  <path d="M216 156C216 303 600 303 600 156" fill="none" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="408" y="281" fill="#2a43c4" font-size="12">days 1-6</text>
+  <path d="M344 156C344 217 472 217 472 156" fill="none" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="408" y="217" fill="#2a43c4" font-size="12">days 3-4</text>
+  <path d="M472 156C472 217 600 217 600 156" fill="none" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="536" y="217" fill="#2a43c4" font-size="12">days 5-6</text>
+  <text x="124" y="322" fill="#6b665c" font-size="12" text-anchor="start">grey: no earlier total is 2 lower, so no run ends there</text>
+</svg>

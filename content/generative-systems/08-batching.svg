@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="380" viewBox="0 0 720 380" font-family="ui-monospace, Menlo, monospace" font-size="15" text-anchor="middle">
+  <rect width="720" height="380" fill="#f7f4ec"/>
+  <text x="100" y="30" fill="#1c1a17" font-size="13" text-anchor="start">static: the next group waits for the slowest</text>
+  <text x="88" y="56" fill="#6b665c" font-size="12" text-anchor="end">slot 1</text>
+  <path d="M100 51.0H700" fill="none" stroke="#8a8478" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <text x="88" y="82" fill="#6b665c" font-size="12" text-anchor="end">slot 2</text>
+  <path d="M100 77.0H700" fill="none" stroke="#8a8478" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <text x="88" y="108" fill="#6b665c" font-size="12" text-anchor="end">slot 3</text>
+  <path d="M100 103.0H700" fill="none" stroke="#8a8478" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <text x="88" y="134" fill="#6b665c" font-size="12" text-anchor="end">slot 4</text>
+  <path d="M100 129.0H700" fill="none" stroke="#8a8478" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <rect x="100" y="40" width="43.6" height="22" rx="0" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/>
+  <text x="121.8" y="56" fill="#1c1a17" font-size="12">1</text>
+  <rect x="100" y="66" width="327.3" height="22" rx="0" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/>
+  <text x="263.6" y="82" fill="#1c1a17" font-size="12">2</text>
+  <rect x="100" y="92" width="65.5" height="22" rx="0" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/>
+  <text x="132.7" y="108" fill="#1c1a17" font-size="12">3</text>
+  <rect x="100" y="118" width="87.3" height="22" rx="0" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/>
+  <text x="143.6" y="134" fill="#1c1a17" font-size="12">4</text>
+  <rect x="427.3" y="40" width="272.7" height="22" rx="0" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/>
+  <text x="563.6" y="56" fill="#1c1a17" font-size="12">5</text>
+  <rect x="427.3" y="66" width="54.5" height="22" rx="0" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/>
+  <text x="454.5" y="82" fill="#1c1a17" font-size="12">6</text>
+  <rect x="427.3" y="92" width="130.9" height="22" rx="0" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/>
+  <text x="492.7" y="108" fill="#1c1a17" font-size="12">7</text>
+  <rect x="427.3" y="118" width="32.7" height="22" rx="0" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/>
+  <text x="443.6" y="134" fill="#1c1a17" font-size="12">8</text>
+  <path d="M700 36V144" fill="none" stroke="#46337f" stroke-width="1.5"/>
+  <text x="694" y="158" fill="#46337f" font-size="12" text-anchor="end">done at step 550</text>
+  <text x="100" y="190" fill="#1c1a17" font-size="13" text-anchor="start">continuous: a freed slot is filled at once</text>
+  <text x="88" y="216" fill="#6b665c" font-size="12" text-anchor="end">slot 1</text>
+  <path d="M100 211.0H427.3" fill="none" stroke="#8a8478" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <text x="88" y="242" fill="#6b665c" font-size="12" text-anchor="end">slot 2</text>
+  <path d="M100 237.0H427.3" fill="none" stroke="#8a8478" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <text x="88" y="268" fill="#6b665c" font-size="12" text-anchor="end">slot 3</text>
+  <path d="M100 263.0H427.3" fill="none" stroke="#8a8478" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <text x="88" y="294" fill="#6b665c" font-size="12" text-anchor="end">slot 4</text>
+  <path d="M100 289.0H427.3" fill="none" stroke="#8a8478" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <rect x="100" y="200" width="43.6" height="22" rx="0" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/>
+  <text x="121.8" y="216" fill="#1c1a17" font-size="12">1</text>
+  <rect x="100" y="226" width="327.3" height="22" rx="0" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/>
+  <text x="263.6" y="242" fill="#1c1a17" font-size="12">2</text>
+  <rect x="100" y="252" width="65.5" height="22" rx="0" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/>
+  <text x="132.7" y="268" fill="#1c1a17" font-size="12">3</text>
+  <rect x="100" y="278" width="87.3" height="22" rx="0" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/>
+  <text x="143.6" y="294" fill="#1c1a17" font-size="12">4</text>
+  <rect x="143.6" y="200" width="272.7" height="22" rx="0" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/>
+  <text x="280" y="216" fill="#1c1a17" font-size="12">5</text>
+  <rect x="165.5" y="252" width="54.5" height="22" rx="0" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/>
+  <text x="192.7" y="268" fill="#1c1a17" font-size="12">6</text>
+  <rect x="187.3" y="278" width="130.9" height="22" rx="0" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/>
+  <text x="252.7" y="294" fill="#1c1a17" font-size="12">7</text>
+  <rect x="220" y="252" width="32.7" height="22" rx="0" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/>
+  <text x="236.4" y="268" fill="#1c1a17" font-size="12">8</text>
+  <path d="M427.3 196V304" fill="none" stroke="#46337f" stroke-width="1.5"/>
+  <text x="421.3" y="318" fill="#46337f" font-size="12" text-anchor="end">done at step 300</text>
+  <path d="M100 330H700" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <path d="M100 330V335" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="100" y="349" fill="#6b665c" font-size="12">0</text>
+  <path d="M209.1 330V335" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="209.1" y="349" fill="#6b665c" font-size="12">100</text>
+  <path d="M318.2 330V335" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="318.2" y="349" fill="#6b665c" font-size="12">200</text>
+  <path d="M427.3 330V335" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="427.3" y="349" fill="#6b665c" font-size="12">300</text>
+  <path d="M536.4 330V335" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="536.4" y="349" fill="#6b665c" font-size="12">400</text>
+  <path d="M645.5 330V335" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="645.5" y="349" fill="#6b665c" font-size="12">500</text>
+  <text x="400" y="368" fill="#6b665c" font-size="12">steps of writing; each box is one request, numbered 1 to 8</text>
+</svg>

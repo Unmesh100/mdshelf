@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="270" viewBox="0 0 720 270" font-family="ui-monospace, Menlo, monospace" font-size="15" text-anchor="middle">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#46337f" stroke-width="1.6"/></marker></defs>
+  <rect width="720" height="270" fill="#f7f4ec"/>
+  <text x="20" y="85" fill="#6b665c" font-size="13" text-anchor="start">round 1</text>
+  <rect x="100" y="60" width="100" height="40" rx="4" fill="none" stroke="#46337f" stroke-width="1.5"/>
+  <text x="150" y="85" fill="#1c1a17" font-size="14">A: old</text>
+  <rect x="215" y="60" width="100" height="40" rx="4" fill="none" stroke="#46337f" stroke-width="1.5"/>
+  <text x="265" y="85" fill="#1c1a17" font-size="14">B: new</text>
+  <text x="20" y="165" fill="#6b665c" font-size="13" text-anchor="start">round 2</text>
+  <rect x="100" y="140" width="100" height="40" rx="4" fill="none" stroke="#46337f" stroke-width="1.5"/>
+  <text x="150" y="165" fill="#1c1a17" font-size="14">A: new</text>
+  <rect x="215" y="140" width="100" height="40" rx="4" fill="none" stroke="#46337f" stroke-width="1.5"/>
+  <text x="265" y="165" fill="#1c1a17" font-size="14">B: old</text>
+  <text x="20" y="225" fill="#6b665c" font-size="12" text-anchor="start">the judge answers A or B each round;</text>
+  <text x="20" y="243" fill="#6b665c" font-size="12" text-anchor="start">a win must survive the swap</text>
+  <path d="M330 120H392" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="590" y="42" fill="#6b665c" font-size="13">round 2 says</text>
+  <text x="530.0" y="68" fill="#1c1a17" font-size="14">A</text>
+  <text x="650.0" y="68" fill="#1c1a17" font-size="14">B</text>
+  <text x="425" y="149" fill="#6b665c" font-size="13">round 1</text>
+  <text x="425" y="167" fill="#6b665c" font-size="13">says</text>
+  <text x="455" y="122.5" fill="#1c1a17" font-size="14">A</text>
+  <text x="455" y="197.5" fill="#1c1a17" font-size="14">B</text>
+  <rect x="470" y="80" width="120" height="75" rx="0" fill="none" stroke="#46337f" stroke-width="1.5"/>
+  <text x="530.0" y="122.5" fill="#1c1a17" font-size="14">tie</text>
+  <rect x="590" y="80" width="120" height="75" rx="0" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/>
+  <text x="650.0" y="122.5" fill="#1c1a17" font-size="14">old wins</text>
+  <rect x="470" y="155" width="120" height="75" rx="0" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/>
+  <text x="530.0" y="197.5" fill="#1c1a17" font-size="14">new wins</text>
+  <rect x="590" y="155" width="120" height="75" rx="0" fill="none" stroke="#46337f" stroke-width="1.5"/>
+  <text x="650.0" y="197.5" fill="#1c1a17" font-size="14">tie</text>
+</svg>

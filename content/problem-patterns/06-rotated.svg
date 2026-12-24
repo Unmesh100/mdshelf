@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="340" viewBox="0 0 760 340" font-family="ui-monospace, Menlo, monospace" font-size="15" text-anchor="middle">
+  <rect width="760" height="340" fill="#f7f4ec"/>
+  <rect x="158" y="132.2" width="46" height="117.8" fill="#ebe6da" stroke="#8a8478" stroke-width="1.3"/>
+  <text x="181" y="126.2" fill="#1c1a17" font-size="12">1310</text>
+  <text x="181" y="268" fill="#6b665c" font-size="12">slot 0</text>
+  <text x="181" y="286" fill="#6b665c" font-size="12">no</text>
+  <rect x="220" y="109.4" width="46" height="140.6" fill="#ebe6da" stroke="#8a8478" stroke-width="1.3"/>
+  <text x="243" y="103.4" fill="#1c1a17" font-size="12">1370</text>
+  <text x="243" y="268" fill="#6b665c" font-size="12">slot 1</text>
+  <text x="243" y="286" fill="#6b665c" font-size="12">no</text>
+  <rect x="282" y="86.6" width="46" height="163.4" fill="#ebe6da" stroke="#8a8478" stroke-width="1.3"/>
+  <text x="305" y="80.6" fill="#1c1a17" font-size="12">1430</text>
+  <text x="305" y="268" fill="#6b665c" font-size="12">slot 2</text>
+  <text x="305" y="286" fill="#6b665c" font-size="12">no</text>
+  <rect x="344" y="63.8" width="46" height="186.2" fill="#ebe6da" stroke="#8a8478" stroke-width="1.3"/>
+  <text x="367" y="57.8" fill="#1c1a17" font-size="12">1490</text>
+  <text x="367" y="268" fill="#6b665c" font-size="12">slot 3</text>
+  <text x="367" y="286" fill="#6b665c" font-size="12">no</text>
+  <rect x="406" y="223.4" width="46" height="26.6" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.3"/>
+  <text x="429" y="217.4" fill="#1c1a17" font-size="12">1070</text>
+  <text x="429" y="268" fill="#6b665c" font-size="12">slot 4</text>
+  <text x="429" y="286" fill="#2a43c4" font-size="12">yes</text>
+  <rect x="468" y="200.6" width="46" height="49.4" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.3"/>
+  <text x="491" y="194.6" fill="#1c1a17" font-size="12">1130</text>
+  <text x="491" y="268" fill="#6b665c" font-size="12">slot 5</text>
+  <text x="491" y="286" fill="#2a43c4" font-size="12">yes</text>
+  <rect x="530" y="177.8" width="46" height="72.2" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.3"/>
+  <text x="553" y="171.8" fill="#1c1a17" font-size="12">1190</text>
+  <text x="553" y="268" fill="#6b665c" font-size="12">slot 6</text>
+  <text x="553" y="286" fill="#2a43c4" font-size="12">yes</text>
+  <rect x="592" y="155.0" width="46" height="95.0" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.3"/>
+  <text x="615" y="149.0" fill="#1c1a17" font-size="12">1250</text>
+  <text x="615" y="268" fill="#6b665c" font-size="12">slot 7</text>
+  <text x="615" y="286" fill="#2a43c4" font-size="12">yes</text>
+  <line x1="150" y1="155.0" x2="654" y2="155.0" stroke="#2a43c4" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <text x="658" y="159.0" fill="#2a43c4" font-size="12" text-anchor="start">last slot</text>
+  <line x1="150" y1="250" x2="646" y2="250" stroke="#8a8478" stroke-width="1"/>
+  <text x="136" y="286" fill="#6b665c" font-size="12" text-anchor="end">at most last?</text>
+  <path d="M429 296v14" stroke="#2a43c4" stroke-width="1.4"/>
+  <text x="429" y="326" fill="#2a43c4" font-size="13">oldest reading: first yes</text>
+</svg>

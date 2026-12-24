@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="310" viewBox="0 0 720 310" font-family="ui-monospace, Menlo, monospace" font-size="15" text-anchor="middle">
+  <rect width="720" height="310" fill="#f7f4ec"/>
+  <text x="410" y="34" fill="#6b665c" font-size="13">the judge says</text>
+  <text x="320.0" y="62" fill="#1c1a17" font-size="14">FAIL</text>
+  <text x="500.0" y="62" fill="#1c1a17" font-size="14">PASS</text>
+  <text x="110" y="151" fill="#6b665c" font-size="13">people</text>
+  <text x="110" y="169" fill="#6b665c" font-size="13">say</text>
+  <text x="216" y="120.0" fill="#1c1a17" font-size="14" text-anchor="end">FAIL</text>
+  <text x="216" y="200.0" fill="#1c1a17" font-size="14" text-anchor="end">PASS</text>
+  <rect x="230" y="75" width="180" height="80" rx="0" fill="none" stroke="#46337f" stroke-width="1.5"/>
+  <text x="320.0" y="113" fill="#1c1a17" font-size="22">12</text>
+  <text x="320.0" y="135" fill="#6b665c" font-size="12">both fail</text>
+  <rect x="410" y="75" width="180" height="80" rx="0" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/>
+  <text x="500.0" y="113" fill="#1c1a17" font-size="22">6</text>
+  <text x="500.0" y="135" fill="#6b665c" font-size="12">missed</text>
+  <rect x="230" y="155" width="180" height="80" rx="0" fill="none" stroke="#46337f" stroke-width="1.5"/>
+  <text x="320.0" y="193" fill="#1c1a17" font-size="22">5</text>
+  <text x="320.0" y="215" fill="#6b665c" font-size="12">false alarm</text>
+  <rect x="410" y="155" width="180" height="80" rx="0" fill="none" stroke="#46337f" stroke-width="1.5"/>
+  <text x="500.0" y="193" fill="#1c1a17" font-size="22">77</text>
+  <text x="500.0" y="215" fill="#6b665c" font-size="12">both pass</text>
+  <text x="606" y="120.0" fill="#6b665c" font-size="14" text-anchor="start">18</text>
+  <text x="606" y="200.0" fill="#6b665c" font-size="14" text-anchor="start">82</text>
+  <text x="320.0" y="257" fill="#6b665c" font-size="14">17</text>
+  <text x="500.0" y="257" fill="#6b665c" font-size="14">83</text>
+  <text x="360" y="290" fill="#1c1a17" font-size="12">caught 12 of 18 failures (67%) · 12 of 17 FAIL verdicts right (71%)</text>
+</svg>

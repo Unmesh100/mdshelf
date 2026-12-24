@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="278" viewBox="0 0 760 278" font-family="ui-monospace, Menlo, monospace" font-size="15" text-anchor="middle">
+  <rect width="760" height="278" fill="#f7f4ec"/>
+  <text x="124" y="24" fill="#6b665c" font-size="11">0</text>
+  <text x="152" y="24" fill="#6b665c" font-size="11">1</text>
+  <text x="180" y="24" fill="#6b665c" font-size="11">2</text>
+  <text x="208" y="24" fill="#6b665c" font-size="11">3</text>
+  <text x="236" y="24" fill="#6b665c" font-size="11">4</text>
+  <text x="264" y="24" fill="#6b665c" font-size="11">5</text>
+  <text x="292" y="24" fill="#6b665c" font-size="11">6</text>
+  <text x="320" y="24" fill="#6b665c" font-size="11">7</text>
+  <text x="348" y="24" fill="#6b665c" font-size="11">8</text>
+  <text x="376" y="24" fill="#6b665c" font-size="11">9</text>
+  <text x="404" y="24" fill="#6b665c" font-size="11">10</text>
+  <text x="432" y="24" fill="#6b665c" font-size="11">11</text>
+  <text x="460" y="24" fill="#6b665c" font-size="11">12</text>
+  <text x="488" y="24" fill="#6b665c" font-size="11">13</text>
+  <text x="516" y="24" fill="#6b665c" font-size="11">14</text>
+  <text x="544" y="24" fill="#6b665c" font-size="11">15</text>
+  <text x="94" y="54" fill="#6b665c" font-size="13" text-anchor="end">step 1</text>
+  <rect x="110" y="34" width="28" height="30" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2"/>
+  <rect x="138" y="34" width="28" height="30" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2"/>
+  <rect x="166" y="34" width="28" height="30" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2"/>
+  <rect x="194" y="34" width="28" height="30" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2"/>
+  <rect x="222" y="34" width="28" height="30" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2"/>
+  <rect x="250" y="34" width="28" height="30" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2"/>
+  <rect x="278" y="34" width="28" height="30" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2"/>
+  <rect x="306" y="34" width="28" height="30" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2"/>
+  <rect x="334" y="34" width="28" height="30" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2"/>
+  <rect x="337" y="37" width="22" height="24" fill="none" stroke="#2a43c4" stroke-width="2.4"/>
+  <text x="348" y="54" fill="#2a43c4" font-size="12">N</text>
+  <rect x="362" y="34" width="28" height="30" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2"/>
+  <rect x="390" y="34" width="28" height="30" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2"/>
+  <rect x="418" y="34" width="28" height="30" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2"/>
+  <rect x="446" y="34" width="28" height="30" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2"/>
+  <rect x="474" y="34" width="28" height="30" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2"/>
+  <rect x="502" y="34" width="28" height="30" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2"/>
+  <rect x="530" y="34" width="28" height="30" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2"/>
+  <text x="570" y="54" fill="#1c1a17" font-size="12" text-anchor="start">[0, 16): ask 8, no</text>
+  <text x="94" y="98" fill="#6b665c" font-size="13" text-anchor="end">step 2</text>
+  <rect x="110" y="78" width="28" height="30" fill="#ebe6da" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="138" y="78" width="28" height="30" fill="#ebe6da" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="166" y="78" width="28" height="30" fill="#ebe6da" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="194" y="78" width="28" height="30" fill="#ebe6da" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="222" y="78" width="28" height="30" fill="#ebe6da" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="250" y="78" width="28" height="30" fill="#ebe6da" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="278" y="78" width="28" height="30" fill="#ebe6da" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="306" y="78" width="28" height="30" fill="#ebe6da" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="334" y="78" width="28" height="30" fill="#ebe6da" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="362" y="78" width="28" height="30" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2"/>
+  <rect x="390" y="78" width="28" height="30" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2"/>
+  <rect x="418" y="78" width="28" height="30" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2"/>
+  <rect x="446" y="78" width="28" height="30" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2"/>
+  <rect x="449" y="81" width="22" height="24" fill="none" stroke="#2a43c4" stroke-width="2.4"/>
+  <text x="460" y="98" fill="#2a43c4" font-size="12">Y</text>
+  <rect x="474" y="78" width="28" height="30" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2"/>
+  <rect x="502" y="78" width="28" height="30" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2"/>
+  <rect x="530" y="78" width="28" height="30" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2"/>
+  <text x="570" y="98" fill="#1c1a17" font-size="12" text-anchor="start">[9, 16): ask 12, yes</text>
+  <text x="94" y="142" fill="#6b665c" font-size="13" text-anchor="end">step 3</text>
+  <rect x="110" y="122" width="28" height="30" fill="#ebe6da" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="138" y="122" width="28" height="30" fill="#ebe6da" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="166" y="122" width="28" height="30" fill="#ebe6da" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="194" y="122" width="28" height="30" fill="#ebe6da" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="222" y="122" width="28" height="30" fill="#ebe6da" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="250" y="122" width="28" height="30" fill="#ebe6da" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="278" y="122" width="28" height="30" fill="#ebe6da" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="306" y="122" width="28" height="30" fill="#ebe6da" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="334" y="122" width="28" height="30" fill="#ebe6da" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="362" y="122" width="28" height="30" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2"/>
+  <rect x="390" y="122" width="28" height="30" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2"/>
+  <rect x="393" y="125" width="22" height="24" fill="none" stroke="#2a43c4" stroke-width="2.4"/>
+  <text x="404" y="142" fill="#2a43c4" font-size="12">N</text>
+  <rect x="418" y="122" width="28" height="30" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2"/>
+  <rect x="446" y="122" width="28" height="30" fill="#ebe6da" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="474" y="122" width="28" height="30" fill="#ebe6da" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="502" y="122" width="28" height="30" fill="#ebe6da" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="530" y="122" width="28" height="30" fill="#ebe6da" stroke="#8a8478" stroke-width="0.8"/>
+  <text x="570" y="142" fill="#1c1a17" font-size="12" text-anchor="start">[9, 12): ask 10, no</text>
+  <text x="94" y="186" fill="#6b665c" font-size="13" text-anchor="end">step 4</text>
+  <rect x="110" y="166" width="28" height="30" fill="#ebe6da" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="138" y="166" width="28" height="30" fill="#ebe6da" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="166" y="166" width="28" height="30" fill="#ebe6da" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="194" y="166" width="28" height="30" fill="#ebe6da" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="222" y="166" width="28" height="30" fill="#ebe6da" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="250" y="166" width="28" height="30" fill="#ebe6da" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="278" y="166" width="28" height="30" fill="#ebe6da" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="306" y="166" width="28" height="30" fill="#ebe6da" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="334" y="166" width="28" height="30" fill="#ebe6da" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="362" y="166" width="28" height="30" fill="#ebe6da" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="390" y="166" width="28" height="30" fill="#ebe6da" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="418" y="166" width="28" height="30" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2"/>
+  <rect x="421" y="169" width="22" height="24" fill="none" stroke="#2a43c4" stroke-width="2.4"/>
+  <text x="432" y="186" fill="#2a43c4" font-size="12">Y</text>
+  <rect x="446" y="166" width="28" height="30" fill="#ebe6da" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="474" y="166" width="28" height="30" fill="#ebe6da" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="502" y="166" width="28" height="30" fill="#ebe6da" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="530" y="166" width="28" height="30" fill="#ebe6da" stroke="#8a8478" stroke-width="0.8"/>
+  <text x="570" y="186" fill="#1c1a17" font-size="12" text-anchor="start">[11, 12): ask 11, yes</text>
+  <text x="94" y="230" fill="#6b665c" font-size="13" text-anchor="end">end</text>
+  <rect x="110" y="210" width="28" height="30" fill="#ebe6da" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="138" y="210" width="28" height="30" fill="#ebe6da" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="166" y="210" width="28" height="30" fill="#ebe6da" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="194" y="210" width="28" height="30" fill="#ebe6da" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="222" y="210" width="28" height="30" fill="#ebe6da" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="250" y="210" width="28" height="30" fill="#ebe6da" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="278" y="210" width="28" height="30" fill="#ebe6da" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="306" y="210" width="28" height="30" fill="#ebe6da" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="334" y="210" width="28" height="30" fill="#ebe6da" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="362" y="210" width="28" height="30" fill="#ebe6da" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="390" y="210" width="28" height="30" fill="#ebe6da" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="418" y="210" width="28" height="30" fill="#dfe3f7" stroke="#2a43c4" stroke-width="0.8"/>
+  <rect x="446" y="210" width="28" height="30" fill="#ebe6da" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="474" y="210" width="28" height="30" fill="#ebe6da" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="502" y="210" width="28" height="30" fill="#ebe6da" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="530" y="210" width="28" height="30" fill="#ebe6da" stroke="#8a8478" stroke-width="0.8"/>
+  <text x="570" y="230" fill="#2a43c4" font-size="12" text-anchor="start">first yes at 11</text>
+  <text x="334" y="266" fill="#6b665c" font-size="12">shaded: still undecided; cells from 11 on are yes</text>
+</svg>

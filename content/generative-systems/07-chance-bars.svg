@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="300" viewBox="0 0 720 300" font-family="ui-monospace, Menlo, monospace" font-size="15" text-anchor="middle">
+  <rect width="720" height="300" fill="#f7f4ec"/>
+  <rect x="62.3" y="240.0" width="16" height="0.0" fill="#46337f" stroke="#46337f" stroke-width="1.2"/>
+  <rect x="82.9" y="239.9" width="16" height="0.1" fill="#46337f" stroke="#46337f" stroke-width="1.2"/>
+  <rect x="103.5" y="239.8" width="16" height="0.2" fill="#46337f" stroke="#46337f" stroke-width="1.2"/>
+  <rect x="124.1" y="239.5" width="16" height="0.5" fill="#46337f" stroke="#46337f" stroke-width="1.2"/>
+  <rect x="144.7" y="238.6" width="16" height="1.4" fill="#46337f" stroke="#46337f" stroke-width="1.2"/>
+  <rect x="165.3" y="236.6" width="16" height="3.4" fill="#46337f" stroke="#46337f" stroke-width="1.2"/>
+  <rect x="185.9" y="232.6" width="16" height="7.4" fill="#e4dff0" stroke="#46337f" stroke-width="1.2"/>
+  <rect x="206.5" y="225.1" width="16" height="14.9" fill="#e4dff0" stroke="#46337f" stroke-width="1.2"/>
+  <rect x="227.1" y="212.7" width="16" height="27.3" fill="#e4dff0" stroke="#46337f" stroke-width="1.2"/>
+  <rect x="247.7" y="194.1" width="16" height="45.9" fill="#e4dff0" stroke="#46337f" stroke-width="1.2"/>
+  <rect x="268.3" y="168.8" width="16" height="71.2" fill="#e4dff0" stroke="#46337f" stroke-width="1.2"/>
+  <rect x="288.9" y="138.3" width="16" height="101.7" fill="#e4dff0" stroke="#46337f" stroke-width="1.2"/>
+  <rect x="309.5" y="106.0" width="16" height="134.0" fill="#e4dff0" stroke="#46337f" stroke-width="1.2"/>
+  <rect x="330.1" y="76.9" width="16" height="163.1" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <rect x="350.7" y="56.5" width="16" height="183.5" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <rect x="371.3" y="49.1" width="16" height="190.9" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <rect x="391.9" y="56.5" width="16" height="183.5" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <rect x="412.5" y="76.9" width="16" height="163.1" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <rect x="433.1" y="106.0" width="16" height="134.0" fill="#e4dff0" stroke="#46337f" stroke-width="1.2"/>
+  <rect x="453.7" y="138.3" width="16" height="101.7" fill="#e4dff0" stroke="#46337f" stroke-width="1.2"/>
+  <rect x="474.3" y="168.8" width="16" height="71.2" fill="#e4dff0" stroke="#46337f" stroke-width="1.2"/>
+  <rect x="494.9" y="194.1" width="16" height="45.9" fill="#e4dff0" stroke="#46337f" stroke-width="1.2"/>
+  <rect x="515.5" y="212.7" width="16" height="27.3" fill="#e4dff0" stroke="#46337f" stroke-width="1.2"/>
+  <rect x="536.1" y="225.1" width="16" height="14.9" fill="#e4dff0" stroke="#46337f" stroke-width="1.2"/>
+  <rect x="556.7" y="232.6" width="16" height="7.4" fill="#e4dff0" stroke="#46337f" stroke-width="1.2"/>
+  <rect x="577.3" y="236.6" width="16" height="3.4" fill="#46337f" stroke="#46337f" stroke-width="1.2"/>
+  <rect x="597.9" y="238.6" width="16" height="1.4" fill="#46337f" stroke="#46337f" stroke-width="1.2"/>
+  <rect x="618.5" y="239.5" width="16" height="0.5" fill="#46337f" stroke="#46337f" stroke-width="1.2"/>
+  <rect x="639.1" y="239.8" width="16" height="0.2" fill="#46337f" stroke="#46337f" stroke-width="1.2"/>
+  <rect x="659.7" y="239.9" width="16" height="0.1" fill="#46337f" stroke="#46337f" stroke-width="1.2"/>
+  <rect x="680.3" y="240.0" width="16" height="0.0" fill="#46337f" stroke="#46337f" stroke-width="1.2"/>
+  <path d="M60 240H698.6" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <path d="M70.3 240V245" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="70.3" y="261" fill="#6b665c" font-size="12">10</text>
+  <path d="M173.3 240V245" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="173.3" y="261" fill="#6b665c" font-size="12">15</text>
+  <path d="M276.3 240V245" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="276.3" y="261" fill="#6b665c" font-size="12">20</text>
+  <path d="M379.3 240V245" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="379.3" y="261" fill="#6b665c" font-size="12">25</text>
+  <path d="M482.3 240V245" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="482.3" y="261" fill="#6b665c" font-size="12">30</text>
+  <path d="M585.3 240V245" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="585.3" y="261" fill="#6b665c" font-size="12">35</text>
+  <path d="M688.3 240V245" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="688.3" y="261" fill="#6b665c" font-size="12">40</text>
+  <text x="379.3" y="282" fill="#6b665c" font-size="12">wins out of 50, for two equal versions</text>
+  <text x="379.3" y="41.13220647933102" fill="#6b665c" font-size="12">11%</text>
+  <path d="M62.3 226V220H181.3V226" fill="none" stroke="#46337f" stroke-width="1.2"/>
+  <text x="121.8" y="213" fill="#46337f" font-size="12">0.33%</text>
+  <path d="M577.3 226V220H696.3V226" fill="none" stroke="#46337f" stroke-width="1.2"/>
+  <text x="636.8" y="213" fill="#46337f" font-size="12">0.33%</text>
+  <rect x="488" y="40" width="16" height="14" rx="0" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/>
+  <text x="512" y="52" fill="#1c1a17" font-size="13" text-anchor="start">28+ or 22-: 48%</text>
+  <rect x="488" y="66" width="16" height="14" rx="0" fill="#46337f" stroke="#46337f" stroke-width="1.5"/>
+  <text x="512" y="78" fill="#1c1a17" font-size="13" text-anchor="start">35+ or 15-: 0.66%</text>
+</svg>
