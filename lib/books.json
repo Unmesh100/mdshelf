@@ -9,12 +9,48 @@
     "motif": "arrays"
   },
   {
-    "slug": "handbook",
-    "folder": "handbook",
-    "title": "The Handbook",
-    "short": "Handbook",
-    "description": "How to use mdshelf: adding books, what the markdown can do, and how a worked example reads.",
-    "accent": "#1d5a46",
+    "slug": "systems-at-scale",
+    "folder": "systems-at-scale",
+    "title": "Systems at Scale",
+    "short": "Systems at Scale",
+    "description": "Twelve chapters on designing services that stay up: rough numbers, storage, caching, queues, failure, and four worked designs with tested code.",
+    "accent": "#0f5c73",
     "motif": "network"
+  },
+  {
+    "slug": "objects-with-purpose",
+    "folder": "objects-with-purpose",
+    "title": "Objects With Purpose",
+    "short": "Objects With Purpose",
+    "description": "Ten chapters on object-oriented design, from finding behaviour and drawing boundaries to a laundry room, a shared bill and an undo button.",
+    "accent": "#bf4f1f",
+    "motif": "classes"
+  },
+  {
+    "slug": "learning-systems",
+    "folder": "learning-systems",
+    "title": "Learning Systems",
+    "short": "Learning Systems",
+    "description": "Ten chapters on putting machine learning to work: framing, labels, leaks, measuring, serving and drift, then three complete designs.",
+    "accent": "#7a2340",
+    "motif": "contours"
+  },
+  {
+    "slug": "generative-systems",
+    "folder": "generative-systems",
+    "title": "Generative Systems",
+    "short": "Generative Systems",
+    "description": "Ten chapters on building with language and image models: prompts, documents, tools, tuning, judging answers, cost and safety.",
+    "accent": "#46337f",
+    "motif": "burst"
+  },
+  {
+    "slug": "pocket-apps",
+    "folder": "pocket-apps",
+    "title": "Apps in Your Pocket",
+    "short": "Pocket Apps",
+    "description": "Ten chapters on mobile design: layers, working offline, pictures, battery, notifications and safe releases, with tested Swift.",
+    "accent": "#9c7420",
+    "motif": "devices"
   }
 ]

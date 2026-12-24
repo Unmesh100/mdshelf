@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="200" viewBox="0 0 720 200" font-family="ui-monospace, Menlo, monospace" font-size="15" text-anchor="middle">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#0f5c73" stroke-width="1.6"/></marker></defs>
+  <rect width="720" height="200" fill="#f7f4ec"/>
+  <rect x="50" y="85" width="120" height="50" rx="25" fill="none" stroke="#0f5c73" stroke-width="1.5"/><text x="110.0" y="115.0" fill="#1c1a17">free</text>
+  <rect x="300" y="85" width="120" height="50" rx="25" fill="none" stroke="#0f5c73" stroke-width="1.5"/><text x="360.0" y="115.0" fill="#1c1a17">held</text>
+  <rect x="550" y="85" width="120" height="50" rx="25" fill="none" stroke="#0f5c73" stroke-width="1.5"/><text x="610.0" y="115.0" fill="#1c1a17">sold</text>
+  <path d="M170 102H296" fill="none" stroke="#0f5c73" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="233" y="94" fill="#6b665c" font-size="12">chosen</text>
+  <path d="M420 110H546" fill="none" stroke="#0f5c73" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="483" y="101" fill="#6b665c" font-size="12">paid</text>
+  <path d="M360 135C330 180 140 180 112 139" fill="none" stroke="#0f5c73" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="236" y="186" fill="#6b665c" font-size="12">5 minutes pass</text>
+</svg>

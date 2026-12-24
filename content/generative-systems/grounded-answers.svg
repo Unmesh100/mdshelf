@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="270" viewBox="0 0 720 270" font-family="ui-monospace, Menlo, monospace" font-size="15" text-anchor="middle">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#46337f" stroke-width="1.6"/></marker></defs>
+  <rect width="720" height="270" fill="#f7f4ec"/>
+  <text x="84" y="36" fill="#6b665c" font-size="12">ahead of time</text>
+  <rect x="30" y="48" width="120" height="50" rx="4" fill="none" stroke="#46337f" stroke-width="1.5"/><text x="90.0" y="78.0" fill="#1c1a17">documents</text>
+  <rect x="210" y="48" width="120" height="50" rx="4" fill="none" stroke="#46337f" stroke-width="1.5"/><text x="270.0" y="78.0" fill="#1c1a17">passages</text>
+  <rect x="390" y="48" width="120" height="50" rx="4" fill="none" stroke="#46337f" stroke-width="1.5"/><text x="450.0" y="78.0" fill="#1c1a17">index</text>
+  <path d="M150 73H206" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M330 73H386" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="82" y="176" fill="#6b665c" font-size="12">each question</text>
+  <rect x="30" y="188" width="120" height="50" rx="4" fill="none" stroke="#46337f" stroke-width="1.5"/><text x="90.0" y="218.0" fill="#1c1a17">question</text>
+  <rect x="210" y="188" width="120" height="50" rx="4" fill="none" stroke="#46337f" stroke-width="1.5"/><text x="270.0" y="218.0" fill="#1c1a17">search</text>
+  <rect x="390" y="188" width="120" height="50" rx="4" fill="none" stroke="#46337f" stroke-width="1.5"/><text x="450.0" y="218.0" fill="#1c1a17">model</text>
+  <rect x="570" y="188" width="120" height="50" rx="4" fill="none" stroke="#46337f" stroke-width="1.5"/><text x="630.0" y="218.0" fill="#1c1a17">answer</text>
+  <path d="M150 213H206" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M330 213H386" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="358" y="204" fill="#6b665c" font-size="12">best</text>
+  <path d="M510 213H566" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M420 98C410 150 320 150 285 184" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+</svg>
