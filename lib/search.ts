@@ -1,5 +1,5 @@
 export type SearchEntry = {
-  kind: "chapter" | "section";
+  kind: "chapter" | "section" | "puzzle";
   title: string;
   href: string;
   book: string;

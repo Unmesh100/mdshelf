@@ -1,8 +1,10 @@
 import Link from "next/link";
 import { BookCover, MiniCover } from "@/components/BookCover";
 import { MorphingHeadline } from "@/components/MorphingHeadline";
-import { ArrowDown, ArrowUpRight } from "@/components/icons";
+import { ArrowDown, ArrowRight, ArrowUpRight } from "@/components/icons";
+import { BoardPreview } from "@/components/board/BoardPreview";
 import { Tilt } from "@/components/Tilt";
+import { puzzles } from "@/lib/board/puzzles";
 import { books, getChapters, volumeOf } from "@/lib/content";
 import { bookStyle, count, duration, pad } from "@/lib/format";
 import { SITE } from "@/lib/site";
@@ -36,7 +38,7 @@ export default function HomePage() {
       {/* ------------------------------------------------------------ Hero */}
       <section className="mx-auto max-w-[100rem] px-5 pb-20 pt-8 sm:px-8 sm:pb-28 sm:pt-14">
         <div className="label fade-up grid grid-cols-[1fr_auto] items-center gap-4 text-fg-subtle md:grid-cols-3">
-          <span>(A reading room for markdown)</span>
+          <span>(Free and open source)</span>
           <span className="hidden text-center md:block">{count(books.length, "volume")} — {count(totalChapters, "chapter")}</span>
           <a href="#collection" className="justify-self-end transition-colors hover:text-fg">
             Scroll ↓
@@ -61,6 +63,9 @@ export default function HomePage() {
                   <ArrowDown width={16} height={16} />
                 </span>
               </a>
+              <Link href="/board/" className="px-3 py-3 text-[0.9rem] font-medium text-fg-muted transition-colors hover:text-fg">
+                <span className="link-sweep pb-0.5">or open the Board</span>
+              </Link>
             </div>
           </div>
 
@@ -122,6 +127,34 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* ------------------------------------------------------------ Board */}
+      <section className="border-t border-line" aria-labelledby="board">
+        <div className="mx-auto max-w-[100rem] px-5 py-20 sm:px-8 sm:py-28">
+          <div className="reveal grid gap-6 lg:grid-cols-12">
+            <p className="label text-fg-subtle lg:col-span-3">(02) The Board</p>
+            <h2 id="board" className="display text-[clamp(2.6rem,6vw,5.4rem)] lg:col-span-9">
+              Now draw it <em>yourself.</em>
+            </h2>
+          </div>
+          <div className="reveal mt-14 grid items-center gap-x-14 gap-y-10 sm:mt-20 lg:grid-cols-12">
+            <Link href={`/board/${puzzles[0].id}/`} className="min-w-0 lg:col-span-8" aria-label={`Open the puzzle ${puzzles[0].title}`}>
+              <BoardPreview puzzle={puzzles[0]} />
+            </Link>
+            <div className="lg:col-span-4">
+              <p className="max-w-md text-lg leading-relaxed text-fg-muted text-pretty">
+                {count(puzzles.length, "design puzzle")}, from a pair of web servers to a live chat. Drag components onto the board, connect them, and compare with a worked answer.
+              </p>
+              <Link href="/board/" className="btn-ink mt-9">
+                Open the Board
+                <span className="btn-arrow">
+                  <ArrowRight width={16} height={16} />
+                </span>
+              </Link>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* ------------------------------------------------------------ Ticker */}
       <section className="marquee-wrap overflow-hidden border-y border-line py-7 sm:py-9" aria-hidden>
         <div className="marquee">
@@ -141,7 +174,7 @@ export default function HomePage() {
       {/* ------------------------------------------------------------ Index */}
       <section id="index" className="mx-auto max-w-[100rem] px-5 py-20 sm:px-8 sm:py-28" aria-labelledby="index-title">
         <div className="reveal grid gap-6 lg:grid-cols-12">
-          <p className="label text-fg-subtle lg:col-span-3">(02) Index</p>
+          <p className="label text-fg-subtle lg:col-span-3">(03) Index</p>
           <h2 id="index-title" className="display text-[clamp(2.6rem,6vw,5.4rem)] lg:col-span-9">
             Every chapter, <em>at a glance.</em>
           </h2>

@@ -37,7 +37,7 @@ function score(entry: SearchEntry, terms: string[]): number {
       return 0;
     }
   }
-  if (entry.kind === "chapter") total += 6;
+  if (entry.kind !== "section") total += 6;
   if (title === terms.join(" ")) total += 10;
   return total - title.length / 100;
 }
@@ -223,7 +223,7 @@ export function Search() {
                   >
                     <span className="label w-7 shrink-0 text-book">{pad(r.number)}</span>
                     <span className="min-w-0 flex-1">
-                      <span className={`block truncate ${r.kind === "chapter" ? "font-serif text-xl leading-tight" : "text-[0.95rem]"}`}>
+                      <span className={`block truncate ${r.kind !== "section" ? "font-serif text-xl leading-tight" : "text-[0.95rem]"}`}>
                         {highlight(r.title, terms)}
                       </span>
                       <span className="label mt-1 block truncate text-fg-subtle">

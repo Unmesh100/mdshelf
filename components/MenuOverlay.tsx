@@ -5,6 +5,7 @@ import { usePathname } from "next/navigation";
 import { useEffect } from "react";
 import type { NavBook } from "@/lib/content";
 import { bookStyle, count } from "@/lib/format";
+import { ROOMS } from "@/lib/rooms";
 import { REPO } from "@/lib/site";
 import { GitHubMark } from "./GitHubStar";
 import { ArrowUpRight } from "./icons";
@@ -66,7 +67,7 @@ export function MenuOverlay({
             <div className="fade-up" style={{ ["--d" as string]: 1 }}>
               <p className="label text-white/60">(Index)</p>
               <p className="mt-4 max-w-xs font-serif text-2xl leading-snug text-white/80">
-                {count(nav.length, "volume")}. {count(totalChapters, "chapter")}. One quiet place to read them.
+                {count(nav.length, "volume")}. {count(totalChapters, "chapter")}. One quiet place to learn.
               </p>
               <a
                 href={REPO.url}
@@ -126,6 +127,36 @@ export function MenuOverlay({
                         height={26}
                         className="translate-y-2 opacity-0 transition-all duration-500 [grid-area:1/1] group-hover:translate-y-0 group-hover:opacity-100"
                       />
+                    </span>
+                  </Link>
+                </li>
+              ))}
+              {ROOMS.map((room, i) => (
+                <li key={room.slug} className="border-b border-white/12" style={bookStyle(room.accent)}>
+                  <Link
+                    href={`/${room.slug}/`}
+                    onClick={onClose}
+                    aria-current={room.slug === currentSlug ? "true" : undefined}
+                    className="group relative flex items-center gap-4 overflow-hidden py-4 sm:gap-8 sm:py-5"
+                  >
+                    <span
+                      className="absolute inset-0 origin-bottom scale-y-0 bg-book transition-transform duration-700 [transition-timing-function:var(--ease)] group-hover:scale-y-100"
+                      aria-hidden
+                    />
+                    <span className="relative flex min-w-0 flex-1 items-center gap-4 transition-transform duration-700 [transition-timing-function:var(--ease)] group-hover:translate-x-4 sm:gap-8">
+                      <span className="line-mask shrink-0">
+                        <span className="label w-6 text-white/60 group-hover:text-white/85" style={{ ["--d" as string]: nav.length + i }}>
+                          +
+                        </span>
+                      </span>
+                      <span className="line-mask min-w-0 flex-1">
+                        <span className="display block text-[clamp(1.9rem,4.6vw,4.9rem)] sm:truncate" style={{ ["--d" as string]: nav.length + i }}>
+                          {room.name[0]} <em>{room.name[1]}</em>
+                        </span>
+                      </span>
+                    </span>
+                    <span className="label relative hidden shrink-0 text-white/60 transition-transform duration-700 [transition-timing-function:var(--ease)] group-hover:-translate-x-4 group-hover:text-white/85 sm:block">
+                      {room.note}
                     </span>
                   </Link>
                 </li>

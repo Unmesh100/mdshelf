@@ -5,6 +5,7 @@ import { usePathname } from "next/navigation";
 import { useCallback, useEffect, useState } from "react";
 import type { NavBook } from "@/lib/content";
 import { bookStyle, OPEN_MENU_EVENT } from "@/lib/format";
+import { ROOMS } from "@/lib/rooms";
 import { SITE } from "@/lib/site";
 import { usePresence } from "@/lib/use-presence";
 import { cn } from "@/lib/utils";
@@ -90,6 +91,19 @@ export function Header({ nav }: { nav: NavBook[] }) {
                 menuMounted ? "pointer-events-none opacity-0" : "opacity-100 delay-100",
               )}
             >
+              {ROOMS.map((room) => {
+                const here = pathname.split("/")[1] === room.slug;
+                return (
+                  <Link
+                    key={room.slug}
+                    href={`/${room.slug}/`}
+                    aria-current={here ? "page" : undefined}
+                    className={cn("label mr-3 hidden transition-colors hover:text-fg md:block", here ? "text-fg" : "text-fg-muted")}
+                  >
+                    <span className="link-sweep pb-1">{room.name.join(" ")}</span>
+                  </Link>
+                );
+              })}
               <GitHubStar />
               <Search />
               <AnimatedThemeToggler
