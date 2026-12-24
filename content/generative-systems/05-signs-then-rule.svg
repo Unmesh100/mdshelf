@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="328" viewBox="0 0 720 328" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="middle">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#46337f" stroke-width="1.6"/></marker></defs>
+  <rect width="720" height="328" fill="#f7f4ec"/>
+  <text x="24.0" y="34.0" fill="#6b665c" font-size="13" text-anchor="start">the rule is inside the model</text>
+  <rect x="24.0" y="52.0" width="130.0" height="58.0" rx="4" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="89.0" y="86.0" fill="#1c1a17" font-size="13">report</text>
+  <path d="M156 81H218" fill="none" stroke="#46337f" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="222.0" y="46.0" width="220.0" height="70.0" rx="4" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/>
+  <text x="332.0" y="76.0" fill="#1c1a17" font-size="13">model: words and</text>
+  <text x="332.0" y="94.0" fill="#1c1a17" font-size="13">rule, mixed together</text>
+  <path d="M444 81H520" fill="none" stroke="#46337f" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="524.0" y="52.0" width="150.0" height="58.0" rx="4" fill="none" stroke="#46337f" stroke-width="1.5"/>
+  <text x="599.0" y="86.0" fill="#1c1a17" font-size="13">emergency</text>
+  <text x="332.0" y="138.0" fill="#1c1a17" font-size="12">new policy: relabel, retrain, retest</text>
+  <path d="M24 166H696" fill="none" stroke="#8a8478" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="24.0" y="196.0" fill="#6b665c" font-size="13" text-anchor="start">the rule is outside</text>
+  <rect x="24.0" y="216.0" width="96.0" height="58.0" rx="4" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="72.0" y="250.0" fill="#1c1a17" font-size="13">report</text>
+  <path d="M122 245H158" fill="none" stroke="#46337f" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="162.0" y="210.0" width="120.0" height="70.0" rx="4" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/>
+  <text x="222.0" y="240.0" fill="#1c1a17" font-size="13">model:</text>
+  <text x="222.0" y="258.0" fill="#1c1a17" font-size="12">what is there?</text>
+  <path d="M284 245H318" fill="none" stroke="#46337f" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="322.0" y="204.0" width="132.0" height="82.0" rx="4" fill="none" stroke="#46337f" stroke-width="1.5"/>
+  <text x="388.0" y="226.0" fill="#1c1a17" font-size="12">water: yes</text>
+  <text x="388.0" y="248.0" fill="#1c1a17" font-size="12">electrical: yes</text>
+  <text x="388.0" y="270.0" fill="#1c1a17" font-size="12">baby or ill: no</text>
+  <path d="M456 245H490" fill="none" stroke="#46337f" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="494.0" y="216.0" width="96.0" height="58.0" rx="4" fill="none" stroke="#1c1a17" stroke-width="1.5"/>
+  <text x="542.0" y="241.0" fill="#1c1a17" font-size="13">rules v7</text>
+  <text x="542.0" y="259.0" fill="#6b665c" font-size="12">in code</text>
+  <path d="M592 245H616" fill="none" stroke="#46337f" stroke-width="2" marker-end="url(#a)"/>
+  <text x="622.0" y="249.0" fill="#1c1a17" font-size="12" text-anchor="start">emergency</text>
+  <text x="542.0" y="308.0" fill="#1c1a17" font-size="12">new policy: edit this box</text>
+</svg>

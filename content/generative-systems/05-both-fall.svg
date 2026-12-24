@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="345" viewBox="0 0 720 345" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="middle">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#46337f" stroke-width="1.6"/></marker></defs>
+  <rect width="720" height="345" fill="#f7f4ec"/>
+  <path d="M80 40V290H590" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="72.0" y="73.2" fill="#6b665c" font-size="11" text-anchor="end">−20</text>
+  <path d="M76 69.2H80" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="72.0" y="121.2" fill="#6b665c" font-size="11" text-anchor="end">−25</text>
+  <path d="M76 117.2H80" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="72.0" y="169.2" fill="#6b665c" font-size="11" text-anchor="end">−30</text>
+  <path d="M76 165.2H80" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="72.0" y="217.2" fill="#6b665c" font-size="11" text-anchor="end">−35</text>
+  <path d="M76 213.2H80" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="72.0" y="265.2" fill="#6b665c" font-size="11" text-anchor="end">−40</text>
+  <path d="M76 261.2H80" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <path d="M100.0 82.7L178.0 87.6L256.0 96.0L334.0 99.5L412.0 100.1L490.0 101.6L568.0 103.6L568.0 269.5L490.0 262.3L412.0 256.2L334.0 251.5L256.0 241.1L178.0 221.5L100.0 203.9Z" fill="#e4dff0" stroke="none"/>
+  <path d="M100.0 82.7L178.0 87.6L256.0 96.0L334.0 99.5L412.0 100.1L490.0 101.6L568.0 103.6" fill="none" stroke="#46337f" stroke-width="2.5"/>
+  <circle cx="100.0" cy="82.7" r="3.5" fill="#46337f"/><circle cx="178.0" cy="87.6" r="3.5" fill="#46337f"/><circle cx="256.0" cy="96.0" r="3.5" fill="#46337f"/><circle cx="334.0" cy="99.5" r="3.5" fill="#46337f"/><circle cx="412.0" cy="100.1" r="3.5" fill="#46337f"/><circle cx="490.0" cy="101.6" r="3.5" fill="#46337f"/><circle cx="568.0" cy="103.6" r="3.5" fill="#46337f"/>
+  <path d="M100.0 203.9L178.0 221.5L256.0 241.1L334.0 251.5L412.0 256.2L490.0 262.3L568.0 269.5" fill="none" stroke="#6b665c" stroke-width="2.3"/>
+  <circle cx="100.0" cy="203.9" r="3.5" fill="#6b665c"/><circle cx="178.0" cy="221.5" r="3.5" fill="#6b665c"/><circle cx="256.0" cy="241.1" r="3.5" fill="#6b665c"/><circle cx="334.0" cy="251.5" r="3.5" fill="#6b665c"/><circle cx="412.0" cy="256.2" r="3.5" fill="#6b665c"/><circle cx="490.0" cy="262.3" r="3.5" fill="#6b665c"/><circle cx="568.0" cy="269.5" r="3.5" fill="#6b665c"/>
+  <text x="100.0" y="308.0" fill="#6b665c" font-size="12">0</text>
+  <text x="178.0" y="308.0" fill="#6b665c" font-size="12">1</text>
+  <text x="256.0" y="308.0" fill="#6b665c" font-size="12">2</text>
+  <text x="334.0" y="308.0" fill="#6b665c" font-size="12">3</text>
+  <text x="412.0" y="308.0" fill="#6b665c" font-size="12">4</text>
+  <text x="490.0" y="308.0" fill="#6b665c" font-size="12">5</text>
+  <text x="568.0" y="308.0" fill="#6b665c" font-size="12">6</text>
+  <text x="334.0" y="330.0" fill="#6b665c" font-size="12">passes over the pairs</text>
+  <text x="88.0" y="28.0" fill="#6b665c" font-size="12" text-anchor="start">average log probability of a whole reply</text>
+  <text x="580.0" y="107.6" fill="#46337f" font-size="13" text-anchor="start">chosen</text>
+  <text x="580.0" y="273.5" fill="#6b665c" font-size="13" text-anchor="start">rejected</text>
+  <text x="114.0" y="150.0" fill="#1c1a17" font-size="12" text-anchor="start">gap 12.6</text>
+  <text x="554.0" y="188.4" fill="#1c1a17" font-size="12" text-anchor="end">gap 17.3</text>
+</svg>

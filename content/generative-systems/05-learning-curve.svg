@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="345" viewBox="0 0 720 345" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="middle">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#46337f" stroke-width="1.6"/></marker></defs>
+  <rect width="720" height="345" fill="#f7f4ec"/>
+  <path d="M80 40V290H620" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="72.0" y="294.0" fill="#6b665c" font-size="11" text-anchor="end">0.6</text>
+  <path d="M76 290.0H80" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="72.0" y="234.0" fill="#6b665c" font-size="11" text-anchor="end">0.7</text>
+  <path d="M76 230.0H80" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="72.0" y="174.0" fill="#6b665c" font-size="11" text-anchor="end">0.8</text>
+  <path d="M76 170.0H80" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="72.0" y="114.0" fill="#6b665c" font-size="11" text-anchor="end">0.9</text>
+  <path d="M76 110.0H80" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="72.0" y="54.0" fill="#6b665c" font-size="11" text-anchor="end">1.0</text>
+  <path d="M76 50.0H80" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="100.0" y="308.0" fill="#6b665c" font-size="12">50</text>
+  <text x="200.0" y="308.0" fill="#6b665c" font-size="12">100</text>
+  <text x="300.0" y="308.0" fill="#6b665c" font-size="12">200</text>
+  <text x="400.0" y="308.0" fill="#6b665c" font-size="12">400</text>
+  <text x="500.0" y="308.0" fill="#6b665c" font-size="12">800</text>
+  <text x="600.0" y="308.0" fill="#6b665c" font-size="12">1,600</text>
+  <text x="350.0" y="330.0" fill="#6b665c" font-size="12">training reports (doubling)</text>
+  <text x="88.0" y="30.0" fill="#6b665c" font-size="12" text-anchor="start">accuracy on 3,000 fresh reports</text>
+  <path d="M100.0 220.4L200.0 145.4L300.0 120.8L400.0 109.4L500.0 97.4L600.0 76.4" fill="none" stroke="#8a8478" stroke-width="2.4" stroke-dasharray="5 4"/>
+  <circle cx="100.0" cy="220.4" r="3.5" fill="#8a8478"/><circle cx="200.0" cy="145.4" r="3.5" fill="#8a8478"/><circle cx="300.0" cy="120.8" r="3.5" fill="#8a8478"/><circle cx="400.0" cy="109.4" r="3.5" fill="#8a8478"/><circle cx="500.0" cy="97.4" r="3.5" fill="#8a8478"/><circle cx="600.0" cy="76.4" r="3.5" fill="#8a8478"/>
+  <path d="M100.0 258.8L200.0 222.8L300.0 194.0L400.0 200.0L500.0 161.0L600.0 131.0" fill="none" stroke="#9a8bc4" stroke-width="2.4"/>
+  <circle cx="100.0" cy="258.8" r="3.5" fill="#9a8bc4"/><circle cx="200.0" cy="222.8" r="3.5" fill="#9a8bc4"/><circle cx="300.0" cy="194.0" r="3.5" fill="#9a8bc4"/><circle cx="400.0" cy="200.0" r="3.5" fill="#9a8bc4"/><circle cx="500.0" cy="161.0" r="3.5" fill="#9a8bc4"/><circle cx="600.0" cy="131.0" r="3.5" fill="#9a8bc4"/>
+  <path d="M100.0 155.0L200.0 127.4L300.0 113.0L400.0 105.8L500.0 90.8L600.0 68.6" fill="none" stroke="#46337f" stroke-width="2.4"/>
+  <circle cx="100.0" cy="155.0" r="3.5" fill="#46337f"/><circle cx="200.0" cy="127.4" r="3.5" fill="#46337f"/><circle cx="300.0" cy="113.0" r="3.5" fill="#46337f"/><circle cx="400.0" cy="105.8" r="3.5" fill="#46337f"/><circle cx="500.0" cy="90.8" r="3.5" fill="#46337f"/><circle cx="600.0" cy="68.6" r="3.5" fill="#46337f"/>
+  <text x="106.0" y="107.0" fill="#46337f" font-size="13" text-anchor="start">well-read start</text>
+  <text x="216.0" y="167.0" fill="#6b665c" font-size="13" text-anchor="start">untrained start</text>
+  <text x="420.0" y="221.0" fill="#6a57a3" font-size="13" text-anchor="start">well-read, 15% of labels wrong</text>
+</svg>
