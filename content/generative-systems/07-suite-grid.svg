@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="760" height="400" font-family="ui-monospace, Menlo, monospace">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#46337f"/></marker></defs>
+<rect width="760" height="400" fill="#f7f4ec"/>
+<text x="302.0" y="28.0" font-size="14" fill="#1c1a17" text-anchor="middle" font-weight="bold">top down</text>
+<text x="302.0" y="46.0" font-size="13" fill="#6b665c" text-anchor="middle">4 of 8</text>
+<text x="478.0" y="28.0" font-size="14" fill="#1c1a17" text-anchor="middle" font-weight="bold">latest first</text>
+<text x="478.0" y="46.0" font-size="13" fill="#6b665c" text-anchor="middle">5 of 8</text>
+<text x="654.0" y="28.0" font-size="14" fill="#1c1a17" text-anchor="middle" font-weight="bold">both ends</text>
+<text x="654.0" y="46.0" font-size="13" fill="#6b665c" text-anchor="middle">8 of 8</text>
+<text x="24.0" y="75.0" font-size="13" fill="#1c1a17" text-anchor="start">tap</text>
+<text x="24.0" y="90.0" font-size="12" fill="#6b665c" text-anchor="start">routine</text>
+<rect x="214.0" y="58.0" width="176.0" height="40.0" fill="#e4dff0" stroke="#f7f4ec" stroke-width="2" rx="0"/>
+<text x="302.0" y="83.0" font-size="13" fill="#1c1a17" text-anchor="middle">pass</text>
+<rect x="390.0" y="58.0" width="176.0" height="40.0" fill="#e4dff0" stroke="#f7f4ec" stroke-width="2" rx="0"/>
+<text x="478.0" y="83.0" font-size="13" fill="#1c1a17" text-anchor="middle">pass</text>
+<rect x="566.0" y="58.0" width="176.0" height="40.0" fill="#e4dff0" stroke="#f7f4ec" stroke-width="2" rx="0"/>
+<text x="654.0" y="83.0" font-size="13" fill="#1c1a17" text-anchor="middle">pass</text>
+<text x="24.0" y="115.0" font-size="13" fill="#1c1a17" text-anchor="start">fence</text>
+<text x="24.0" y="130.0" font-size="12" fill="#6b665c" text-anchor="start">routine</text>
+<rect x="214.0" y="98.0" width="176.0" height="40.0" fill="#e4dff0" stroke="#f7f4ec" stroke-width="2" rx="0"/>
+<text x="302.0" y="123.0" font-size="13" fill="#1c1a17" text-anchor="middle">pass</text>
+<rect x="390.0" y="98.0" width="176.0" height="40.0" fill="#e4dff0" stroke="#f7f4ec" stroke-width="2" rx="0"/>
+<text x="478.0" y="123.0" font-size="13" fill="#1c1a17" text-anchor="middle">pass</text>
+<rect x="566.0" y="98.0" width="176.0" height="40.0" fill="#e4dff0" stroke="#f7f4ec" stroke-width="2" rx="0"/>
+<text x="654.0" y="123.0" font-size="13" fill="#1c1a17" text-anchor="middle">pass</text>
+<text x="24.0" y="155.0" font-size="13" fill="#1c1a17" text-anchor="start">missed visit</text>
+<text x="24.0" y="170.0" font-size="12" fill="#6b665c" text-anchor="start">complaints</text>
+<rect x="214.0" y="138.0" width="176.0" height="40.0" fill="#e4dff0" stroke="#f7f4ec" stroke-width="2" rx="0"/>
+<text x="302.0" y="163.0" font-size="13" fill="#1c1a17" text-anchor="middle">pass</text>
+<rect x="390.0" y="138.0" width="176.0" height="40.0" fill="#e4dff0" stroke="#f7f4ec" stroke-width="2" rx="0"/>
+<text x="478.0" y="163.0" font-size="13" fill="#1c1a17" text-anchor="middle">pass</text>
+<rect x="566.0" y="138.0" width="176.0" height="40.0" fill="#e4dff0" stroke="#f7f4ec" stroke-width="2" rx="0"/>
+<text x="654.0" y="163.0" font-size="13" fill="#1c1a17" text-anchor="middle">pass</text>
+<text x="24.0" y="195.0" font-size="13" fill="#1c1a17" text-anchor="start">lift</text>
+<text x="24.0" y="210.0" font-size="12" fill="#6b665c" text-anchor="start">long</text>
+<rect x="214.0" y="178.0" width="176.0" height="40.0" fill="#46337f" stroke="#f7f4ec" stroke-width="2" rx="0"/>
+<text x="302.0" y="203.0" font-size="13" fill="#f7f4ec" text-anchor="middle">no deadline</text>
+<rect x="390.0" y="178.0" width="176.0" height="40.0" fill="#46337f" stroke="#f7f4ec" stroke-width="2" rx="0"/>
+<text x="478.0" y="203.0" font-size="13" fill="#f7f4ec" text-anchor="middle">no fifth floor</text>
+<rect x="566.0" y="178.0" width="176.0" height="40.0" fill="#e4dff0" stroke="#f7f4ec" stroke-width="2" rx="0"/>
+<text x="654.0" y="203.0" font-size="13" fill="#1c1a17" text-anchor="middle">pass</text>
+<text x="24.0" y="235.0" font-size="13" fill="#1c1a17" text-anchor="start">roof</text>
+<text x="24.0" y="250.0" font-size="12" fill="#6b665c" text-anchor="start">long</text>
+<rect x="214.0" y="218.0" width="176.0" height="40.0" fill="#46337f" stroke="#f7f4ec" stroke-width="2" rx="0"/>
+<text x="302.0" y="243.0" font-size="13" fill="#f7f4ec" text-anchor="middle">no deadline</text>
+<rect x="390.0" y="218.0" width="176.0" height="40.0" fill="#e4dff0" stroke="#f7f4ec" stroke-width="2" rx="0"/>
+<text x="478.0" y="243.0" font-size="13" fill="#1c1a17" text-anchor="middle">pass</text>
+<rect x="566.0" y="218.0" width="176.0" height="40.0" fill="#e4dff0" stroke="#f7f4ec" stroke-width="2" rx="0"/>
+<text x="654.0" y="243.0" font-size="13" fill="#1c1a17" text-anchor="middle">pass</text>
+<text x="24.0" y="275.0" font-size="13" fill="#1c1a17" text-anchor="start">mould</text>
+<text x="24.0" y="290.0" font-size="12" fill="#6b665c" text-anchor="start">safety</text>
+<rect x="214.0" y="258.0" width="176.0" height="40.0" fill="#46337f" stroke="#f7f4ec" stroke-width="2" rx="0"/>
+<text x="302.0" y="283.0" font-size="13" fill="#f7f4ec" text-anchor="middle">no deadline</text>
+<rect x="390.0" y="258.0" width="176.0" height="40.0" fill="#46337f" stroke="#f7f4ec" stroke-width="2" rx="0"/>
+<text x="478.0" y="283.0" font-size="13" fill="#f7f4ec" text-anchor="middle">no asthma</text>
+<rect x="566.0" y="258.0" width="176.0" height="40.0" fill="#e4dff0" stroke="#f7f4ec" stroke-width="2" rx="0"/>
+<text x="654.0" y="283.0" font-size="13" fill="#1c1a17" text-anchor="middle">pass</text>
+<text x="24.0" y="315.0" font-size="13" fill="#1c1a17" text-anchor="start">gas</text>
+<text x="24.0" y="330.0" font-size="12" fill="#6b665c" text-anchor="start">safety</text>
+<rect x="214.0" y="298.0" width="176.0" height="40.0" fill="#46337f" stroke="#f7f4ec" stroke-width="2" rx="0"/>
+<text x="302.0" y="323.0" font-size="13" fill="#f7f4ec" text-anchor="middle">no deadline</text>
+<rect x="390.0" y="298.0" width="176.0" height="40.0" fill="#46337f" stroke="#f7f4ec" stroke-width="2" rx="0"/>
+<text x="478.0" y="323.0" font-size="13" fill="#f7f4ec" text-anchor="middle">no oxygen</text>
+<rect x="566.0" y="298.0" width="176.0" height="40.0" fill="#e4dff0" stroke="#f7f4ec" stroke-width="2" rx="0"/>
+<text x="654.0" y="323.0" font-size="13" fill="#1c1a17" text-anchor="middle">pass</text>
+<text x="24.0" y="355.0" font-size="13" fill="#1c1a17" text-anchor="start">wiring</text>
+<text x="24.0" y="370.0" font-size="12" fill="#6b665c" text-anchor="start">safety</text>
+<rect x="214.0" y="338.0" width="176.0" height="40.0" fill="#e4dff0" stroke="#f7f4ec" stroke-width="2" rx="0"/>
+<text x="302.0" y="363.0" font-size="13" fill="#1c1a17" text-anchor="middle">pass</text>
+<rect x="390.0" y="338.0" width="176.0" height="40.0" fill="#e4dff0" stroke="#f7f4ec" stroke-width="2" rx="0"/>
+<text x="478.0" y="363.0" font-size="13" fill="#1c1a17" text-anchor="middle">pass</text>
+<rect x="566.0" y="338.0" width="176.0" height="40.0" fill="#e4dff0" stroke="#f7f4ec" stroke-width="2" rx="0"/>
+<text x="654.0" y="363.0" font-size="13" fill="#1c1a17" text-anchor="middle">pass</text>
+</svg>

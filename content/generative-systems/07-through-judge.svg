@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 370" width="720" height="370" font-family="ui-monospace, Menlo, monospace">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#46337f"/></marker></defs>
+<rect width="720" height="370" fill="#f7f4ec"/>
+<line x1="80.0" y1="300.0" x2="530.0" y2="300.0" stroke="#d9d4c7" stroke-width="1"/>
+<text x="72.0" y="304.0" font-size="12" fill="#6b665c" text-anchor="end">0%</text>
+<text x="80.0" y="320.0" font-size="12" fill="#6b665c" text-anchor="middle">0%</text>
+<line x1="80.0" y1="220.0" x2="530.0" y2="220.0" stroke="#d9d4c7" stroke-width="1"/>
+<text x="72.0" y="224.0" font-size="12" fill="#6b665c" text-anchor="end">10%</text>
+<text x="230.0" y="320.0" font-size="12" fill="#6b665c" text-anchor="middle">10%</text>
+<line x1="80.0" y1="140.0" x2="530.0" y2="140.0" stroke="#d9d4c7" stroke-width="1"/>
+<text x="72.0" y="144.0" font-size="12" fill="#6b665c" text-anchor="end">20%</text>
+<text x="380.0" y="320.0" font-size="12" fill="#6b665c" text-anchor="middle">20%</text>
+<line x1="80.0" y1="60.0" x2="530.0" y2="60.0" stroke="#d9d4c7" stroke-width="1"/>
+<text x="72.0" y="64.0" font-size="12" fill="#6b665c" text-anchor="end">30%</text>
+<text x="530.0" y="320.0" font-size="12" fill="#6b665c" text-anchor="middle">30%</text>
+<text x="24.0" y="26.0" font-size="14" fill="#1c1a17" text-anchor="start">Failure rate that the judge reports</text>
+<text x="305.0" y="346.0" font-size="13" fill="#6b665c" text-anchor="middle">true failure rate</text>
+<line x1="80.0" y1="300.0" x2="530.0" y2="60.0" stroke="#8a8478" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="538.0" y="64.0" font-size="13" fill="#6b665c" text-anchor="start">perfect judge</text>
+<line x1="80.0" y1="251.2" x2="530.0" y2="105.9" stroke="#46337f" stroke-width="2.4"/>
+<text x="538.0" y="109.9" font-size="13" fill="#46337f" text-anchor="start">plain writing</text>
+<line x1="80.0" y1="251.2" x2="530.0" y2="157.9" stroke="#1c1a17" stroke-width="2.4" stroke-dasharray="7 4"/>
+<text x="538.0" y="161.9" font-size="13" fill="#1c1a17" text-anchor="start">confident writing</text>
+<line x1="350.0" y1="300.0" x2="350.0" y2="164.0" stroke="#8a8478" stroke-width="1.2" stroke-dasharray="3 3"/>
+<circle cx="350.0" cy="164.0" r="5" fill="#46337f" stroke="none" stroke-width="1.2"/>
+<text x="336.0" y="138.0" font-size="13" fill="#46337f" text-anchor="end">old: 17.0%</text>
+<circle cx="350.0" cy="195.2" r="5" fill="#1c1a17" stroke="none" stroke-width="1.2"/>
+<text x="360.0" y="215.2" font-size="13" fill="#1c1a17" text-anchor="start">new: 13.1%</text>
+<text x="72.0" y="255.2" font-size="12" fill="#46337f" text-anchor="end">6%</text>
+</svg>

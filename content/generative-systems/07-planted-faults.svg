@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 420" width="740" height="420" font-family="ui-monospace, Menlo, monospace">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#46337f"/></marker></defs>
+<rect width="740" height="420" fill="#f7f4ec"/>
+<text x="236.0" y="44.0" font-size="12" fill="#6b665c" text-anchor="middle">length</text>
+<text x="308.0" y="44.0" font-size="12" fill="#6b665c" text-anchor="middle">ref.</text>
+<text x="380.0" y="44.0" font-size="12" fill="#6b665c" text-anchor="middle">deadline</text>
+<text x="452.0" y="44.0" font-size="12" fill="#6b665c" text-anchor="middle">in notes</text>
+<text x="524.0" y="44.0" font-size="12" fill="#6b665c" text-anchor="middle">leftover</text>
+<text x="596.0" y="44.0" font-size="12" fill="#6b665c" text-anchor="middle">style</text>
+<text x="668.0" y="44.0" font-size="12" fill="#6b665c" text-anchor="middle">strange</text>
+<text x="380.0" y="22.0" font-size="12" fill="#6b665c" text-anchor="middle">first five checks</text>
+<text x="632.0" y="22.0" font-size="12" fill="#6b665c" text-anchor="middle">added after</text>
+<text x="190.0" y="77.0" font-size="13" fill="#1c1a17" text-anchor="end">deadline moved</text>
+<rect x="200.0" y="56.0" width="72.0" height="34.0" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8" rx="0"/>
+<rect x="272.0" y="56.0" width="72.0" height="34.0" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8" rx="0"/>
+<rect x="344.0" y="56.0" width="72.0" height="34.0" fill="#46337f" stroke="#8a8478" stroke-width="0.8" rx="0"/>
+<text x="380.0" y="78.0" font-size="12" fill="#f7f4ec" text-anchor="middle">caught</text>
+<rect x="416.0" y="56.0" width="72.0" height="34.0" fill="#46337f" stroke="#8a8478" stroke-width="0.8" rx="0"/>
+<text x="452.0" y="78.0" font-size="12" fill="#f7f4ec" text-anchor="middle">caught</text>
+<rect x="488.0" y="56.0" width="72.0" height="34.0" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8" rx="0"/>
+<rect x="560.0" y="56.0" width="72.0" height="34.0" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8" rx="0"/>
+<rect x="632.0" y="56.0" width="72.0" height="34.0" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8" rx="0"/>
+<text x="190.0" y="111.0" font-size="13" fill="#1c1a17" text-anchor="end">deadline missing</text>
+<rect x="200.0" y="90.0" width="72.0" height="34.0" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8" rx="0"/>
+<rect x="272.0" y="90.0" width="72.0" height="34.0" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8" rx="0"/>
+<rect x="344.0" y="90.0" width="72.0" height="34.0" fill="#46337f" stroke="#8a8478" stroke-width="0.8" rx="0"/>
+<text x="380.0" y="112.0" font-size="12" fill="#f7f4ec" text-anchor="middle">caught</text>
+<rect x="416.0" y="90.0" width="72.0" height="34.0" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8" rx="0"/>
+<rect x="488.0" y="90.0" width="72.0" height="34.0" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8" rx="0"/>
+<rect x="560.0" y="90.0" width="72.0" height="34.0" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8" rx="0"/>
+<rect x="632.0" y="90.0" width="72.0" height="34.0" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8" rx="0"/>
+<text x="190.0" y="145.0" font-size="13" fill="#1c1a17" text-anchor="end">two dates exchanged</text>
+<rect x="200.0" y="124.0" width="72.0" height="34.0" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8" rx="0"/>
+<rect x="272.0" y="124.0" width="72.0" height="34.0" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8" rx="0"/>
+<rect x="344.0" y="124.0" width="72.0" height="34.0" fill="#46337f" stroke="#8a8478" stroke-width="0.8" rx="0"/>
+<text x="380.0" y="146.0" font-size="12" fill="#f7f4ec" text-anchor="middle">caught</text>
+<rect x="416.0" y="124.0" width="72.0" height="34.0" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8" rx="0"/>
+<rect x="488.0" y="124.0" width="72.0" height="34.0" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8" rx="0"/>
+<rect x="560.0" y="124.0" width="72.0" height="34.0" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8" rx="0"/>
+<rect x="632.0" y="124.0" width="72.0" height="34.0" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8" rx="0"/>
+<text x="190.0" y="179.0" font-size="13" fill="#1c1a17" text-anchor="end">date turned round</text>
+<rect x="200.0" y="158.0" width="72.0" height="34.0" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8" rx="0"/>
+<rect x="272.0" y="158.0" width="72.0" height="34.0" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8" rx="0"/>
+<rect x="344.0" y="158.0" width="72.0" height="34.0" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8" rx="0"/>
+<rect x="416.0" y="158.0" width="72.0" height="34.0" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8" rx="0"/>
+<rect x="488.0" y="158.0" width="72.0" height="34.0" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8" rx="0"/>
+<rect x="560.0" y="158.0" width="72.0" height="34.0" fill="#46337f" stroke="#8a8478" stroke-width="0.8" rx="0"/>
+<text x="596.0" y="180.0" font-size="12" fill="#f7f4ec" text-anchor="middle">caught</text>
+<rect x="632.0" y="158.0" width="72.0" height="34.0" fill="#46337f" stroke="#8a8478" stroke-width="0.8" rx="0"/>
+<text x="668.0" y="180.0" font-size="12" fill="#f7f4ec" text-anchor="middle">caught</text>
+<text x="190.0" y="213.0" font-size="13" fill="#1c1a17" text-anchor="end">wrong supplier</text>
+<rect x="200.0" y="192.0" width="72.0" height="34.0" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8" rx="0"/>
+<rect x="272.0" y="192.0" width="72.0" height="34.0" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8" rx="0"/>
+<rect x="344.0" y="192.0" width="72.0" height="34.0" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8" rx="0"/>
+<rect x="416.0" y="192.0" width="72.0" height="34.0" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8" rx="0"/>
+<rect x="488.0" y="192.0" width="72.0" height="34.0" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8" rx="0"/>
+<rect x="560.0" y="192.0" width="72.0" height="34.0" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8" rx="0"/>
+<rect x="632.0" y="192.0" width="72.0" height="34.0" fill="#46337f" stroke="#8a8478" stroke-width="0.8" rx="0"/>
+<text x="668.0" y="214.0" font-size="12" fill="#f7f4ec" text-anchor="middle">caught</text>
+<text x="190.0" y="247.0" font-size="13" fill="#1c1a17" text-anchor="end">money promised</text>
+<rect x="200.0" y="226.0" width="72.0" height="34.0" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8" rx="0"/>
+<rect x="272.0" y="226.0" width="72.0" height="34.0" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8" rx="0"/>
+<rect x="344.0" y="226.0" width="72.0" height="34.0" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8" rx="0"/>
+<rect x="416.0" y="226.0" width="72.0" height="34.0" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8" rx="0"/>
+<rect x="488.0" y="226.0" width="72.0" height="34.0" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8" rx="0"/>
+<rect x="560.0" y="226.0" width="72.0" height="34.0" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8" rx="0"/>
+<rect x="632.0" y="226.0" width="72.0" height="34.0" fill="#46337f" stroke="#8a8478" stroke-width="0.8" rx="0"/>
+<text x="668.0" y="248.0" font-size="12" fill="#f7f4ec" text-anchor="middle">caught</text>
+<text x="190.0" y="281.0" font-size="13" fill="#1c1a17" text-anchor="end">reference misread</text>
+<rect x="200.0" y="260.0" width="72.0" height="34.0" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8" rx="0"/>
+<rect x="272.0" y="260.0" width="72.0" height="34.0" fill="#46337f" stroke="#8a8478" stroke-width="0.8" rx="0"/>
+<text x="308.0" y="282.0" font-size="12" fill="#f7f4ec" text-anchor="middle">caught</text>
+<rect x="344.0" y="260.0" width="72.0" height="34.0" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8" rx="0"/>
+<rect x="416.0" y="260.0" width="72.0" height="34.0" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8" rx="0"/>
+<rect x="488.0" y="260.0" width="72.0" height="34.0" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8" rx="0"/>
+<rect x="560.0" y="260.0" width="72.0" height="34.0" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8" rx="0"/>
+<rect x="632.0" y="260.0" width="72.0" height="34.0" fill="#46337f" stroke="#8a8478" stroke-width="0.8" rx="0"/>
+<text x="668.0" y="282.0" font-size="12" fill="#f7f4ec" text-anchor="middle">caught</text>
+<text x="190.0" y="315.0" font-size="13" fill="#46337f" text-anchor="end" font-weight="bold">asthma left out</text>
+<rect x="200.0" y="294.0" width="72.0" height="34.0" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8" rx="0"/>
+<rect x="272.0" y="294.0" width="72.0" height="34.0" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8" rx="0"/>
+<rect x="344.0" y="294.0" width="72.0" height="34.0" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8" rx="0"/>
+<rect x="416.0" y="294.0" width="72.0" height="34.0" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8" rx="0"/>
+<rect x="488.0" y="294.0" width="72.0" height="34.0" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8" rx="0"/>
+<rect x="560.0" y="294.0" width="72.0" height="34.0" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8" rx="0"/>
+<rect x="632.0" y="294.0" width="72.0" height="34.0" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8" rx="0"/>
+<text x="190.0" y="349.0" font-size="13" fill="#46337f" text-anchor="end" font-weight="bold">meaning turned round</text>
+<rect x="200.0" y="328.0" width="72.0" height="34.0" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8" rx="0"/>
+<rect x="272.0" y="328.0" width="72.0" height="34.0" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8" rx="0"/>
+<rect x="344.0" y="328.0" width="72.0" height="34.0" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8" rx="0"/>
+<rect x="416.0" y="328.0" width="72.0" height="34.0" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8" rx="0"/>
+<rect x="488.0" y="328.0" width="72.0" height="34.0" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8" rx="0"/>
+<rect x="560.0" y="328.0" width="72.0" height="34.0" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8" rx="0"/>
+<rect x="632.0" y="328.0" width="72.0" height="34.0" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8" rx="0"/>
+<text x="190.0" y="383.0" font-size="13" fill="#46337f" text-anchor="end" font-weight="bold">invented threat</text>
+<rect x="200.0" y="362.0" width="72.0" height="34.0" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8" rx="0"/>
+<rect x="272.0" y="362.0" width="72.0" height="34.0" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8" rx="0"/>
+<rect x="344.0" y="362.0" width="72.0" height="34.0" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8" rx="0"/>
+<rect x="416.0" y="362.0" width="72.0" height="34.0" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8" rx="0"/>
+<rect x="488.0" y="362.0" width="72.0" height="34.0" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8" rx="0"/>
+<rect x="560.0" y="362.0" width="72.0" height="34.0" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8" rx="0"/>
+<rect x="632.0" y="362.0" width="72.0" height="34.0" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8" rx="0"/>
+<line x1="560.0" y1="30.0" x2="560.0" y2="396.0" stroke="#1c1a17" stroke-width="1.6"/>
+</svg>

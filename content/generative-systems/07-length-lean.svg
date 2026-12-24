@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 370" width="720" height="370" font-family="ui-monospace, Menlo, monospace">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#46337f"/></marker></defs>
+<rect width="720" height="370" fill="#f7f4ec"/>
+<line x1="80.0" y1="300.0" x2="560.0" y2="300.0" stroke="#d9d4c7" stroke-width="1"/>
+<text x="72.0" y="304.0" font-size="12" fill="#6b665c" text-anchor="end">0%</text>
+<line x1="80.0" y1="237.5" x2="560.0" y2="237.5" stroke="#d9d4c7" stroke-width="1"/>
+<text x="72.0" y="241.5" font-size="12" fill="#6b665c" text-anchor="end">25%</text>
+<line x1="80.0" y1="175.0" x2="560.0" y2="175.0" stroke="#d9d4c7" stroke-width="1"/>
+<text x="72.0" y="179.0" font-size="12" fill="#6b665c" text-anchor="end">50%</text>
+<line x1="80.0" y1="112.5" x2="560.0" y2="112.5" stroke="#d9d4c7" stroke-width="1"/>
+<text x="72.0" y="116.5" font-size="12" fill="#6b665c" text-anchor="end">75%</text>
+<line x1="80.0" y1="50.0" x2="560.0" y2="50.0" stroke="#d9d4c7" stroke-width="1"/>
+<text x="72.0" y="54.0" font-size="12" fill="#6b665c" text-anchor="end">100%</text>
+<line x1="80.0" y1="300.0" x2="80.0" y2="305.0" stroke="#8a8478" stroke-width="1.2"/>
+<text x="80.0" y="320.0" font-size="12" fill="#6b665c" text-anchor="middle">half</text>
+<line x1="198.0" y1="300.0" x2="198.0" y2="305.0" stroke="#8a8478" stroke-width="1.2"/>
+<text x="198.0" y="320.0" font-size="12" fill="#6b665c" text-anchor="middle">3/4</text>
+<line x1="281.8" y1="300.0" x2="281.8" y2="305.0" stroke="#8a8478" stroke-width="1.2"/>
+<text x="281.8" y="320.0" font-size="12" fill="#6b665c" text-anchor="middle">equal</text>
+<line x1="399.9" y1="300.0" x2="399.9" y2="305.0" stroke="#8a8478" stroke-width="1.2"/>
+<text x="399.9" y="320.0" font-size="12" fill="#6b665c" text-anchor="middle">1.5 x</text>
+<line x1="483.6" y1="300.0" x2="483.6" y2="305.0" stroke="#8a8478" stroke-width="1.2"/>
+<text x="483.6" y="320.0" font-size="12" fill="#6b665c" text-anchor="middle">twice</text>
+<text x="320.0" y="346.0" font-size="13" fill="#6b665c" text-anchor="middle">length of the new answer, against the old one</text>
+<text x="24.0" y="26.0" font-size="14" fill="#1c1a17" text-anchor="start">Share of comparisons that the new version wins</text>
+<polyline points="80.0,271.3 88.0,269.2 96.0,266.9 104.0,264.5 112.0,261.9 120.0,259.1 128.0,256.2 136.0,253.2 144.0,250.0 152.0,246.6 160.0,243.1 168.0,239.4 176.0,235.5 184.0,231.5 192.0,227.3 200.0,223.0 208.0,218.6 216.0,214.0 224.0,209.3 232.0,204.5 240.0,199.6 248.0,194.6 256.0,189.6 264.0,184.5 272.0,179.4 280.0,174.2 288.0,169.1 296.0,164.0 304.0,158.9 312.0,153.9 320.0,148.9 328.0,144.0 336.0,139.3 344.0,134.6 352.0,130.1 360.0,125.7 368.0,121.4 376.0,117.3 384.0,113.3 392.0,109.5 400.0,105.8 408.0,102.4 416.0,99.0 424.0,95.9 432.0,92.9 440.0,90.0 448.0,87.3 456.0,84.8 464.0,82.4 472.0,80.2 480.0,78.0 488.0,76.1 496.0,74.2 504.0,72.5 512.0,70.8 520.0,69.3 528.0,67.9 536.0,66.6 544.0,65.4 552.0,64.2 560.0,63.1" fill="none" stroke="#46337f" stroke-width="2.2"/>
+<circle cx="177.0" cy="237.5" r="4" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.2"/>
+<circle cx="211.9" cy="207.2" r="4" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.2"/>
+<circle cx="246.9" cy="196.3" r="4" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.2"/>
+<circle cx="281.8" cy="176.2" r="4" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.2"/>
+<circle cx="316.7" cy="146.7" r="4" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.2"/>
+<circle cx="351.7" cy="131.8" r="4" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.2"/>
+<circle cx="386.6" cy="111.9" r="4" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.2"/>
+<circle cx="421.6" cy="95.2" r="4" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.2"/>
+<circle cx="456.5" cy="81.0" r="4" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.2"/>
+<circle cx="491.4" cy="81.4" r="4" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.2"/>
+<circle cx="526.4" cy="68.3" r="4" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.2"/>
+<line x1="80.0" y1="125.6" x2="560.0" y2="125.6" stroke="#1c1a17" stroke-width="1.4" stroke-dasharray="6 4"/>
+<text x="568.0" y="129.6" font-size="12" fill="#1c1a17" text-anchor="start">as reported 70%</text>
+<line x1="281.8" y1="300.0" x2="281.8" y2="173.1" stroke="#46337f" stroke-width="1.4" stroke-dasharray="3 3"/>
+<line x1="281.8" y1="173.1" x2="562.0" y2="173.1" stroke="#46337f" stroke-width="1.4" stroke-dasharray="3 3"/>
+<circle cx="281.8" cy="173.1" r="5" fill="#46337f" stroke="none" stroke-width="1.2"/>
+<text x="568.0" y="177.1" font-size="12" fill="#46337f" text-anchor="start">at equal length</text>
+<text x="568.0" y="193.1" font-size="12" fill="#46337f" text-anchor="start">51%</text>
+</svg>
