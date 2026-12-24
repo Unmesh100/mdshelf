@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="424" viewBox="0 0 720 424" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#46337f" stroke-width="1.6"/></marker></defs>
+<rect width="720" height="424" fill="#f7f4ec"/>
+<text x="30" y="28" fill="#1c1a17" font-size="14">Raw calendar: 44,400 tokens</text>
+<text x="30" y="46" fill="#6b665c" font-size="12">eight trips</text>
+<rect x="30" y="295" width="34" height="75" rx="0" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/>
+<rect x="30" y="295" width="34" height="75" rx="0" fill="#46337f" stroke="#46337f" stroke-width="1.5"/>
+<text x="47" y="289" fill="#1c1a17" font-size="12" text-anchor="middle">2.1</text>
+<text x="47" y="388" fill="#6b665c" font-size="12" text-anchor="middle">1</text>
+<rect x="76" y="258.571" width="34" height="111.429" rx="0" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/>
+<rect x="76" y="295" width="34" height="75" rx="0" fill="#46337f" stroke="#46337f" stroke-width="1.5"/>
+<text x="93" y="252.571" fill="#1c1a17" font-size="12" text-anchor="middle">3.1</text>
+<text x="93" y="388" fill="#6b665c" font-size="12" text-anchor="middle">2</text>
+<rect x="122" y="222.143" width="34" height="147.857" rx="0" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/>
+<rect x="122" y="295" width="34" height="75" rx="0" fill="#46337f" stroke="#46337f" stroke-width="1.5"/>
+<text x="139" y="216.143" fill="#1c1a17" font-size="12" text-anchor="middle">4.1</text>
+<text x="139" y="388" fill="#6b665c" font-size="12" text-anchor="middle">3</text>
+<rect x="168" y="185.714" width="34" height="184.286" rx="0" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/>
+<rect x="168" y="295" width="34" height="75" rx="0" fill="#46337f" stroke="#46337f" stroke-width="1.5"/>
+<text x="185" y="179.714" fill="#1c1a17" font-size="12" text-anchor="middle">5.2</text>
+<text x="185" y="388" fill="#6b665c" font-size="12" text-anchor="middle">4</text>
+<rect x="214" y="149.286" width="34" height="220.714" rx="0" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/>
+<rect x="214" y="295" width="34" height="75" rx="0" fill="#46337f" stroke="#46337f" stroke-width="1.5"/>
+<text x="231" y="143.286" fill="#1c1a17" font-size="12" text-anchor="middle">6.2</text>
+<text x="231" y="388" fill="#6b665c" font-size="12" text-anchor="middle">5</text>
+<rect x="260" y="112.857" width="34" height="257.143" rx="0" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/>
+<rect x="260" y="295" width="34" height="75" rx="0" fill="#46337f" stroke="#46337f" stroke-width="1.5"/>
+<text x="277" y="106.857" fill="#1c1a17" font-size="12" text-anchor="middle">7.2</text>
+<text x="277" y="388" fill="#6b665c" font-size="12" text-anchor="middle">6</text>
+<rect x="306" y="76.4286" width="34" height="293.571" rx="0" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/>
+<rect x="306" y="295" width="34" height="75" rx="0" fill="#46337f" stroke="#46337f" stroke-width="1.5"/>
+<text x="323" y="70.4286" fill="#1c1a17" font-size="12" text-anchor="middle">8.2</text>
+<text x="323" y="388" fill="#6b665c" font-size="12" text-anchor="middle">7</text>
+<rect x="352" y="74.2857" width="34" height="295.714" rx="0" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/>
+<rect x="352" y="295" width="34" height="75" rx="0" fill="#46337f" stroke="#46337f" stroke-width="1.5"/>
+<text x="369" y="68.2857" fill="#1c1a17" font-size="12" text-anchor="middle">8.3</text>
+<text x="369" y="388" fill="#6b665c" font-size="12" text-anchor="middle">8</text>
+<text x="470" y="28" fill="#1c1a17" font-size="14">Shaped tools: 6,445 tokens</text>
+<text x="470" y="46" fill="#6b665c" font-size="12">three trips</text>
+<rect x="470" y="295" width="34" height="75" rx="0" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/>
+<rect x="470" y="295" width="34" height="75" rx="0" fill="#46337f" stroke="#46337f" stroke-width="1.5"/>
+<text x="487" y="289" fill="#1c1a17" font-size="12" text-anchor="middle">2.1</text>
+<text x="487" y="388" fill="#6b665c" font-size="12" text-anchor="middle">1</text>
+<rect x="516" y="293.393" width="34" height="76.6071" rx="0" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/>
+<rect x="516" y="295" width="34" height="75" rx="0" fill="#46337f" stroke="#46337f" stroke-width="1.5"/>
+<text x="533" y="287.393" fill="#1c1a17" font-size="12" text-anchor="middle">2.1</text>
+<text x="533" y="388" fill="#6b665c" font-size="12" text-anchor="middle">2</text>
+<rect x="562" y="291.429" width="34" height="78.5714" rx="0" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/>
+<rect x="562" y="295" width="34" height="75" rx="0" fill="#46337f" stroke="#46337f" stroke-width="1.5"/>
+<text x="579" y="285.429" fill="#1c1a17" font-size="12" text-anchor="middle">2.2</text>
+<text x="579" y="388" fill="#6b665c" font-size="12" text-anchor="middle">3</text>
+<path d="M30 370H410" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+<path d="M470 370H620" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+<text x="320" y="410" fill="#6b665c" font-size="12" text-anchor="middle">trip to the model; bar height is the prompt, in thousands of tokens</text>
+<rect x="470" y="120" width="12" height="12" rx="1" fill="#46337f" stroke="#46337f" stroke-width="1.5"/>
+<text x="490" y="131" fill="#6b665c" font-size="12">instructions and tools</text>
+<rect x="470" y="142" width="12" height="12" rx="1" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/>
+<text x="490" y="153" fill="#6b665c" font-size="12">calls and results so far</text>
+</svg>

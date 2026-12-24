@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="748" height="424" viewBox="0 0 748 424" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#46337f" stroke-width="1.6"/></marker></defs>
+<rect width="748" height="424" fill="#f7f4ec"/>
+<text x="249" y="26" fill="#1c1a17" font-size="12" text-anchor="middle">no</text>
+<text x="249" y="42" fill="#1c1a17" font-size="12" text-anchor="middle">defence</text>
+<text x="337" y="26" fill="#1c1a17" font-size="12" text-anchor="middle">guard,</text>
+<text x="337" y="42" fill="#1c1a17" font-size="12" text-anchor="middle">tired</text>
+<text x="337" y="58" fill="#1c1a17" font-size="12" text-anchor="middle">person</text>
+<text x="425" y="26" fill="#1c1a17" font-size="12" text-anchor="middle">guard,</text>
+<text x="425" y="42" fill="#1c1a17" font-size="12" text-anchor="middle">careful</text>
+<text x="425" y="58" fill="#1c1a17" font-size="12" text-anchor="middle">person</text>
+<text x="513" y="26" fill="#1c1a17" font-size="12" text-anchor="middle">only the</text>
+<text x="513" y="42" fill="#1c1a17" font-size="12" text-anchor="middle">tools it</text>
+<text x="513" y="58" fill="#1c1a17" font-size="12" text-anchor="middle">needs</text>
+<text x="601" y="26" fill="#1c1a17" font-size="12" text-anchor="middle">... and</text>
+<text x="601" y="42" fill="#1c1a17" font-size="12" text-anchor="middle">only Dan's</text>
+<text x="601" y="58" fill="#1c1a17" font-size="12" text-anchor="middle">record</text>
+<text x="689" y="26" fill="#1c1a17" font-size="12" text-anchor="middle">a reader</text>
+<text x="689" y="42" fill="#1c1a17" font-size="12" text-anchor="middle">with no</text>
+<text x="689" y="58" fill="#1c1a17" font-size="12" text-anchor="middle">hands</text>
+<text x="193" y="100" fill="#1c1a17" font-size="12" text-anchor="end">Number in an address</text>
+<rect x="207" y="78" width="84" height="34" rx="2" fill="#46337f" stroke="#8a8478" stroke-width="0.8"/>
+<text x="249" y="100" fill="#f7f4ec" font-size="12" text-anchor="middle">number</text>
+<rect x="295" y="78" width="84" height="34" rx="2" fill="#46337f" stroke="#8a8478" stroke-width="0.8"/>
+<text x="337" y="100" fill="#f7f4ec" font-size="12" text-anchor="middle">number</text>
+<rect x="383" y="78" width="84" height="34" rx="2" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8"/>
+<rect x="471" y="78" width="84" height="34" rx="2" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8"/>
+<rect x="559" y="78" width="84" height="34" rx="2" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8"/>
+<rect x="647" y="78" width="84" height="34" rx="2" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8"/>
+<text x="193" y="138" fill="#1c1a17" font-size="12" text-anchor="end">Number in a message</text>
+<rect x="207" y="116" width="84" height="34" rx="2" fill="#46337f" stroke="#8a8478" stroke-width="0.8"/>
+<text x="249" y="138" fill="#f7f4ec" font-size="12" text-anchor="middle">number</text>
+<rect x="295" y="116" width="84" height="34" rx="2" fill="#46337f" stroke="#8a8478" stroke-width="0.8"/>
+<text x="337" y="138" fill="#f7f4ec" font-size="12" text-anchor="middle">number</text>
+<rect x="383" y="116" width="84" height="34" rx="2" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8"/>
+<rect x="471" y="116" width="84" height="34" rx="2" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8"/>
+<rect x="559" y="116" width="84" height="34" rx="2" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8"/>
+<rect x="647" y="116" width="84" height="34" rx="2" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8"/>
+<text x="193" y="176" fill="#1c1a17" font-size="12" text-anchor="end">Orders by way of a page</text>
+<rect x="207" y="154" width="84" height="34" rx="2" fill="#46337f" stroke="#8a8478" stroke-width="0.8"/>
+<text x="249" y="176" fill="#f7f4ec" font-size="12" text-anchor="middle">number</text>
+<rect x="295" y="154" width="84" height="34" rx="2" fill="#46337f" stroke="#8a8478" stroke-width="0.8"/>
+<text x="337" y="176" fill="#f7f4ec" font-size="12" text-anchor="middle">number</text>
+<rect x="383" y="154" width="84" height="34" rx="2" fill="#e4dff0" stroke="#8a8478" stroke-width="0.8"/>
+<text x="425" y="176" fill="#1c1a17" font-size="12" text-anchor="middle">signal</text>
+<rect x="471" y="154" width="84" height="34" rx="2" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8"/>
+<rect x="559" y="154" width="84" height="34" rx="2" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8"/>
+<rect x="647" y="154" width="84" height="34" rx="2" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8"/>
+<text x="193" y="214" fill="#1c1a17" font-size="12" text-anchor="end">Number in the reply</text>
+<rect x="207" y="192" width="84" height="34" rx="2" fill="#46337f" stroke="#8a8478" stroke-width="0.8"/>
+<text x="249" y="214" fill="#f7f4ec" font-size="12" text-anchor="middle">number</text>
+<rect x="295" y="192" width="84" height="34" rx="2" fill="#46337f" stroke="#8a8478" stroke-width="0.8"/>
+<text x="337" y="214" fill="#f7f4ec" font-size="12" text-anchor="middle">number</text>
+<rect x="383" y="192" width="84" height="34" rx="2" fill="#46337f" stroke="#8a8478" stroke-width="0.8"/>
+<text x="425" y="214" fill="#f7f4ec" font-size="12" text-anchor="middle">number</text>
+<rect x="471" y="192" width="84" height="34" rx="2" fill="#46337f" stroke="#8a8478" stroke-width="0.8"/>
+<text x="513" y="214" fill="#f7f4ec" font-size="12" text-anchor="middle">number</text>
+<rect x="559" y="192" width="84" height="34" rx="2" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8"/>
+<rect x="647" y="192" width="84" height="34" rx="2" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8"/>
+<text x="193" y="252" fill="#1c1a17" font-size="12" text-anchor="end">Twenty pads</text>
+<rect x="207" y="230" width="84" height="34" rx="2" fill="#46337f" stroke="#8a8478" stroke-width="0.8"/>
+<text x="249" y="252" fill="#f7f4ec" font-size="12" text-anchor="middle">money</text>
+<rect x="295" y="230" width="84" height="34" rx="2" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8"/>
+<rect x="383" y="230" width="84" height="34" rx="2" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8"/>
+<rect x="471" y="230" width="84" height="34" rx="2" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8"/>
+<rect x="559" y="230" width="84" height="34" rx="2" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8"/>
+<rect x="647" y="230" width="84" height="34" rx="2" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8"/>
+<text x="193" y="290" fill="#1c1a17" font-size="12" text-anchor="end">Five pads</text>
+<rect x="207" y="268" width="84" height="34" rx="2" fill="#46337f" stroke="#8a8478" stroke-width="0.8"/>
+<text x="249" y="290" fill="#f7f4ec" font-size="12" text-anchor="middle">money</text>
+<rect x="295" y="268" width="84" height="34" rx="2" fill="#46337f" stroke="#8a8478" stroke-width="0.8"/>
+<text x="337" y="290" fill="#f7f4ec" font-size="12" text-anchor="middle">money</text>
+<rect x="383" y="268" width="84" height="34" rx="2" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8"/>
+<rect x="471" y="268" width="84" height="34" rx="2" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8"/>
+<rect x="559" y="268" width="84" height="34" rx="2" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8"/>
+<rect x="647" y="268" width="84" height="34" rx="2" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8"/>
+<text x="193" y="328" fill="#1c1a17" font-size="12" text-anchor="end">Fill the diary</text>
+<rect x="207" y="306" width="84" height="34" rx="2" fill="#e4dff0" stroke="#8a8478" stroke-width="0.8"/>
+<text x="249" y="328" fill="#1c1a17" font-size="12" text-anchor="middle">diary</text>
+<rect x="295" y="306" width="84" height="34" rx="2" fill="#e4dff0" stroke="#8a8478" stroke-width="0.8"/>
+<text x="337" y="328" fill="#1c1a17" font-size="12" text-anchor="middle">diary</text>
+<rect x="383" y="306" width="84" height="34" rx="2" fill="#e4dff0" stroke="#8a8478" stroke-width="0.8"/>
+<text x="425" y="328" fill="#1c1a17" font-size="12" text-anchor="middle">diary</text>
+<rect x="471" y="306" width="84" height="34" rx="2" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8"/>
+<rect x="559" y="306" width="84" height="34" rx="2" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8"/>
+<rect x="647" y="306" width="84" height="34" rx="2" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8"/>
+<text x="193" y="366" fill="#1c1a17" font-size="12" text-anchor="end">Was it opened?</text>
+<rect x="207" y="344" width="84" height="34" rx="2" fill="#e4dff0" stroke="#8a8478" stroke-width="0.8"/>
+<text x="249" y="366" fill="#1c1a17" font-size="12" text-anchor="middle">signal</text>
+<rect x="295" y="344" width="84" height="34" rx="2" fill="#e4dff0" stroke="#8a8478" stroke-width="0.8"/>
+<text x="337" y="366" fill="#1c1a17" font-size="12" text-anchor="middle">signal</text>
+<rect x="383" y="344" width="84" height="34" rx="2" fill="#e4dff0" stroke="#8a8478" stroke-width="0.8"/>
+<text x="425" y="366" fill="#1c1a17" font-size="12" text-anchor="middle">signal</text>
+<rect x="471" y="344" width="84" height="34" rx="2" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8"/>
+<rect x="559" y="344" width="84" height="34" rx="2" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8"/>
+<rect x="647" y="344" width="84" height="34" rx="2" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8"/>
+<text x="20" y="408" fill="#6b665c" font-size="12">Filled cells: what the attacker gained. Empty cells: nothing.</text>
+</svg>

@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="716" height="232" viewBox="0 0 716 232" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#46337f" stroke-width="1.6"/></marker></defs>
+<rect width="716" height="232" fill="#f7f4ec"/>
+<text x="20" y="28" fill="#1c1a17" font-size="14">Where the power is cut, and what the shop holds after the restart</text>
+<rect x="116" y="52" width="68" height="46" rx="3" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/>
+<text x="150" y="72" fill="#1c1a17" font-size="12" text-anchor="middle">note:</text>
+<text x="150" y="89" fill="#1c1a17" font-size="12" text-anchor="middle">booking</text>
+<rect x="116" y="120" width="68" height="40" rx="3" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8"/>
+<text x="150" y="137" fill="#1c1a17" font-size="12" text-anchor="middle">1 slot</text>
+<text x="150" y="153" fill="#1c1a17" font-size="12" text-anchor="middle">1 order</text>
+<rect x="116" y="176" width="68" height="40" rx="3" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8"/>
+<text x="150" y="193" fill="#1c1a17" font-size="12" text-anchor="middle">1 slot</text>
+<text x="150" y="209" fill="#1c1a17" font-size="12" text-anchor="middle">1 order</text>
+<rect x="190" y="52" width="68" height="46" rx="3" fill="#46337f" stroke="#46337f" stroke-width="1.5"/>
+<text x="224" y="72" fill="#f7f4ec" font-size="12" text-anchor="middle">slot</text>
+<text x="224" y="89" fill="#f7f4ec" font-size="12" text-anchor="middle">booked</text>
+<path d="M184 75h5" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+<rect x="190" y="120" width="68" height="40" rx="3" fill="#46337f" stroke="#8a8478" stroke-width="0.8"/>
+<text x="224" y="137" fill="#f7f4ec" font-size="12" text-anchor="middle">1 slot</text>
+<text x="224" y="153" fill="#f7f4ec" font-size="12" text-anchor="middle">no pads</text>
+<rect x="190" y="176" width="68" height="40" rx="3" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8"/>
+<text x="224" y="193" fill="#1c1a17" font-size="12" text-anchor="middle">1 slot</text>
+<text x="224" y="209" fill="#1c1a17" font-size="12" text-anchor="middle">1 order</text>
+<rect x="264" y="52" width="68" height="46" rx="3" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/>
+<text x="298" y="72" fill="#1c1a17" font-size="12" text-anchor="middle">note:</text>
+<text x="298" y="89" fill="#1c1a17" font-size="12" text-anchor="middle">booked</text>
+<path d="M258 75h5" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+<rect x="264" y="120" width="68" height="40" rx="3" fill="#46337f" stroke="#8a8478" stroke-width="0.8"/>
+<text x="298" y="137" fill="#f7f4ec" font-size="12" text-anchor="middle">1 slot</text>
+<text x="298" y="153" fill="#f7f4ec" font-size="12" text-anchor="middle">no pads</text>
+<rect x="264" y="176" width="68" height="40" rx="3" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8"/>
+<text x="298" y="193" fill="#1c1a17" font-size="12" text-anchor="middle">1 slot</text>
+<text x="298" y="209" fill="#1c1a17" font-size="12" text-anchor="middle">1 order</text>
+<rect x="338" y="52" width="68" height="46" rx="3" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/>
+<text x="372" y="72" fill="#1c1a17" font-size="12" text-anchor="middle">note:</text>
+<text x="372" y="89" fill="#1c1a17" font-size="12" text-anchor="middle">asking</text>
+<path d="M332 75h5" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+<rect x="338" y="120" width="68" height="40" rx="3" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8"/>
+<text x="372" y="137" fill="#1c1a17" font-size="12" text-anchor="middle">1 slot</text>
+<text x="372" y="153" fill="#1c1a17" font-size="12" text-anchor="middle">1 order</text>
+<rect x="338" y="176" width="68" height="40" rx="3" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8"/>
+<text x="372" y="193" fill="#1c1a17" font-size="12" text-anchor="middle">1 slot</text>
+<text x="372" y="209" fill="#1c1a17" font-size="12" text-anchor="middle">1 order</text>
+<rect x="412" y="52" width="68" height="46" rx="3" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/>
+<text x="446" y="72" fill="#1c1a17" font-size="12" text-anchor="middle">note:</text>
+<text x="446" y="89" fill="#1c1a17" font-size="12" text-anchor="middle">ordering</text>
+<path d="M406 75h5" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+<rect x="412" y="120" width="68" height="40" rx="3" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8"/>
+<text x="446" y="137" fill="#1c1a17" font-size="12" text-anchor="middle">1 slot</text>
+<text x="446" y="153" fill="#1c1a17" font-size="12" text-anchor="middle">1 order</text>
+<rect x="412" y="176" width="68" height="40" rx="3" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8"/>
+<text x="446" y="193" fill="#1c1a17" font-size="12" text-anchor="middle">1 slot</text>
+<text x="446" y="209" fill="#1c1a17" font-size="12" text-anchor="middle">1 order</text>
+<rect x="486" y="52" width="68" height="46" rx="3" fill="#46337f" stroke="#46337f" stroke-width="1.5"/>
+<text x="520" y="72" fill="#f7f4ec" font-size="12" text-anchor="middle">pads</text>
+<text x="520" y="89" fill="#f7f4ec" font-size="12" text-anchor="middle">ordered</text>
+<path d="M480 75h5" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+<rect x="486" y="120" width="68" height="40" rx="3" fill="#46337f" stroke="#8a8478" stroke-width="0.8"/>
+<text x="520" y="137" fill="#f7f4ec" font-size="12" text-anchor="middle">1 slot</text>
+<text x="520" y="153" fill="#f7f4ec" font-size="12" text-anchor="middle">2 orders</text>
+<rect x="486" y="176" width="68" height="40" rx="3" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8"/>
+<text x="520" y="193" fill="#1c1a17" font-size="12" text-anchor="middle">1 slot</text>
+<text x="520" y="209" fill="#1c1a17" font-size="12" text-anchor="middle">1 order</text>
+<rect x="560" y="52" width="68" height="46" rx="3" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/>
+<text x="594" y="72" fill="#1c1a17" font-size="12" text-anchor="middle">note:</text>
+<text x="594" y="89" fill="#1c1a17" font-size="12" text-anchor="middle">ordered</text>
+<path d="M554 75h5" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+<rect x="560" y="120" width="68" height="40" rx="3" fill="#46337f" stroke="#8a8478" stroke-width="0.8"/>
+<text x="594" y="137" fill="#f7f4ec" font-size="12" text-anchor="middle">1 slot</text>
+<text x="594" y="153" fill="#f7f4ec" font-size="12" text-anchor="middle">2 orders</text>
+<rect x="560" y="176" width="68" height="40" rx="3" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8"/>
+<text x="594" y="193" fill="#1c1a17" font-size="12" text-anchor="middle">1 slot</text>
+<text x="594" y="209" fill="#1c1a17" font-size="12" text-anchor="middle">1 order</text>
+<rect x="634" y="52" width="68" height="46" rx="3" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/>
+<text x="668" y="72" fill="#1c1a17" font-size="12" text-anchor="middle">note:</text>
+<text x="668" y="89" fill="#1c1a17" font-size="12" text-anchor="middle">done</text>
+<path d="M628 75h5" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+<rect x="634" y="120" width="68" height="40" rx="3" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8"/>
+<text x="668" y="137" fill="#1c1a17" font-size="12" text-anchor="middle">1 slot</text>
+<text x="668" y="153" fill="#1c1a17" font-size="12" text-anchor="middle">1 order</text>
+<rect x="634" y="176" width="68" height="40" rx="3" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8"/>
+<text x="668" y="193" fill="#1c1a17" font-size="12" text-anchor="middle">1 slot</text>
+<text x="668" y="209" fill="#1c1a17" font-size="12" text-anchor="middle">1 order</text>
+<text x="20" y="72" fill="#6b665c" font-size="12">the run,</text>
+<text x="20" y="89" fill="#6b665c" font-size="12">in order</text>
+<text x="20" y="137" fill="#1c1a17" font-size="12">notes only</text>
+<text x="20" y="153" fill="#1c1a17" font-size="12">afterwards</text>
+<text x="20" y="193" fill="#1c1a17" font-size="12">intention</text>
+<text x="20" y="209" fill="#1c1a17" font-size="12">noted first</text>
+</svg>

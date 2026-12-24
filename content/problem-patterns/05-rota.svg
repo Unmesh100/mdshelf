@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="250" viewBox="0 0 760 250" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<rect width="760" height="250" fill="#f7f4ec"/>
+<text x="202.0" y="24.0" fill="#1c1a17" font-size="13" text-anchor="middle">first in, first out</text>
+<rect x="51.0" y="160.0" width="112.0" height="30.0" rx="3" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.4"/>
+<text x="107.0" y="180.0" fill="#1c1a17" font-size="12" text-anchor="middle">3 h</text>
+<rect x="241.0" y="160.0" width="74.0" height="30.0" rx="3" fill="#ebe6da" stroke="#8a8478" stroke-width="1.4"/>
+<text x="278.0" y="180.0" fill="#1c1a17" font-size="12" text-anchor="middle">2 h</text>
+<rect x="51.0" y="124.0" width="112.0" height="30.0" rx="3" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.4"/>
+<text x="107.0" y="144.0" fill="#1c1a17" font-size="12" text-anchor="middle">3 h</text>
+<rect x="241.0" y="124.0" width="74.0" height="30.0" rx="3" fill="#ebe6da" stroke="#8a8478" stroke-width="1.4"/>
+<text x="278.0" y="144.0" fill="#1c1a17" font-size="12" text-anchor="middle">2 h</text>
+<rect x="89.0" y="88.0" width="112.0" height="30.0" rx="3" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.4"/>
+<text x="145.0" y="108.0" fill="#1c1a17" font-size="12" text-anchor="middle">3 h</text>
+<rect x="279.0" y="88.0" width="74.0" height="30.0" rx="3" fill="#ebe6da" stroke="#8a8478" stroke-width="1.4"/>
+<text x="316.0" y="108.0" fill="#1c1a17" font-size="12" text-anchor="middle">2 h</text>
+<rect x="279.0" y="52.0" width="74.0" height="30.0" rx="3" fill="#ebe6da" stroke="#8a8478" stroke-width="1.4"/>
+<text x="316.0" y="72.0" fill="#1c1a17" font-size="12" text-anchor="middle">2 h</text>
+<line x1="50.0" y1="196.0" x2="354.0" y2="196.0" stroke="#8a8478" stroke-width="1"/>
+<text x="69.0" y="212.0" fill="#6b665c" font-size="12" text-anchor="middle">2</text>
+<text x="107.0" y="212.0" fill="#6b665c" font-size="12" text-anchor="middle">3</text>
+<text x="145.0" y="212.0" fill="#6b665c" font-size="12" text-anchor="middle">3</text>
+<text x="183.0" y="212.0" fill="#6b665c" font-size="12" text-anchor="middle">1</text>
+<text x="221.0" y="212.0" fill="#6b665c" font-size="12" text-anchor="middle">0</text>
+<text x="259.0" y="212.0" fill="#6b665c" font-size="12" text-anchor="middle">2</text>
+<text x="297.0" y="212.0" fill="#6b665c" font-size="12" text-anchor="middle">4</text>
+<text x="335.0" y="212.0" fill="#6b665c" font-size="12" text-anchor="middle">2</text>
+<text x="567.0" y="24.0" fill="#1c1a17" font-size="13" text-anchor="middle">last in, first out</text>
+<rect x="416.0" y="160.0" width="112.0" height="30.0" rx="3" fill="#ebe6da" stroke="#8a8478" stroke-width="1.4"/>
+<text x="472.0" y="180.0" fill="#1c1a17" font-size="12" text-anchor="middle">3 h</text>
+<rect x="606.0" y="160.0" width="112.0" height="30.0" rx="3" fill="#ebe6da" stroke="#8a8478" stroke-width="1.4"/>
+<text x="662.0" y="180.0" fill="#1c1a17" font-size="12" text-anchor="middle">3 h</text>
+<rect x="416.0" y="124.0" width="150.0" height="30.0" rx="3" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.4"/>
+<text x="491.0" y="144.0" fill="#1c1a17" font-size="12" text-anchor="middle">4 h</text>
+<rect x="606.0" y="124.0" width="112.0" height="30.0" rx="3" fill="#ebe6da" stroke="#8a8478" stroke-width="1.4"/>
+<text x="662.0" y="144.0" fill="#1c1a17" font-size="12" text-anchor="middle">3 h</text>
+<rect x="454.0" y="88.0" width="74.0" height="30.0" rx="3" fill="#ebe6da" stroke="#8a8478" stroke-width="1.4"/>
+<text x="491.0" y="108.0" fill="#1c1a17" font-size="12" text-anchor="middle">2 h</text>
+<rect x="644.0" y="88.0" width="36.0" height="30.0" rx="3" fill="#ebe6da" stroke="#8a8478" stroke-width="1.4"/>
+<text x="662.0" y="108.0" fill="#1c1a17" font-size="12" text-anchor="middle">1 h</text>
+<rect x="644.0" y="52.0" width="36.0" height="30.0" rx="3" fill="#ebe6da" stroke="#8a8478" stroke-width="1.4"/>
+<text x="662.0" y="72.0" fill="#1c1a17" font-size="12" text-anchor="middle">1 h</text>
+<line x1="415.0" y1="196.0" x2="719.0" y2="196.0" stroke="#8a8478" stroke-width="1"/>
+<text x="434.0" y="212.0" fill="#6b665c" font-size="12" text-anchor="middle">2</text>
+<text x="472.0" y="212.0" fill="#6b665c" font-size="12" text-anchor="middle">3</text>
+<text x="510.0" y="212.0" fill="#6b665c" font-size="12" text-anchor="middle">3</text>
+<text x="548.0" y="212.0" fill="#6b665c" font-size="12" text-anchor="middle">1</text>
+<text x="586.0" y="212.0" fill="#6b665c" font-size="12" text-anchor="middle">0</text>
+<text x="624.0" y="212.0" fill="#6b665c" font-size="12" text-anchor="middle">2</text>
+<text x="662.0" y="212.0" fill="#6b665c" font-size="12" text-anchor="middle">4</text>
+<text x="700.0" y="212.0" fill="#6b665c" font-size="12" text-anchor="middle">2</text>
+<text x="380.0" y="238.0" fill="#6b665c" font-size="12" text-anchor="middle">below each hour: the number of lifeguards needed</text>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="298" viewBox="0 0 740 298" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#46337f" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="298" fill="#f7f4ec"/>
+<text x="30" y="28" fill="#1c1a17" font-size="14">The request is lost</text>
+<rect x="30" y="44" width="100" height="30" rx="4" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/>
+<text x="80" y="64" fill="#1c1a17" font-size="13" text-anchor="middle">your code</text>
+<rect x="235" y="44" width="110" height="30" rx="4" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/>
+<text x="290" y="64" fill="#1c1a17" font-size="13" text-anchor="middle">wholesaler</text>
+<path d="M80 74V250" fill="none" stroke="#8a8478" stroke-width="1.5" stroke-dasharray="3 3"/>
+<path d="M290 74V250" fill="none" stroke="#8a8478" stroke-width="1.5" stroke-dasharray="3 3"/>
+<text x="185" y="102" fill="#1c1a17" font-size="12" text-anchor="middle">two pads, please</text>
+<path d="M80 112H200" fill="none" stroke="#46337f" stroke-width="1.5"/>
+<text x="210" y="117" fill="#46337f" font-size="18" text-anchor="middle">×</text>
+<rect x="250" y="134" width="80" height="24" rx="4" fill="#f7f4ec" stroke="#f7f4ec" stroke-width="1.5"/>
+<text x="290" y="150" fill="#6b665c" font-size="12" text-anchor="middle">no order</text>
+<rect x="30" y="206" width="130" height="44" rx="4" fill="#f7f4ec" stroke="#46337f" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="38" y="224" fill="#1c1a17" font-size="12">10 s: no answer</text>
+<text x="38" y="241" fill="#46337f" font-size="12">TimeoutError</text>
+<text x="390" y="28" fill="#1c1a17" font-size="14">The reply is lost</text>
+<rect x="390" y="44" width="100" height="30" rx="4" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/>
+<text x="440" y="64" fill="#1c1a17" font-size="13" text-anchor="middle">your code</text>
+<rect x="595" y="44" width="110" height="30" rx="4" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/>
+<text x="650" y="64" fill="#1c1a17" font-size="13" text-anchor="middle">wholesaler</text>
+<path d="M440 74V250" fill="none" stroke="#8a8478" stroke-width="1.5" stroke-dasharray="3 3"/>
+<path d="M650 74V250" fill="none" stroke="#8a8478" stroke-width="1.5" stroke-dasharray="3 3"/>
+<text x="545" y="102" fill="#1c1a17" font-size="12" text-anchor="middle">two pads, please</text>
+<path d="M440 112H646" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="604" y="128" width="92" height="28" rx="4" fill="#f7f4ec" stroke="#46337f" stroke-width="1.5"/>
+<text x="650" y="146" fill="#1c1a17" font-size="12" text-anchor="middle">order W1</text>
+<text x="559" y="166" fill="#1c1a17" font-size="12" text-anchor="middle">done: W1</text>
+<path d="M650 176H560" fill="none" stroke="#46337f" stroke-width="1.5"/>
+<text x="548" y="181" fill="#46337f" font-size="18" text-anchor="middle">×</text>
+<rect x="390" y="206" width="130" height="44" rx="4" fill="#f7f4ec" stroke="#46337f" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="398" y="224" fill="#1c1a17" font-size="12">10 s: no answer</text>
+<text x="398" y="241" fill="#46337f" font-size="12">TimeoutError</text>
+<text x="360" y="282" fill="#6b665c" font-size="12" text-anchor="middle">The left-hand edge of both pictures is the same, and that edge is all you can see</text>
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="736" height="344" viewBox="0 0 736 344" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#46337f" stroke-width="1.6"/></marker></defs>
+<rect width="736" height="344" fill="#f7f4ec"/>
+<text x="20" y="28" fill="#1c1a17" font-size="14">Mountain huts</text>
+<rect x="20" y="42" width="216" height="50" rx="4" fill="#f7f4ec" stroke="#46337f" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="128" y="62" fill="#6b665c" font-size="12" text-anchor="middle">notes on bookings</text>
+<text x="128" y="80" fill="#6b665c" font-size="12" text-anchor="middle">free beds, 14 huts</text>
+<path d="M128 92V109" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="20" y="112" width="216" height="34" rx="4" fill="#f7f4ec" stroke="#46337f" stroke-width="1.5"/>
+<text x="128" y="134" fill="#1c1a17" font-size="13" text-anchor="middle">Model: note to form</text>
+<path d="M128 146V163" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="20" y="166" width="216" height="34" rx="4" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/>
+<text x="128" y="188" fill="#1c1a17" font-size="13" text-anchor="middle">Code: allocates</text>
+<path d="M128 200V217" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="20" y="220" width="216" height="34" rx="4" fill="#f7f4ec" stroke="#46337f" stroke-width="1.5"/>
+<text x="128" y="242" fill="#1c1a17" font-size="13" text-anchor="middle">Person: hard cases</text>
+<path d="M128 254V271" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="20" y="274" width="216" height="34" rx="4" fill="#46337f" stroke="#46337f" stroke-width="1.5"/>
+<text x="128" y="296" fill="#f7f4ec" font-size="13" text-anchor="middle">240 messages</text>
+<text x="260" y="28" fill="#1c1a17" font-size="14">Observatory</text>
+<rect x="260" y="42" width="216" height="50" rx="4" fill="#f7f4ec" stroke="#46337f" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="368" y="62" fill="#6b665c" font-size="12" text-anchor="middle">11 years of logs</text>
+<text x="368" y="80" fill="#6b665c" font-size="12" text-anchor="middle">read only</text>
+<path d="M368 92V109" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="260" y="112" width="216" height="34" rx="4" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/>
+<text x="368" y="134" fill="#1c1a17" font-size="13" text-anchor="middle">Model: writes code</text>
+<path d="M368 146V163" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="260" y="166" width="216" height="34" rx="4" fill="#f7f4ec" stroke="#46337f" stroke-width="1.5"/>
+<text x="368" y="188" fill="#1c1a17" font-size="13" text-anchor="middle">Sealed box: runs it</text>
+<path d="M368 200V217" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="260" y="220" width="216" height="34" rx="4" fill="#f7f4ec" stroke="#46337f" stroke-width="1.5"/>
+<text x="368" y="242" fill="#1c1a17" font-size="13" text-anchor="middle">Code: runs it again</text>
+<path d="M368 254V271" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="260" y="274" width="216" height="34" rx="4" fill="#46337f" stroke="#46337f" stroke-width="1.5"/>
+<text x="368" y="296" fill="#f7f4ec" font-size="13" text-anchor="middle">an answer and its code</text>
+<text x="500" y="28" fill="#1c1a17" font-size="14">Vineyard</text>
+<rect x="500" y="42" width="216" height="50" rx="4" fill="#f7f4ec" stroke="#46337f" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="608" y="62" fill="#6b665c" font-size="12" text-anchor="middle">bank payments</text>
+<text x="608" y="80" fill="#6b665c" font-size="12" text-anchor="middle">open invoices</text>
+<path d="M608 92V109" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="500" y="112" width="216" height="34" rx="4" fill="#f7f4ec" stroke="#46337f" stroke-width="1.5"/>
+<text x="608" y="134" fill="#1c1a17" font-size="13" text-anchor="middle">Model: proposes</text>
+<path d="M608 146V163" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="500" y="166" width="216" height="34" rx="4" fill="#f7f4ec" stroke="#46337f" stroke-width="1.5"/>
+<text x="608" y="188" fill="#1c1a17" font-size="13" text-anchor="middle">Code: checks sums</text>
+<path d="M608 200V217" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="500" y="220" width="216" height="34" rx="4" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/>
+<text x="608" y="242" fill="#1c1a17" font-size="13" text-anchor="middle">Person: signs</text>
+<path d="M608 254V271" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="500" y="274" width="216" height="34" rx="4" fill="#46337f" stroke="#46337f" stroke-width="1.5"/>
+<text x="608" y="296" fill="#f7f4ec" font-size="13" text-anchor="middle">one signed batch</text>
+<text x="20" y="330" fill="#6b665c" font-size="12">Shaded: whoever decides</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="736" height="326" viewBox="0 0 736 326" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#46337f" stroke-width="1.6"/></marker></defs>
+<rect width="736" height="326" fill="#f7f4ec"/>
+<rect x="20" y="196" width="168" height="54" rx="2" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/>
+<text x="30" y="218" fill="#1c1a17" font-size="14">Shadow</text>
+<text x="24" y="170" fill="#1c1a17" font-size="12">it proposes</text>
+<text x="24" y="186" fill="#1c1a17" font-size="12">nobody sees</text>
+<text x="104" y="272" fill="#6b665c" font-size="12" text-anchor="middle">compare with what was</text>
+<text x="104" y="288" fill="#6b665c" font-size="12" text-anchor="middle">done</text>
+<rect x="196" y="146" width="168" height="104" rx="2" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/>
+<text x="206" y="168" fill="#1c1a17" font-size="14">Suggest</text>
+<text x="200" y="120" fill="#1c1a17" font-size="12">it drafts</text>
+<text x="200" y="136" fill="#1c1a17" font-size="12">a person does it</text>
+<text x="280" y="272" fill="#6b665c" font-size="12" text-anchor="middle">share used unchanged</text>
+<text x="206" y="192" fill="#1c1a17" font-size="12">40 days alike</text>
+<rect x="372" y="96" width="168" height="154" rx="2" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/>
+<text x="382" y="118" fill="#1c1a17" font-size="14">Ask</text>
+<text x="376" y="70" fill="#1c1a17" font-size="12">it acts after each yes</text>
+<text x="456" y="272" fill="#6b665c" font-size="12" text-anchor="middle">share of refusals</text>
+<text x="382" y="142" fill="#1c1a17" font-size="12">9 in 10 used</text>
+<rect x="548" y="46" width="168" height="204" rx="2" fill="#46337f" stroke="#46337f" stroke-width="1.5"/>
+<text x="558" y="68" fill="#f7f4ec" font-size="14">Act and tell</text>
+<text x="552" y="20" fill="#1c1a17" font-size="12">it acts</text>
+<text x="552" y="36" fill="#1c1a17" font-size="12">with undo</text>
+<text x="632" y="272" fill="#6b665c" font-size="12" text-anchor="middle">share undone</text>
+<text x="558" y="92" fill="#f7f4ec" font-size="12">300 clean</text>
+<text x="20" y="312" fill="#6b665c" font-size="12">In each step: what must hold before you climb to it. Below: what is measured there.</text>
+</svg>

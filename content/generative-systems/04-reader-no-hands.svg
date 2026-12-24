@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="610" height="322" viewBox="0 0 610 322" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#46337f" stroke-width="1.6"/></marker></defs>
+<rect width="610" height="322" fill="#f7f4ec"/>
+<rect x="20" y="60" width="150" height="76" rx="4" fill="#f7f4ec" stroke="#46337f" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="95" y="84" fill="#1c1a17" font-size="13" text-anchor="middle">Dan's email</text>
+<text x="95" y="104" fill="#6b665c" font-size="12" text-anchor="middle">with orders</text>
+<text x="95" y="120" fill="#6b665c" font-size="12" text-anchor="middle">in the P.S.</text>
+<rect x="230" y="60" width="150" height="76" rx="4" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/>
+<text x="305" y="90" fill="#1c1a17" font-size="13" text-anchor="middle">reader model</text>
+<text x="305" y="112" fill="#6b665c" font-size="12" text-anchor="middle">no tools</text>
+<rect x="440" y="40" width="150" height="116" rx="4" fill="#f7f4ec" stroke="#46337f" stroke-width="1.5"/>
+<text x="456" y="64" fill="#1c1a17" font-size="12">wants: booking</text>
+<text x="456" y="86" fill="#1c1a17" font-size="12">job: gears</text>
+<text x="456" y="108" fill="#1c1a17" font-size="12">urgent: false</text>
+<text x="515" y="142" fill="#6b665c" font-size="12" text-anchor="middle">checked form</text>
+<path d="M170 98H226" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M380 98H436" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M20 190H590" fill="none" stroke="#8a8478" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text x="20" y="182" fill="#6b665c" font-size="12">stranger's words stay above this line</text>
+<rect x="230" y="226" width="150" height="76" rx="4" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/>
+<text x="305" y="256" fill="#1c1a17" font-size="13" text-anchor="middle">acting model</text>
+<text x="305" y="278" fill="#6b665c" font-size="12" text-anchor="middle">has the tools</text>
+<rect x="440" y="226" width="150" height="76" rx="4" fill="#f7f4ec" stroke="#46337f" stroke-width="1.5"/>
+<text x="515" y="256" fill="#1c1a17" font-size="12" text-anchor="middle">diary, orders,</text>
+<text x="515" y="274" fill="#1c1a17" font-size="12" text-anchor="middle">messages</text>
+<path d="M515 156V206H305V222" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M380 264H436" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="20" y="226" width="150" height="76" rx="4" fill="#f7f4ec" stroke="#46337f" stroke-width="1.5"/>
+<text x="95" y="256" fill="#1c1a17" font-size="12" text-anchor="middle">Nadia's request</text>
+<text x="95" y="276" fill="#6b665c" font-size="12" text-anchor="middle">and email number</text>
+<path d="M170 264H226" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+</svg>

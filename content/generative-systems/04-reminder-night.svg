@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="254" viewBox="0 0 720 254" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#46337f" stroke-width="1.6"/></marker></defs>
+<rect width="720" height="254" fill="#f7f4ec"/>
+<text x="20" y="28" fill="#1c1a17" font-size="14">Tuesday night: one job, restarted three times</text>
+<path d="M60.0 190H619" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+<path d="M60 186v8" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+<text x="60" y="210" fill="#6b665c" font-size="12" text-anchor="middle">02:00</text>
+<path d="M189 186v8" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+<text x="189" y="210" fill="#6b665c" font-size="12" text-anchor="middle">02:30</text>
+<path d="M318 186v8" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+<text x="318" y="210" fill="#6b665c" font-size="12" text-anchor="middle">03:00</text>
+<path d="M447 186v8" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+<text x="447" y="210" fill="#6b665c" font-size="12" text-anchor="middle">03:30</text>
+<path d="M576 186v8" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+<text x="576" y="210" fill="#6b665c" font-size="12" text-anchor="middle">04:00</text>
+<rect x="60" y="70" width="103.2" height="20" rx="2" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/>
+<text x="66" y="85" fill="#1c1a17" font-size="12">run 1</text>
+<text x="183.2" y="85" fill="#1c1a17" font-size="12">212 sent</text>
+<text x="167.2" y="85" fill="#46337f" font-size="15">×</text>
+<rect x="189" y="96" width="103.2" height="20" rx="2" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/>
+<text x="195" y="111" fill="#1c1a17" font-size="12">run 2</text>
+<text x="312.2" y="111" fill="#1c1a17" font-size="12">212 sent</text>
+<text x="296.2" y="111" fill="#46337f" font-size="15">×</text>
+<rect x="318" y="122" width="103.2" height="20" rx="2" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/>
+<text x="324" y="137" fill="#1c1a17" font-size="12">run 3</text>
+<text x="441.2" y="137" fill="#1c1a17" font-size="12">212 sent</text>
+<text x="425.2" y="137" fill="#46337f" font-size="15">×</text>
+<rect x="447" y="148" width="137.6" height="20" rx="2" fill="#46337f" stroke="#46337f" stroke-width="1.5"/>
+<text x="453" y="163" fill="#f7f4ec" font-size="12">run 4</text>
+<text x="590.6" y="163" fill="#1c1a17" font-size="12">408 sent</text>
+<text x="20" y="60" fill="#6b665c" font-size="12">killed at the memory limit (×), and started again from the top each time</text>
+<text x="20" y="238" fill="#6b665c" font-size="12">212 people had the same message four times. No run ever repeated itself.</text>
+</svg>

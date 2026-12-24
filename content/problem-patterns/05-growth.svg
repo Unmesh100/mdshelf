@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="396" viewBox="0 0 760 396" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<rect width="760" height="396" fill="#f7f4ec"/>
+<line x1="90.0" y1="346.0" x2="610.0" y2="346.0" stroke="#8a8478" stroke-width="0.6" stroke-dasharray="2 4"/>
+<text x="80.0" y="350.0" fill="#6b665c" font-size="12" text-anchor="end">1</text>
+<line x1="90.0" y1="286.0" x2="610.0" y2="286.0" stroke="#8a8478" stroke-width="0.6" stroke-dasharray="2 4"/>
+<text x="80.0" y="290.0" fill="#6b665c" font-size="12" text-anchor="end">100</text>
+<line x1="90.0" y1="226.0" x2="610.0" y2="226.0" stroke="#8a8478" stroke-width="0.6" stroke-dasharray="2 4"/>
+<text x="80.0" y="230.0" fill="#6b665c" font-size="12" text-anchor="end">10,000</text>
+<line x1="90.0" y1="166.0" x2="610.0" y2="166.0" stroke="#8a8478" stroke-width="0.6" stroke-dasharray="2 4"/>
+<text x="80.0" y="170.0" fill="#6b665c" font-size="12" text-anchor="end">10⁶</text>
+<line x1="90.0" y1="106.0" x2="610.0" y2="106.0" stroke="#8a8478" stroke-width="0.6" stroke-dasharray="2 4"/>
+<text x="80.0" y="110.0" fill="#6b665c" font-size="12" text-anchor="end">10⁸</text>
+<line x1="90.0" y1="46.0" x2="610.0" y2="46.0" stroke="#8a8478" stroke-width="0.6" stroke-dasharray="2 4"/>
+<text x="80.0" y="50.0" fill="#6b665c" font-size="12" text-anchor="end">10¹⁰</text>
+<path d="M90.0 296.4L152.0 266.8L220.0 235.2L282.0 206.4L350.0 175.0L412.0 146.4L480.0 115.0L542.0 86.4L610.0 55.0" fill="none" stroke="#1c1a17" stroke-width="2.2"/>
+<circle cx="90.0" cy="296.4" r="3.2" fill="#1c1a17" stroke="#1c1a17" stroke-width="1.5"/>
+<circle cx="220.0" cy="235.2" r="3.2" fill="#1c1a17" stroke="#1c1a17" stroke-width="1.5"/>
+<circle cx="350.0" cy="175.0" r="3.2" fill="#1c1a17" stroke="#1c1a17" stroke-width="1.5"/>
+<circle cx="480.0" cy="115.0" r="3.2" fill="#1c1a17" stroke="#1c1a17" stroke-width="1.5"/>
+<circle cx="610.0" cy="55.0" r="3.2" fill="#1c1a17" stroke="#1c1a17" stroke-width="1.5"/>
+<path d="M90.0 300.8L152.0 281.4L220.0 261.8L282.0 244.6L350.0 226.5L412.0 210.1L480.0 192.6L542.0 176.8L610.0 159.6" fill="none" stroke="#2a43c4" stroke-width="2.2"/>
+<circle cx="90.0" cy="300.8" r="3.2" fill="#2a43c4" stroke="#2a43c4" stroke-width="1.5"/>
+<circle cx="220.0" cy="261.8" r="3.2" fill="#2a43c4" stroke="#2a43c4" stroke-width="1.5"/>
+<circle cx="350.0" cy="226.5" r="3.2" fill="#2a43c4" stroke="#2a43c4" stroke-width="1.5"/>
+<circle cx="480.0" cy="192.6" r="3.2" fill="#2a43c4" stroke="#2a43c4" stroke-width="1.5"/>
+<circle cx="610.0" cy="159.6" r="3.2" fill="#2a43c4" stroke="#2a43c4" stroke-width="1.5"/>
+<path d="M90.0 305.7L152.0 291.8L220.0 276.2L282.0 262.4L350.0 246.9L412.0 232.6L480.0 217.0L542.0 202.6L610.0 187.0" fill="none" stroke="#2a43c4" stroke-width="2.2" stroke-dasharray="6 4"/>
+<circle cx="90.0" cy="305.7" r="3.2" fill="#f7f4ec" stroke="#2a43c4" stroke-width="1.5"/>
+<circle cx="220.0" cy="276.2" r="3.2" fill="#f7f4ec" stroke="#2a43c4" stroke-width="1.5"/>
+<circle cx="350.0" cy="246.9" r="3.2" fill="#f7f4ec" stroke="#2a43c4" stroke-width="1.5"/>
+<circle cx="480.0" cy="217.0" r="3.2" fill="#f7f4ec" stroke="#2a43c4" stroke-width="1.5"/>
+<circle cx="610.0" cy="187.0" r="3.2" fill="#f7f4ec" stroke="#2a43c4" stroke-width="1.5"/>
+<text x="620.0" y="59.0" fill="#1c1a17" font-size="12" text-anchor="start">every pair</text>
+<text x="620.0" y="157.6" fill="#2a43c4" font-size="12" text-anchor="start">sort, pass</text>
+<text x="620.0" y="201.0" fill="#2a43c4" font-size="12" text-anchor="start">nearly sorted</text>
+<line x1="90.0" y1="352.0" x2="610.0" y2="352.0" stroke="#8a8478" stroke-width="1"/>
+<line x1="90.0" y1="352.0" x2="90.0" y2="357.0" stroke="#8a8478" stroke-width="1"/>
+<text x="90.0" y="371.0" fill="#6b665c" font-size="12" text-anchor="middle">10</text>
+<line x1="220.0" y1="352.0" x2="220.0" y2="357.0" stroke="#8a8478" stroke-width="1"/>
+<text x="220.0" y="371.0" fill="#6b665c" font-size="12" text-anchor="middle">100</text>
+<line x1="350.0" y1="352.0" x2="350.0" y2="357.0" stroke="#8a8478" stroke-width="1"/>
+<text x="350.0" y="371.0" fill="#6b665c" font-size="12" text-anchor="middle">1,000</text>
+<line x1="480.0" y1="352.0" x2="480.0" y2="357.0" stroke="#8a8478" stroke-width="1"/>
+<text x="480.0" y="371.0" fill="#6b665c" font-size="12" text-anchor="middle">10,000</text>
+<line x1="610.0" y1="352.0" x2="610.0" y2="357.0" stroke="#8a8478" stroke-width="1"/>
+<text x="610.0" y="371.0" fill="#6b665c" font-size="12" text-anchor="middle">100,000</text>
+<text x="350.0" y="388.0" fill="#6b665c" font-size="12" text-anchor="middle">bookings</text>
+<text x="20.0" y="22.0" fill="#6b665c" font-size="12" text-anchor="start">comparisons</text>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" viewBox="0 0 760 330" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<rect width="760" height="330" fill="#f7f4ec"/>
+<rect x="171.0" y="30.0" width="492.0" height="254.0" rx="0" fill="#fbf9f3" stroke="none" stroke-width="0"/>
+<text x="417.0" y="22.0" fill="#6b665c" font-size="12" text-anchor="middle">someone must be aboard</text>
+<text x="116.0" y="53.0" fill="#6b665c" font-size="13" text-anchor="end">[19, 23)</text>
+<rect x="130.0" y="38.0" width="164.0" height="20.0" rx="3" fill="#ebe6da" stroke="#8a8478" stroke-width="1.4"/>
+<text x="116.0" y="83.0" fill="#2a43c4" font-size="13" text-anchor="end">[20, 25)</text>
+<rect x="171.0" y="68.0" width="205.0" height="20.0" rx="3" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.4"/>
+<text x="116.0" y="113.0" fill="#6b665c" font-size="13" text-anchor="end">[22, 26)</text>
+<rect x="253.0" y="98.0" width="164.0" height="20.0" rx="3" fill="#ebe6da" stroke="#8a8478" stroke-width="1.4"/>
+<text x="116.0" y="143.0" fill="#6b665c" font-size="13" text-anchor="end">[23, 28)</text>
+<rect x="294.0" y="128.0" width="205.0" height="20.0" rx="3" fill="#ebe6da" stroke="#8a8478" stroke-width="1.4"/>
+<text x="116.0" y="173.0" fill="#6b665c" font-size="13" text-anchor="end">[24, 27)</text>
+<rect x="335.0" y="158.0" width="123.0" height="20.0" rx="3" fill="#ebe6da" stroke="#8a8478" stroke-width="1.4"/>
+<text x="116.0" y="203.0" fill="#2a43c4" font-size="13" text-anchor="end">[25, 30)</text>
+<rect x="376.0" y="188.0" width="205.0" height="20.0" rx="3" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.4"/>
+<text x="116.0" y="233.0" fill="#6b665c" font-size="13" text-anchor="end">[27, 31)</text>
+<rect x="458.0" y="218.0" width="164.0" height="20.0" rx="3" fill="#ebe6da" stroke="#8a8478" stroke-width="1.4"/>
+<text x="116.0" y="263.0" fill="#2a43c4" font-size="13" text-anchor="end">[29, 33)</text>
+<rect x="540.0" y="248.0" width="164.0" height="20.0" rx="3" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.4"/>
+<line x1="171.0" y1="30.0" x2="171.0" y2="284.0" stroke="#2a43c4" stroke-width="1.2" stroke-dasharray="4 4"/>
+<line x1="376.0" y1="30.0" x2="376.0" y2="284.0" stroke="#2a43c4" stroke-width="1.2" stroke-dasharray="4 4"/>
+<line x1="581.0" y1="30.0" x2="581.0" y2="284.0" stroke="#2a43c4" stroke-width="1.2" stroke-dasharray="4 4"/>
+<line x1="130.0" y1="288.0" x2="704.0" y2="288.0" stroke="#8a8478" stroke-width="1"/>
+<line x1="171.0" y1="288.0" x2="171.0" y2="293.0" stroke="#8a8478" stroke-width="1"/>
+<text x="171.0" y="307.0" fill="#6b665c" font-size="12" text-anchor="middle">20:00</text>
+<line x1="253.0" y1="288.0" x2="253.0" y2="293.0" stroke="#8a8478" stroke-width="1"/>
+<text x="253.0" y="307.0" fill="#6b665c" font-size="12" text-anchor="middle">22:00</text>
+<line x1="335.0" y1="288.0" x2="335.0" y2="293.0" stroke="#8a8478" stroke-width="1"/>
+<text x="335.0" y="307.0" fill="#6b665c" font-size="12" text-anchor="middle">0:00</text>
+<line x1="417.0" y1="288.0" x2="417.0" y2="293.0" stroke="#8a8478" stroke-width="1"/>
+<text x="417.0" y="307.0" fill="#6b665c" font-size="12" text-anchor="middle">2:00</text>
+<line x1="499.0" y1="288.0" x2="499.0" y2="293.0" stroke="#8a8478" stroke-width="1"/>
+<text x="499.0" y="307.0" fill="#6b665c" font-size="12" text-anchor="middle">4:00</text>
+<line x1="581.0" y1="288.0" x2="581.0" y2="293.0" stroke="#8a8478" stroke-width="1"/>
+<text x="581.0" y="307.0" fill="#6b665c" font-size="12" text-anchor="middle">6:00</text>
+<line x1="663.0" y1="288.0" x2="663.0" y2="293.0" stroke="#8a8478" stroke-width="1"/>
+<text x="663.0" y="307.0" fill="#6b665c" font-size="12" text-anchor="middle">8:00</text>
+</svg>

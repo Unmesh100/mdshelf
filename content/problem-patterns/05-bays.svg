@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="196" viewBox="0 0 760 196" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<rect width="760" height="196" fill="#f7f4ec"/>
+<text x="76.0" y="46.0" fill="#6b665c" font-size="13" text-anchor="end">bay 0</text>
+<line x1="90.0" y1="60.0" x2="729.6" y2="60.0" stroke="#8a8478" stroke-width="0.6" stroke-dasharray="2 4"/>
+<text x="76.0" y="88.0" fill="#6b665c" font-size="13" text-anchor="end">bay 1</text>
+<line x1="90.0" y1="102.0" x2="729.6" y2="102.0" stroke="#8a8478" stroke-width="0.6" stroke-dasharray="2 4"/>
+<text x="76.0" y="130.0" fill="#6b665c" font-size="13" text-anchor="end">bay 2</text>
+<line x1="90.0" y1="144.0" x2="729.6" y2="144.0" stroke="#8a8478" stroke-width="0.6" stroke-dasharray="2 4"/>
+<rect x="91.0" y="26.0" width="388.0" height="28.0" rx="3" fill="#ebe6da" stroke="#8a8478" stroke-width="1.4"/>
+<text x="285.0" y="45.0" fill="#1c1a17" font-size="12" text-anchor="middle">coach 0</text>
+<rect x="169.0" y="68.0" width="115.0" height="28.0" rx="3" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.4"/>
+<text x="226.5" y="87.0" fill="#1c1a17" font-size="12" text-anchor="middle">coach 1</text>
+<rect x="247.0" y="110.0" width="310.0" height="28.0" rx="3" fill="#ebe6da" stroke="#8a8478" stroke-width="1.4"/>
+<text x="402.0" y="129.0" fill="#1c1a17" font-size="12" text-anchor="middle">coach 2</text>
+<rect x="286.0" y="68.0" width="154.0" height="28.0" rx="3" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.4"/>
+<text x="363.0" y="87.0" fill="#1c1a17" font-size="12" text-anchor="middle">coach 3</text>
+<rect x="442.0" y="68.0" width="193.0" height="28.0" rx="3" fill="#ebe6da" stroke="#8a8478" stroke-width="1.4"/>
+<text x="538.5" y="87.0" fill="#1c1a17" font-size="12" text-anchor="middle">coach 4</text>
+<rect x="481.0" y="26.0" width="232.0" height="28.0" rx="3" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.4"/>
+<text x="597.0" y="45.0" fill="#1c1a17" font-size="12" text-anchor="middle">coach 5</text>
+<line x1="90.0" y1="152.0" x2="729.6" y2="152.0" stroke="#8a8478" stroke-width="1"/>
+<line x1="90.0" y1="152.0" x2="90.0" y2="157.0" stroke="#8a8478" stroke-width="1"/>
+<text x="90.0" y="171.0" fill="#6b665c" font-size="12" text-anchor="middle">0</text>
+<line x1="168.0" y1="152.0" x2="168.0" y2="157.0" stroke="#8a8478" stroke-width="1"/>
+<text x="168.0" y="171.0" fill="#6b665c" font-size="12" text-anchor="middle">10</text>
+<line x1="246.0" y1="152.0" x2="246.0" y2="157.0" stroke="#8a8478" stroke-width="1"/>
+<text x="246.0" y="171.0" fill="#6b665c" font-size="12" text-anchor="middle">20</text>
+<line x1="324.0" y1="152.0" x2="324.0" y2="157.0" stroke="#8a8478" stroke-width="1"/>
+<text x="324.0" y="171.0" fill="#6b665c" font-size="12" text-anchor="middle">30</text>
+<line x1="402.0" y1="152.0" x2="402.0" y2="157.0" stroke="#8a8478" stroke-width="1"/>
+<text x="402.0" y="171.0" fill="#6b665c" font-size="12" text-anchor="middle">40</text>
+<line x1="480.0" y1="152.0" x2="480.0" y2="157.0" stroke="#8a8478" stroke-width="1"/>
+<text x="480.0" y="171.0" fill="#6b665c" font-size="12" text-anchor="middle">50</text>
+<line x1="558.0" y1="152.0" x2="558.0" y2="157.0" stroke="#8a8478" stroke-width="1"/>
+<text x="558.0" y="171.0" fill="#6b665c" font-size="12" text-anchor="middle">60</text>
+<line x1="636.0" y1="152.0" x2="636.0" y2="157.0" stroke="#8a8478" stroke-width="1"/>
+<text x="636.0" y="171.0" fill="#6b665c" font-size="12" text-anchor="middle">70</text>
+<line x1="714.0" y1="152.0" x2="714.0" y2="157.0" stroke="#8a8478" stroke-width="1"/>
+<text x="714.0" y="171.0" fill="#6b665c" font-size="12" text-anchor="middle">80</text>
+<text x="402.0" y="188.0" fill="#6b665c" font-size="12" text-anchor="middle">minutes from the opening</text>
+</svg>

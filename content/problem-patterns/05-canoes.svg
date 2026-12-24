@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="236" viewBox="0 0 760 236" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<rect width="760" height="236" fill="#f7f4ec"/>
+<text x="206.0" y="24.0" fill="#1c1a17" font-size="13" text-anchor="middle">before</text>
+<line x1="56.0" y1="64.0" x2="356.0" y2="64.0" stroke="#1c1a17" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="356.0" y="57.0" fill="#1c1a17" font-size="12" text-anchor="end">fleet: 3</text>
+<line x1="56.0" y1="190.0" x2="356.0" y2="190.0" stroke="#8a8478" stroke-width="0.6" stroke-dasharray="2 4"/>
+<line x1="56.0" y1="148.0" x2="356.0" y2="148.0" stroke="#8a8478" stroke-width="0.6" stroke-dasharray="2 4"/>
+<line x1="56.0" y1="106.0" x2="356.0" y2="106.0" stroke="#8a8478" stroke-width="0.6" stroke-dasharray="2 4"/>
+<text x="46.0" y="194.0" fill="#6b665c" font-size="12" text-anchor="end">0</text>
+<text x="46.0" y="152.0" fill="#6b665c" font-size="12" text-anchor="end">1</text>
+<text x="46.0" y="110.0" fill="#6b665c" font-size="12" text-anchor="end">2</text>
+<text x="46.0" y="68.0" fill="#6b665c" font-size="12" text-anchor="end">3</text>
+<path d="M56 190H106V106H156H156V64H206H206V148H256H256V190H356" fill="none" stroke="#2a43c4" stroke-width="2.4"/>
+<line x1="56.0" y1="190.0" x2="356.0" y2="190.0" stroke="#8a8478" stroke-width="1"/>
+<line x1="56.0" y1="190.0" x2="56.0" y2="195.0" stroke="#8a8478" stroke-width="1"/>
+<text x="56.0" y="209.0" fill="#6b665c" font-size="12" text-anchor="middle">9</text>
+<line x1="106.0" y1="190.0" x2="106.0" y2="195.0" stroke="#8a8478" stroke-width="1"/>
+<text x="106.0" y="209.0" fill="#6b665c" font-size="12" text-anchor="middle">10</text>
+<line x1="156.0" y1="190.0" x2="156.0" y2="195.0" stroke="#8a8478" stroke-width="1"/>
+<text x="156.0" y="209.0" fill="#6b665c" font-size="12" text-anchor="middle">11</text>
+<line x1="206.0" y1="190.0" x2="206.0" y2="195.0" stroke="#8a8478" stroke-width="1"/>
+<text x="206.0" y="209.0" fill="#6b665c" font-size="12" text-anchor="middle">12</text>
+<line x1="256.0" y1="190.0" x2="256.0" y2="195.0" stroke="#8a8478" stroke-width="1"/>
+<text x="256.0" y="209.0" fill="#6b665c" font-size="12" text-anchor="middle">13</text>
+<line x1="306.0" y1="190.0" x2="306.0" y2="195.0" stroke="#8a8478" stroke-width="1"/>
+<text x="306.0" y="209.0" fill="#6b665c" font-size="12" text-anchor="middle">14</text>
+<line x1="356.0" y1="190.0" x2="356.0" y2="195.0" stroke="#8a8478" stroke-width="1"/>
+<text x="356.0" y="209.0" fill="#6b665c" font-size="12" text-anchor="middle">15</text>
+<circle cx="106.0" cy="190.0" r="4" fill="#1c1a17" stroke="#1c1a17" stroke-width="1.5"/>
+<circle cx="156.0" cy="190.0" r="4" fill="#1c1a17" stroke="#1c1a17" stroke-width="1.5"/>
+<circle cx="206.0" cy="190.0" r="4" fill="#1c1a17" stroke="#1c1a17" stroke-width="1.5"/>
+<circle cx="256.0" cy="190.0" r="4" fill="#1c1a17" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="572.0" y="24.0" fill="#1c1a17" font-size="13" text-anchor="middle">after 2 canoes, 12 to 14</text>
+<line x1="422.0" y1="64.0" x2="722.0" y2="64.0" stroke="#1c1a17" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="722.0" y="57.0" fill="#1c1a17" font-size="12" text-anchor="end">fleet: 3</text>
+<path d="M572 148V64H622V106H672V190H622V148Z" fill="#dfe3f7" stroke="none" stroke-width="0"/>
+<line x1="422.0" y1="190.0" x2="722.0" y2="190.0" stroke="#8a8478" stroke-width="0.6" stroke-dasharray="2 4"/>
+<line x1="422.0" y1="148.0" x2="722.0" y2="148.0" stroke="#8a8478" stroke-width="0.6" stroke-dasharray="2 4"/>
+<line x1="422.0" y1="106.0" x2="722.0" y2="106.0" stroke="#8a8478" stroke-width="0.6" stroke-dasharray="2 4"/>
+<text x="412.0" y="194.0" fill="#6b665c" font-size="12" text-anchor="end">0</text>
+<text x="412.0" y="152.0" fill="#6b665c" font-size="12" text-anchor="end">1</text>
+<text x="412.0" y="110.0" fill="#6b665c" font-size="12" text-anchor="end">2</text>
+<text x="412.0" y="68.0" fill="#6b665c" font-size="12" text-anchor="end">3</text>
+<path d="M422 190H472V106H522H522V64H572H572V64H622H622V106H672H672V190H722" fill="none" stroke="#2a43c4" stroke-width="2.4"/>
+<line x1="422.0" y1="190.0" x2="722.0" y2="190.0" stroke="#8a8478" stroke-width="1"/>
+<line x1="422.0" y1="190.0" x2="422.0" y2="195.0" stroke="#8a8478" stroke-width="1"/>
+<text x="422.0" y="209.0" fill="#6b665c" font-size="12" text-anchor="middle">9</text>
+<line x1="472.0" y1="190.0" x2="472.0" y2="195.0" stroke="#8a8478" stroke-width="1"/>
+<text x="472.0" y="209.0" fill="#6b665c" font-size="12" text-anchor="middle">10</text>
+<line x1="522.0" y1="190.0" x2="522.0" y2="195.0" stroke="#8a8478" stroke-width="1"/>
+<text x="522.0" y="209.0" fill="#6b665c" font-size="12" text-anchor="middle">11</text>
+<line x1="572.0" y1="190.0" x2="572.0" y2="195.0" stroke="#8a8478" stroke-width="1"/>
+<text x="572.0" y="209.0" fill="#6b665c" font-size="12" text-anchor="middle">12</text>
+<line x1="622.0" y1="190.0" x2="622.0" y2="195.0" stroke="#8a8478" stroke-width="1"/>
+<text x="622.0" y="209.0" fill="#6b665c" font-size="12" text-anchor="middle">13</text>
+<line x1="672.0" y1="190.0" x2="672.0" y2="195.0" stroke="#8a8478" stroke-width="1"/>
+<text x="672.0" y="209.0" fill="#6b665c" font-size="12" text-anchor="middle">14</text>
+<line x1="722.0" y1="190.0" x2="722.0" y2="195.0" stroke="#8a8478" stroke-width="1"/>
+<text x="722.0" y="209.0" fill="#6b665c" font-size="12" text-anchor="middle">15</text>
+<circle cx="472.0" cy="190.0" r="4" fill="#1c1a17" stroke="#1c1a17" stroke-width="1.5"/>
+<circle cx="522.0" cy="190.0" r="4" fill="#1c1a17" stroke="#1c1a17" stroke-width="1.5"/>
+<circle cx="572.0" cy="190.0" r="4" fill="#1c1a17" stroke="#1c1a17" stroke-width="1.5"/>
+<circle cx="622.0" cy="190.0" r="4" fill="#1c1a17" stroke="#1c1a17" stroke-width="1.5"/>
+<circle cx="672.0" cy="190.0" r="4" fill="#2a43c4" stroke="#2a43c4" stroke-width="1.5"/>
+<text x="380.0" y="230.0" fill="#6b665c" font-size="12" text-anchor="middle">dots: the times stored in the ledger</text>
+</svg>
