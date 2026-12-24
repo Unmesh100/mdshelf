@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="212" viewBox="0 0 720 212" font-family="ui-monospace, Menlo, monospace" font-size="13">
+  <rect width="720" height="212" fill="#f7f4ec"/>
+  <text x="152.0" y="26.0" fill="#6b665c" font-size="12" text-anchor="middle">1</text>
+  <rect x="109.0" y="40.0" width="86.0" height="34.0" rx="3" fill="none" stroke="#46337f" stroke-width="1.5"/>
+  <text x="152.0" y="62.0" fill="#1c1a17" font-size="12" text-anchor="middle">It costs</text>
+  <rect x="109.0" y="100.0" width="86.0" height="34.0" rx="3" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/><text x="152.0" y="122.0" fill="#1c1a17" font-size="12" text-anchor="middle">It costs</text>
+  <text x="152.0" y="182.0" fill="#6b665c" font-size="13" text-anchor="middle">–</text>
+  <text x="228.0" y="26.0" fill="#6b665c" font-size="12" text-anchor="middle">2</text>
+  <rect x="201.0" y="40.0" width="54.0" height="34.0" rx="3" fill="none" stroke="#46337f" stroke-width="1.5"/>
+  <text x="228.0" y="62.0" fill="#1c1a17" font-size="12" text-anchor="middle">4 &lt;</text>
+  <rect x="201.0" y="100.0" width="54.0" height="34.0" rx="3" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/><text x="228.0" y="122.0" fill="#1c1a17" font-size="12" text-anchor="middle">4</text>
+  <rect x="201.0" y="160.0" width="54.0" height="34.0" rx="3" fill="none" stroke="#1c1a17" stroke-width="1.5"/><text x="228.0" y="182.0" fill="#1c1a17" font-size="12" text-anchor="middle">&lt;</text>
+  <text x="316.0" y="26.0" fill="#6b665c" font-size="12" text-anchor="middle">3</text>
+  <rect x="261.0" y="40.0" width="110.0" height="34.0" rx="3" fill="none" stroke="#46337f" stroke-width="1.5"/>
+  <text x="316.0" y="62.0" fill="#1c1a17" font-size="12" text-anchor="middle">5, so yes.</text>
+  <rect x="261.0" y="100.0" width="110.0" height="34.0" rx="3" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/><text x="316.0" y="122.0" fill="#1c1a17" font-size="12" text-anchor="middle">&lt; 5, so yes.</text>
+  <text x="316.0" y="182.0" fill="#6b665c" font-size="13" text-anchor="middle">–</text>
+  <text x="402.0" y="26.0" fill="#6b665c" font-size="12" text-anchor="middle">4</text>
+  <rect x="377.0" y="40.0" width="50.0" height="34.0" rx="3" fill="none" stroke="#46337f" stroke-width="1.5"/>
+  <text x="402.0" y="62.0" fill="#1c1a17" font-size="12" text-anchor="middle">&lt;/</text>
+  <text x="402.0" y="122.0" fill="#6b665c" font-size="13" text-anchor="middle">–</text>
+  <rect x="377.0" y="160.0" width="50.0" height="34.0" rx="3" fill="none" stroke="#1c1a17" stroke-width="1.5"/><text x="402.0" y="182.0" fill="#1c1a17" font-size="12" text-anchor="middle">&lt;/</text>
+  <text x="463.0" y="26.0" fill="#6b665c" font-size="12" text-anchor="middle">5</text>
+  <rect x="433.0" y="40.0" width="60.0" height="34.0" rx="3" fill="none" stroke="#46337f" stroke-width="1.5"/>
+  <text x="463.0" y="62.0" fill="#1c1a17" font-size="12" text-anchor="middle">ans</text>
+  <text x="463.0" y="122.0" fill="#6b665c" font-size="13" text-anchor="middle">–</text>
+  <rect x="433.0" y="160.0" width="60.0" height="34.0" rx="3" fill="none" stroke="#1c1a17" stroke-width="1.5"/><text x="463.0" y="182.0" fill="#1c1a17" font-size="12" text-anchor="middle">&lt;/ans</text>
+  <text x="540.0" y="26.0" fill="#6b665c" font-size="12" text-anchor="middle">6</text>
+  <rect x="499.0" y="40.0" width="82.0" height="34.0" rx="3" fill="none" stroke="#46337f" stroke-width="1.5"/>
+  <text x="540.0" y="62.0" fill="#1c1a17" font-size="12" text-anchor="middle">wer</text>
+  <text x="540.0" y="122.0" fill="#6b665c" font-size="13" text-anchor="middle">–</text>
+  <rect x="499.0" y="160.0" width="82.0" height="34.0" rx="3" fill="none" stroke="#1c1a17" stroke-width="1.5"/><text x="540.0" y="182.0" fill="#1c1a17" font-size="12" text-anchor="middle">&lt;/answer</text>
+  <text x="614.0" y="26.0" fill="#6b665c" font-size="12" text-anchor="middle">7</text>
+  <rect x="587.0" y="40.0" width="54.0" height="34.0" rx="3" fill="none" stroke="#46337f" stroke-width="1.5"/>
+  <text x="614.0" y="62.0" fill="#1c1a17" font-size="12" text-anchor="middle">&gt;</text>
+  <text x="614.0" y="122.0" fill="#6b665c" font-size="13" text-anchor="middle">–</text>
+  <rect x="587.0" y="160.0" width="54.0" height="34.0" rx="3" fill="none" stroke="#1c1a17" stroke-width="1.5"/><text x="614.0" y="182.0" fill="#1c1a17" font-size="12" text-anchor="middle">stop</text>
+  <text x="94.0" y="62.0" fill="#1c1a17" font-size="13" text-anchor="end">arrives</text>
+  <text x="94.0" y="122.0" fill="#46337f" font-size="13" text-anchor="end">shown</text>
+  <text x="94.0" y="182.0" fill="#1c1a17" font-size="13" text-anchor="end">held back</text>
+  <text x="94.0" y="26.0" fill="#6b665c" font-size="12" text-anchor="end">token</text>
+</svg>

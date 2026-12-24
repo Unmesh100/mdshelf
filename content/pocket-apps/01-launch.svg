@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="330" viewBox="0 0 740 330" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#9c7420" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="330" fill="#f7f4ec"/>
+<text x="20" y="20" text-anchor="start" font-size="13" fill="#1c1a17">before: 1,865 ms</text>
+<text x="166" y="42" text-anchor="end" font-size="12" fill="#6b665c">start the process</text>
+<rect x="174" y="30" width="61.6" height="14" rx="0" fill="#e7cf94" stroke="#9c7420" stroke-width="1"/>
+<text x="166" y="61" text-anchor="end" font-size="12" fill="#6b665c">analytics</text>
+<rect x="235.6" y="49" width="39.2" height="14" rx="0" fill="#e7cf94" stroke="#9c7420" stroke-width="1"/>
+<text x="166" y="80" text-anchor="end" font-size="12" fill="#6b665c">crash reports</text>
+<rect x="274.8" y="68" width="12.6" height="14" rx="0" fill="#e7cf94" stroke="#9c7420" stroke-width="1"/>
+<text x="166" y="99" text-anchor="end" font-size="12" fill="#6b665c">fetch switches</text>
+<rect x="287.4" y="87" width="252" height="14" rx="0" fill="#e7cf94" stroke="#9c7420" stroke-width="1"/>
+<text x="166" y="118" text-anchor="end" font-size="12" fill="#6b665c">open the database</text>
+<rect x="539.4" y="106" width="44.8" height="14" rx="0" fill="#e7cf94" stroke="#9c7420" stroke-width="1"/>
+<text x="166" y="137" text-anchor="end" font-size="12" fill="#6b665c">read all sailings</text>
+<rect x="584.2" y="125" width="86.8" height="14" rx="0" fill="#e7cf94" stroke="#9c7420" stroke-width="1"/>
+<text x="166" y="156" text-anchor="end" font-size="12" fill="#6b665c">draw</text>
+<rect x="671" y="144" width="25.2" height="14" rx="0" fill="#9c7420" stroke="#9c7420" stroke-width="1"/>
+<text x="20" y="186" text-anchor="start" font-size="13" fill="#1c1a17">after: 360 ms</text>
+<text x="166" y="208" text-anchor="end" font-size="12" fill="#6b665c">start the process</text>
+<rect x="174" y="196" width="61.6" height="14" rx="0" fill="#e7cf94" stroke="#9c7420" stroke-width="1"/>
+<text x="166" y="227" text-anchor="end" font-size="12" fill="#6b665c">crash, switches</text>
+<rect x="235.6" y="215" width="14" height="14" rx="0" fill="#e7cf94" stroke="#9c7420" stroke-width="1"/>
+<text x="166" y="246" text-anchor="end" font-size="12" fill="#6b665c">read front page</text>
+<rect x="235.6" y="234" width="3.36" height="14" rx="0" fill="none" stroke="#9c7420" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="166" y="265" text-anchor="end" font-size="12" fill="#6b665c">draw</text>
+<rect x="249.6" y="253" width="25.2" height="14" rx="0" fill="#9c7420" stroke="#9c7420" stroke-width="1"/>
+<text x="166" y="284" text-anchor="end" font-size="12" fill="#6b665c">the rest, later</text>
+<rect x="274.8" y="272" width="252" height="14" rx="0" fill="none" stroke="#9c7420" stroke-width="1" stroke-dasharray="4 3"/>
+<path d="M174 304H710" fill="none" stroke="#8a8478" stroke-width="1"/>
+<path d="M174.0 300V308" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="174" y="323" text-anchor="middle" font-size="12" fill="#6b665c">0</text>
+<path d="M314.0 300V308" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="314" y="323" text-anchor="middle" font-size="12" fill="#6b665c">500</text>
+<path d="M454.0 300V308" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="454" y="323" text-anchor="middle" font-size="12" fill="#6b665c">1,000</text>
+<path d="M594.0 300V308" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="594" y="323" text-anchor="middle" font-size="12" fill="#6b665c">1,500</text>
+<text x="706" y="323" text-anchor="end" font-size="12" fill="#6b665c">ms</text>
+<text x="706" y="226" text-anchor="end" font-size="12" fill="#6b665c">dashed: not on the main thread</text>
+</svg>

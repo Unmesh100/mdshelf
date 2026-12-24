@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="360" viewBox="0 0 720 360" font-family="ui-monospace, Menlo, monospace" font-size="13">
+  <rect width="720" height="360" fill="#f7f4ec"/>
+  <line x1="70.0" y1="300.0" x2="590.0" y2="300.0" stroke="#d9d4c7" stroke-width="1"/>
+  <text x="62.0" y="304.0" fill="#6b665c" font-size="12" text-anchor="end">0</text>
+  <line x1="70.0" y1="237.5" x2="590.0" y2="237.5" stroke="#d9d4c7" stroke-width="1"/>
+  <text x="62.0" y="241.5" fill="#6b665c" font-size="12" text-anchor="end">25</text>
+  <line x1="70.0" y1="175.0" x2="590.0" y2="175.0" stroke="#d9d4c7" stroke-width="1"/>
+  <text x="62.0" y="179.0" fill="#6b665c" font-size="12" text-anchor="end">50</text>
+  <line x1="70.0" y1="112.5" x2="590.0" y2="112.5" stroke="#d9d4c7" stroke-width="1"/>
+  <text x="62.0" y="116.5" fill="#6b665c" font-size="12" text-anchor="end">75</text>
+  <line x1="70.0" y1="50.0" x2="590.0" y2="50.0" stroke="#d9d4c7" stroke-width="1"/>
+  <text x="62.0" y="54.0" fill="#6b665c" font-size="12" text-anchor="end">100</text>
+  <line x1="70.0" y1="300.0" x2="70.0" y2="305.0" stroke="#8a8478" stroke-width="1"/>
+  <text x="70.0" y="320.0" fill="#6b665c" font-size="12" text-anchor="middle">0%</text>
+  <line x1="174.0" y1="300.0" x2="174.0" y2="305.0" stroke="#8a8478" stroke-width="1"/>
+  <text x="174.0" y="320.0" fill="#6b665c" font-size="12" text-anchor="middle">20%</text>
+  <line x1="278.0" y1="300.0" x2="278.0" y2="305.0" stroke="#8a8478" stroke-width="1"/>
+  <text x="278.0" y="320.0" fill="#6b665c" font-size="12" text-anchor="middle">40%</text>
+  <line x1="382.0" y1="300.0" x2="382.0" y2="305.0" stroke="#8a8478" stroke-width="1"/>
+  <text x="382.0" y="320.0" fill="#6b665c" font-size="12" text-anchor="middle">60%</text>
+  <line x1="486.0" y1="300.0" x2="486.0" y2="305.0" stroke="#8a8478" stroke-width="1"/>
+  <text x="486.0" y="320.0" fill="#6b665c" font-size="12" text-anchor="middle">80%</text>
+  <line x1="590.0" y1="300.0" x2="590.0" y2="305.0" stroke="#8a8478" stroke-width="1"/>
+  <text x="590.0" y="320.0" fill="#6b665c" font-size="12" text-anchor="middle">100%</text>
+  <line x1="70.0" y1="300.0" x2="590.0" y2="300.0" stroke="#8a8478" stroke-width="1"/>
+  <text x="330.0" y="342.0" fill="#1c1a17" font-size="13" text-anchor="middle">share of the training text in the other language</text>
+  <text x="30.0" y="34.0" fill="#1c1a17" font-size="13" text-anchor="start">tokens per notice</text>
+  <polyline points="70.0,76.0 80.4,76.0 96.0,119.0 122.0,157.5 174.0,193.0 226.0,212.8 278.0,225.5 330.0,235.2 382.0,239.0 486.0,245.2 590.0,247.8" fill="none" stroke="#46337f" stroke-width="2"/>
+  <polyline points="70.0,67.0 80.4,123.0 96.0,156.8 122.0,176.2 174.0,212.0 226.0,221.0 278.0,234.8 330.0,247.2 382.0,251.0 486.0,256.8 590.0,260.0" fill="none" stroke="#46337f" stroke-width="2" stroke-dasharray="7 4"/>
+  <polyline points="70.0,273.8 80.4,273.8 96.0,272.0 122.0,269.2 174.0,263.8 226.0,258.0 278.0,251.0 330.0,242.2 382.0,237.0 486.0,219.5 590.0,205.2" fill="none" stroke="#1c1a17" stroke-width="2"/>
+  <polyline points="70.0,273.8 80.4,273.2 96.0,272.5 122.0,270.8 174.0,265.5 226.0,262.5 278.0,254.8 330.0,242.2 382.0,237.0 486.0,222.0 590.0,205.2" fill="none" stroke="#1c1a17" stroke-width="2" stroke-dasharray="7 4"/>
+  <text x="132.0" y="148.0" fill="#46337f" font-size="13" text-anchor="start">Greek</text>
+  <text x="98.0" y="222.0" fill="#46337f" font-size="13" text-anchor="start">Hindi</text>
+  <text x="598.0" y="209.2" fill="#1c1a17" font-size="13" text-anchor="start">English</text>
+  <text x="598.0" y="248.8" fill="#46337f" font-size="13" text-anchor="start">Greek</text>
+  <text x="598.0" y="267.0" fill="#46337f" font-size="13" text-anchor="start">Hindi</text>
+  <line x1="400.0" y1="62.0" x2="430.0" y2="62.0" stroke="#6b665c" stroke-width="2"/>
+  <text x="438.0" y="66.0" fill="#6b665c" font-size="12" text-anchor="start">Greek and English</text>
+  <line x1="400.0" y1="82.0" x2="430.0" y2="82.0" stroke="#6b665c" stroke-width="2" stroke-dasharray="7 4"/>
+  <text x="438.0" y="86.0" fill="#6b665c" font-size="12" text-anchor="start">Hindi and English</text>
+</svg>

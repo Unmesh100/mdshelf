@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="330" viewBox="0 0 740 330" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#9c7420" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="330" fill="#f7f4ec"/>
+<path d="M64 270.0H560" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<text x="56" y="274" text-anchor="end" font-size="12" fill="#6b665c">0%</text>
+<path d="M64 212.5H560" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<text x="56" y="216.5" text-anchor="end" font-size="12" fill="#6b665c">25%</text>
+<path d="M64 155.0H560" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<text x="56" y="159" text-anchor="end" font-size="12" fill="#6b665c">50%</text>
+<path d="M64 97.5H560" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<text x="56" y="101.5" text-anchor="end" font-size="12" fill="#6b665c">75%</text>
+<path d="M64 40.00000000000003H560" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<text x="56" y="44" text-anchor="end" font-size="12" fill="#6b665c">100%</text>
+<path d="M64 270H560" fill="none" stroke="#8a8478" stroke-width="1"/>
+<path d="M64.0 266V274" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="64" y="289" text-anchor="middle" font-size="12" fill="#6b665c">0</text>
+<path d="M188.0 266V274" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="188" y="289" text-anchor="middle" font-size="12" fill="#6b665c">200</text>
+<path d="M312.0 266V274" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="312" y="289" text-anchor="middle" font-size="12" fill="#6b665c">400</text>
+<path d="M436.0 266V274" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="436" y="289" text-anchor="middle" font-size="12" fill="#6b665c">600</text>
+<path d="M560.0 266V274" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="560" y="289" text-anchor="middle" font-size="12" fill="#6b665c">800</text>
+<text x="312" y="312" text-anchor="middle" font-size="12" fill="#6b665c">megabytes the ferry app keeps while suspended</text>
+<text x="24" y="24" text-anchor="start" font-size="12" fill="#6b665c">openings that start from nothing</text>
+<path d="M88.8 270.0L113.6 270.0L138.4 270.0L163.2 165.6L188.0 165.6L212.8 109.0L250.0 72.2L312.0 65.3L374.0 62.5L436.0 58.9L560.0 54.3" fill="none" stroke="#9c7420" stroke-width="2.2"/>
+<path d="M88.8 270.0L113.6 270.0L138.4 270.0L163.2 270.0L188.0 270.0L212.8 270.0L250.0 194.1L312.0 126.2L374.0 126.2L436.0 126.0L560.0 78.4" fill="none" stroke="#9c7420" stroke-width="2.2" stroke-dasharray="6 4"/>
+<path d="M88.8 122.8L113.6 120.3L138.4 117.1L163.2 113.6L188.0 111.8L212.8 108.5L250.0 105.1L312.0 99.1L374.0 91.8L436.0 87.2L560.0 74.7" fill="none" stroke="#1c1a17" stroke-width="1.6"/>
+<path d="M88.8 230.4L113.6 230.2L138.4 227.0L163.2 222.4L188.0 220.3L212.8 215.9L250.0 213.2L312.0 204.4L374.0 198.2L436.0 192.3L560.0 178.5" fill="none" stroke="#1c1a17" stroke-width="1.6" stroke-dasharray="6 4"/>
+<text x="570" y="54.26" text-anchor="start" font-size="12" fill="#9c7420">largest first,</text>
+<text x="570" y="69.26" text-anchor="start" font-size="12" fill="#9c7420">1.5 GB of room</text>
+<text x="570" y="90.6" text-anchor="start" font-size="12" fill="#9c7420">largest first, 3 GB</text>
+<text x="570" y="68.2" text-anchor="start" font-size="12" fill="#1c1a17"></text>
+<text x="570" y="113.6" text-anchor="start" font-size="12" fill="#1c1a17">longest unused,</text>
+<text x="570" y="128.6" text-anchor="start" font-size="12" fill="#1c1a17">1.5 GB</text>
+<path d="M566 111.30000000000001L562.0 79.10000000000002" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="570" y="182.46" text-anchor="start" font-size="12" fill="#1c1a17">longest unused, 3 GB</text>
+</svg>

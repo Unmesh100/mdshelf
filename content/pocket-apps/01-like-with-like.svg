@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="310" viewBox="0 0 740 310" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#9c7420" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="310" fill="#f7f4ec"/>
+<text x="20" y="22" text-anchor="start" font-size="12" fill="#6b665c">the new version against the old one: how much slower it looks</text>
+<path d="M74 58.0H515" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<text x="66" y="62" text-anchor="end" font-size="12" fill="#6b665c">+10%</text>
+<path d="M74 90.0H515" fill="none" stroke="#1c1a17" stroke-width="1"/>
+<text x="66" y="94" text-anchor="end" font-size="12" fill="#6b665c">0%</text>
+<path d="M74 122.0H515" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<text x="66" y="126" text-anchor="end" font-size="12" fill="#6b665c">-10%</text>
+<path d="M74 154.0H515" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<text x="66" y="158" text-anchor="end" font-size="12" fill="#6b665c">-20%</text>
+<path d="M74 186.0H515" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<text x="66" y="190" text-anchor="end" font-size="12" fill="#6b665c">-30%</text>
+<path d="M74 218.0H515" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<text x="66" y="222" text-anchor="end" font-size="12" fill="#6b665c">-40%</text>
+<path d="M74 250.0H515" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<text x="66" y="254" text-anchor="end" font-size="12" fill="#6b665c">-50%</text>
+<path d="M95.0 148.9L116.0 190.2L137.0 216.1L179.0 235.9L221.0 244.2L368.0 250.3L515.0 247.8" fill="none" stroke="#9c7420" stroke-width="2"/>
+<path d="M95.0 58.0L116.0 59.0L137.0 57.0L179.0 57.0L221.0 55.8L368.0 59.3L515.0 63.4" fill="none" stroke="#1c1a17" stroke-width="2"/>
+<circle cx="95" cy="148.88" r="4" fill="#9c7420" stroke="none" stroke-width="1.5"/>
+<circle cx="95" cy="58" r="4" fill="#1c1a17" stroke="none" stroke-width="1.5"/>
+<circle cx="116" cy="190.16" r="4" fill="#9c7420" stroke="none" stroke-width="1.5"/>
+<circle cx="116" cy="58.96" r="4" fill="#1c1a17" stroke="none" stroke-width="1.5"/>
+<circle cx="137" cy="216.08" r="4" fill="#9c7420" stroke="none" stroke-width="1.5"/>
+<circle cx="137" cy="57.04" r="4" fill="#1c1a17" stroke="none" stroke-width="1.5"/>
+<circle cx="179" cy="235.92" r="4" fill="#9c7420" stroke="none" stroke-width="1.5"/>
+<circle cx="179" cy="57.04" r="4" fill="#1c1a17" stroke="none" stroke-width="1.5"/>
+<circle cx="221" cy="244.24" r="4" fill="#9c7420" stroke="none" stroke-width="1.5"/>
+<circle cx="221" cy="55.76" r="4" fill="#1c1a17" stroke="none" stroke-width="1.5"/>
+<circle cx="368" cy="250.32" r="4" fill="#9c7420" stroke="none" stroke-width="1.5"/>
+<circle cx="368" cy="59.28" r="4" fill="#1c1a17" stroke="none" stroke-width="1.5"/>
+<circle cx="515" cy="247.76" r="4" fill="#9c7420" stroke="none" stroke-width="1.5"/>
+<circle cx="515" cy="63.44" r="4" fill="#1c1a17" stroke="none" stroke-width="1.5"/>
+<text x="526" y="61.2" text-anchor="start" font-size="12" fill="#1c1a17">each kind of phone</text>
+<text x="526" y="77.2" text-anchor="start" font-size="12" fill="#1c1a17">against itself</text>
+<text x="526" y="243.6" text-anchor="start" font-size="12" fill="#9c7420">all phones together</text>
+<path d="M74 272H515" fill="none" stroke="#8a8478" stroke-width="1"/>
+<path d="M95.0 268V276" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="95" y="291" text-anchor="middle" font-size="12" fill="#6b665c">1</text>
+<path d="M221.0 268V276" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="221" y="291" text-anchor="middle" font-size="12" fill="#6b665c">7</text>
+<path d="M368.0 268V276" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="368" y="291" text-anchor="middle" font-size="12" fill="#6b665c">14</text>
+<path d="M515.0 268V276" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="515" y="291" text-anchor="middle" font-size="12" fill="#6b665c">21</text>
+<text x="294" y="304" text-anchor="middle" font-size="12" fill="#6b665c">days since the release</text>
+</svg>

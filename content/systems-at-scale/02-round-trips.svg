@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="330" viewBox="0 0 740 330" font-family="ui-monospace, Menlo, monospace" font-size="13">
+  <rect x="0.0" y="0.0" width="740.0" height="330.0" fill="#f7f4ec"/>
+  <text x="100.0" y="64.0" fill="#1c1a17" font-size="12" text-anchor="end">Singapore</text>
+  <text x="100.0" y="134.0" fill="#1c1a17" font-size="12" text-anchor="end">London</text>
+  <path d="M110.0 60.0L700.0 60.0" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <path d="M110.0 130.0L700.0 130.0" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="110.0" y="36.0" fill="#1c1a17" font-size="13" text-anchor="start">as found: 17 round trips, one after another</text>
+  <path d="M110.0 60.0L124.4 130.0" fill="none" stroke="#1c1a17" stroke-width="1.3"/>
+  <path d="M124.4 130.0L138.7 60.0" fill="none" stroke="#1c1a17" stroke-width="1.3"/>
+  <path d="M138.7 60.0L153.1 130.0" fill="none" stroke="#1c1a17" stroke-width="1.3"/>
+  <path d="M153.1 130.0L167.4 60.0" fill="none" stroke="#1c1a17" stroke-width="1.3"/>
+  <path d="M167.4 60.0L181.8 130.0" fill="none" stroke="#1c1a17" stroke-width="1.3"/>
+  <path d="M181.8 130.0L196.1 60.0" fill="none" stroke="#1c1a17" stroke-width="1.3"/>
+  <path d="M196.1 60.0L210.5 130.0" fill="none" stroke="#0f5c73" stroke-width="1.3"/>
+  <path d="M216.8 130.0L231.2 60.0" fill="none" stroke="#0f5c73" stroke-width="1.3"/>
+  <path d="M231.2 60.0L245.5 130.0" fill="none" stroke="#0f5c73" stroke-width="1.3"/>
+  <path d="M251.9 130.0L266.3 60.0" fill="none" stroke="#0f5c73" stroke-width="1.3"/>
+  <path d="M266.3 60.0L280.6 130.0" fill="none" stroke="#0f5c73" stroke-width="1.3"/>
+  <path d="M287.0 130.0L301.4 60.0" fill="none" stroke="#0f5c73" stroke-width="1.3"/>
+  <path d="M301.4 60.0L315.7 130.0" fill="none" stroke="#0f5c73" stroke-width="1.3"/>
+  <path d="M322.1 130.0L336.4 60.0" fill="none" stroke="#0f5c73" stroke-width="1.3"/>
+  <path d="M336.4 60.0L350.8 130.0" fill="none" stroke="#0f5c73" stroke-width="1.3"/>
+  <path d="M357.2 130.0L371.5 60.0" fill="none" stroke="#0f5c73" stroke-width="1.3"/>
+  <path d="M371.5 60.0L385.9 130.0" fill="none" stroke="#0f5c73" stroke-width="1.3"/>
+  <path d="M392.2 130.0L406.6 60.0" fill="none" stroke="#0f5c73" stroke-width="1.3"/>
+  <path d="M406.6 60.0L420.9 130.0" fill="none" stroke="#0f5c73" stroke-width="1.3"/>
+  <path d="M427.3 130.0L441.7 60.0" fill="none" stroke="#0f5c73" stroke-width="1.3"/>
+  <path d="M441.7 60.0L456.0 130.0" fill="none" stroke="#0f5c73" stroke-width="1.3"/>
+  <path d="M462.4 130.0L476.8 60.0" fill="none" stroke="#0f5c73" stroke-width="1.3"/>
+  <path d="M476.8 60.0L491.1 130.0" fill="none" stroke="#0f5c73" stroke-width="1.3"/>
+  <path d="M497.5 130.0L511.8 60.0" fill="none" stroke="#0f5c73" stroke-width="1.3"/>
+  <path d="M511.8 60.0L526.2 130.0" fill="none" stroke="#0f5c73" stroke-width="1.3"/>
+  <path d="M532.6 130.0L546.9 60.0" fill="none" stroke="#0f5c73" stroke-width="1.3"/>
+  <path d="M546.9 60.0L561.3 130.0" fill="none" stroke="#0f5c73" stroke-width="1.3"/>
+  <path d="M567.6 130.0L582.0 60.0" fill="none" stroke="#0f5c73" stroke-width="1.3"/>
+  <path d="M582.0 60.0L596.4 130.0" fill="none" stroke="#0f5c73" stroke-width="1.3"/>
+  <path d="M602.7 130.0L617.1 60.0" fill="none" stroke="#0f5c73" stroke-width="1.3"/>
+  <path d="M617.1 60.0L631.4 130.0" fill="none" stroke="#0f5c73" stroke-width="1.3"/>
+  <path d="M637.8 130.0L652.2 60.0" fill="none" stroke="#0f5c73" stroke-width="1.3"/>
+  <path d="M652.2 60.0L666.5 130.0" fill="none" stroke="#0f5c73" stroke-width="1.3"/>
+  <path d="M672.9 130.0L687.2 60.0" fill="none" stroke="#0f5c73" stroke-width="1.3"/>
+  <circle cx="687.2" cy="60.0" r="4.5" fill="#0f5c73"/>
+  <text x="687.2" y="48.0" fill="#0f5c73" font-size="13" text-anchor="end">3.6 s</text>
+  <text x="153.1" y="150.0" fill="#6b665c" font-size="12" text-anchor="middle">connect, fetch</text>
+  <text x="441.7" y="150.0" fill="#6b665c" font-size="12" text-anchor="middle">14 calls of 40 ms each</text>
+  <text x="100.0" y="204.0" fill="#1c1a17" font-size="12" text-anchor="end">Singapore</text>
+  <text x="100.0" y="274.0" fill="#1c1a17" font-size="12" text-anchor="end">London</text>
+  <path d="M110.0 200.0L700.0 200.0" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <path d="M110.0 270.0L700.0 270.0" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="110.0" y="180.0" fill="#1c1a17" font-size="13" text-anchor="start">one request, connection opened nearby</text>
+  <path d="M110.0 200.0L110.8 208.0" fill="none" stroke="#1c1a17" stroke-width="1.3"/>
+  <path d="M110.8 208.0L111.6 200.0" fill="none" stroke="#1c1a17" stroke-width="1.3"/>
+  <path d="M111.6 200.0L112.4 208.0" fill="none" stroke="#1c1a17" stroke-width="1.3"/>
+  <path d="M112.4 208.0L113.2 200.0" fill="none" stroke="#1c1a17" stroke-width="1.3"/>
+  <path d="M113.2 200.0L127.5 270.0" fill="none" stroke="#0f5c73" stroke-width="1.6"/>
+  <path d="M134.7 270.0L149.1 200.0" fill="none" stroke="#0f5c73" stroke-width="1.6"/>
+  <circle cx="149.1" cy="200.0" r="4.5" fill="#0f5c73"/>
+  <text x="159.1" y="219.0" fill="#0f5c73" font-size="13" text-anchor="start">0.25 s</text>
+  <path d="M110.0 290.0L110.0 296.0" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="110.0" y="312.0" fill="#6b665c" font-size="12" text-anchor="middle">0 s</text>
+  <path d="M269.5 290.0L269.5 296.0" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="269.5" y="312.0" fill="#6b665c" font-size="12" text-anchor="middle">1 s</text>
+  <path d="M428.9 290.0L428.9 296.0" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="428.9" y="312.0" fill="#6b665c" font-size="12" text-anchor="middle">2 s</text>
+  <path d="M588.4 290.0L588.4 296.0" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="588.4" y="312.0" fill="#6b665c" font-size="12" text-anchor="middle">3 s</text>
+  <path d="M110.0 290.0L700.0 290.0" fill="none" stroke="#8a8478" stroke-width="1"/>
+</svg>

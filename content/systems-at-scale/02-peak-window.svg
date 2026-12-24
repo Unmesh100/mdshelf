@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="370" viewBox="0 0 720 370" font-family="ui-monospace, Menlo, monospace" font-size="13">
+  <rect x="0.0" y="0.0" width="720.0" height="370.0" fill="#f7f4ec"/>
+  <path d="M80.0 300.0L620.0 300.0" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="72.0" y="304.0" fill="#6b665c" font-size="12" text-anchor="end">2</text>
+  <path d="M80.0 200.5L620.0 200.5" fill="none" stroke="#d9d3c4" stroke-width="1"/>
+  <text x="72.0" y="204.5" fill="#6b665c" font-size="12" text-anchor="end">5</text>
+  <path d="M80.0 125.3L620.0 125.3" fill="none" stroke="#d9d3c4" stroke-width="1"/>
+  <text x="72.0" y="129.3" fill="#6b665c" font-size="12" text-anchor="end">10</text>
+  <path d="M80.0 50.0L620.0 50.0" fill="none" stroke="#d9d3c4" stroke-width="1"/>
+  <text x="72.0" y="54.0" fill="#6b665c" font-size="12" text-anchor="end">20</text>
+  <path d="M80.0 300.0L80.0 305.0" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="80.0" y="321.0" fill="#6b665c" font-size="12" text-anchor="middle">1 h</text>
+  <path d="M171.4 300.0L171.4 305.0" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="171.4" y="321.0" fill="#6b665c" font-size="12" text-anchor="middle">15 min</text>
+  <path d="M243.9 300.0L243.9 305.0" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="243.9" y="321.0" fill="#6b665c" font-size="12" text-anchor="middle">5 min</text>
+  <path d="M350.0 300.0L350.0 305.0" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="350.0" y="321.0" fill="#6b665c" font-size="12" text-anchor="middle">1 min</text>
+  <path d="M468.2 300.0L468.2 305.0" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="468.2" y="321.0" fill="#6b665c" font-size="12" text-anchor="middle">10 s</text>
+  <path d="M620.0 300.0L620.0 305.0" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="620.0" y="321.0" fill="#6b665c" font-size="12" text-anchor="middle">1 s</text>
+  <polyline points="620.0,135.8 574.3,172.4 513.9,212.1 468.2,235.3 422.4,248.3 395.7,252.1 350.0,258.8 304.3,263.7 243.9,273.2 198.2,275.8 171.4,276.9 125.7,278.7 80.0,279.4" fill="none" stroke="#1c1a17" stroke-width="2" stroke-dasharray="6 4"/>
+  <polyline points="620.0,82.5 574.3,97.5 513.9,118.2 468.2,123.9 422.4,129.3 395.7,135.9 350.0,138.7 304.3,154.2 243.9,190.0 198.2,233.4 171.4,260.9 125.7,280.9 80.0,281.5" fill="none" stroke="#0f5c73" stroke-width="2.4"/>
+  <circle cx="620.0" cy="82.5" r="3.5" fill="#0f5c73"/>
+  <text x="612.0" y="73.5" fill="#0f5c73" font-size="12" text-anchor="end">14.8</text>
+  <circle cx="350.0" cy="138.7" r="3.5" fill="#0f5c73"/>
+  <text x="342.0" y="129.7" fill="#0f5c73" font-size="12" text-anchor="end">8.8</text>
+  <circle cx="243.9" cy="190.0" r="3.5" fill="#0f5c73"/>
+  <text x="235.9" y="181.0" fill="#0f5c73" font-size="12" text-anchor="end">5.5</text>
+  <circle cx="80.0" cy="281.5" r="3.5" fill="#0f5c73"/>
+  <text x="86.0" y="272.5" fill="#0f5c73" font-size="12" text-anchor="start">2.4</text>
+  <circle cx="620.0" cy="135.8" r="3.5" fill="#1c1a17"/>
+  <text x="628.0" y="139.8" fill="#1c1a17" font-size="12" text-anchor="start">9.1</text>
+  <circle cx="350.0" cy="258.8" r="3.5" fill="#1c1a17"/>
+  <text x="350.0" y="278.8" fill="#1c1a17" font-size="12" text-anchor="middle">2.9</text>
+  <text x="370.0" y="100.2" fill="#0f5c73" font-size="12" text-anchor="start">day with a newsletter</text>
+  <text x="400.0" y="279.4" fill="#1c1a17" font-size="12" text-anchor="start">ordinary day</text>
+  <text x="350.0" y="350.0" fill="#6b665c" font-size="12" text-anchor="middle">length of the window</text>
+  <text x="20.0" y="28.0" fill="#1c1a17" font-size="13" text-anchor="start">busiest window, as a multiple of the day's average</text>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="244" viewBox="0 0 740 244" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#9c7420" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="244" fill="#f7f4ec"/>
+<text x="20" y="24" text-anchor="start" font-size="12" fill="#6b665c">one launch while the switches server took 25 seconds to answer</text>
+<text x="20" y="66" text-anchor="start" font-size="13" fill="#1c1a17">iPhone</text>
+<rect x="170" y="48" width="8" height="28" rx="0" fill="#e7cf94" stroke="#9c7420" stroke-width="1.5"/>
+<rect x="178.4" y="48" width="411.6" height="28" rx="0" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5"/>
+<text x="380" y="66" text-anchor="middle" font-size="12" fill="#1c1a17">white screen, waiting for the answer</text>
+<path d="M582 54L598 70M598 54L582 70" fill="none" stroke="#1c1a17" stroke-width="2"/>
+<text x="604" y="66" text-anchor="start" font-size="12" fill="#1c1a17">killed</text>
+<text x="20" y="122" text-anchor="start" font-size="13" fill="#1c1a17">Android</text>
+<rect x="170" y="104" width="8" height="28" rx="0" fill="#e7cf94" stroke="#9c7420" stroke-width="1.5"/>
+<rect x="178.4" y="104" width="516.6" height="28" rx="0" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5"/>
+<circle cx="212" cy="118" r="5" fill="#1c1a17" stroke="none" stroke-width="1.5"/>
+<text x="220" y="122" text-anchor="start" font-size="12" fill="#1c1a17">tap</text>
+<path d="M317 104V132" fill="none" stroke="#1c1a17" stroke-width="2"/>
+<text x="325" y="122" text-anchor="start" font-size="12" fill="#1c1a17">5 s later: offers to close the app</text>
+<text x="20" y="178" text-anchor="start" font-size="13" fill="#1c1a17">fixed app</text>
+<rect x="170" y="160" width="9" height="28" rx="0" fill="#9c7420" stroke="#9c7420" stroke-width="1.5"/>
+<rect x="180.5" y="160" width="63" height="28" rx="0" fill="none" stroke="#8a8478" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="253.5" y="178" text-anchor="start" font-size="12" fill="#1c1a17">ticket at once; the fetch gives up after 3 s</text>
+<path d="M170 212H716" fill="none" stroke="#8a8478" stroke-width="1"/>
+<path d="M170.0 208V216" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="170" y="231" text-anchor="middle" font-size="12" fill="#6b665c">0 s</text>
+<path d="M275.0 208V216" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="275" y="231" text-anchor="middle" font-size="12" fill="#6b665c">5 s</text>
+<path d="M380.0 208V216" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="380" y="231" text-anchor="middle" font-size="12" fill="#6b665c">10 s</text>
+<path d="M485.0 208V216" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="485" y="231" text-anchor="middle" font-size="12" fill="#6b665c">15 s</text>
+<path d="M590.0 208V216" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="590" y="231" text-anchor="middle" font-size="12" fill="#6b665c">20 s</text>
+<path d="M695.0 208V216" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="695" y="231" text-anchor="middle" font-size="12" fill="#6b665c">25 s</text>
+</svg>

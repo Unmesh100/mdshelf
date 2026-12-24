@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="400" viewBox="0 0 720 400" font-family="ui-monospace, Menlo, monospace" font-size="13">
+  <rect x="0.0" y="0.0" width="720.0" height="400.0" fill="#f7f4ec"/>
+  <path d="M90.0 40.0L90.0 350.0" fill="none" stroke="#d9d3c4" stroke-width="1"/>
+  <text x="90.0" y="368.0" fill="#6b665c" font-size="12" text-anchor="middle">0</text>
+  <path d="M146.0 40.0L146.0 350.0" fill="none" stroke="#d9d3c4" stroke-width="1"/>
+  <text x="146.0" y="368.0" fill="#6b665c" font-size="12" text-anchor="middle">1</text>
+  <path d="M202.0 40.0L202.0 350.0" fill="none" stroke="#d9d3c4" stroke-width="1"/>
+  <text x="202.0" y="368.0" fill="#6b665c" font-size="12" text-anchor="middle">2</text>
+  <path d="M258.0 40.0L258.0 350.0" fill="none" stroke="#d9d3c4" stroke-width="1"/>
+  <text x="258.0" y="368.0" fill="#6b665c" font-size="12" text-anchor="middle">3</text>
+  <path d="M314.0 40.0L314.0 350.0" fill="none" stroke="#d9d3c4" stroke-width="1"/>
+  <text x="314.0" y="368.0" fill="#6b665c" font-size="12" text-anchor="middle">4</text>
+  <path d="M370.0 40.0L370.0 350.0" fill="none" stroke="#d9d3c4" stroke-width="1"/>
+  <text x="370.0" y="368.0" fill="#6b665c" font-size="12" text-anchor="middle">5</text>
+  <path d="M426.0 40.0L426.0 350.0" fill="none" stroke="#d9d3c4" stroke-width="1"/>
+  <text x="426.0" y="368.0" fill="#6b665c" font-size="12" text-anchor="middle">6</text>
+  <path d="M482.0 40.0L482.0 350.0" fill="none" stroke="#d9d3c4" stroke-width="1"/>
+  <text x="482.0" y="368.0" fill="#6b665c" font-size="12" text-anchor="middle">7</text>
+  <path d="M538.0 40.0L538.0 350.0" fill="none" stroke="#d9d3c4" stroke-width="1"/>
+  <text x="538.0" y="368.0" fill="#6b665c" font-size="12" text-anchor="middle">8</text>
+  <path d="M594.0 40.0L594.0 350.0" fill="none" stroke="#d9d3c4" stroke-width="1"/>
+  <text x="594.0" y="368.0" fill="#6b665c" font-size="12" text-anchor="middle">9</text>
+  <path d="M650.0 40.0L650.0 350.0" fill="none" stroke="#d9d3c4" stroke-width="1"/>
+  <text x="650.0" y="368.0" fill="#6b665c" font-size="12" text-anchor="middle">10</text>
+  <rect x="90.0" y="46.0" width="336.0" height="18.0" fill="#0f5c73" fill-opacity="0.85"/>
+  <text x="258.0" y="60.0" fill="#ffffff" font-size="13" text-anchor="middle">6</text>
+  <text x="80.0" y="60.0" fill="#1c1a17" font-size="13" text-anchor="end">A</text>
+  <rect x="146.0" y="72.0" width="112.0" height="18.0" fill="#0f5c73" fill-opacity="0.85"/>
+  <text x="202.0" y="86.0" fill="#ffffff" font-size="13" text-anchor="middle">2</text>
+  <text x="80.0" y="86.0" fill="#1c1a17" font-size="13" text-anchor="end">B</text>
+  <rect x="202.0" y="98.0" width="392.0" height="18.0" fill="#0f5c73" fill-opacity="0.85"/>
+  <text x="398.0" y="112.0" fill="#ffffff" font-size="13" text-anchor="middle">7</text>
+  <text x="80.0" y="112.0" fill="#1c1a17" font-size="13" text-anchor="end">C</text>
+  <rect x="370.0" y="124.0" width="112.0" height="18.0" fill="#0f5c73" fill-opacity="0.85"/>
+  <text x="426.0" y="138.0" fill="#ffffff" font-size="13" text-anchor="middle">2</text>
+  <text x="80.0" y="138.0" fill="#1c1a17" font-size="13" text-anchor="end">D</text>
+  <rect x="538.0" y="150.0" width="112.0" height="18.0" fill="#0f5c73" fill-opacity="0.85"/>
+  <text x="594.0" y="164.0" fill="#ffffff" font-size="13" text-anchor="middle">2</text>
+  <text x="80.0" y="164.0" fill="#1c1a17" font-size="13" text-anchor="end">E</text>
+  <text x="660.0" y="60.0" fill="#6b665c" font-size="12" text-anchor="start">stay</text>
+  <text x="660.0" y="78.0" fill="#6b665c" font-size="12" text-anchor="start">in</text>
+  <text x="660.0" y="96.0" fill="#6b665c" font-size="12" text-anchor="start">minutes</text>
+  <rect x="90.0" y="312.0" width="56.0" height="38.0" fill="#c9c2b3" stroke="#8a8478" stroke-width="1"/>
+  <text x="118.0" y="336.0" fill="#1c1a17" font-size="13" text-anchor="middle">1</text>
+  <rect x="146.0" y="274.0" width="56.0" height="76.0" fill="#c9c2b3" stroke="#8a8478" stroke-width="1"/>
+  <text x="174.0" y="317.0" fill="#1c1a17" font-size="13" text-anchor="middle">2</text>
+  <rect x="202.0" y="236.0" width="56.0" height="114.0" fill="#c9c2b3" stroke="#8a8478" stroke-width="1"/>
+  <text x="230.0" y="298.0" fill="#1c1a17" font-size="13" text-anchor="middle">3</text>
+  <rect x="258.0" y="274.0" width="56.0" height="76.0" fill="#c9c2b3" stroke="#8a8478" stroke-width="1"/>
+  <text x="286.0" y="317.0" fill="#1c1a17" font-size="13" text-anchor="middle">2</text>
+  <rect x="314.0" y="274.0" width="56.0" height="76.0" fill="#c9c2b3" stroke="#8a8478" stroke-width="1"/>
+  <text x="342.0" y="317.0" fill="#1c1a17" font-size="13" text-anchor="middle">2</text>
+  <rect x="370.0" y="236.0" width="56.0" height="114.0" fill="#c9c2b3" stroke="#8a8478" stroke-width="1"/>
+  <text x="398.0" y="298.0" fill="#1c1a17" font-size="13" text-anchor="middle">3</text>
+  <rect x="426.0" y="274.0" width="56.0" height="76.0" fill="#c9c2b3" stroke="#8a8478" stroke-width="1"/>
+  <text x="454.0" y="317.0" fill="#1c1a17" font-size="13" text-anchor="middle">2</text>
+  <rect x="482.0" y="312.0" width="56.0" height="38.0" fill="#c9c2b3" stroke="#8a8478" stroke-width="1"/>
+  <text x="510.0" y="336.0" fill="#1c1a17" font-size="13" text-anchor="middle">1</text>
+  <rect x="538.0" y="274.0" width="56.0" height="76.0" fill="#c9c2b3" stroke="#8a8478" stroke-width="1"/>
+  <text x="566.0" y="317.0" fill="#1c1a17" font-size="13" text-anchor="middle">2</text>
+  <rect x="594.0" y="312.0" width="56.0" height="38.0" fill="#c9c2b3" stroke="#8a8478" stroke-width="1"/>
+  <text x="622.0" y="336.0" fill="#1c1a17" font-size="13" text-anchor="middle">1</text>
+  <path d="M90.0 350.0L650.0 350.0" fill="none" stroke="#1c1a17" stroke-width="1.2"/>
+  <text x="80.0" y="290.0" fill="#1c1a17" font-size="12" text-anchor="end">inside</text>
+  <text x="90.0" y="28.0" fill="#0f5c73" font-size="13" text-anchor="start">along the rows: 6 + 2 + 7 + 2 + 2 = 19</text>
+  <text x="90.0" y="200.0" fill="#1c1a17" font-size="13" text-anchor="start">along the clock: 1 + 2 + 3 + 2 + 2 + 3 + 2 + 1 + 2 + 1 = 19</text>
+  <text x="370.0" y="390.0" fill="#6b665c" font-size="12" text-anchor="middle">minutes since opening</text>
+</svg>

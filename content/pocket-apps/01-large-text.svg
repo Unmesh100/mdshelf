@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="300" viewBox="0 0 740 300" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#9c7420" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="300" fill="#f7f4ec"/>
+<text x="20" y="24" text-anchor="start" font-size="12" fill="#6b665c">17 points, side by side</text>
+<rect x="20" y="36" width="210" height="214" rx="10" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+<text x="20" y="272" text-anchor="start" font-size="12" fill="#1c1a17">fits: 286 of 375 points</text>
+<rect x="28.96" y="120" width="49.336" height="24.64" rx="3" fill="none" stroke="#9c7420" stroke-width="1.5"/>
+<text x="53.628" y="137" text-anchor="middle" font-size="11" fill="#1c1a17">Cancel</text>
+<rect x="85.016" y="120" width="97.988" height="24.64" rx="3" fill="#e7cf94" stroke="#9c7420" stroke-width="1.5"/>
+<text x="134.024" y="137" text-anchor="middle" font-size="11" fill="#1c1a17">Buy 2 tickets</text>
+<text x="265" y="24" text-anchor="start" font-size="12" fill="#6b665c">28 points, still in a row</text>
+<rect x="265" y="36" width="210" height="214" rx="10" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+<text x="265" y="272" text-anchor="start" font-size="12" fill="#1c1a17">401 needed: the edge cuts it</text>
+<rect x="273.96" y="114" width="69.44" height="31.36" rx="3" fill="none" stroke="#9c7420" stroke-width="1.5"/>
+<text x="308.68" y="135" text-anchor="middle" font-size="15.7" fill="#1c1a17">Cancel</text>
+<path d="M475.0 114H350.1V145.4H475.0Z" fill="#e7cf94" stroke="#9c7420" stroke-width="1.5"/>
+<text x="355.72" y="135" text-anchor="start" font-size="15.7" fill="#1c1a17">Buy 2 tick</text>
+<text x="510" y="24" text-anchor="start" font-size="12" fill="#6b665c">53 points, in a column</text>
+<rect x="510" y="36" width="210" height="214" rx="10" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+<text x="510" y="272" text-anchor="start" font-size="12" fill="#1c1a17">two lines, all readable</text>
+<rect x="518.96" y="52" width="192.08" height="118" rx="3" fill="#e7cf94" stroke="#9c7420" stroke-width="1.5"/>
+<text x="614.72" y="98" text-anchor="middle" font-size="29.7" fill="#1c1a17">Buy 2</text>
+<text x="614.72" y="142" text-anchor="middle" font-size="29.7" fill="#1c1a17">tickets</text>
+<rect x="518.96" y="178" width="192.08" height="58" rx="3" fill="none" stroke="#9c7420" stroke-width="1.5"/>
+<text x="614.72" y="217" text-anchor="middle" font-size="29.7" fill="#1c1a17">Cancel</text>
+</svg>

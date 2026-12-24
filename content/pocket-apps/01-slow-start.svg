@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="262" viewBox="0 0 740 262" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#9c7420" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="262" fill="#f7f4ec"/>
+<text x="30" y="28" text-anchor="start" font-size="13" fill="#1c1a17">new connection: the last byte arrives after 459 ms</text>
+<rect x="30" y="62" width="86.4" height="34" rx="3" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5"/>
+<text x="73.2" y="84" text-anchor="middle" font-size="13" fill="#1c1a17">DNS</text>
+<rect x="116.4" y="62" width="86.4" height="34" rx="3" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5"/>
+<text x="159.6" y="84" text-anchor="middle" font-size="13" fill="#1c1a17">TCP</text>
+<rect x="202.8" y="62" width="86.4" height="34" rx="3" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5"/>
+<text x="246" y="84" text-anchor="middle" font-size="13" fill="#1c1a17">TLS</text>
+<rect x="289.2" y="62" width="86.4" height="34" rx="3" fill="none" stroke="#9c7420" stroke-width="1.5"/>
+<text x="332.4" y="84" text-anchor="middle" font-size="13" fill="#1c1a17">ask</text>
+<rect x="375.6" y="62" width="8.4096" height="34" rx="0" fill="#e7cf94" stroke="#9c7420" stroke-width="1"/>
+<text x="379.805" y="56" text-anchor="middle" font-size="12" fill="#1c1a17">14.6 KB</text>
+<rect x="462" y="62" width="16.8192" height="34" rx="0" fill="#e7cf94" stroke="#9c7420" stroke-width="1"/>
+<text x="470.41" y="56" text-anchor="middle" font-size="12" fill="#1c1a17">29.2 KB</text>
+<rect x="548.4" y="62" width="33.6384" height="34" rx="0" fill="#e7cf94" stroke="#9c7420" stroke-width="1"/>
+<text x="565.219" y="56" text-anchor="middle" font-size="12" fill="#1c1a17">58.4 KB</text>
+<rect x="634.8" y="62" width="56.3328" height="34" rx="0" fill="#e7cf94" stroke="#9c7420" stroke-width="1"/>
+<text x="662.966" y="56" text-anchor="middle" font-size="12" fill="#1c1a17">97.8 KB</text>
+<text x="424.8" y="116" text-anchor="start" font-size="12" fill="#6b665c">the link sits idle between bursts</text>
+<text x="30" y="152" text-anchor="start" font-size="13" fill="#1c1a17">warm connection, fully open: 140 ms</text>
+<rect x="30" y="186" width="86.4" height="34" rx="3" fill="none" stroke="#9c7420" stroke-width="1.5"/>
+<text x="73.2" y="208" text-anchor="middle" font-size="13" fill="#1c1a17">ask</text>
+<rect x="116.4" y="186" width="115.2" height="34" rx="0" fill="#e7cf94" stroke="#9c7420" stroke-width="1"/>
+<text x="174" y="180" text-anchor="middle" font-size="12" fill="#1c1a17">200 KB</text>
+<path d="M30 234H710" fill="none" stroke="#8a8478" stroke-width="1"/>
+<path d="M30.0 230V238" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="30" y="253" text-anchor="middle" font-size="12" fill="#6b665c">0</text>
+<path d="M174.0 230V238" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="174" y="253" text-anchor="middle" font-size="12" fill="#6b665c">100 ms</text>
+<path d="M318.0 230V238" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="318" y="253" text-anchor="middle" font-size="12" fill="#6b665c">200 ms</text>
+<path d="M462.0 230V238" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="462" y="253" text-anchor="middle" font-size="12" fill="#6b665c">300 ms</text>
+<path d="M606.0 230V238" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="606" y="253" text-anchor="middle" font-size="12" fill="#6b665c">400 ms</text>
+</svg>

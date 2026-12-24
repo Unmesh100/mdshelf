@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="262" viewBox="0 0 740 262" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#9c7420" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="262" fill="#f7f4ec"/>
+<path d="M210 34V216" fill="none" stroke="#1c1a17" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="210" y="26" text-anchor="middle" font-size="12" fill="#6b665c">leaves the app</text>
+<path d="M520 34V216" fill="none" stroke="#1c1a17" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="520" y="26" text-anchor="middle" font-size="12" fill="#6b665c">about 5 s</text>
+<text x="20" y="63" text-anchor="start" font-size="13" fill="#1c1a17">write it all now</text>
+<text x="20" y="79" text-anchor="start" font-size="12" fill="#6b665c">no extra time asked</text>
+<rect x="210" y="54" width="310" height="26" rx="0" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5"/>
+<rect x="520" y="54" width="93" height="26" rx="0" fill="none" stroke="#8a8478" stroke-width="1.5" stroke-dasharray="5 4"/>
+<path d="M513 60L527 74M527 60L513 74" fill="none" stroke="#1c1a17" stroke-width="2"/>
+<text x="621" y="71" text-anchor="start" font-size="12" fill="#1c1a17">lost</text>
+<text x="20" y="119" text-anchor="start" font-size="13" fill="#1c1a17">ask for time first</text>
+<text x="20" y="135" text-anchor="start" font-size="12" fill="#6b665c">then write it all</text>
+<rect x="210" y="110" width="403" height="26" rx="0" fill="#e7cf94" stroke="#9c7420" stroke-width="1.5"/>
+<text x="621" y="127" text-anchor="start" font-size="12" fill="#1c1a17">done</text>
+<text x="365" y="128" text-anchor="middle" font-size="12" fill="#1c1a17">extra time granted, then ended</text>
+<text x="20" y="175" text-anchor="start" font-size="13" fill="#1c1a17">saved as you go</text>
+<text x="20" y="191" text-anchor="start" font-size="12" fill="#6b665c">one small write left</text>
+<rect x="210" y="166" width="6" height="26" rx="0" fill="#9c7420" stroke="#9c7420" stroke-width="1.5"/>
+<text x="224" y="183" text-anchor="start" font-size="12" fill="#1c1a17">done in 0.05 s</text>
+<path d="M210 222H706" fill="none" stroke="#8a8478" stroke-width="1"/>
+<path d="M210.0 218V226" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="210" y="241" text-anchor="middle" font-size="12" fill="#6b665c">0 s</text>
+<path d="M334.0 218V226" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="334" y="241" text-anchor="middle" font-size="12" fill="#6b665c">2 s</text>
+<path d="M458.0 218V226" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="458" y="241" text-anchor="middle" font-size="12" fill="#6b665c">4 s</text>
+<path d="M582.0 218V226" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="582" y="241" text-anchor="middle" font-size="12" fill="#6b665c">6 s</text>
+<path d="M706.0 218V226" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="706" y="241" text-anchor="middle" font-size="12" fill="#6b665c">8 s</text>
+</svg>

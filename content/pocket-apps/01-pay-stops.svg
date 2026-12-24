@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="250" viewBox="0 0 740 250" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#9c7420" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="250" fill="#f7f4ec"/>
+<text x="20" y="45" text-anchor="start" font-size="13" fill="#1c1a17">id in memory only</text>
+<path d="M200 40H610" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+<text x="241" y="30" text-anchor="middle" font-size="12" fill="#6b665c">make</text>
+<text x="323" y="30" text-anchor="middle" font-size="12" fill="#6b665c">tell</text>
+<text x="405" y="30" text-anchor="middle" font-size="12" fill="#6b665c">bank</text>
+<text x="487" y="30" text-anchor="middle" font-size="12" fill="#6b665c">ask</text>
+<text x="569" y="30" text-anchor="middle" font-size="12" fill="#6b665c">save ticket</text>
+<circle cx="200" cy="40" r="7" fill="#f7f4ec" stroke="#9c7420" stroke-width="1.5"/>
+<circle cx="282" cy="40" r="7" fill="#f7f4ec" stroke="#9c7420" stroke-width="1.5"/>
+<circle cx="364" cy="40" r="7" fill="#f7f4ec" stroke="#9c7420" stroke-width="1.5"/>
+<circle cx="446" cy="40" r="9" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="446" y="45" text-anchor="middle" font-size="14" fill="#1c1a17">?</text>
+<circle cx="528" cy="40" r="9" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="528" y="45" text-anchor="middle" font-size="14" fill="#1c1a17">?</text>
+<circle cx="610" cy="40" r="7" fill="#9c7420" stroke="none" stroke-width="1.5"/>
+<text x="20" y="107" text-anchor="start" font-size="13" fill="#1c1a17">id saved on return</text>
+<path d="M200 102H692" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+<text x="241" y="92" text-anchor="middle" font-size="12" fill="#6b665c">make</text>
+<text x="323" y="92" text-anchor="middle" font-size="12" fill="#6b665c">tell</text>
+<text x="405" y="92" text-anchor="middle" font-size="12" fill="#6b665c">bank</text>
+<text x="487" y="92" text-anchor="middle" font-size="12" fill="#6b665c">save id</text>
+<text x="569" y="92" text-anchor="middle" font-size="12" fill="#6b665c">ask</text>
+<text x="651" y="92" text-anchor="middle" font-size="12" fill="#6b665c">save ticket</text>
+<circle cx="200" cy="102" r="7" fill="#f7f4ec" stroke="#9c7420" stroke-width="1.5"/>
+<circle cx="282" cy="102" r="7" fill="#f7f4ec" stroke="#9c7420" stroke-width="1.5"/>
+<circle cx="364" cy="102" r="7" fill="#f7f4ec" stroke="#9c7420" stroke-width="1.5"/>
+<circle cx="446" cy="102" r="9" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="446" y="107" text-anchor="middle" font-size="14" fill="#1c1a17">?</text>
+<circle cx="528" cy="102" r="7" fill="#9c7420" stroke="none" stroke-width="1.5"/>
+<circle cx="610" cy="102" r="7" fill="#9c7420" stroke="none" stroke-width="1.5"/>
+<circle cx="692" cy="102" r="7" fill="#9c7420" stroke="none" stroke-width="1.5"/>
+<text x="20" y="169" text-anchor="start" font-size="13" fill="#1c1a17">id saved first</text>
+<path d="M200 164H692" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+<text x="241" y="154" text-anchor="middle" font-size="12" fill="#6b665c">make</text>
+<text x="323" y="154" text-anchor="middle" font-size="12" fill="#6b665c">save id</text>
+<text x="405" y="154" text-anchor="middle" font-size="12" fill="#6b665c">tell</text>
+<text x="487" y="154" text-anchor="middle" font-size="12" fill="#6b665c">bank</text>
+<text x="569" y="154" text-anchor="middle" font-size="12" fill="#6b665c">ask</text>
+<text x="651" y="154" text-anchor="middle" font-size="12" fill="#6b665c">save ticket</text>
+<circle cx="200" cy="164" r="7" fill="#f7f4ec" stroke="#9c7420" stroke-width="1.5"/>
+<circle cx="282" cy="164" r="7" fill="#f7f4ec" stroke="#9c7420" stroke-width="1.5"/>
+<circle cx="364" cy="164" r="7" fill="#f7f4ec" stroke="#9c7420" stroke-width="1.5"/>
+<circle cx="446" cy="164" r="7" fill="#f7f4ec" stroke="#9c7420" stroke-width="1.5"/>
+<circle cx="528" cy="164" r="7" fill="#9c7420" stroke="none" stroke-width="1.5"/>
+<circle cx="610" cy="164" r="7" fill="#9c7420" stroke="none" stroke-width="1.5"/>
+<circle cx="692" cy="164" r="7" fill="#9c7420" stroke="none" stroke-width="1.5"/>
+<circle cx="30" cy="222" r="7" fill="#f7f4ec" stroke="#9c7420" stroke-width="1.5"/>
+<text x="44" y="226" text-anchor="start" font-size="12" fill="#6b665c">not paid, and says so</text>
+<circle cx="240" cy="222" r="7" fill="#9c7420" stroke="none" stroke-width="1.5"/>
+<text x="254" y="226" text-anchor="start" font-size="12" fill="#6b665c">paid, ticket recovered</text>
+<circle cx="462" cy="222" r="9" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="462" y="227" text-anchor="middle" font-size="14" fill="#1c1a17">?</text>
+<text x="478" y="226" text-anchor="start" font-size="12" fill="#6b665c">paid, and the app does not know</text>
+</svg>

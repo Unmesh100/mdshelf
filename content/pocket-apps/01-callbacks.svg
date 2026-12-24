@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="372" viewBox="0 0 740 372" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#9c7420" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="372" fill="#f7f4ec"/>
+<text x="190" y="26" text-anchor="middle" font-size="12" fill="#6b665c">an alert covers</text>
+<text x="190" y="41" text-anchor="middle" font-size="12" fill="#6b665c">the app</text>
+<text x="340" y="26" text-anchor="middle" font-size="12" fill="#6b665c">the person opens</text>
+<text x="340" y="41" text-anchor="middle" font-size="12" fill="#6b665c">another app</text>
+<text x="490" y="26" text-anchor="middle" font-size="12" fill="#6b665c">memory is</text>
+<text x="490" y="41" text-anchor="middle" font-size="12" fill="#6b665c">needed</text>
+<text x="640" y="26" text-anchor="middle" font-size="12" fill="#6b665c">the person</text>
+<text x="640" y="41" text-anchor="middle" font-size="12" fill="#6b665c">comes back</text>
+<path d="M20 54H720" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="20" y="100" text-anchor="start" font-size="13" fill="#1c1a17">iOS</text>
+<text x="20" y="116" text-anchor="start" font-size="12" fill="#6b665c">(scene)</text>
+<rect x="119" y="74" width="142" height="48" rx="3" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5"/>
+<text x="190" y="94" text-anchor="middle" font-size="12" fill="#1c1a17">willResign</text>
+<text x="190" y="112" text-anchor="middle" font-size="12" fill="#1c1a17">Active</text>
+<rect x="269" y="74" width="142" height="84" rx="3" fill="#e7cf94" stroke="#9c7420" stroke-width="1.5"/>
+<text x="340" y="94" text-anchor="middle" font-size="12" fill="#1c1a17">willResign</text>
+<text x="340" y="112" text-anchor="middle" font-size="12" fill="#1c1a17">Active</text>
+<text x="340" y="130" text-anchor="middle" font-size="12" fill="#1c1a17">didEnter</text>
+<text x="340" y="148" text-anchor="middle" font-size="12" fill="#1c1a17">Background</text>
+<rect x="419" y="74" width="142" height="30" rx="3" fill="none" stroke="#1c1a17" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="490" y="94" text-anchor="middle" font-size="12" fill="#1c1a17">no call</text>
+<rect x="569" y="74" width="142" height="102" rx="3" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5"/>
+<text x="640" y="94" text-anchor="middle" font-size="12" fill="#1c1a17">willConnect</text>
+<text x="640" y="112" text-anchor="middle" font-size="12" fill="#1c1a17">willEnter</text>
+<text x="640" y="130" text-anchor="middle" font-size="12" fill="#1c1a17">Foreground</text>
+<text x="640" y="148" text-anchor="middle" font-size="12" fill="#1c1a17">didBecome</text>
+<text x="640" y="166" text-anchor="middle" font-size="12" fill="#1c1a17">Active</text>
+<path d="M20 190H720" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="20" y="236" text-anchor="start" font-size="13" fill="#1c1a17">Android</text>
+<text x="20" y="252" text-anchor="start" font-size="12" fill="#6b665c">(activity)</text>
+<rect x="119" y="208" width="142" height="66" rx="3" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5"/>
+<text x="190" y="228" text-anchor="middle" font-size="12" fill="#1c1a17">onWindowFocus</text>
+<text x="190" y="246" text-anchor="middle" font-size="12" fill="#1c1a17">Changed</text>
+<text x="190" y="264" text-anchor="middle" font-size="12" fill="#1c1a17">(no onPause)</text>
+<rect x="269" y="208" width="142" height="84" rx="3" fill="#e7cf94" stroke="#9c7420" stroke-width="1.5"/>
+<text x="340" y="228" text-anchor="middle" font-size="12" fill="#1c1a17">onPause</text>
+<text x="340" y="246" text-anchor="middle" font-size="12" fill="#1c1a17">onStop</text>
+<text x="340" y="264" text-anchor="middle" font-size="12" fill="#1c1a17">onSave</text>
+<text x="340" y="282" text-anchor="middle" font-size="12" fill="#1c1a17">InstanceState</text>
+<rect x="419" y="208" width="142" height="30" rx="3" fill="none" stroke="#1c1a17" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="490" y="228" text-anchor="middle" font-size="12" fill="#1c1a17">no call</text>
+<rect x="569" y="208" width="142" height="84" rx="3" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5"/>
+<text x="640" y="228" text-anchor="middle" font-size="12" fill="#1c1a17">onCreate</text>
+<text x="640" y="246" text-anchor="middle" font-size="12" fill="#1c1a17">with the saved</text>
+<text x="640" y="264" text-anchor="middle" font-size="12" fill="#1c1a17">state, onStart,</text>
+<text x="640" y="282" text-anchor="middle" font-size="12" fill="#1c1a17">onResume</text>
+<path d="M20 322H720" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="20" y="348" text-anchor="start" font-size="12" fill="#6b665c">do here</text>
+<text x="190" y="348" text-anchor="middle" font-size="12" fill="#1c1a17">pause</text>
+<text x="340" y="348" text-anchor="middle" font-size="12" fill="#1c1a17">save, release</text>
+<text x="490" y="348" text-anchor="middle" font-size="12" fill="#1c1a17">nothing can run</text>
+<text x="640" y="348" text-anchor="middle" font-size="12" fill="#1c1a17">rebuild</text>
+</svg>

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="366" viewBox="0 0 720 366" font-family="ui-monospace, Menlo, monospace" font-size="13">
+  <rect width="720" height="366" fill="#f7f4ec"/>
+  <rect x="148.7" y="114.7" width="17.8" height="5.3" rx="0" fill="#e4dff0" stroke="#46337f" stroke-width="1"/>
+  <rect x="168.0" y="98.1" width="17.8" height="21.9" rx="0" fill="#e4dff0" stroke="#46337f" stroke-width="1"/>
+  <rect x="187.3" y="73.8" width="17.8" height="46.2" rx="0" fill="#e4dff0" stroke="#46337f" stroke-width="1"/>
+  <rect x="206.7" y="50.7" width="17.8" height="69.3" rx="0" fill="#e4dff0" stroke="#46337f" stroke-width="1"/>
+  <rect x="226.0" y="69.7" width="17.8" height="50.3" rx="0" fill="#e4dff0" stroke="#46337f" stroke-width="1"/>
+  <rect x="245.3" y="87.4" width="17.8" height="32.6" rx="0" fill="#e4dff0" stroke="#46337f" stroke-width="1"/>
+  <rect x="264.7" y="112.3" width="17.8" height="7.7" rx="0" fill="#e4dff0" stroke="#46337f" stroke-width="1"/>
+  <rect x="284.0" y="117.6" width="17.8" height="2.4" rx="0" fill="#e4dff0" stroke="#46337f" stroke-width="1"/>
+  <rect x="303.3" y="118.8" width="17.8" height="1.2" rx="0" fill="#e4dff0" stroke="#46337f" stroke-width="1"/>
+  <line x1="110.0" y1="120.0" x2="690.0" y2="120.0" stroke="#8a8478" stroke-width="1"/>
+  <text x="100.0" y="114.0" fill="#1c1a17" font-size="13" text-anchor="end">English</text>
+  <rect x="187.3" y="214.4" width="17.8" height="0.6" rx="0" fill="#e4dff0" stroke="#46337f" stroke-width="1"/>
+  <rect x="206.7" y="211.4" width="17.8" height="3.6" rx="0" fill="#e4dff0" stroke="#46337f" stroke-width="1"/>
+  <rect x="226.0" y="204.9" width="17.8" height="10.1" rx="0" fill="#e4dff0" stroke="#46337f" stroke-width="1"/>
+  <rect x="245.3" y="191.9" width="17.8" height="23.1" rx="0" fill="#e4dff0" stroke="#46337f" stroke-width="1"/>
+  <rect x="264.7" y="175.9" width="17.8" height="39.1" rx="0" fill="#e4dff0" stroke="#46337f" stroke-width="1"/>
+  <rect x="284.0" y="162.3" width="17.8" height="52.7" rx="0" fill="#e4dff0" stroke="#46337f" stroke-width="1"/>
+  <rect x="303.3" y="170.0" width="17.8" height="45.0" rx="0" fill="#e4dff0" stroke="#46337f" stroke-width="1"/>
+  <rect x="322.7" y="183.6" width="17.8" height="31.4" rx="0" fill="#e4dff0" stroke="#46337f" stroke-width="1"/>
+  <rect x="342.0" y="198.4" width="17.8" height="16.6" rx="0" fill="#46337f" stroke="#46337f" stroke-width="1"/>
+  <rect x="361.3" y="207.3" width="17.8" height="7.7" rx="0" fill="#46337f" stroke="#46337f" stroke-width="1"/>
+  <rect x="380.7" y="209.7" width="17.8" height="5.3" rx="0" fill="#46337f" stroke="#46337f" stroke-width="1"/>
+  <rect x="400.0" y="213.8" width="17.8" height="1.2" rx="0" fill="#46337f" stroke="#46337f" stroke-width="1"/>
+  <rect x="419.3" y="214.4" width="17.8" height="0.6" rx="0" fill="#46337f" stroke="#46337f" stroke-width="1"/>
+  <line x1="110.0" y1="215.0" x2="690.0" y2="215.0" stroke="#8a8478" stroke-width="1"/>
+  <text x="100.0" y="209.0" fill="#1c1a17" font-size="13" text-anchor="end">Polish</text>
+  <rect x="284.0" y="309.4" width="17.8" height="0.6" rx="0" fill="#e4dff0" stroke="#46337f" stroke-width="1"/>
+  <rect x="322.7" y="308.8" width="17.8" height="1.2" rx="0" fill="#e4dff0" stroke="#46337f" stroke-width="1"/>
+  <rect x="342.0" y="307.6" width="17.8" height="2.4" rx="0" fill="#46337f" stroke="#46337f" stroke-width="1"/>
+  <rect x="361.3" y="304.7" width="17.8" height="5.3" rx="0" fill="#46337f" stroke="#46337f" stroke-width="1"/>
+  <rect x="380.7" y="301.1" width="17.8" height="8.9" rx="0" fill="#46337f" stroke="#46337f" stroke-width="1"/>
+  <rect x="400.0" y="294.0" width="17.8" height="16.0" rx="0" fill="#46337f" stroke="#46337f" stroke-width="1"/>
+  <rect x="419.3" y="291.1" width="17.8" height="18.9" rx="0" fill="#46337f" stroke="#46337f" stroke-width="1"/>
+  <rect x="438.7" y="284.5" width="17.8" height="25.5" rx="0" fill="#46337f" stroke="#46337f" stroke-width="1"/>
+  <rect x="458.0" y="278.6" width="17.8" height="31.4" rx="0" fill="#46337f" stroke="#46337f" stroke-width="1"/>
+  <rect x="477.3" y="284.0" width="17.8" height="26.0" rx="0" fill="#46337f" stroke="#46337f" stroke-width="1"/>
+  <rect x="496.7" y="284.0" width="17.8" height="26.0" rx="0" fill="#46337f" stroke="#46337f" stroke-width="1"/>
+  <rect x="516.0" y="286.3" width="17.8" height="23.7" rx="0" fill="#46337f" stroke="#46337f" stroke-width="1"/>
+  <rect x="535.3" y="289.9" width="17.8" height="20.1" rx="0" fill="#46337f" stroke="#46337f" stroke-width="1"/>
+  <rect x="554.7" y="295.8" width="17.8" height="14.2" rx="0" fill="#46337f" stroke="#46337f" stroke-width="1"/>
+  <rect x="574.0" y="304.1" width="17.8" height="5.9" rx="0" fill="#46337f" stroke="#46337f" stroke-width="1"/>
+  <rect x="593.3" y="304.7" width="17.8" height="5.3" rx="0" fill="#46337f" stroke="#46337f" stroke-width="1"/>
+  <rect x="612.7" y="306.4" width="17.8" height="3.6" rx="0" fill="#46337f" stroke="#46337f" stroke-width="1"/>
+  <rect x="632.0" y="308.8" width="17.8" height="1.2" rx="0" fill="#46337f" stroke="#46337f" stroke-width="1"/>
+  <rect x="651.3" y="309.4" width="17.8" height="0.6" rx="0" fill="#46337f" stroke="#46337f" stroke-width="1"/>
+  <line x1="110.0" y1="310.0" x2="690.0" y2="310.0" stroke="#8a8478" stroke-width="1"/>
+  <text x="100.0" y="304.0" fill="#1c1a17" font-size="13" text-anchor="end">Tamil</text>
+  <line x1="342.0" y1="36.0" x2="342.0" y2="310.0" stroke="#1c1a17" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="350.0" y="34.0" fill="#1c1a17" font-size="12" text-anchor="start">limit of 160: from here on the ending is lost</text>
+  <line x1="129.3" y1="310.0" x2="129.3" y2="315.0" stroke="#8a8478" stroke-width="1"/>
+  <text x="129.3" y="330.0" fill="#6b665c" font-size="12" text-anchor="middle">50</text>
+  <line x1="226.0" y1="310.0" x2="226.0" y2="315.0" stroke="#8a8478" stroke-width="1"/>
+  <text x="226.0" y="330.0" fill="#6b665c" font-size="12" text-anchor="middle">100</text>
+  <line x1="322.7" y1="310.0" x2="322.7" y2="315.0" stroke="#8a8478" stroke-width="1"/>
+  <text x="322.7" y="330.0" fill="#6b665c" font-size="12" text-anchor="middle">150</text>
+  <line x1="419.3" y1="310.0" x2="419.3" y2="315.0" stroke="#8a8478" stroke-width="1"/>
+  <text x="419.3" y="330.0" fill="#6b665c" font-size="12" text-anchor="middle">200</text>
+  <line x1="516.0" y1="310.0" x2="516.0" y2="315.0" stroke="#8a8478" stroke-width="1"/>
+  <text x="516.0" y="330.0" fill="#6b665c" font-size="12" text-anchor="middle">250</text>
+  <line x1="612.7" y1="310.0" x2="612.7" y2="315.0" stroke="#8a8478" stroke-width="1"/>
+  <text x="612.7" y="330.0" fill="#6b665c" font-size="12" text-anchor="middle">300</text>
+  <text x="400.0" y="352.0" fill="#1c1a17" font-size="13" text-anchor="middle">tokens needed for the whole notice</text>
+</svg>

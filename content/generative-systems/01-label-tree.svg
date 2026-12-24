@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="285" viewBox="0 0 720 285" font-family="ui-monospace, Menlo, monospace" font-size="13">
+  <rect width="720" height="285" fill="#f7f4ec"/>
+  <line x1="130.0" y1="150.0" x2="224.0" y2="85.0" stroke="#46337f" stroke-width="3"/>
+  <text xml:space="preserve" x="177.0" y="97.5" fill="#1c1a17" font-size="13" text-anchor="middle">0.60</text>
+  <line x1="130.0" y1="150.0" x2="224.0" y2="235.0" stroke="#8a8478" stroke-width="1.5"/>
+  <text xml:space="preserve" x="177.0" y="220.5" fill="#1c1a17" font-size="13" text-anchor="middle">0.40</text>
+  <line x1="316.0" y1="80.0" x2="424.0" y2="45.0" stroke="#46337f" stroke-width="3"/>
+  <text xml:space="preserve" x="370.0" y="52.5" fill="#1c1a17" font-size="13" text-anchor="middle">0.55</text>
+  <line x1="316.0" y1="80.0" x2="424.0" y2="125.0" stroke="#8a8478" stroke-width="1.5"/>
+  <text xml:space="preserve" x="370.0" y="124.5" fill="#1c1a17" font-size="13" text-anchor="middle">0.45</text>
+  <line x1="316.0" y1="235.0" x2="424.0" y2="235.0" stroke="#8a8478" stroke-width="1.5"/>
+  <text xml:space="preserve" x="370.0" y="227.0" fill="#1c1a17" font-size="13" text-anchor="middle">1.00</text>
+  <rect x="38.0" y="132.0" width="92.0" height="36.0" rx="3" fill="none" stroke="#46337f" stroke-width="1.5"/>
+  <text xml:space="preserve" x="84.0" y="155.0" fill="#1c1a17" font-size="14" text-anchor="middle">start</text>
+  <rect x="224.0" y="62.0" width="92.0" height="36.0" rx="3" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/>
+  <text xml:space="preserve" x="270.0" y="85.0" fill="#1c1a17" font-size="14" text-anchor="middle">del</text>
+  <rect x="224.0" y="217.0" width="92.0" height="36.0" rx="3" fill="none" stroke="#46337f" stroke-width="1.5"/>
+  <text xml:space="preserve" x="270.0" y="240.0" fill="#1c1a17" font-size="14" text-anchor="middle">ref</text>
+  <rect x="424.0" y="27.0" width="92.0" height="36.0" rx="3" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/>
+  <text xml:space="preserve" x="470.0" y="50.0" fill="#1c1a17" font-size="14" text-anchor="middle">ay</text>
+  <rect x="424.0" y="107.0" width="92.0" height="36.0" rx="3" fill="none" stroke="#46337f" stroke-width="1.5"/>
+  <text xml:space="preserve" x="470.0" y="130.0" fill="#1c1a17" font-size="14" text-anchor="middle">ivery</text>
+  <rect x="424.0" y="217.0" width="92.0" height="36.0" rx="3" fill="none" stroke="#46337f" stroke-width="1.5"/>
+  <text xml:space="preserve" x="470.0" y="240.0" fill="#1c1a17" font-size="14" text-anchor="middle">und</text>
+  <text xml:space="preserve" x="540.0" y="50.0" fill="#1c1a17" font-size="14" text-anchor="start">delay     0.33</text>
+  <text xml:space="preserve" x="540.0" y="130.0" fill="#1c1a17" font-size="14" text-anchor="start">delivery  0.27</text>
+  <text xml:space="preserve" x="540.0" y="240.0" fill="#46337f" font-size="14" text-anchor="start">refund    0.40</text>
+  <text xml:space="preserve" x="540.0" y="70.0" fill="#6b665c" font-size="12" text-anchor="start">greedy ends here</text>
+  <text xml:space="preserve" x="540.0" y="260.0" fill="#6b665c" font-size="12" text-anchor="start">the likeliest label</text>
+</svg>

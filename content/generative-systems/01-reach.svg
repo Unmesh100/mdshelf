@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="380" viewBox="0 0 720 380" font-family="ui-monospace, Menlo, monospace" font-size="13">
+  <rect width="720" height="380" fill="#f7f4ec"/>
+  <line x1="70.0" y1="320.0" x2="540.0" y2="320.0" stroke="#d9d4c7" stroke-width="1"/>
+  <text x="62.0" y="324.0" fill="#6b665c" font-size="12" text-anchor="end">1</text>
+  <line x1="70.0" y1="235.6" x2="540.0" y2="235.6" stroke="#d9d4c7" stroke-width="1"/>
+  <text x="62.0" y="239.6" fill="#6b665c" font-size="12" text-anchor="end">2</text>
+  <line x1="70.0" y1="151.2" x2="540.0" y2="151.2" stroke="#d9d4c7" stroke-width="1"/>
+  <text x="62.0" y="155.2" fill="#6b665c" font-size="12" text-anchor="end">3</text>
+  <line x1="70.0" y1="66.9" x2="540.0" y2="66.9" stroke="#d9d4c7" stroke-width="1"/>
+  <text x="62.0" y="70.9" fill="#6b665c" font-size="12" text-anchor="end">4</text>
+  <line x1="70.0" y1="320.0" x2="70.0" y2="325.0" stroke="#8a8478" stroke-width="1"/>
+  <text x="70.0" y="340.0" fill="#6b665c" font-size="12" text-anchor="middle">1</text>
+  <line x1="137.1" y1="320.0" x2="137.1" y2="325.0" stroke="#8a8478" stroke-width="1"/>
+  <text x="137.1" y="340.0" fill="#6b665c" font-size="12" text-anchor="middle">2</text>
+  <line x1="204.3" y1="320.0" x2="204.3" y2="325.0" stroke="#8a8478" stroke-width="1"/>
+  <text x="204.3" y="340.0" fill="#6b665c" font-size="12" text-anchor="middle">3</text>
+  <line x1="271.4" y1="320.0" x2="271.4" y2="325.0" stroke="#8a8478" stroke-width="1"/>
+  <text x="271.4" y="340.0" fill="#6b665c" font-size="12" text-anchor="middle">4</text>
+  <line x1="405.7" y1="320.0" x2="405.7" y2="325.0" stroke="#8a8478" stroke-width="1"/>
+  <text x="405.7" y="340.0" fill="#6b665c" font-size="12" text-anchor="middle">6</text>
+  <line x1="540.0" y1="320.0" x2="540.0" y2="325.0" stroke="#8a8478" stroke-width="1"/>
+  <text x="540.0" y="340.0" fill="#6b665c" font-size="12" text-anchor="middle">8</text>
+  <line x1="70.0" y1="320.0" x2="540.0" y2="320.0" stroke="#8a8478" stroke-width="1"/>
+  <text x="305.0" y="362.0" fill="#1c1a17" font-size="13" text-anchor="middle">words the model can look back</text>
+  <text x="30.0" y="34.0" fill="#1c1a17" font-size="13" text-anchor="start">perplexity on new notices</text>
+  <polyline points="70.0,83.8 137.1,123.4 204.3,88.8 271.4,74.5 405.7,66.9 540.0,65.2" fill="none" stroke="#1c1a17" stroke-width="2" stroke-dasharray="2 4"/>
+  <text x="550.0" y="69.2" fill="#1c1a17" font-size="13" text-anchor="start">20 notices</text>
+  <polyline points="70.0,195.1 137.1,223.8 204.3,215.4 271.4,224.7 405.7,221.3 540.0,217.1" fill="none" stroke="#1c1a17" stroke-width="2" stroke-dasharray="7 4"/>
+  <text x="550.0" y="217.7" fill="#1c1a17" font-size="13" text-anchor="start">100 notices</text>
+  <polyline points="70.0,206.1 137.1,238.2 204.3,236.5 271.4,250.8 405.7,251.7 540.0,244.1" fill="none" stroke="#1c1a17" stroke-width="2"/>
+  <text x="550.0" y="237.1" fill="#1c1a17" font-size="13" text-anchor="start">500 notices</text>
+  <polyline points="70.0,208.6 137.1,239.8 204.3,239.8 271.4,256.7 405.7,264.3 540.0,261.8" fill="none" stroke="#46337f" stroke-width="2" stroke-dasharray="7 4"/>
+  <text x="550.0" y="257.3" fill="#46337f" font-size="13" text-anchor="start">2,500 notices</text>
+  <polyline points="70.0,208.6 137.1,239.8 204.3,239.8 271.4,257.6 405.7,267.7 540.0,270.2" fill="none" stroke="#46337f" stroke-width="2"/>
+  <text x="550.0" y="276.8" fill="#46337f" font-size="13" text-anchor="start">10,000 notices</text>
+  <line x1="70.0" y1="272.8" x2="540.0" y2="272.8" stroke="#6b665c" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <text x="78.0" y="288.8" fill="#6b665c" font-size="12" text-anchor="start">floor 1.56</text>
+  <text x="550.0" y="44.0" fill="#6b665c" font-size="12" text-anchor="start">trained on</text>
+</svg>
