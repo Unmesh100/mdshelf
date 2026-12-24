@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="330" viewBox="0 0 740 330" font-family="ui-monospace, Menlo, monospace">
+  <rect width="740" height="330" fill="#f7f4ec"/>
+  <path d="M90.0 30.0 L90.0 280.0 L560.0 280.0" fill="none" stroke="#8a8478" stroke-width="1" stroke-linejoin="round"/>
+  <text x="80.0" y="284.0" fill="#6b665c" font-size="12" text-anchor="end">0</text>
+  <text x="80.0" y="221.5" fill="#6b665c" font-size="12" text-anchor="end">30</text>
+  <text x="80.0" y="159.0" fill="#6b665c" font-size="12" text-anchor="end">60</text>
+  <text x="80.0" y="96.5" fill="#6b665c" font-size="12" text-anchor="end">90</text>
+  <text x="80.0" y="34.0" fill="#6b665c" font-size="12" text-anchor="end">120</text>
+  <text x="90.0" y="300.0" fill="#6b665c" font-size="12" text-anchor="middle">0</text>
+  <path d="M90.0 280.0 L90.0 285.0" fill="none" stroke="#8a8478" stroke-width="1" stroke-linejoin="round"/>
+  <text x="199.7" y="300.0" fill="#6b665c" font-size="12" text-anchor="middle">7</text>
+  <path d="M199.7 280.0 L199.7 285.0" fill="none" stroke="#8a8478" stroke-width="1" stroke-linejoin="round"/>
+  <text x="309.3" y="300.0" fill="#6b665c" font-size="12" text-anchor="middle">14</text>
+  <path d="M309.3 280.0 L309.3 285.0" fill="none" stroke="#8a8478" stroke-width="1" stroke-linejoin="round"/>
+  <text x="419.0" y="300.0" fill="#6b665c" font-size="12" text-anchor="middle">21</text>
+  <path d="M419.0 280.0 L419.0 285.0" fill="none" stroke="#8a8478" stroke-width="1" stroke-linejoin="round"/>
+  <text x="560.0" y="300.0" fill="#6b665c" font-size="12" text-anchor="middle">30</text>
+  <path d="M560.0 280.0 L560.0 285.0" fill="none" stroke="#8a8478" stroke-width="1" stroke-linejoin="round"/>
+  <text x="325.0" y="322.0" fill="#6b665c" font-size="12" text-anchor="middle">days waited since the sale</text>
+  <text x="34.0" y="155.0" fill="#6b665c" font-size="12" text-anchor="middle" transform="rotate(-90 34 155)">returns per 1,000 sales</text>
+  <path d="M90.0 280.0 L199.7 192.5 L309.3 105.0 L419.0 55.0 L560.0 30.0" fill="none" stroke="#7a2340" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M90.0 30.0 L199.7 117.5 L309.3 205.0 L419.0 255.0 L560.0 280.0" fill="none" stroke="#1c1a17" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 4"/>
+  <circle cx="199.7" cy="192.5" r="4.5" fill="#7a2340" stroke="none" stroke-width="1.6"/>
+  <text x="191.7" y="182.5" fill="#7a2340" font-size="12" text-anchor="end">35%</text>
+  <circle cx="309.3" cy="105.0" r="4.5" fill="#7a2340" stroke="none" stroke-width="1.6"/>
+  <text x="301.3" y="95.0" fill="#7a2340" font-size="12" text-anchor="end">70%</text>
+  <circle cx="419.0" cy="55.0" r="4.5" fill="#7a2340" stroke="none" stroke-width="1.6"/>
+  <text x="411.0" y="45.0" fill="#7a2340" font-size="12" text-anchor="end">90%</text>
+  <circle cx="560.0" cy="30.0" r="4.5" fill="#7a2340" stroke="none" stroke-width="1.6"/>
+  <circle cx="199.7" cy="117.5" r="4" fill="#1c1a17" stroke="none" stroke-width="1.6"/>
+  <text x="207.7" y="109.5" fill="#1c1a17" font-size="12" text-anchor="start">78</text>
+  <circle cx="309.3" cy="205.0" r="4" fill="#1c1a17" stroke="none" stroke-width="1.6"/>
+  <text x="317.3" y="197.0" fill="#1c1a17" font-size="12" text-anchor="start">36</text>
+  <circle cx="419.0" cy="255.0" r="4" fill="#1c1a17" stroke="none" stroke-width="1.6"/>
+  <text x="427.0" y="247.0" fill="#1c1a17" font-size="12" text-anchor="start">12</text>
+  <text x="572.0" y="34.0" fill="#7a2340" font-size="12" text-anchor="start">arrived: 100%</text>
+  <text x="572.0" y="276.0" fill="#1c1a17" font-size="12" text-anchor="start">still missing: 0</text>
+</svg>

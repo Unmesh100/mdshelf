@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="230" viewBox="0 0 740 230" font-family="ui-monospace, Menlo, monospace">
+  <rect width="740" height="230" fill="#f7f4ec"/>
+  <text x="20.0" y="65.0" fill="#1c1a17" font-size="13" text-anchor="start">chance of a call</text>
+  <text x="20.0" y="81.0" fill="#6b665c" font-size="12" text-anchor="start">first model</text>
+  <rect x="210.0" y="52.0" width="251.2" height="28.0" fill="#f1e1e6" stroke="#7a2340" stroke-width="1.2"/>
+  <rect x="461.2" y="52.0" width="84.8" height="28.0" fill="#7a2340" stroke="#7a2340" stroke-width="1.2"/>
+  <text x="335.6" y="71.0" fill="#1c1a17" font-size="13" text-anchor="middle">157</text>
+  <text x="503.6" y="71.0" fill="#f7f4ec" font-size="13" text-anchor="middle">53</text>
+  <text x="20.0" y="115.0" fill="#1c1a17" font-size="13" text-anchor="start">chance of a leak</text>
+  <text x="20.0" y="131.0" fill="#6b665c" font-size="12" text-anchor="start">label corrected</text>
+  <rect x="210.0" y="102.0" width="177.6" height="28.0" fill="#f1e1e6" stroke="#7a2340" stroke-width="1.2"/>
+  <rect x="387.6" y="102.0" width="228.8" height="28.0" fill="#7a2340" stroke="#7a2340" stroke-width="1.2"/>
+  <text x="298.8" y="121.0" fill="#1c1a17" font-size="13" text-anchor="middle">111</text>
+  <text x="502.0" y="121.0" fill="#f7f4ec" font-size="13" text-anchor="middle">143</text>
+  <text x="20.0" y="165.0" fill="#1c1a17" font-size="13" text-anchor="start">unreported leak</text>
+  <text x="20.0" y="181.0" fill="#6b665c" font-size="12" text-anchor="start">target corrected</text>
+  <rect x="210.0" y="152.0" width="132.8" height="28.0" fill="#f1e1e6" stroke="#7a2340" stroke-width="1.2"/>
+  <rect x="342.8" y="152.0" width="256.0" height="28.0" fill="#7a2340" stroke="#7a2340" stroke-width="1.2"/>
+  <text x="276.4" y="171.0" fill="#1c1a17" font-size="13" text-anchor="middle">83</text>
+  <text x="470.8" y="171.0" fill="#f7f4ec" font-size="13" text-anchor="middle">160</text>
+  <rect x="210.0" y="18.0" width="14.0" height="12.0" fill="#f1e1e6" stroke="#7a2340" stroke-width="1.2"/>
+  <text x="230.0" y="29.0" fill="#1c1a17" font-size="12" text-anchor="start">would have been reported anyway</text>
+  <rect x="480.0" y="18.0" width="14.0" height="12.0" fill="#7a2340" stroke="#7a2340" stroke-width="1.2"/>
+  <text x="500.0" y="29.0" fill="#1c1a17" font-size="12" text-anchor="start">nobody would have rung</text>
+  <text x="450.0" y="218.0" fill="#6b665c" font-size="12" text-anchor="middle">leaks found by 600 visits</text>
+</svg>

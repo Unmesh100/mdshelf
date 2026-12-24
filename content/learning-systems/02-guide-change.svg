@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="330" viewBox="0 0 740 330" font-family="ui-monospace, Menlo, monospace">
+  <rect width="740" height="330" fill="#f7f4ec"/>
+  <path d="M80.0 30.0 L80.0 280.0 L700.0 280.0" fill="none" stroke="#8a8478" stroke-width="1" stroke-linejoin="round"/>
+  <text x="70.0" y="284.0" fill="#6b665c" font-size="12" text-anchor="end">20%</text>
+  <text x="70.0" y="200.7" fill="#6b665c" font-size="12" text-anchor="end">30%</text>
+  <text x="70.0" y="117.3" fill="#6b665c" font-size="12" text-anchor="end">40%</text>
+  <text x="70.0" y="34.0" fill="#6b665c" font-size="12" text-anchor="end">50%</text>
+  <text x="100.0" y="300.0" fill="#6b665c" font-size="12" text-anchor="middle">1</text>
+  <text x="139.3" y="300.0" fill="#6b665c" font-size="12" text-anchor="middle">2</text>
+  <text x="178.7" y="300.0" fill="#6b665c" font-size="12" text-anchor="middle">3</text>
+  <text x="218.0" y="300.0" fill="#6b665c" font-size="12" text-anchor="middle">4</text>
+  <text x="257.3" y="300.0" fill="#6b665c" font-size="12" text-anchor="middle">5</text>
+  <text x="296.7" y="300.0" fill="#6b665c" font-size="12" text-anchor="middle">6</text>
+  <text x="336.0" y="300.0" fill="#6b665c" font-size="12" text-anchor="middle">7</text>
+  <text x="375.3" y="300.0" fill="#6b665c" font-size="12" text-anchor="middle">8</text>
+  <text x="414.7" y="300.0" fill="#6b665c" font-size="12" text-anchor="middle">9</text>
+  <text x="454.0" y="300.0" fill="#6b665c" font-size="12" text-anchor="middle">10</text>
+  <text x="493.3" y="300.0" fill="#6b665c" font-size="12" text-anchor="middle">11</text>
+  <text x="532.7" y="300.0" fill="#6b665c" font-size="12" text-anchor="middle">12</text>
+  <text x="572.0" y="300.0" fill="#6b665c" font-size="12" text-anchor="middle">13</text>
+  <text x="611.3" y="300.0" fill="#6b665c" font-size="12" text-anchor="middle">14</text>
+  <text x="650.7" y="300.0" fill="#6b665c" font-size="12" text-anchor="middle">15</text>
+  <text x="690.0" y="300.0" fill="#6b665c" font-size="12" text-anchor="middle">16</text>
+  <text x="390.0" y="322.0" fill="#6b665c" font-size="12" text-anchor="middle">week</text>
+  <text x="28.0" y="155.0" fill="#6b665c" font-size="12" text-anchor="middle" transform="rotate(-90 28 155)">items graded worn</text>
+  <path d="M100.0 201.3 L139.3 204.7 L178.7 213.9 L218.0 197.9 L257.3 202.6 L296.7 202.2 L336.0 203.6 L375.3 192.5 L414.7 197.6" fill="none" stroke="#1c1a17" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M454.0 113.3 L493.3 105.0 L532.7 108.5 L572.0 113.0 L611.3 106.8 L650.7 126.4 L690.0 91.9" fill="none" stroke="#7a2340" stroke-width="2" stroke-linejoin="round"/>
+  <circle cx="100.0" cy="201.3" r="4" fill="#1c1a17" stroke="none" stroke-width="1.6"/>
+  <circle cx="139.3" cy="204.7" r="4" fill="#1c1a17" stroke="none" stroke-width="1.6"/>
+  <circle cx="178.7" cy="213.9" r="4" fill="#1c1a17" stroke="none" stroke-width="1.6"/>
+  <circle cx="218.0" cy="197.9" r="4" fill="#1c1a17" stroke="none" stroke-width="1.6"/>
+  <circle cx="257.3" cy="202.6" r="4" fill="#1c1a17" stroke="none" stroke-width="1.6"/>
+  <circle cx="296.7" cy="202.2" r="4" fill="#1c1a17" stroke="none" stroke-width="1.6"/>
+  <circle cx="336.0" cy="203.6" r="4" fill="#1c1a17" stroke="none" stroke-width="1.6"/>
+  <circle cx="375.3" cy="192.5" r="4" fill="#1c1a17" stroke="none" stroke-width="1.6"/>
+  <circle cx="414.7" cy="197.6" r="4" fill="#1c1a17" stroke="none" stroke-width="1.6"/>
+  <circle cx="454.0" cy="113.3" r="4" fill="#7a2340" stroke="none" stroke-width="1.6"/>
+  <circle cx="493.3" cy="105.0" r="4" fill="#7a2340" stroke="none" stroke-width="1.6"/>
+  <circle cx="532.7" cy="108.5" r="4" fill="#7a2340" stroke="none" stroke-width="1.6"/>
+  <circle cx="572.0" cy="113.0" r="4" fill="#7a2340" stroke="none" stroke-width="1.6"/>
+  <circle cx="611.3" cy="106.8" r="4" fill="#7a2340" stroke="none" stroke-width="1.6"/>
+  <circle cx="650.7" cy="126.4" r="4" fill="#7a2340" stroke="none" stroke-width="1.6"/>
+  <circle cx="690.0" cy="91.9" r="4" fill="#7a2340" stroke="none" stroke-width="1.6"/>
+  <path d="M434.3 30.0 L434.3 280.0" fill="none" stroke="#8a8478" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="5 4"/>
+  <text x="426.3" y="46.0" fill="#1c1a17" font-size="12" text-anchor="end">guide version 2</text>
+  <text x="442.3" y="46.0" fill="#7a2340" font-size="12" text-anchor="start">guide version 3</text>
+  <path d="M434.3 205.0 L434.3 96.7" fill="none" stroke="#8a8478" stroke-width="1.2" stroke-linejoin="round"/>
+  <circle cx="434.3" cy="205.0" r="7" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.6"/>
+  <circle cx="434.3" cy="96.7" r="7" fill="#f7f4ec" stroke="#7a2340" stroke-width="1.6"/>
+  <text x="446.3" y="221.0" fill="#6b665c" font-size="12" text-anchor="start">the same 300 items, graded twice</text>
+</svg>
