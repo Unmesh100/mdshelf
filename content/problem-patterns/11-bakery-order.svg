@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="400" viewBox="0 0 760 400" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="middle">
+  <rect width="760" height="400" fill="#f7f4ec"/>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#2a43c4" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+  <path d="M175.0 70.0L211.0 70.0" fill="none" stroke="#8a8478" stroke-width="1.5" marker-end="url(#m)"/>
+  <path d="M344.6 93.0L421.7 125.4" fill="none" stroke="#8a8478" stroke-width="1.5" marker-end="url(#m)"/>
+  <path d="M175.0 182.1L401.0 158.3" fill="none" stroke="#8a8478" stroke-width="1.5" marker-end="url(#m)"/>
+  <path d="M521.4 173.0L615.1 225.1" fill="none" stroke="#8a8478" stroke-width="1.5" marker-end="url(#m)"/>
+  <path d="M175.0 310.6L581.0 259.9" fill="none" stroke="#8a8478" stroke-width="1.5" marker-end="url(#m)"/>
+  <rect x="25" y="47" width="150" height="46" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.6"/>
+  <text x="100" y="67" fill="#1c1a17" font-size="14">mix dough</text>
+  <text x="100" y="85" fill="#6b665c" font-size="12">waits for 0</text>
+  <circle cx="175" cy="47" r="11" fill="#f7f4ec" stroke="#2a43c4" stroke-width="1.6"/>
+  <text x="175" y="52" fill="#2a43c4" font-size="12" font-weight="bold">2</text>
+  <rect x="25" y="167" width="150" height="46" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.6"/>
+  <text x="100" y="187" fill="#1c1a17" font-size="14">light oven</text>
+  <text x="100" y="205" fill="#6b665c" font-size="12">waits for 0</text>
+  <circle cx="175" cy="167" r="11" fill="#f7f4ec" stroke="#2a43c4" stroke-width="1.6"/>
+  <text x="175" y="172" fill="#2a43c4" font-size="12" font-weight="bold">1</text>
+  <rect x="25" y="297" width="150" height="46" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.6"/>
+  <text x="100" y="317" fill="#1c1a17" font-size="14">make glaze</text>
+  <text x="100" y="335" fill="#6b665c" font-size="12">waits for 0</text>
+  <circle cx="175" cy="297" r="11" fill="#f7f4ec" stroke="#2a43c4" stroke-width="1.6"/>
+  <text x="175" y="302" fill="#2a43c4" font-size="12" font-weight="bold">3</text>
+  <rect x="215" y="47" width="150" height="46" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.6"/>
+  <text x="290" y="67" fill="#1c1a17" font-size="14">proof dough</text>
+  <text x="290" y="85" fill="#6b665c" font-size="12">waits for 1</text>
+  <circle cx="365" cy="47" r="11" fill="#f7f4ec" stroke="#2a43c4" stroke-width="1.6"/>
+  <text x="365" y="52" fill="#2a43c4" font-size="12" font-weight="bold">4</text>
+  <rect x="405" y="127" width="150" height="46" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.6"/>
+  <text x="480" y="147" fill="#1c1a17" font-size="14">bake bread</text>
+  <text x="480" y="165" fill="#6b665c" font-size="12">waits for 2</text>
+  <circle cx="555" cy="127" r="11" fill="#f7f4ec" stroke="#2a43c4" stroke-width="1.6"/>
+  <text x="555" y="132" fill="#2a43c4" font-size="12" font-weight="bold">5</text>
+  <rect x="585" y="227" width="150" height="46" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.6"/>
+  <text x="660" y="247" fill="#1c1a17" font-size="14">glaze buns</text>
+  <text x="660" y="265" fill="#6b665c" font-size="12">waits for 2</text>
+  <circle cx="735" cy="227" r="11" fill="#f7f4ec" stroke="#2a43c4" stroke-width="1.6"/>
+  <text x="735" y="232" fill="#2a43c4" font-size="12" font-weight="bold">6</text>
+  <text x="380" y="382" fill="#6b665c" font-size="12">shaded steps wait for nothing and start the queue; circled numbers give the order found</text>
+</svg>

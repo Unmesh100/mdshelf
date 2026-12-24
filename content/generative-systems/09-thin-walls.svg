@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="260" viewBox="0 0 720 260" font-family="ui-monospace, Menlo, monospace" font-size="15" text-anchor="middle">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#46337f" stroke-width="1.6"/></marker></defs>
+  <rect width="720" height="260" fill="#f7f4ec"/>
+  <text x="42" y="104" fill="#6b665c" font-size="12">tenant</text>
+  <text x="42" y="119" fill="#6b665c" font-size="12">message</text>
+  <path d="M70 110H89" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+  <rect x="92" y="70" width="96" height="80" rx="4" fill="none" stroke="#46337f" stroke-width="1.5"/>
+  <text x="140.0" y="106" fill="#1c1a17" font-size="13">scope and</text>
+  <text x="140.0" y="123" fill="#1c1a17" font-size="13">routes</text>
+  <text x="140.0" y="172" fill="#6b665c" font-size="11">off-topic,</text>
+  <text x="140.0" y="186" fill="#6b665c" font-size="11">emergencies</text>
+  <path d="M188 110H199" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+  <rect x="202" y="70" width="96" height="80" rx="4" fill="none" stroke="#46337f" stroke-width="1.5"/>
+  <text x="250.0" y="115" fill="#1c1a17" font-size="12">permissions</text>
+  <text x="250.0" y="172" fill="#6b665c" font-size="11">other</text>
+  <text x="250.0" y="186" fill="#6b665c" font-size="11">people's data</text>
+  <path d="M298 110H309" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+  <rect x="312" y="70" width="96" height="80" rx="4" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/>
+  <text x="360.0" y="115" fill="#1c1a17" font-size="13">model</text>
+  <text x="360.0" y="172" fill="#6b665c" font-size="11">writes the</text>
+  <text x="360.0" y="186" fill="#6b665c" font-size="11">draft</text>
+  <path d="M408 110H419" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+  <rect x="422" y="70" width="96" height="80" rx="4" fill="none" stroke="#46337f" stroke-width="1.5"/>
+  <text x="470.0" y="106" fill="#1c1a17" font-size="13">output</text>
+  <text x="470.0" y="123" fill="#1c1a17" font-size="13">check</text>
+  <text x="470.0" y="172" fill="#6b665c" font-size="11">leaks,</text>
+  <text x="470.0" y="186" fill="#6b665c" font-size="11">promises</text>
+  <path d="M518 110H529" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+  <rect x="532" y="70" width="96" height="80" rx="4" fill="none" stroke="#46337f" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text x="580.0" y="115" fill="#1c1a17" font-size="13">a person</text>
+  <text x="580.0" y="172" fill="#6b665c" font-size="11">hard-to-undo</text>
+  <text x="580.0" y="186" fill="#6b665c" font-size="11">actions</text>
+  <path d="M628 110H650" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="676" y="104" fill="#6b665c" font-size="12">reply or</text>
+  <text x="676" y="119" fill="#6b665c" font-size="12">action</text>
+  <rect x="92" y="206" width="536" height="34" rx="4" fill="none" stroke="#8a8478" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text x="360.0" y="228" fill="#6b665c" font-size="12">limits and records: every step counted and logged</text>
+  <text x="360" y="40" fill="#1c1a17" font-size="13">each wall stops some of what the one before it missed</text>
+  <text x="580.0" y="62" fill="#6b665c" font-size="11">irreversible only</text>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="300" viewBox="0 0 720 300" font-family="ui-monospace, Menlo, monospace" font-size="13" text-anchor="middle">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#9c7420" stroke-width="1.6"/></marker>
+    <marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker>
+  </defs>
+  <rect width="720" height="300" fill="#f7f4ec"/>
+  <rect x="20" y="30" width="100" height="44" rx="4" fill="none" stroke="#9c7420" stroke-width="1.5"/><text x="70" y="57" fill="#1c1a17">event</text>
+  <rect x="150" y="30" width="150" height="44" rx="4" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5"/><text x="225" y="57" fill="#1c1a17">find who cares</text>
+  <rect x="330" y="30" width="190" height="44" rx="4" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5"/><text x="425" y="57" fill="#1c1a17">write each message</text>
+  <rect x="550" y="30" width="150" height="44" rx="4" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5"/><text x="625" y="57" fill="#1c1a17">decide</text>
+  <path d="M120 52H146" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M300 52H326" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M520 52H546" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+  <rect x="20" y="140" width="230" height="44" rx="4" fill="none" stroke="#8a8478" stroke-width="1.2" stroke-dasharray="5 4"/><text x="135" y="167" fill="#1c1a17">inbox: every message</text>
+  <path d="M370 74V100H135V136" fill="none" stroke="#8a8478" stroke-width="1.2" stroke-dasharray="5 4" marker-end="url(#m)"/>
+  <rect x="300" y="140" width="174" height="44" rx="4" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5"/><text x="387" y="167" fill="#1c1a17">collapse, expire</text>
+  <path d="M590 74V112H400V136" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="495" y="105" fill="#1c1a17" font-size="12">send</text>
+  <rect x="530" y="140" width="176" height="44" rx="4" fill="none" stroke="#9c7420" stroke-width="1.5"/><text x="618" y="160" fill="#1c1a17" font-size="12">held until</text><text x="618" y="176" fill="#1c1a17" font-size="12">quiet hours end</text>
+  <path d="M660 74V136" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="668" y="110" text-anchor="start" fill="#1c1a17" font-size="12">hold</text>
+  <path d="M530 162H478" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="503" y="154" fill="#6b665c" font-size="11">later</text>
+  <rect x="300" y="240" width="174" height="44" rx="4" fill="none" stroke="#9c7420" stroke-width="1.5"/><text x="387" y="267" fill="#1c1a17">push service</text>
+  <path d="M387 184V236" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+  <rect x="60" y="240" width="140" height="44" rx="4" fill="none" stroke="#9c7420" stroke-width="1.5"/><text x="130" y="267" fill="#1c1a17">phones</text>
+  <path d="M300 262H204" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M474 262H522" fill="none" stroke="#8a8478" stroke-width="1.2" stroke-dasharray="5 4" marker-end="url(#m)"/>
+  <text x="530" y="258" text-anchor="start" fill="#6b665c" font-size="12">dead tokens: remove</text>
+  <text x="530" y="274" text-anchor="start" fill="#6b665c" font-size="12">from the registry</text>
+</svg>

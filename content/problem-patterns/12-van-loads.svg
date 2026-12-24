@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="392" viewBox="0 0 760 392" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="middle">
+  <rect width="760" height="392" fill="#f7f4ec"/>
+  <text x="150" y="40" fill="#1c1a17" font-size="14">first try: 3 goes with the 6</text>
+  <rect x="30" y="110" width="62" height="190" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <rect x="33" y="130" width="56" height="169" fill="#ebe6da" stroke="#1c1a17" stroke-width="1.1"/>
+  <text x="61" y="220" fill="#1c1a17" font-size="14">9</text>
+  <text x="61" y="322" fill="#6b665c" font-size="12">van 1</text>
+  <text x="61" y="340" fill="#8a8478" font-size="12">9 kg</text>
+  <rect x="126" y="110" width="62" height="190" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <rect x="129" y="187" width="56" height="112" fill="#ebe6da" stroke="#1c1a17" stroke-width="1.1"/>
+  <text x="157" y="248" fill="#1c1a17" font-size="14">6</text>
+  <rect x="129" y="130" width="56" height="55" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.6"/>
+  <text x="157" y="162" fill="#2a43c4" font-size="14" font-weight="bold">3</text>
+  <text x="157" y="322" fill="#6b665c" font-size="12">van 2</text>
+  <text x="157" y="340" fill="#8a8478" font-size="12">9 kg</text>
+  <rect x="222" y="110" width="62" height="190" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <rect x="225" y="206" width="56" height="93" fill="#ebe6da" stroke="#1c1a17" stroke-width="1.1"/>
+  <text x="253" y="258" fill="#1c1a17" font-size="14">5</text>
+  <rect x="225" y="168" width="56" height="36" fill="#ebe6da" stroke="#1c1a17" stroke-width="1.1"/>
+  <text x="253" y="191" fill="#1c1a17" font-size="14">2</text>
+  <rect x="225" y="130" width="56" height="36" fill="#ebe6da" stroke="#1c1a17" stroke-width="1.1"/>
+  <text x="253" y="153" fill="#1c1a17" font-size="14">2</text>
+  <text x="253" y="322" fill="#6b665c" font-size="12">van 3</text>
+  <text x="253" y="340" fill="#8a8478" font-size="12">9 kg</text>
+  <path d="M20 110L294 110" fill="none" stroke="#2a43c4" stroke-width="1" stroke-dasharray="5 4"/>
+  <text x="20" y="102" fill="#2a43c4" font-size="11" text-anchor="start">10 kg each</text>
+  <rect x="300" y="202" width="40" height="38" fill="#f7f4ec" stroke="#2a43c4" stroke-width="1.6" stroke-dasharray="4 3"/>
+  <text x="320" y="226" fill="#2a43c4" font-size="14" font-weight="bold">2</text>
+  <text x="320" y="192" fill="#2a43c4" font-size="11">no room</text>
+  <text x="150" y="372" fill="#2a43c4" font-size="12">stuck: back up</text>
+  <text x="540" y="40" fill="#1c1a17" font-size="14">after backing up: 3 goes with the 5</text>
+  <rect x="420" y="110" width="62" height="190" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <rect x="423" y="130" width="56" height="169" fill="#ebe6da" stroke="#1c1a17" stroke-width="1.1"/>
+  <text x="451" y="220" fill="#1c1a17" font-size="14">9</text>
+  <rect x="423" y="111" width="56" height="17" fill="#ebe6da" stroke="#1c1a17" stroke-width="1.1"/>
+  <text x="451" y="124" fill="#1c1a17" font-size="14">1</text>
+  <text x="451" y="322" fill="#6b665c" font-size="12">van 1</text>
+  <text x="451" y="340" fill="#2a43c4" font-size="12">10 kg</text>
+  <rect x="516" y="110" width="62" height="190" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <rect x="519" y="187" width="56" height="112" fill="#ebe6da" stroke="#1c1a17" stroke-width="1.1"/>
+  <text x="547" y="248" fill="#1c1a17" font-size="14">6</text>
+  <rect x="519" y="149" width="56" height="36" fill="#ebe6da" stroke="#1c1a17" stroke-width="1.1"/>
+  <text x="547" y="172" fill="#1c1a17" font-size="14">2</text>
+  <rect x="519" y="111" width="56" height="36" fill="#ebe6da" stroke="#1c1a17" stroke-width="1.1"/>
+  <text x="547" y="134" fill="#1c1a17" font-size="14">2</text>
+  <text x="547" y="322" fill="#6b665c" font-size="12">van 2</text>
+  <text x="547" y="340" fill="#2a43c4" font-size="12">10 kg</text>
+  <rect x="612" y="110" width="62" height="190" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <rect x="615" y="206" width="56" height="93" fill="#ebe6da" stroke="#1c1a17" stroke-width="1.1"/>
+  <text x="643" y="258" fill="#1c1a17" font-size="14">5</text>
+  <rect x="615" y="149" width="56" height="55" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.6"/>
+  <text x="643" y="182" fill="#2a43c4" font-size="14" font-weight="bold">3</text>
+  <rect x="615" y="111" width="56" height="36" fill="#ebe6da" stroke="#1c1a17" stroke-width="1.1"/>
+  <text x="643" y="134" fill="#1c1a17" font-size="14">2</text>
+  <text x="643" y="322" fill="#6b665c" font-size="12">van 3</text>
+  <text x="643" y="340" fill="#2a43c4" font-size="12">10 kg</text>
+  <path d="M410 110L684 110" fill="none" stroke="#2a43c4" stroke-width="1" stroke-dasharray="5 4"/>
+  <text x="410" y="102" fill="#2a43c4" font-size="11" text-anchor="start">10 kg each</text>
+  <text x="540" y="372" fill="#6b665c" font-size="12">every van holds 10 kg</text>
+  <path d="M385 50V380" stroke="#8a8478" stroke-width="1" stroke-dasharray="3 4"/>
+</svg>

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="305" viewBox="0 0 720 305" font-family="ui-monospace, Menlo, monospace" font-size="15" text-anchor="middle">
+  <rect width="720" height="305" fill="#f7f4ec"/>
+  <text x="12" y="104" fill="#6b665c" font-size="12" text-anchor="start">all pairs</text>
+  <text x="12" y="194" fill="#6b665c" font-size="12" text-anchor="start">same kind</text>
+  <path d="M100 100H690" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+  <path d="M100 190H690" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+  <circle cx="620.0" cy="100" r="7" fill="#46337f"/>
+  <circle cx="620.0" cy="190" r="7" fill="#46337f"/>
+  <circle cx="600.0" cy="100" r="7" fill="#46337f"/>
+  <circle cx="600.0" cy="190" r="7" fill="#46337f"/>
+  <circle cx="500.00000000000017" cy="100" r="7" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.5"/>
+  <circle cx="500.00000000000017" cy="190" r="4" fill="none" stroke="#8a8478" stroke-width="1" stroke-dasharray="2 2"/>
+  <circle cx="480.0000000000001" cy="100" r="7" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.5"/>
+  <circle cx="480.0000000000001" cy="190" r="4" fill="none" stroke="#8a8478" stroke-width="1" stroke-dasharray="2 2"/>
+  <circle cx="460.0000000000001" cy="100" r="7" fill="#46337f"/>
+  <circle cx="460.0000000000001" cy="190" r="7" fill="#46337f"/>
+  <circle cx="420.00000000000006" cy="100" r="7" fill="#46337f"/>
+  <circle cx="420.00000000000006" cy="190" r="4" fill="none" stroke="#8a8478" stroke-width="1" stroke-dasharray="2 2"/>
+  <circle cx="400.00000000000006" cy="100" r="7" fill="#46337f"/>
+  <circle cx="400.00000000000006" cy="190" r="4" fill="none" stroke="#8a8478" stroke-width="1" stroke-dasharray="2 2"/>
+  <circle cx="360.0" cy="100" r="7" fill="#46337f"/>
+  <circle cx="360.0" cy="190" r="7" fill="#46337f"/>
+  <circle cx="340.0" cy="100" r="7" fill="#46337f"/>
+  <circle cx="340.0" cy="190" r="7" fill="#46337f"/>
+  <circle cx="280.00000000000017" cy="100" r="7" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.5"/>
+  <circle cx="280.00000000000017" cy="190" r="7" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.5"/>
+  <circle cx="120.00000000000003" cy="100" r="7" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.5"/>
+  <circle cx="120.00000000000003" cy="190" r="4" fill="none" stroke="#8a8478" stroke-width="1" stroke-dasharray="2 2"/>
+  <path d="M590.0 76V124" fill="none" stroke="#46337f" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <text x="590.0" y="140" fill="#46337f" font-size="12">line 0.96: 2 of 7 used</text>
+  <path d="M330.0 166V214" fill="none" stroke="#46337f" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <text x="330.0" y="230" fill="#46337f" font-size="12">line 0.83: 5 of 7 used</text>
+  <path d="M472.0000000000001 76H508.00000000000017" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="490.0000000000001" y="68" fill="#6b665c" font-size="11">where/when, tall/heavy</text>
+  <text x="280.00000000000017" y="168" fill="#6b665c" font-size="11">owned/made</text>
+  <path d="M80.0 250V256" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="80.0" y="272" fill="#6b665c" font-size="11">0.70</text>
+  <path d="M180.00000000000009 250V256" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="180.00000000000009" y="272" fill="#6b665c" font-size="11">0.75</text>
+  <path d="M280.00000000000017 250V256" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="280.00000000000017" y="272" fill="#6b665c" font-size="11">0.80</text>
+  <path d="M380.00000000000006 250V256" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="380.00000000000006" y="272" fill="#6b665c" font-size="11">0.85</text>
+  <path d="M480.0000000000001 250V256" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="480.0000000000001" y="272" fill="#6b665c" font-size="11">0.90</text>
+  <path d="M580.0 250V256" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="580.0" y="272" fill="#6b665c" font-size="11">0.95</text>
+  <path d="M680.0000000000001 250V256" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="680.0000000000001" y="272" fill="#6b665c" font-size="11">1.00</text>
+  <path d="M80.0 250H680.0000000000001" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="380" y="292" fill="#6b665c" font-size="12">similarity</text>
+  <circle cx="440" cy="28" r="6" fill="#46337f"/>
+  <text x="452" y="32" fill="#1c1a17" font-size="11" text-anchor="start">same meaning</text>
+  <circle cx="570" cy="28" r="6" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.5"/>
+  <text x="582" y="32" fill="#1c1a17" font-size="11" text-anchor="start">different</text>
+</svg>

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="370" viewBox="0 0 720 370" font-family="ui-monospace, Menlo, monospace" font-size="15" text-anchor="middle">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#46337f" stroke-width="1.6"/></marker></defs>
+  <rect width="720" height="370" fill="#f7f4ec"/>
+  <rect x="20" y="40" width="250" height="315" rx="4" fill="none" stroke="#8a8478" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text x="34" y="58" fill="#6b665c" font-size="12" text-anchor="start">phone</text>
+  <rect x="320" y="40" width="385" height="315" rx="4" fill="none" stroke="#8a8478" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text x="334" y="58" fill="#6b665c" font-size="12" text-anchor="start">server</text>
+  <rect x="40" y="75" width="95" height="40" rx="4" fill="none" stroke="#46337f" stroke-width="1.5"/>
+  <text x="87.5" y="100.0" fill="#1c1a17" font-size="13">camera</text>
+  <rect x="150" y="75" width="100" height="40" rx="4" fill="none" stroke="#46337f" stroke-width="1.5"/>
+  <text x="200.0" y="100.0" fill="#1c1a17" font-size="12">image model</text>
+  <rect x="40" y="150" width="210" height="75" rx="4" fill="none" stroke="#46337f" stroke-width="1.5"/>
+  <text x="145.0" y="176.5" fill="#1c1a17" font-size="14">floor pack</text>
+  <text x="145.0" y="192.5" fill="#6b665c" font-size="11">vectors · labels ·</text>
+  <text x="145.0" y="208.5" fill="#6b665c" font-size="11">prepared answers</text>
+  <rect x="40" y="260" width="210" height="80" rx="4" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/>
+  <text x="145.0" y="289.0" fill="#1c1a17" font-size="14">answer chooser</text>
+  <text x="145.0" y="305.0" fill="#6b665c" font-size="11">policy · prepared ·</text>
+  <text x="145.0" y="321.0" fill="#6b665c" font-size="11">server · label</text>
+  <path d="M135 95H147" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M200 115V147" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M145 225V257" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+  <rect x="340" y="70" width="160" height="46" rx="4" fill="none" stroke="#46337f" stroke-width="1.5"/>
+  <text x="420.0" y="90.0" fill="#1c1a17" font-size="13">collections</text>
+  <text x="420.0" y="106.0" fill="#6b665c" font-size="11">system</text>
+  <rect x="340" y="150" width="160" height="75" rx="4" fill="none" stroke="#46337f" stroke-width="1.5"/>
+  <text x="420.0" y="176.5" fill="#1c1a17" font-size="14">catalogue</text>
+  <text x="420.0" y="192.5" fill="#6b665c" font-size="11">objects · notes ·</text>
+  <text x="420.0" y="208.5" fill="#6b665c" font-size="11">levels · photos</text>
+  <rect x="340" y="260" width="160" height="80" rx="4" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/>
+  <text x="420.0" y="289.0" fill="#1c1a17" font-size="14">ask service</text>
+  <text x="420.0" y="305.0" fill="#6b665c" font-size="11">notes → prompt</text>
+  <text x="420.0" y="321.0" fill="#6b665c" font-size="11">→ claim check</text>
+  <rect x="530" y="70" width="160" height="46" rx="4" fill="none" stroke="#46337f" stroke-width="1.5"/>
+  <text x="610.0" y="98.0" fill="#1c1a17" font-size="13">pack builder</text>
+  <rect x="530" y="150" width="160" height="75" rx="4" fill="none" stroke="#46337f" stroke-width="1.5"/>
+  <text x="610.0" y="176.5" fill="#1c1a17" font-size="14">question log</text>
+  <text x="610.0" y="192.5" fill="#6b665c" font-size="11">curators'</text>
+  <text x="610.0" y="208.5" fill="#6b665c" font-size="11">dashboard</text>
+  <rect x="530" y="260" width="160" height="80" rx="4" fill="none" stroke="#46337f" stroke-width="1.5"/>
+  <text x="610.0" y="297.0" fill="#1c1a17" font-size="14">language model</text>
+  <text x="610.0" y="313.0" fill="#6b665c" font-size="11">hosted</text>
+  <path d="M420 116V147" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="428" y="136" fill="#6b665c" font-size="11" text-anchor="start">nightly</text>
+  <path d="M420 225V257" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="428" y="246" fill="#6b665c" font-size="11" text-anchor="start">notes</text>
+  <path d="M500 165L528 104" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M500 282H527" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M530 312H503" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M500 268L528 222" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M250 290H337" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M340 312H253" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="295" y="284" fill="#6b665c" font-size="11">ask</text>
+  <text x="295" y="328" fill="#6b665c" font-size="11">reply</text>
+  <path d="M610 70V28H262V188H253" fill="none" stroke="#46337f" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="436" y="22" fill="#6b665c" font-size="11">floor packs, nightly, via a content network</text>
+</svg>

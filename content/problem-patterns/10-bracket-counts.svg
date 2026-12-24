@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="402" viewBox="0 0 760 402" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="middle">
+  <rect width="760" height="402" fill="#f7f4ec"/>
+  <path d="M380.0 60L200.0 118" fill="none" stroke="#2a43c4" stroke-width="2"/>
+  <path d="M380.0 60L560.0 118" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <path d="M200.0 146L110.0 204" fill="none" stroke="#2a43c4" stroke-width="2"/>
+  <path d="M200.0 146L290.0 204" fill="none" stroke="#2a43c4" stroke-width="2"/>
+  <path d="M560.0 146L470.0 204" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <path d="M560.0 146L650.0 204" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <path d="M110.0 232L65.0 290" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <path d="M110.0 232L155.0 290" fill="none" stroke="#2a43c4" stroke-width="2"/>
+  <path d="M290.0 232L245.0 290" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <path d="M290.0 232L335.0 290" fill="none" stroke="#2a43c4" stroke-width="2"/>
+  <path d="M470.0 232L425.0 290" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <path d="M470.0 232L515.0 290" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <path d="M650.0 232L605.0 290" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <path d="M650.0 232L695.0 290" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <rect x="350.0" y="32" width="60" height="28" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.5"/>
+  <text x="380.0" y="51" fill="#1c1a17" font-size="14">Final</text>
+  <text x="418.0" y="51" fill="#2a43c4" font-size="14" text-anchor="start" font-weight="bold">2</text>
+  <rect x="170.0" y="118" width="60" height="28" fill="#dfe3f7" stroke="#2a43c4" stroke-width="2"/>
+  <text x="200.0" y="137" fill="#1c1a17" font-size="14" font-weight="bold">SF1</text>
+  <text x="238.0" y="137" fill="#2a43c4" font-size="14" text-anchor="start" font-weight="bold">2</text>
+  <rect x="530.0" y="118" width="60" height="28" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.5"/>
+  <text x="560.0" y="137" fill="#1c1a17" font-size="14">SF2</text>
+  <text x="598.0" y="137" fill="#8a8478" font-size="14" text-anchor="start">0</text>
+  <rect x="80.0" y="204" width="60" height="28" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.5"/>
+  <text x="110.0" y="223" fill="#1c1a17" font-size="14">QF1</text>
+  <text x="148.0" y="223" fill="#2a43c4" font-size="14" text-anchor="start" font-weight="bold">1</text>
+  <rect x="260.0" y="204" width="60" height="28" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.5"/>
+  <text x="290.0" y="223" fill="#1c1a17" font-size="14">QF2</text>
+  <text x="328.0" y="223" fill="#2a43c4" font-size="14" text-anchor="start" font-weight="bold">1</text>
+  <rect x="440.0" y="204" width="60" height="28" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.5"/>
+  <text x="470.0" y="223" fill="#1c1a17" font-size="14">QF3</text>
+  <text x="508.0" y="223" fill="#8a8478" font-size="14" text-anchor="start">0</text>
+  <rect x="620.0" y="204" width="60" height="28" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.5"/>
+  <text x="650.0" y="223" fill="#1c1a17" font-size="14">QF4</text>
+  <text x="688.0" y="223" fill="#8a8478" font-size="14" text-anchor="start">0</text>
+  <rect x="35.0" y="290" width="60" height="28" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.5"/>
+  <text x="65.0" y="309" fill="#1c1a17" font-size="14">Ana</text>
+  <text x="65.0" y="338" fill="#8a8478" font-size="13">0</text>
+  <rect x="125.0" y="290" width="60" height="28" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.5"/>
+  <text x="155.0" y="309" fill="#1c1a17" font-size="14">Bea</text>
+  <text x="155.0" y="338" fill="#2a43c4" font-size="13">1</text>
+  <rect x="215.0" y="290" width="60" height="28" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.5"/>
+  <text x="245.0" y="309" fill="#1c1a17" font-size="14">Cal</text>
+  <text x="245.0" y="338" fill="#8a8478" font-size="13">0</text>
+  <rect x="305.0" y="290" width="60" height="28" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.5"/>
+  <text x="335.0" y="309" fill="#1c1a17" font-size="14">Dov</text>
+  <text x="335.0" y="338" fill="#2a43c4" font-size="13">1</text>
+  <rect x="395.0" y="290" width="60" height="28" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.5"/>
+  <text x="425.0" y="309" fill="#1c1a17" font-size="14">Eda</text>
+  <text x="425.0" y="338" fill="#8a8478" font-size="13">0</text>
+  <rect x="485.0" y="290" width="60" height="28" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.5"/>
+  <text x="515.0" y="309" fill="#1c1a17" font-size="14">Fin</text>
+  <text x="515.0" y="338" fill="#8a8478" font-size="13">0</text>
+  <rect x="575.0" y="290" width="60" height="28" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.5"/>
+  <text x="605.0" y="309" fill="#1c1a17" font-size="14">Gus</text>
+  <text x="605.0" y="338" fill="#8a8478" font-size="13">0</text>
+  <rect x="665.0" y="290" width="60" height="28" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.5"/>
+  <text x="695.0" y="309" fill="#1c1a17" font-size="14">Hal</text>
+  <text x="695.0" y="338" fill="#8a8478" font-size="13">0</text>
+  <text x="380" y="370" fill="#6b665c" font-size="12">each number is how many of Bea and Dov that branch holds</text>
+  <text x="380" y="388" fill="#6b665c" font-size="12">SF1 is the first to count 2; the final counts 2 later and is ignored</text>
+</svg>

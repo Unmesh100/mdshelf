@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="290" viewBox="0 0 740 290" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="middle">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#7a2340" stroke-width="1.6"/></marker></defs>
+  <rect width="740" height="290" fill="#f7f4ec"/>
+  <path d="M170 250H710" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+  <path d="M170 246V254" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="170" y="272" fill="#6b665c" font-size="12">0</text>
+  <path d="M240 246V254" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="240" y="272" fill="#6b665c" font-size="12">seconds</text>
+  <path d="M320 246V254" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="320" y="272" fill="#6b665c" font-size="12">minutes</text>
+  <path d="M400 246V254" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="400" y="272" fill="#6b665c" font-size="12">hours</text>
+  <path d="M480 246V254" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="480" y="272" fill="#6b665c" font-size="12">1 day</text>
+  <path d="M570 246V254" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="570" y="272" fill="#6b665c" font-size="12">1 week</text>
+  <path d="M680 246V254" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="680" y="272" fill="#6b665c" font-size="12">6 weeks</text>
+  <path d="M170 44V250" fill="none" stroke="#7a2340" stroke-width="2"/>
+  <text x="170" y="34" fill="#7a2340" font-size="13">change</text>
+  <text x="20" y="80" fill="#1c1a17" font-size="14" text-anchor="start">service</text>
+  <path d="M240 75H710" fill="none" stroke="#7a2340" stroke-width="1.5" stroke-opacity="0.35"/>
+  <circle cx="240" cy="75" r="6" fill="#7a2340"/>
+  <text x="254" y="65" fill="#6b665c" font-size="12" text-anchor="start">errors, volume</text>
+  <text x="20" y="125" fill="#1c1a17" font-size="14" text-anchor="start">data</text>
+  <path d="M320 120H710" fill="none" stroke="#7a2340" stroke-width="1.5" stroke-opacity="0.35"/>
+  <circle cx="320" cy="120" r="6" fill="#7a2340"/>
+  <text x="334" y="110" fill="#6b665c" font-size="12" text-anchor="start">blanks, ranges</text>
+  <text x="20" y="170" fill="#1c1a17" font-size="14" text-anchor="start">predictions</text>
+  <path d="M400 165H710" fill="none" stroke="#7a2340" stroke-width="1.5" stroke-opacity="0.35"/>
+  <circle cx="400" cy="165" r="6" fill="#7a2340"/>
+  <text x="414" y="155" fill="#6b665c" font-size="12" text-anchor="start">scores move</text>
+  <text x="20" y="215" fill="#1c1a17" font-size="14" text-anchor="start">results</text>
+  <path d="M480 210H680" fill="none" stroke="#7a2340" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <circle cx="480" cy="210" r="6" fill="#f7f4ec" stroke="#7a2340" stroke-width="2"/>
+  <circle cx="680" cy="210" r="6" fill="#7a2340"/>
+  <text x="494" y="200" fill="#6b665c" font-size="12" text-anchor="start">partial: inspections</text>
+  <text x="680" y="234" fill="#6b665c" font-size="12">final</text>
+</svg>

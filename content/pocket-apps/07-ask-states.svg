@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="310" viewBox="0 0 720 310" font-family="ui-monospace, Menlo, monospace" font-size="13" text-anchor="middle">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#9c7420" stroke-width="1.6"/></marker></defs>
+  <rect width="720" height="310" fill="#f7f4ec"/>
+  <rect x="20" y="40" width="130" height="44" rx="22" fill="none" stroke="#9c7420" stroke-width="1.5"/><text x="85" y="67" fill="#1c1a17">not asked</text>
+  <rect x="290" y="40" width="180" height="44" rx="22" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5"/><text x="380" y="67" fill="#1c1a17">our explanation</text>
+  <rect x="560" y="40" width="140" height="44" rx="22" fill="none" stroke="#9c7420" stroke-width="1.5"/><text x="630" y="67" fill="#1c1a17">system's box</text>
+  <path d="M150 62H286" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="218" y="54" fill="#6b665c" font-size="12">a good moment</text>
+  <path d="M470 62H556" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="513" y="54" fill="#6b665c" font-size="12">yes</text>
+  <rect x="290" y="170" width="180" height="44" rx="22" fill="none" stroke="#9c7420" stroke-width="1.5"/><text x="380" y="197" fill="#1c1a17">wait 30 days</text>
+  <path d="M380 84V166" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="388" y="130" text-anchor="start" fill="#6b665c" font-size="12">not now</text>
+  <path d="M290 192H85V88" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="190" y="212" fill="#6b665c" font-size="12">at most twice</text>
+  <rect x="530" y="170" width="90" height="44" rx="22" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5"/><text x="575" y="197" fill="#1c1a17">allowed</text>
+  <rect x="630" y="170" width="84" height="44" rx="22" fill="none" stroke="#9c7420" stroke-width="1.5"/><text x="672" y="197" fill="#1c1a17">refused</text>
+  <path d="M600 84L578 166" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M660 84L670 166" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+  <rect x="520" y="256" width="194" height="40" rx="20" fill="none" stroke="#9c7420" stroke-width="1.5"/><text x="617" y="281" fill="#1c1a17">point to settings</text>
+  <path d="M672 214V252" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="664" y="238" text-anchor="end" fill="#6b665c" font-size="12">a good moment</text>
+  <text x="20" y="270" text-anchor="start" fill="#6b665c" font-size="12">the system's box</text>
+  <text x="20" y="286" text-anchor="start" fill="#6b665c" font-size="12">is shown at most once</text>
+</svg>

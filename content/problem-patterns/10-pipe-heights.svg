@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="398" viewBox="0 0 760 398" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="middle">
+  <rect width="760" height="398" fill="#f7f4ec"/>
+  <path d="M616 50L296 116" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <path d="M616 50L696 116" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <path d="M296 116L216 182" fill="none" stroke="#2a43c4" stroke-width="3"/>
+  <path d="M296 116L376 182" fill="none" stroke="#2a43c4" stroke-width="3"/>
+  <path d="M216 182L136 248" fill="none" stroke="#2a43c4" stroke-width="3"/>
+  <path d="M376 182L456 248" fill="none" stroke="#2a43c4" stroke-width="3"/>
+  <path d="M136 248L56 314" fill="none" stroke="#2a43c4" stroke-width="3"/>
+  <path d="M456 248L536 314" fill="none" stroke="#2a43c4" stroke-width="3"/>
+  <circle cx="616" cy="50" r="18" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.5"/>
+  <text x="616" y="55" fill="#1c1a17" font-size="15">A</text>
+  <text x="640" y="36" fill="#6b665c" font-size="12" text-anchor="start">h 5</text>
+  <circle cx="296" cy="116" r="18" fill="#dfe3f7" stroke="#2a43c4" stroke-width="2"/>
+  <text x="296" y="121" fill="#1c1a17" font-size="15" font-weight="bold">B</text>
+  <text x="272" y="102" fill="#6b665c" font-size="12" text-anchor="end">h 4</text>
+  <circle cx="696" cy="116" r="18" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.5"/>
+  <text x="696" y="121" fill="#1c1a17" font-size="15">C</text>
+  <text x="720" y="102" fill="#6b665c" font-size="12" text-anchor="start">h 1</text>
+  <circle cx="216" cy="182" r="18" fill="#f7f4ec" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="216" y="187" fill="#1c1a17" font-size="15">D</text>
+  <text x="192" y="168" fill="#6b665c" font-size="12" text-anchor="end">h 3</text>
+  <circle cx="376" cy="182" r="18" fill="#f7f4ec" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="376" y="187" fill="#1c1a17" font-size="15">E</text>
+  <text x="400" y="168" fill="#6b665c" font-size="12" text-anchor="start">h 3</text>
+  <circle cx="136" cy="248" r="18" fill="#f7f4ec" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="136" y="253" fill="#1c1a17" font-size="15">F</text>
+  <text x="112" y="234" fill="#6b665c" font-size="12" text-anchor="end">h 2</text>
+  <circle cx="456" cy="248" r="18" fill="#f7f4ec" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="456" y="253" fill="#1c1a17" font-size="15">G</text>
+  <text x="480" y="234" fill="#6b665c" font-size="12" text-anchor="start">h 2</text>
+  <circle cx="56" cy="314" r="18" fill="#f7f4ec" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="56" y="319" fill="#1c1a17" font-size="15">H</text>
+  <text x="32" y="300" fill="#6b665c" font-size="12" text-anchor="end">h 1</text>
+  <circle cx="536" cy="314" r="18" fill="#f7f4ec" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="536" y="319" fill="#1c1a17" font-size="15">I</text>
+  <text x="560" y="300" fill="#6b665c" font-size="12" text-anchor="start">h 1</text>
+  <text x="24" y="36" fill="#2a43c4" font-size="13" text-anchor="start">turning at B: 3 + 3 = 6 sections</text>
+  <text x="24" y="56" fill="#8a8478" font-size="13" text-anchor="start">turning at A: 4 + 1 = 5 sections</text>
+  <text x="380" y="380" fill="#6b665c" font-size="12">the longest run, H F D B E G I, never reaches the pump at A</text>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="380" viewBox="0 0 760 380" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="middle">
+  <rect width="760" height="380" fill="#f7f4ec"/>
+  <path d="M460 58L140 136" fill="none" stroke="#1c1a17" stroke-width="1.2"/>
+  <path d="M460 58L620 136" fill="none" stroke="#8a8478" stroke-width="1.2" stroke-dasharray="4 4"/>
+  <path d="M140 136L60 214" fill="none" stroke="#1c1a17" stroke-width="1.2"/>
+  <path d="M140 136L300 214" fill="none" stroke="#1c1a17" stroke-width="1.2"/>
+  <path d="M620 136L540 214" fill="none" stroke="#8a8478" stroke-width="1.2" stroke-dasharray="4 4"/>
+  <path d="M620 136L700 214" fill="none" stroke="#8a8478" stroke-width="1.2" stroke-dasharray="4 4"/>
+  <path d="M300 214L220 292" fill="none" stroke="#1c1a17" stroke-width="1.2"/>
+  <path d="M300 214L380 292" fill="none" stroke="#1c1a17" stroke-width="1.2"/>
+  <circle cx="460" cy="58" r="20" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.5"/>
+  <text x="460" y="63" fill="#1c1a17" font-size="15">50</text>
+  <text x="487" y="63" fill="#6b665c" font-size="12" text-anchor="start">(-inf, inf)</text>
+  <circle cx="140" cy="136" r="20" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.5"/>
+  <text x="140" y="141" fill="#1c1a17" font-size="15">30</text>
+  <text x="167" y="141" fill="#6b665c" font-size="12" text-anchor="start">(-inf, 50)</text>
+  <circle cx="620" cy="136" r="20" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.2" stroke-dasharray="4 4"/>
+  <text x="620" y="141" fill="#8a8478" font-size="15">70</text>
+  <circle cx="60" cy="214" r="20" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.5"/>
+  <text x="60" y="219" fill="#1c1a17" font-size="15">20</text>
+  <text x="87" y="219" fill="#6b665c" font-size="12" text-anchor="start">(-inf, 30)</text>
+  <circle cx="300" cy="214" r="20" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.5"/>
+  <text x="300" y="219" fill="#1c1a17" font-size="15">40</text>
+  <text x="327" y="219" fill="#6b665c" font-size="12" text-anchor="start">(30, 50)</text>
+  <circle cx="540" cy="214" r="20" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.2" stroke-dasharray="4 4"/>
+  <text x="540" y="219" fill="#8a8478" font-size="15">60</text>
+  <circle cx="700" cy="214" r="20" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.2" stroke-dasharray="4 4"/>
+  <text x="700" y="219" fill="#8a8478" font-size="15">80</text>
+  <circle cx="220" cy="292" r="20" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.5"/>
+  <text x="220" y="297" fill="#1c1a17" font-size="15">35</text>
+  <text x="247" y="297" fill="#6b665c" font-size="12" text-anchor="start">(30, 40)</text>
+  <circle cx="380" cy="292" r="20" fill="#dfe3f7" stroke="#2a43c4" stroke-width="2"/>
+  <text x="380" y="297" fill="#2a43c4" font-size="15" font-weight="bold">55</text>
+  <text x="407" y="293" fill="#2a43c4" font-size="13" text-anchor="start">(40, 50)</text>
+  <text x="407" y="310" fill="#2a43c4" font-size="12" text-anchor="start">55 is not below 50</text>
+  <text x="620" y="270" fill="#8a8478" font-size="12">never visited: the check</text>
+  <text x="620" y="286" fill="#8a8478" font-size="12">stops at the first false</text>
+  <text x="380" y="362" fill="#6b665c" font-size="12">left to right is in-order position: 55 sits left of 50</text>
+</svg>
