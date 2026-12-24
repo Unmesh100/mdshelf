@@ -1,7 +1,7 @@
 {
   "name": "mdshelf",
   "version": "1.0.0",
-  "description": "Open source programming books, and the static site that turns folders of markdown into a book-like library.",
+  "description": "Six original books for software engineers and a board for drawing system designs. Free and open source.",
   "private": true,
   "license": "MIT",
   "scripts": {
@@ -15,6 +15,7 @@
   },
   "dependencies": {
     "@shikijs/rehype": "^4.5.0",
+    "@xyflow/react": "^13.1.0",
     "clsx": "^2.1.1",
     "github-slugger": "^2.0.0",
     "hast-util-to-string": "^3.0.1",
@@ -23,7 +24,7 @@
     "lenis": "^1.3.26",
     "lucide-react": "^1.55.0",
     "mdast-util-to-string": "^4.0.0",
-    "next": "^16.4.0",
+    "next": "^16.5.3",
     "react": "^19.3.0",
     "react-dom": "^19.3.0",
     "rehype-katex": "^7.0.1",

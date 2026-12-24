@@ -1,0 +1,131 @@
+/* The design board: React Flow, dressed in the library's own tokens. */
+.board {
+  height: calc(100dvh - var(--header-h));
+  border-top: 1px solid var(--line);
+  overflow: hidden;
+}
+
+.board .react-flow {
+  --xy-edge-stroke: var(--fg-subtle);
+  --xy-edge-stroke-selected: var(--accent);
+  --xy-edge-stroke-width: 1.4;
+  --xy-connectionline-stroke: var(--accent);
+  --xy-connectionline-stroke-width: 1.6;
+  --xy-background-color: var(--bg);
+  --xy-background-pattern-dots-color: var(--line-strong);
+  --xy-minimap-background-color: var(--surface);
+  --xy-minimap-mask-background-color: color-mix(in srgb, var(--sunken) 72%, transparent);
+  --xy-minimap-node-background-color: var(--fg-subtle);
+  --xy-attribution-background-color: transparent;
+}
+.board .react-flow__attribution, .board .react-flow__attribution a { color: var(--fg-subtle); }
+.board .react-flow__minimap { border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
+
+.board .react-flow__controls { border: 1px solid var(--line-strong); border-radius: 999px; overflow: hidden; background: var(--surface); }
+.board .react-flow__controls-button {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  color: var(--fg-muted);
+  transition: color 0.2s, background-color 0.2s;
+}
+.board .react-flow__controls-button:hover { background: var(--sunken); color: var(--fg); }
+.board .react-flow__controls-button svg { width: 12px; max-height: 12px; fill: currentColor; }
+
+.board .react-flow__node { border-radius: 8px; }
+.board-node {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  width: 160px;
+  min-height: 52px;
+  padding: 0.6rem 0.8rem;
+  border: 1px solid var(--line-strong);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--fg);
+  font-size: 0.84rem;
+}
+.board-node > svg { flex-shrink: 0; color: var(--accent); }
+.board-node[data-selected] { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
+.board-node-tools { position: absolute; right: -1px; bottom: calc(100% + 8px); display: flex; gap: 4px; }
+.board-node-tools button {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 999px;
+  background: var(--ink);
+  color: var(--on-ink);
+}
+
+.board .react-flow__handle {
+  width: 9px;
+  height: 9px;
+  border: 1.5px solid var(--surface);
+  border-radius: 999px;
+  background: var(--fg-subtle);
+  opacity: 0;
+  transition: opacity 0.2s, background-color 0.2s;
+}
+/* A larger target than the dot you see. */
+.board .react-flow__handle::after { content: ""; position: absolute; inset: -8px; border-radius: 999px; }
+.board .react-flow__node:hover .react-flow__handle.connectable,
+.board .react-flow__node.selected .react-flow__handle.connectable,
+.board .react-flow__handle.connectingfrom,
+.board .react-flow__handle.connectingto { opacity: 1; }
+.board .react-flow__handle:hover, .board .react-flow__handle.connectingto { background: var(--accent); }
+@media (hover: none) {
+  .board .react-flow__handle.connectable { opacity: 1; width: 11px; height: 11px; }
+}
+
+.board-field {
+  max-width: 100%;
+  border-bottom: 1px solid var(--accent);
+  background: transparent;
+  color: var(--fg);
+  font: inherit;
+  outline: none;
+}
+
+.board-wire {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  gap: 1px;
+  padding: 1px 7px;
+  border-radius: 999px;
+  background: var(--bg);
+  color: var(--fg-muted);
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  line-height: 1.6;
+  white-space: nowrap;
+  pointer-events: all;
+}
+.board-wire[data-empty] { opacity: 0.55; }
+.board-wire[data-selected], .board-wire:hover, .board-wire:focus-within { z-index: 1; color: var(--fg); opacity: 1; }
+.board-wire-remove { display: none; place-items: center; width: 18px; height: 18px; color: var(--accent); }
+.board-wire[data-selected] .board-wire-remove, .board-wire:hover .board-wire-remove, .board-wire:focus-within .board-wire-remove { display: grid; }
+
+.board-drawer { display: flex; min-height: 0; flex-direction: column; border-color: var(--line); background: var(--bg); }
+@media (max-width: 1023.98px) {
+  .board-drawer {
+    position: fixed;
+    inset: auto 0 0;
+    z-index: 60;
+    max-height: min(78dvh, 40rem);
+    height: 78dvh;
+    border-top: 1px solid var(--line-strong);
+    border-radius: 16px 16px 0 0;
+    transform: translateY(102%);
+    visibility: hidden;
+    transition: transform 0.5s var(--ease), visibility 0s 0.5s;
+  }
+  .board-drawer[data-open] { transform: none; visibility: visible; transition-delay: 0s; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .board-drawer { transition: none; }
+}

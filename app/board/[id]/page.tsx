@@ -1,0 +1,30 @@
+import type { Metadata } from "next";
+import { notFound } from "next/navigation";
+import { Board } from "@/components/board/Board";
+import { getPuzzle, puzzles } from "@/lib/board/puzzles";
+
+type Props = { params: Promise<{ id: string }> };
+
+const BLANK = "blank";
+
+export const dynamicParams = false;
+
+export function generateStaticParams() {
+  return [...puzzles.map((p) => ({ id: p.id })), { id: BLANK }];
+}
+
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const puzzle = getPuzzle((await params).id);
+  return puzzle ? { title: `${puzzle.title} (puzzle)`, description: puzzle.description } : { title: "Blank board" };
+}
+
+export default async function BoardPage({ params }: Props) {
+  const { id } = await params;
+  const puzzle = getPuzzle(id);
+  if (!puzzle && id !== BLANK) notFound();
+  return (
+    <main id="main">
+      <Board id={id} puzzle={puzzle} />
+    </main>
+  );
+}
