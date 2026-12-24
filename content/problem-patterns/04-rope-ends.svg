@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="286" viewBox="0 0 760 286" font-family="ui-monospace, Menlo, monospace" font-size="13" text-anchor="middle">
+  <rect width="760" height="286" fill="#f7f4ec"/>
+  <rect x="70.0" y="110.0" width="112.0" height="44.0" rx="4" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="126.0" y="137.0" font-size="15" fill="#1c1a17" text-anchor="middle">84 m</text>
+  <rect x="196.0" y="110.0" width="112.0" height="44.0" rx="4" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="252.0" y="137.0" font-size="15" fill="#1c1a17" text-anchor="middle">126 m</text>
+  <rect x="322.0" y="110.0" width="112.0" height="44.0" rx="4" fill="#f7f4ec" stroke="#8a8478" stroke-width="1" stroke-dasharray="5 4"/>
+  <text x="378.0" y="137.0" font-size="15" fill="#6b665c" text-anchor="middle">90 m</text>
+  <rect x="448.0" y="110.0" width="112.0" height="44.0" rx="4" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="504.0" y="137.0" font-size="15" fill="#1c1a17" text-anchor="middle">210 m</text>
+  <rect x="574.0" y="110.0" width="112.0" height="44.0" rx="4" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="630.0" y="137.0" font-size="15" fill="#1c1a17" text-anchor="middle">168 m</text>
+  <text x="378.0" y="176.0" font-size="12" fill="#6b665c" text-anchor="middle">left out</text>
+  <line x1="70.0" y1="88.0" x2="182.0" y2="88.0" stroke="#2a43c4" stroke-width="1.6"/>
+  <line x1="70.0" y1="88.0" x2="70.0" y2="96.0" stroke="#2a43c4" stroke-width="1.6"/>
+  <line x1="182.0" y1="88.0" x2="182.0" y2="96.0" stroke="#2a43c4" stroke-width="1.6"/>
+  <text x="126.0" y="79.0" font-size="13" fill="#2a43c4" text-anchor="middle">84</text>
+  <line x1="70.0" y1="50.0" x2="308.0" y2="50.0" stroke="#2a43c4" stroke-width="1.6"/>
+  <line x1="70.0" y1="50.0" x2="70.0" y2="58.0" stroke="#2a43c4" stroke-width="1.6"/>
+  <line x1="308.0" y1="50.0" x2="308.0" y2="58.0" stroke="#2a43c4" stroke-width="1.6"/>
+  <text x="189.0" y="41.0" font-size="13" fill="#2a43c4" text-anchor="middle">divisor so far: 42</text>
+  <line x1="574.0" y1="88.0" x2="686.0" y2="88.0" stroke="#2a43c4" stroke-width="1.6"/>
+  <line x1="574.0" y1="88.0" x2="574.0" y2="96.0" stroke="#2a43c4" stroke-width="1.6"/>
+  <line x1="686.0" y1="88.0" x2="686.0" y2="96.0" stroke="#2a43c4" stroke-width="1.6"/>
+  <text x="630.0" y="79.0" font-size="13" fill="#2a43c4" text-anchor="middle">168</text>
+  <line x1="448.0" y1="50.0" x2="686.0" y2="50.0" stroke="#2a43c4" stroke-width="1.6"/>
+  <line x1="448.0" y1="50.0" x2="448.0" y2="58.0" stroke="#2a43c4" stroke-width="1.6"/>
+  <line x1="686.0" y1="50.0" x2="686.0" y2="58.0" stroke="#2a43c4" stroke-width="1.6"/>
+  <text x="567.0" y="41.0" font-size="13" fill="#2a43c4" text-anchor="middle">divisor so far: 42</text>
+  <path d="M189.0 164 C189.0 236 342 214 342 234" fill="none" stroke="#2a43c4" stroke-width="1.5"/>
+  <path d="M567.0 164 C567.0 236 414 214 414 234" fill="none" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="378.0" y="256.0" font-size="15" fill="#1c1a17" text-anchor="middle" font-weight="700">both together: 42 metres</text>
+</svg>

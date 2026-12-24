@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" viewBox="0 0 760 330" font-family="ui-monospace, Menlo, monospace" font-size="13" text-anchor="middle">
+  <rect width="760" height="330" fill="#f7f4ec"/>
+  <line x1="90.0" y1="280.0" x2="700.0" y2="280.0" stroke="#e6e0d2" stroke-width="1.2"/>
+  <text x="76.0" y="284.0" font-size="12" fill="#6b665c" text-anchor="end">0</text>
+  <line x1="90.0" y1="195.0" x2="700.0" y2="195.0" stroke="#e6e0d2" stroke-width="1.2"/>
+  <text x="76.0" y="199.0" font-size="12" fill="#6b665c" text-anchor="end">5</text>
+  <line x1="90.0" y1="110.0" x2="700.0" y2="110.0" stroke="#e6e0d2" stroke-width="1.2"/>
+  <text x="76.0" y="114.0" font-size="12" fill="#6b665c" text-anchor="end">10</text>
+  <polyline points="110.0,280.0 190.0,280.0 190.0,195.0 270.0,195.0 270.0,195.0 350.0,195.0 350.0,161.0 430.0,161.0 430.0,59.0 510.0,59.0 510.0,59.0 550.0,59.0" fill="none" stroke="#2a43c4" stroke-width="2.4"/>
+  <polyline points="110.0,280.0 190.0,195.0 270.0,229.0 350.0,161.0 430.0,59.0 510.0,178.0 590.0,127.0 670.0,93.0" fill="none" stroke="#8a8478" stroke-width="1.6"/>
+  <line x1="90.0" y1="195.0" x2="700.0" y2="195.0" stroke="#1c1a17" stroke-width="1.4" stroke-dasharray="6 4"/>
+  <text x="704.0" y="199.0" font-size="12" fill="#1c1a17" text-anchor="start">goal 5</text>
+  <circle cx="110.0" cy="280.0" r="4" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.6"/>
+  <text x="110.0" y="312.0" font-size="12" fill="#6b665c" text-anchor="middle">0</text>
+  <circle cx="190.0" cy="195.0" r="4" fill="#2a43c4" stroke="#2a43c4" stroke-width="1.6"/>
+  <text x="190.0" y="312.0" font-size="12" fill="#1c1a17" text-anchor="middle">1</text>
+  <circle cx="270.0" cy="229.0" r="4" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.6"/>
+  <text x="270.0" y="312.0" font-size="12" fill="#6b665c" text-anchor="middle">2</text>
+  <circle cx="350.0" cy="161.0" r="4" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.6"/>
+  <text x="350.0" y="312.0" font-size="12" fill="#6b665c" text-anchor="middle">3</text>
+  <circle cx="430.0" cy="59.0" r="4" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.6"/>
+  <text x="430.0" y="312.0" font-size="12" fill="#6b665c" text-anchor="middle">4</text>
+  <circle cx="510.0" cy="178.0" r="4" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.6"/>
+  <text x="510.0" y="312.0" font-size="12" fill="#6b665c" text-anchor="middle">5</text>
+  <circle cx="590.0" cy="127.0" r="4" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.6"/>
+  <text x="590.0" y="312.0" font-size="12" fill="#1c1a17" text-anchor="middle">6</text>
+  <circle cx="670.0" cy="93.0" r="4" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.6"/>
+  <text x="670.0" y="312.0" font-size="12" fill="#6b665c" text-anchor="middle">7</text>
+  <text x="30.0" y="312.0" font-size="12" fill="#6b665c" text-anchor="start">boundary</text>
+  <text x="464.0" y="49.0" font-size="12" fill="#2a43c4" text-anchor="middle">highest so far</text>
+  <text x="596.0" y="151.0" font-size="12" fill="#1c1a17" text-anchor="start">end 6, total 9</text>
+  <text x="182.0" y="183.0" font-size="12" fill="#2a43c4" text-anchor="end">start</text>
+</svg>

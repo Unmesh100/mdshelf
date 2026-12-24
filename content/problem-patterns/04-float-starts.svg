@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="352" viewBox="0 0 760 352" font-family="ui-monospace, Menlo, monospace" font-size="13" text-anchor="middle">
+  <rect width="760" height="352" fill="#f7f4ec"/>
+  <text x="462.0" y="24.0" font-size="12" fill="#6b665c" text-anchor="middle">procession starts with float</text>
+  <rect x="536.0" y="32.0" width="74.0" height="306.0" rx="0" fill="#dfe3f7" stroke="none" stroke-width="0"/>
+  <text x="277.0" y="50.0" font-size="14" fill="#1c1a17" text-anchor="middle">0</text>
+  <text x="351.0" y="50.0" font-size="14" fill="#1c1a17" text-anchor="middle">1</text>
+  <text x="425.0" y="50.0" font-size="14" fill="#1c1a17" text-anchor="middle">2</text>
+  <text x="499.0" y="50.0" font-size="14" fill="#1c1a17" text-anchor="middle">3</text>
+  <text x="573.0" y="50.0" font-size="14" fill="#2a43c4" text-anchor="middle">4</text>
+  <text x="647.0" y="50.0" font-size="14" fill="#1c1a17" text-anchor="middle">5</text>
+  <text x="220.0" y="84.0" font-size="13" fill="#6b665c" text-anchor="end">float 0 needs 2 min</text>
+  <line x1="240.0" y1="98.0" x2="684.0" y2="98.0" stroke="#e6e0d2" stroke-width="1.2"/>
+  <rect x="318.0" y="71.0" width="288.0" height="20.0" rx="3" fill="#c5cdf2" stroke="#2a43c4" stroke-width="1.4"/>
+  <text x="220.0" y="120.0" font-size="13" fill="#6b665c" text-anchor="end">float 1 needs 0 min</text>
+  <line x1="240.0" y1="134.0" x2="684.0" y2="134.0" stroke="#e6e0d2" stroke-width="1.2"/>
+  <rect x="392.0" y="107.0" width="288.0" height="20.0" rx="3" fill="#c5cdf2" stroke="#2a43c4" stroke-width="1.4"/>
+  <rect x="244.0" y="107.0" width="140.0" height="20.0" rx="3" fill="#c5cdf2" stroke="#2a43c4" stroke-width="1.4"/>
+  <text x="690.0" y="121.0" font-size="12" fill="#2a43c4" text-anchor="start">wraps</text>
+  <text x="220.0" y="156.0" font-size="13" fill="#6b665c" text-anchor="end">float 2 needs 3 min</text>
+  <line x1="240.0" y1="170.0" x2="684.0" y2="170.0" stroke="#e6e0d2" stroke-width="1.2"/>
+  <rect x="466.0" y="143.0" width="214.0" height="20.0" rx="3" fill="#c5cdf2" stroke="#2a43c4" stroke-width="1.4"/>
+  <text x="220.0" y="192.0" font-size="13" fill="#6b665c" text-anchor="end">float 3 needs 1 min</text>
+  <line x1="240.0" y1="206.0" x2="684.0" y2="206.0" stroke="#e6e0d2" stroke-width="1.2"/>
+  <rect x="540.0" y="179.0" width="140.0" height="20.0" rx="3" fill="#c5cdf2" stroke="#2a43c4" stroke-width="1.4"/>
+  <rect x="244.0" y="179.0" width="214.0" height="20.0" rx="3" fill="#c5cdf2" stroke="#2a43c4" stroke-width="1.4"/>
+  <text x="690.0" y="193.0" font-size="12" fill="#2a43c4" text-anchor="start">wraps</text>
+  <text x="220.0" y="228.0" font-size="13" fill="#6b665c" text-anchor="end">float 4 needs 4 min</text>
+  <line x1="240.0" y1="242.0" x2="684.0" y2="242.0" stroke="#e6e0d2" stroke-width="1.2"/>
+  <rect x="614.0" y="215.0" width="66.0" height="20.0" rx="3" fill="#c5cdf2" stroke="#2a43c4" stroke-width="1.4"/>
+  <rect x="244.0" y="215.0" width="66.0" height="20.0" rx="3" fill="#c5cdf2" stroke="#2a43c4" stroke-width="1.4"/>
+  <text x="690.0" y="229.0" font-size="12" fill="#2a43c4" text-anchor="start">wraps</text>
+  <text x="220.0" y="264.0" font-size="13" fill="#6b665c" text-anchor="end">float 5 needs 1 min</text>
+  <line x1="240.0" y1="278.0" x2="684.0" y2="278.0" stroke="#e6e0d2" stroke-width="1.2"/>
+  <rect x="244.0" y="251.0" width="362.0" height="20.0" rx="3" fill="#c5cdf2" stroke="#2a43c4" stroke-width="1.4"/>
+  <text x="220.0" y="312.0" font-size="13" fill="#1c1a17" text-anchor="end">ready in time</text>
+  <text x="277.0" y="313.0" font-size="16" fill="#1c1a17" text-anchor="middle">4</text>
+  <text x="351.0" y="313.0" font-size="16" fill="#1c1a17" text-anchor="middle">4</text>
+  <text x="425.0" y="313.0" font-size="16" fill="#1c1a17" text-anchor="middle">4</text>
+  <text x="499.0" y="313.0" font-size="16" fill="#1c1a17" text-anchor="middle">4</text>
+  <text x="573.0" y="313.0" font-size="16" fill="#2a43c4" text-anchor="middle" font-weight="700">5</text>
+  <text x="647.0" y="313.0" font-size="16" fill="#1c1a17" text-anchor="middle">4</text>
+</svg>

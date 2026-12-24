@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" viewBox="0 0 760 330" font-family="ui-monospace, Menlo, monospace" font-size="13" text-anchor="middle">
+  <rect width="760" height="330" fill="#f7f4ec"/>
+  <text x="56.0" y="24.0" font-size="12" fill="#6b665c" text-anchor="start">slots and the values they add up</text>
+  <rect x="58.0" y="194.0" width="38.0" height="28.0" rx="3" fill="#f7f4ec" stroke="#8a8478" stroke-width="1"/>
+  <text x="77.0" y="213.0" font-size="13" fill="#6b665c" text-anchor="middle">1</text>
+  <rect x="58.0" y="156.0" width="80.0" height="28.0" rx="3" fill="#f7f4ec" stroke="#8a8478" stroke-width="1"/>
+  <text x="119.0" y="175.0" font-size="13" fill="#6b665c" text-anchor="middle">2</text>
+  <rect x="142.0" y="194.0" width="38.0" height="28.0" rx="3" fill="#f7f4ec" stroke="#8a8478" stroke-width="1"/>
+  <text x="161.0" y="213.0" font-size="13" fill="#6b665c" text-anchor="middle">3</text>
+  <rect x="58.0" y="118.0" width="164.0" height="28.0" rx="3" fill="#f7f4ec" stroke="#8a8478" stroke-width="1"/>
+  <text x="203.0" y="137.0" font-size="13" fill="#6b665c" text-anchor="middle">4</text>
+  <rect x="226.0" y="194.0" width="38.0" height="28.0" rx="3" fill="#f7f4ec" stroke="#2a43c4" stroke-width="3.2"/>
+  <text x="245.0" y="213.0" font-size="13" fill="#2a43c4" text-anchor="middle">5</text>
+  <rect x="226.0" y="156.0" width="80.0" height="28.0" rx="3" fill="#f7f4ec" stroke="#2a43c4" stroke-width="3.2"/>
+  <text x="287.0" y="175.0" font-size="13" fill="#2a43c4" text-anchor="middle">6</text>
+  <rect x="310.0" y="194.0" width="38.0" height="28.0" rx="3" fill="#f7f4ec" stroke="#8a8478" stroke-width="1"/>
+  <text x="329.0" y="213.0" font-size="13" fill="#6b665c" text-anchor="middle">7</text>
+  <rect x="58.0" y="80.0" width="332.0" height="28.0" rx="3" fill="#dfe3f7" stroke="#2a43c4" stroke-width="3.2"/>
+  <text x="371.0" y="99.0" font-size="13" fill="#2a43c4" text-anchor="middle" font-weight="700">8</text>
+  <rect x="394.0" y="194.0" width="38.0" height="28.0" rx="3" fill="#f7f4ec" stroke="#8a8478" stroke-width="1"/>
+  <text x="413.0" y="213.0" font-size="13" fill="#6b665c" text-anchor="middle">9</text>
+  <rect x="394.0" y="156.0" width="80.0" height="28.0" rx="3" fill="#f7f4ec" stroke="#8a8478" stroke-width="1"/>
+  <text x="455.0" y="175.0" font-size="13" fill="#6b665c" text-anchor="middle">10</text>
+  <rect x="478.0" y="194.0" width="38.0" height="28.0" rx="3" fill="#f7f4ec" stroke="#8a8478" stroke-width="1"/>
+  <text x="497.0" y="213.0" font-size="13" fill="#6b665c" text-anchor="middle">11</text>
+  <rect x="394.0" y="118.0" width="164.0" height="28.0" rx="3" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1"/>
+  <text x="539.0" y="137.0" font-size="13" fill="#2a43c4" text-anchor="middle" font-weight="700">12</text>
+  <rect x="562.0" y="194.0" width="38.0" height="28.0" rx="3" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1"/>
+  <text x="581.0" y="213.0" font-size="13" fill="#2a43c4" text-anchor="middle" font-weight="700">13</text>
+  <rect x="562.0" y="156.0" width="80.0" height="28.0" rx="3" fill="#f7f4ec" stroke="#8a8478" stroke-width="1"/>
+  <text x="623.0" y="175.0" font-size="13" fill="#6b665c" text-anchor="middle">14</text>
+  <rect x="646.0" y="194.0" width="38.0" height="28.0" rx="3" fill="#f7f4ec" stroke="#8a8478" stroke-width="1"/>
+  <text x="665.0" y="213.0" font-size="13" fill="#6b665c" text-anchor="middle">15</text>
+  <rect x="58.0" y="42.0" width="668.0" height="28.0" rx="3" fill="#f7f4ec" stroke="#2a43c4" stroke-width="3.2"/>
+  <text x="707.0" y="61.0" font-size="13" fill="#2a43c4" text-anchor="middle">16</text>
+  <rect x="56.0" y="240.0" width="42.0" height="30.0" rx="0" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.0"/>
+  <text x="77.0" y="260.0" font-size="12" fill="#1c1a17" text-anchor="middle">1</text>
+  <rect x="98.0" y="240.0" width="42.0" height="30.0" rx="0" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.0"/>
+  <text x="119.0" y="260.0" font-size="12" fill="#1c1a17" text-anchor="middle">2</text>
+  <rect x="140.0" y="240.0" width="42.0" height="30.0" rx="0" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.0"/>
+  <text x="161.0" y="260.0" font-size="12" fill="#1c1a17" text-anchor="middle">3</text>
+  <rect x="182.0" y="240.0" width="42.0" height="30.0" rx="0" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.0"/>
+  <text x="203.0" y="260.0" font-size="12" fill="#1c1a17" text-anchor="middle">4</text>
+  <rect x="224.0" y="240.0" width="42.0" height="30.0" rx="0" fill="#c5cdf2" stroke="#8a8478" stroke-width="1.0"/>
+  <text x="245.0" y="260.0" font-size="12" fill="#1c1a17" text-anchor="middle">5</text>
+  <rect x="266.0" y="240.0" width="42.0" height="30.0" rx="0" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.0"/>
+  <text x="287.0" y="260.0" font-size="12" fill="#1c1a17" text-anchor="middle">6</text>
+  <rect x="308.0" y="240.0" width="42.0" height="30.0" rx="0" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.0"/>
+  <text x="329.0" y="260.0" font-size="12" fill="#1c1a17" text-anchor="middle">7</text>
+  <rect x="350.0" y="240.0" width="42.0" height="30.0" rx="0" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.0"/>
+  <text x="371.0" y="260.0" font-size="12" fill="#1c1a17" text-anchor="middle">8</text>
+  <rect x="392.0" y="240.0" width="42.0" height="30.0" rx="0" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.0"/>
+  <text x="413.0" y="260.0" font-size="12" fill="#1c1a17" text-anchor="middle">9</text>
+  <rect x="434.0" y="240.0" width="42.0" height="30.0" rx="0" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.0"/>
+  <text x="455.0" y="260.0" font-size="12" fill="#1c1a17" text-anchor="middle">10</text>
+  <rect x="476.0" y="240.0" width="42.0" height="30.0" rx="0" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.0"/>
+  <text x="497.0" y="260.0" font-size="12" fill="#1c1a17" text-anchor="middle">11</text>
+  <rect x="518.0" y="240.0" width="42.0" height="30.0" rx="0" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.0"/>
+  <text x="539.0" y="260.0" font-size="12" fill="#1c1a17" text-anchor="middle">12</text>
+  <rect x="560.0" y="240.0" width="42.0" height="30.0" rx="0" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.0"/>
+  <text x="581.0" y="260.0" font-size="12" fill="#1c1a17" text-anchor="middle">13</text>
+  <rect x="602.0" y="240.0" width="42.0" height="30.0" rx="0" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.0"/>
+  <text x="623.0" y="260.0" font-size="12" fill="#6b665c" text-anchor="middle">14</text>
+  <rect x="644.0" y="240.0" width="42.0" height="30.0" rx="0" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.0"/>
+  <text x="665.0" y="260.0" font-size="12" fill="#6b665c" text-anchor="middle">15</text>
+  <rect x="686.0" y="240.0" width="42.0" height="30.0" rx="0" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.0"/>
+  <text x="707.0" y="260.0" font-size="12" fill="#6b665c" text-anchor="middle">16</text>
+  <line x1="56.0" y1="278.0" x2="602.0" y2="278.0" stroke="#2a43c4" stroke-width="1.6"/>
+  <text x="329.0" y="296.0" font-size="13" fill="#2a43c4" text-anchor="middle">first 13 values = slots 8 + 12 + 13 (filled)</text>
+  <text x="329.0" y="318.0" font-size="13" fill="#1c1a17" text-anchor="middle">a change to value 5 reaches slots 5, 6, 8 and 16 (thick outline)</text>
+</svg>
