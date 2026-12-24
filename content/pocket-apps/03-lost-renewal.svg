@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="340" viewBox="0 0 760 340" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#9c7420" stroke-width="1.6"/></marker></defs>
+<rect width="760" height="340" fill="#f7f4ec"/>
+<text x="176" y="24" text-anchor="middle" font-size="13" fill="#1c1a17">every old token is a theft</text>
+<rect x="11" y="38" width="70" height="28" rx="3" fill="none" stroke="#9c7420" stroke-width="1.5"/>
+<text x="46" y="57" text-anchor="middle" font-size="13" fill="#1c1a17">phone</text>
+<rect x="196" y="38" width="90" height="28" rx="3" fill="none" stroke="#9c7420" stroke-width="1.5"/>
+<text x="241" y="57" text-anchor="middle" font-size="13" fill="#1c1a17">server</text>
+<path d="M46 66V318M241 66V318" fill="none" stroke="#8a8478" stroke-width="1" stroke-dasharray="4 4"/>
+<path d="M46 96H235" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="143" y="89" text-anchor="middle" font-size="12" fill="#1c1a17">renew r1</text>
+<rect x="247" y="86" width="112" height="26" rx="3" fill="#efe4c8" stroke="#9c7420" stroke-width="1"/>
+<text x="303" y="103.5" text-anchor="middle" font-size="12" fill="#1c1a17">r2 replaces r1</text>
+<path d="M241 132H136" fill="none" stroke="#9c7420" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M118 126L130 138M130 126L118 138" fill="none" stroke="#1c1a17" stroke-width="2"/>
+<text x="186" y="125" text-anchor="middle" font-size="12" fill="#6b665c">r2</text>
+<path d="M46 184H235" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="143" y="177" text-anchor="middle" font-size="12" fill="#1c1a17">renew r1</text>
+<rect x="247" y="174" width="112" height="26" rx="3" fill="#e7cf94" stroke="#9c7420" stroke-width="1"/>
+<text x="303" y="191.5" text-anchor="middle" font-size="12" fill="#1c1a17">r1 is used up</text>
+<rect x="247" y="206" width="112" height="26" rx="3" fill="#e7cf94" stroke="#9c7420" stroke-width="1"/>
+<text x="303" y="223.5" text-anchor="middle" font-size="12" fill="#1c1a17">a thief?</text>
+<path d="M241 250H52" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="143" y="243" text-anchor="middle" font-size="12" fill="#1c1a17">sign in again</text>
+<path d="M381 14V326" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="562" y="24" text-anchor="middle" font-size="13" fill="#1c1a17">one look at the successor</text>
+<rect x="397" y="38" width="70" height="28" rx="3" fill="none" stroke="#9c7420" stroke-width="1.5"/>
+<text x="432" y="57" text-anchor="middle" font-size="13" fill="#1c1a17">phone</text>
+<rect x="582" y="38" width="90" height="28" rx="3" fill="none" stroke="#9c7420" stroke-width="1.5"/>
+<text x="627" y="57" text-anchor="middle" font-size="13" fill="#1c1a17">server</text>
+<path d="M432 66V318M627 66V318" fill="none" stroke="#8a8478" stroke-width="1" stroke-dasharray="4 4"/>
+<path d="M432 96H621" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="529" y="89" text-anchor="middle" font-size="12" fill="#1c1a17">renew r1</text>
+<rect x="633" y="86" width="112" height="26" rx="3" fill="#efe4c8" stroke="#9c7420" stroke-width="1"/>
+<text x="689" y="103.5" text-anchor="middle" font-size="12" fill="#1c1a17">r2 replaces r1</text>
+<path d="M627 132H522" fill="none" stroke="#9c7420" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M504 126L516 138M516 126L504 138" fill="none" stroke="#1c1a17" stroke-width="2"/>
+<text x="572" y="125" text-anchor="middle" font-size="12" fill="#6b665c">r2</text>
+<path d="M432 184H621" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="529" y="177" text-anchor="middle" font-size="12" fill="#1c1a17">renew r1</text>
+<rect x="633" y="174" width="112" height="26" rx="3" fill="#efe4c8" stroke="#9c7420" stroke-width="1"/>
+<text x="689" y="191.5" text-anchor="middle" font-size="12" fill="#1c1a17">r2 ever used?</text>
+<rect x="633" y="206" width="112" height="26" rx="3" fill="#e7cf94" stroke="#9c7420" stroke-width="1"/>
+<text x="689" y="223.5" text-anchor="middle" font-size="12" fill="#1c1a17">no: r2 again</text>
+<path d="M627 250H438" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="529" y="243" text-anchor="middle" font-size="12" fill="#1c1a17">r2</text>
+<path d="M432 292H621" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="529" y="285" text-anchor="middle" font-size="12" fill="#1c1a17">a request with r2</text>
+<rect x="633" y="282" width="112" height="26" rx="3" fill="#efe4c8" stroke="#9c7420" stroke-width="1"/>
+<text x="689" y="299.5" text-anchor="middle" font-size="12" fill="#1c1a17">r1 is over now</text>
+</svg>

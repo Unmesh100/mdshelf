@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="290" viewBox="0 0 740 290" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#9c7420" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="290" fill="#f7f4ec"/>
+<path d="M40 80H716" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+<circle cx="90" cy="80" r="6" fill="#9c7420" stroke="none" stroke-width="1.5"/>
+<text x="90" y="58" text-anchor="middle" font-size="12" fill="#6b665c">March</text>
+<text x="90" y="106" text-anchor="middle" font-size="12" fill="#1c1a17">app ships, one pin</text>
+<circle cx="330" cy="80" r="6" fill="#9c7420" stroke="none" stroke-width="1.5"/>
+<text x="330" y="58" text-anchor="middle" font-size="12" fill="#6b665c">Nov, 06:00</text>
+<text x="330" y="106" text-anchor="middle" font-size="12" fill="#1c1a17">new key on server</text>
+<circle cx="500" cy="80" r="6" fill="#9c7420" stroke="none" stroke-width="1.5"/>
+<text x="500" y="58" text-anchor="middle" font-size="12" fill="#6b665c">evening</text>
+<text x="500" y="106" text-anchor="middle" font-size="12" fill="#1c1a17">fixed app in store</text>
+<circle cx="650" cy="80" r="6" fill="#9c7420" stroke="none" stroke-width="1.5"/>
+<text x="650" y="58" text-anchor="middle" font-size="12" fill="#6b665c">a week later</text>
+<text x="650" y="106" text-anchor="middle" font-size="12" fill="#1c1a17">41% have it</text>
+<text x="330" y="124" text-anchor="middle" font-size="12" fill="#9c7420">every request fails</text>
+<rect x="60" y="160" width="130" height="80" rx="3" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5"/>
+<text x="125" y="190" text-anchor="middle" font-size="13" fill="#1c1a17">every</text>
+<text x="125" y="208" text-anchor="middle" font-size="13" fill="#1c1a17">installed app</text>
+<rect x="560" y="160" width="150" height="80" rx="3" fill="none" stroke="#9c7420" stroke-width="1.5"/>
+<text x="635" y="184" text-anchor="middle" font-size="12" fill="#6b665c">server says:</text>
+<text x="635" y="208" text-anchor="middle" font-size="12" fill="#1c1a17">"please update"</text>
+<rect x="340" y="146" width="26" height="108" rx="3" fill="#e7cf94" stroke="#9c7420" stroke-width="1.5"/>
+<text x="353" y="274" text-anchor="middle" font-size="12" fill="#1c1a17">the pin</text>
+<path d="M190 188H332" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="262" y="180" text-anchor="middle" font-size="12" fill="#1c1a17">asks</text>
+<path d="M560 214H374" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)" stroke-dasharray="6 4"/>
+<text x="466" y="206" text-anchor="middle" font-size="12" fill="#6b665c">never gets in</text>
+<path d="M345 192L361 208M361 192L345 208" fill="none" stroke="#1c1a17" stroke-width="2"/>
+</svg>

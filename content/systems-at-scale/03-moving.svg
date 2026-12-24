@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="340" viewBox="0 0 740 340" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#0f5c73" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="340" fill="#f7f4ec"/>
+<text x="370" y="26" fill="#1c1a17" font-size="14" text-anchor="middle">six weeks, step by step</text>
+<path d="M130 48V282" fill="none" stroke="#8a8478" stroke-width="0.6" stroke-dasharray="2 4"/>
+<text x="130" y="300" fill="#6b665c" font-size="12" text-anchor="middle">start</text>
+<path d="M224 48V282" fill="none" stroke="#8a8478" stroke-width="0.6" stroke-dasharray="2 4"/>
+<text x="224" y="300" fill="#6b665c" font-size="12" text-anchor="middle">week 1</text>
+<path d="M318 48V282" fill="none" stroke="#8a8478" stroke-width="0.6" stroke-dasharray="2 4"/>
+<text x="318" y="300" fill="#6b665c" font-size="12" text-anchor="middle">week 2</text>
+<path d="M412 48V282" fill="none" stroke="#8a8478" stroke-width="0.6" stroke-dasharray="2 4"/>
+<text x="412" y="300" fill="#6b665c" font-size="12" text-anchor="middle">week 3</text>
+<path d="M506 48V282" fill="none" stroke="#8a8478" stroke-width="0.6" stroke-dasharray="2 4"/>
+<text x="506" y="300" fill="#6b665c" font-size="12" text-anchor="middle">week 4</text>
+<path d="M600 48V282" fill="none" stroke="#8a8478" stroke-width="0.6" stroke-dasharray="2 4"/>
+<text x="600" y="300" fill="#6b665c" font-size="12" text-anchor="middle">week 5</text>
+<path d="M694 48V282" fill="none" stroke="#8a8478" stroke-width="0.6" stroke-dasharray="2 4"/>
+<text x="694" y="300" fill="#6b665c" font-size="12" text-anchor="middle">week 6</text>
+<text x="122" y="72" fill="#1c1a17" font-size="12" text-anchor="end">writes go to</text>
+<text x="122" y="108" fill="#1c1a17" font-size="12" text-anchor="end">reads come from</text>
+<text x="122" y="168" fill="#1c1a17" font-size="12" text-anchor="end">copy: changes</text>
+<text x="122" y="204" fill="#1c1a17" font-size="12" text-anchor="end">copy: history</text>
+<text x="122" y="240" fill="#1c1a17" font-size="12" text-anchor="end">compare</text>
+<rect x="130" y="56" width="423" height="24" rx="0" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.3"/>
+<text x="341.5" y="72" fill="#1c1a17" font-size="12" text-anchor="middle">the old store</text>
+<rect x="553" y="56" width="141" height="24" rx="0" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.3"/>
+<text x="623.5" y="72" fill="#1c1a17" font-size="12" text-anchor="middle">the new store</text>
+<rect x="130" y="92" width="282" height="24" rx="0" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.3"/>
+<text x="271" y="108" fill="#1c1a17" font-size="12" text-anchor="middle">the old store</text>
+<rect x="412" y="92" width="94" height="24" rx="0" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.3"/>
+<text x="459" y="108" fill="#1c1a17" font-size="12" text-anchor="middle">some shops</text>
+<rect x="506" y="92" width="188" height="24" rx="0" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.3"/>
+<text x="623.5" y="108" fill="#1c1a17" font-size="12" text-anchor="middle">the new store</text>
+<rect x="158.2" y="152" width="394.8" height="24" rx="0" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.3"/>
+<text x="355.6" y="168" fill="#1c1a17" font-size="12" text-anchor="middle">old to new</text>
+<rect x="553" y="152" width="141" height="24" rx="0" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.3"/>
+<text x="623.5" y="168" fill="#1c1a17" font-size="12" text-anchor="middle">new to old</text>
+<rect x="205.2" y="188" width="112.8" height="24" rx="0" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.3"/>
+<text x="261.6" y="204" fill="#1c1a17" font-size="12" text-anchor="middle">in batches</text>
+<rect x="318" y="224" width="235" height="24" rx="0" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.3"/>
+<text x="435.5" y="240" fill="#1c1a17" font-size="12" text-anchor="middle">both answers, every night</text>
+<path d="M553.0 40V282" fill="none" stroke="#1c1a17" stroke-width="1.6" stroke-dasharray="5 4"/>
+<text x="547" y="264" fill="#1c1a17" font-size="12" text-anchor="end">the truth moves</text>
+<text x="370" y="326" fill="#6b665c" font-size="12" text-anchor="middle">the old store is fed for a month more, then archived</text>
+</svg>

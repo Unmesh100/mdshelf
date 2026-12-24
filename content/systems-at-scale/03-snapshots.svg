@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="330" viewBox="0 0 740 330" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#0f5c73" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="330" fill="#f7f4ec"/>
+<text x="370" y="26" fill="#1c1a17" font-size="14" text-anchor="middle">three kettles; one moves from the shelf to the van at time 5</text>
+<text x="98" y="83" fill="#1c1a17" font-size="13" text-anchor="end">shelf</text>
+<text x="98" y="133" fill="#1c1a17" font-size="13" text-anchor="end">van</text>
+<rect x="110" y="64" width="300" height="28" rx="0" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.2"/>
+<text x="260" y="83" fill="#1c1a17" font-size="13" text-anchor="middle">2</text>
+<rect x="410" y="64" width="300" height="28" rx="0" fill="none" stroke="#0f5c73" stroke-width="1.2"/>
+<text x="560" y="83" fill="#1c1a17" font-size="13" text-anchor="middle">1</text>
+<rect x="110" y="114" width="300" height="28" rx="0" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.2"/>
+<text x="260" y="133" fill="#1c1a17" font-size="13" text-anchor="middle">1</text>
+<rect x="410" y="114" width="300" height="28" rx="0" fill="none" stroke="#0f5c73" stroke-width="1.2"/>
+<text x="560" y="133" fill="#1c1a17" font-size="13" text-anchor="middle">2</text>
+<path d="M410 48V270" fill="none" stroke="#1c1a17" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="418" y="55" fill="#6b665c" font-size="12" text-anchor="start">the move commits</text>
+<text x="98" y="190" fill="#6b665c" font-size="12" text-anchor="end">read</text>
+<text x="98" y="205" fill="#6b665c" font-size="12" text-anchor="end">committed</text>
+<path d="M200.0 194H590" fill="none" stroke="#8a8478" stroke-width="1.4"/>
+<circle cx="230" cy="194" r="5" fill="#0f5c73" stroke="none" stroke-width="1.6"/>
+<circle cx="560" cy="194" r="5" fill="#0f5c73" stroke="none" stroke-width="1.6"/>
+<path d="M230 188V96" fill="none" stroke="#0f5c73" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M560.0 188V146" fill="none" stroke="#0f5c73" stroke-width="1.4" marker-end="url(#a)"/>
+<text x="240" y="212" fill="#1c1a17" font-size="12" text-anchor="start">shelf: 2</text>
+<text x="570" y="212" fill="#1c1a17" font-size="12" text-anchor="start">van: 2</text>
+<text x="668" y="198" fill="#0f5c73" font-size="13" text-anchor="middle">total 4</text>
+<text x="98" y="250" fill="#6b665c" font-size="12" text-anchor="end">one</text>
+<text x="98" y="265" fill="#6b665c" font-size="12" text-anchor="end">snapshot</text>
+<path d="M200.0 254H590" fill="none" stroke="#8a8478" stroke-width="1.4"/>
+<circle cx="230" cy="254" r="5" fill="#0f5c73" stroke="none" stroke-width="1.6"/>
+<circle cx="560" cy="254" r="5" fill="#0f5c73" stroke="none" stroke-width="1.6"/>
+<path d="M560.0 248L386.0 146" fill="none" stroke="#0f5c73" stroke-width="1.4" stroke-dasharray="4 3" marker-end="url(#a)"/>
+<text x="240" y="272" fill="#1c1a17" font-size="12" text-anchor="start">shelf: 2</text>
+<text x="570" y="272" fill="#1c1a17" font-size="12" text-anchor="start">van: 1</text>
+<text x="668" y="258" fill="#0f5c73" font-size="13" text-anchor="middle">total 3</text>
+<text x="370" y="310" fill="#6b665c" font-size="12" text-anchor="middle">shaded: the versions that a transaction begun at time 2 may see</text>
+</svg>

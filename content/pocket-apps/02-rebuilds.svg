@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="420" viewBox="0 0 740 420" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#9c7420" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="420" fill="#f7f4ec"/>
+<text x="200" y="88" text-anchor="end" font-size="12" fill="#1c1a17">one module</text>
+<rect x="210" y="62" width="465" height="15" rx="1" fill="#efe4c8" stroke="#9c7420" stroke-width="1"/>
+<text x="681" y="74" text-anchor="start" font-size="11" fill="#6b665c">300 s</text>
+<rect x="210" y="81" width="465" height="15" rx="1" fill="#e7cf94" stroke="#9c7420" stroke-width="1"/>
+<text x="681" y="93" text-anchor="start" font-size="11" fill="#6b665c">300 s</text>
+<rect x="210" y="100" width="465" height="15" rx="1" fill="#9c7420" stroke="#9c7420" stroke-width="1"/>
+<text x="681" y="112" text-anchor="start" font-size="11" fill="#6b665c">300 s</text>
+<text x="200" y="170" text-anchor="end" font-size="12" fill="#1c1a17">four layers</text>
+<rect x="210" y="144" width="155" height="15" rx="1" fill="#efe4c8" stroke="#9c7420" stroke-width="1"/>
+<text x="371" y="156" text-anchor="start" font-size="11" fill="#6b665c">100 s</text>
+<rect x="210" y="163" width="403" height="15" rx="1" fill="#e7cf94" stroke="#9c7420" stroke-width="1"/>
+<text x="619" y="175" text-anchor="start" font-size="11" fill="#6b665c">260 s</text>
+<rect x="210" y="182" width="465" height="15" rx="1" fill="#9c7420" stroke="#9c7420" stroke-width="1"/>
+<text x="681" y="194" text-anchor="start" font-size="11" fill="#6b665c">300 s</text>
+<text x="200" y="244" text-anchor="end" font-size="12" fill="#1c1a17">features that use</text>
+<text x="200" y="260" text-anchor="end" font-size="12" fill="#1c1a17">each other</text>
+<rect x="210" y="226" width="66.65" height="15" rx="1" fill="#efe4c8" stroke="#9c7420" stroke-width="1"/>
+<text x="282.65" y="238" text-anchor="start" font-size="11" fill="#6b665c">43 s</text>
+<rect x="210" y="245" width="210.8" height="15" rx="1" fill="#e7cf94" stroke="#9c7420" stroke-width="1"/>
+<text x="426.8" y="257" text-anchor="start" font-size="11" fill="#6b665c">136 s</text>
+<rect x="210" y="264" width="272.8" height="15" rx="1" fill="#9c7420" stroke="#9c7420" stroke-width="1"/>
+<text x="488.8" y="276" text-anchor="start" font-size="11" fill="#6b665c">176 s</text>
+<text x="200" y="326" text-anchor="end" font-size="12" fill="#1c1a17">features that use</text>
+<text x="200" y="342" text-anchor="end" font-size="12" fill="#1c1a17">only Core</text>
+<rect x="210" y="308" width="66.65" height="15" rx="1" fill="#efe4c8" stroke="#9c7420" stroke-width="1"/>
+<text x="282.65" y="320" text-anchor="start" font-size="11" fill="#6b665c">43 s</text>
+<rect x="210" y="327" width="66.65" height="15" rx="1" fill="#e7cf94" stroke="#9c7420" stroke-width="1"/>
+<text x="282.65" y="339" text-anchor="start" font-size="11" fill="#6b665c">43 s</text>
+<rect x="210" y="346" width="176.7" height="15" rx="1" fill="#9c7420" stroke="#9c7420" stroke-width="1"/>
+<text x="392.7" y="358" text-anchor="start" font-size="11" fill="#6b665c">114 s</text>
+<rect x="210" y="22" width="14" height="14" rx="1" fill="#efe4c8" stroke="#9c7420" stroke-width="1"/>
+<text x="230" y="34" text-anchor="start" font-size="12" fill="#1c1a17">inside one screen</text>
+<rect x="380" y="22" width="14" height="14" rx="1" fill="#e7cf94" stroke="#9c7420" stroke-width="1"/>
+<text x="400" y="34" text-anchor="start" font-size="12" fill="#1c1a17">others can see it</text>
+<rect x="550" y="22" width="14" height="14" rx="1" fill="#9c7420" stroke="#9c7420" stroke-width="1"/>
+<text x="570" y="34" text-anchor="start" font-size="12" fill="#1c1a17">visible, in Core</text>
+<path d="M210 52V385" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="210" y="402" text-anchor="middle" font-size="11" fill="#6b665c">0</text>
+<path d="M210.0 383V388" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="365" y="402" text-anchor="middle" font-size="11" fill="#6b665c">100</text>
+<path d="M365.0 383V388" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="520" y="402" text-anchor="middle" font-size="11" fill="#6b665c">200</text>
+<path d="M520.0 383V388" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="675" y="402" text-anchor="middle" font-size="11" fill="#6b665c">300</text>
+<path d="M675.0 383V388" fill="none" stroke="#8a8478" stroke-width="1"/>
+</svg>

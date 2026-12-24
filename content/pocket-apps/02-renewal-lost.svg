@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="420" viewBox="0 0 740 420" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#9c7420" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="420" fill="#f7f4ec"/>
+<text x="20" y="30" text-anchor="start" font-size="12" fill="#6b665c">each answer replaces what was there</text>
+<text x="20" y="114" text-anchor="start" font-size="13" fill="#1c1a17">phone</text>
+<path d="M90 110H720" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="20" y="229" text-anchor="start" font-size="13" fill="#1c1a17">library</text>
+<path d="M90 225H720" fill="none" stroke="#8a8478" stroke-width="1"/>
+<path d="M130 110L168 219" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="130" y="76" text-anchor="middle" font-size="12" fill="#1c1a17">asks for</text>
+<text x="130" y="92" text-anchor="middle" font-size="12" fill="#1c1a17">the list</text>
+<circle cx="170" cy="225" r="5" fill="#9c7420" stroke="none" stroke-width="1.5"/>
+<text x="170" y="245" text-anchor="middle" font-size="12" fill="#1c1a17">reads 5 May</text>
+<path d="M290 110L328 219" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="290" y="92" text-anchor="middle" font-size="12" fill="#1c1a17">taps Renew</text>
+<circle cx="330" cy="225" r="5" fill="#9c7420" stroke="none" stroke-width="1.5"/>
+<text x="330" y="245" text-anchor="middle" font-size="12" fill="#1c1a17">sets 19 May</text>
+<path d="M330 225L388 116" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+<circle cx="390" cy="110" r="5" fill="#9c7420" stroke="none" stroke-width="1.5"/>
+<rect x="340" y="54" width="110" height="40" rx="4" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5"/>
+<text x="395" y="71" text-anchor="middle" font-size="12" fill="#1c1a17">row says</text>
+<text x="395" y="86" text-anchor="middle" font-size="12" fill="#1c1a17">19 May</text>
+<path d="M170 225L598 114" fill="none" stroke="#9c7420" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#a)"/>
+<text x="500" y="178" text-anchor="start" font-size="12" fill="#6b665c">the older list, slow</text>
+<circle cx="600" cy="110" r="5" fill="#9c7420" stroke="none" stroke-width="1.5"/>
+<rect x="545" y="54" width="110" height="40" rx="4" fill="#e7cf94" stroke="#9c7420" stroke-width="1.5"/>
+<text x="600" y="71" text-anchor="middle" font-size="12" fill="#1c1a17">row says</text>
+<text x="600" y="86" text-anchor="middle" font-size="12" fill="#1c1a17">5 May</text>
+<path d="M20 275H720" fill="none" stroke="#8a8478" stroke-width="1" stroke-dasharray="2 4"/>
+<text x="20" y="303" text-anchor="start" font-size="12" fill="#6b665c">one counter for questions and changes</text>
+<text x="20" y="364" text-anchor="start" font-size="13" fill="#1c1a17">phone</text>
+<path d="M90 360H720" fill="none" stroke="#8a8478" stroke-width="1"/>
+<circle cx="130" cy="360" r="5" fill="#9c7420" stroke="none" stroke-width="1.5"/>
+<text x="130" y="346" text-anchor="middle" font-size="12" fill="#1c1a17">ticket 8</text>
+<text x="130" y="382" text-anchor="middle" font-size="12" fill="#6b665c">for the list</text>
+<circle cx="390" cy="360" r="5" fill="#9c7420" stroke="none" stroke-width="1.5"/>
+<text x="390" y="346" text-anchor="middle" font-size="12" fill="#1c1a17">change 9</text>
+<text x="390" y="382" text-anchor="middle" font-size="12" fill="#6b665c">19 May confirmed</text>
+<circle cx="600" cy="360" r="5" fill="#9c7420" stroke="none" stroke-width="1.5"/>
+<text x="600" y="346" text-anchor="middle" font-size="12" fill="#1c1a17">list with ticket 8</text>
+<text x="600" y="382" text-anchor="middle" font-size="12" fill="#1c1a17">9 &gt; 8: keeps 19 May</text>
+</svg>

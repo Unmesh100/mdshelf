@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="370" viewBox="0 0 740 370" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#9c7420" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="370" fill="#f7f4ec"/>
+<rect x="60" y="30" width="645" height="26" rx="3" fill="none" stroke="#9c7420" stroke-width="1.5"/>
+<text x="68" y="47" text-anchor="start" font-size="12" fill="#1c1a17">app: networking client, calendar, clock, branches</text>
+<rect x="81.5" y="80" width="193.5" height="26" rx="3" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5"/>
+<text x="89.5" y="97" text-anchor="start" font-size="12" fill="#1c1a17">Halina's scope</text>
+<rect x="81.5" y="110" width="193.5" height="26" rx="3" fill="none" stroke="#9c7420" stroke-width="1.5"/>
+<text x="89.5" y="127" text-anchor="start" font-size="12" fill="#1c1a17">shelf, repository</text>
+<rect x="318" y="80" width="322.5" height="26" rx="3" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5"/>
+<text x="326" y="97" text-anchor="start" font-size="12" fill="#1c1a17">Jonas's scope</text>
+<rect x="318" y="110" width="322.5" height="26" rx="3" fill="none" stroke="#9c7420" stroke-width="1.5"/>
+<text x="326" y="127" text-anchor="start" font-size="12" fill="#1c1a17">shelf, repository, store</text>
+<rect x="81.5" y="150" width="107.5" height="24" rx="3" fill="#e7cf94" stroke="#9c7420" stroke-width="1.5"/>
+<text x="89.5" y="166" text-anchor="start" font-size="12" fill="#1c1a17">loans</text>
+<rect x="189" y="150" width="86" height="24" rx="3" fill="#e7cf94" stroke="#9c7420" stroke-width="1.5"/>
+<text x="197" y="166" text-anchor="start" font-size="12" fill="#1c1a17">a book</text>
+<rect x="318" y="150" width="107.5" height="24" rx="3" fill="#e7cf94" stroke="#9c7420" stroke-width="1.5"/>
+<text x="326" y="166" text-anchor="start" font-size="12" fill="#1c1a17">loans</text>
+<rect x="425.5" y="150" width="129" height="24" rx="3" fill="#e7cf94" stroke="#9c7420" stroke-width="1.5"/>
+<text x="433.5" y="166" text-anchor="start" font-size="12" fill="#1c1a17">catalogue</text>
+<rect x="554.5" y="150" width="86" height="24" rx="3" fill="#e7cf94" stroke="#9c7420" stroke-width="1.5"/>
+<text x="562.5" y="166" text-anchor="start" font-size="12" fill="#1c1a17">loans</text>
+<path d="M253.5 178V232" fill="none" stroke="#9c7420" stroke-width="1.5" stroke-dasharray="5 4"/>
+<circle cx="253.5" cy="178" r="4" fill="#9c7420" stroke="none" stroke-width="1.5"/>
+<text x="245.5" y="212" text-anchor="end" font-size="12" fill="#1c1a17">asks for the list</text>
+<path d="M253.5 232H296.5V262" fill="none" stroke="#9c7420" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#a)"/>
+<circle cx="296.5" cy="268" r="5" fill="#9c7420" stroke="none" stroke-width="1.5"/>
+<text x="310.5" y="262" text-anchor="start" font-size="12" fill="#1c1a17">14:11, a late answer for Halina:</text>
+<text x="310.5" y="279" text-anchor="start" font-size="12" fill="#6b665c">her store is closed, nothing is written</text>
+<path d="M60.0 325H705.0" fill="none" stroke="#8a8478" stroke-width="1"/>
+<path d="M60.0 321V329" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="60" y="347" text-anchor="middle" font-size="11" fill="#6b665c">14:00</text>
+<path d="M167.5 321V329" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="167.5" y="347" text-anchor="middle" font-size="11" fill="#6b665c">14:05</text>
+<path d="M275.0 321V329" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="275" y="347" text-anchor="middle" font-size="11" fill="#6b665c">14:10</text>
+<path d="M382.5 321V329" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="382.5" y="347" text-anchor="middle" font-size="11" fill="#6b665c">14:15</text>
+<path d="M490.0 321V329" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="490" y="347" text-anchor="middle" font-size="11" fill="#6b665c">14:20</text>
+<path d="M597.5 321V329" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="597.5" y="347" text-anchor="middle" font-size="11" fill="#6b665c">14:25</text>
+<path d="M705.0 321V329" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="705" y="347" text-anchor="middle" font-size="11" fill="#6b665c">14:30</text>
+</svg>

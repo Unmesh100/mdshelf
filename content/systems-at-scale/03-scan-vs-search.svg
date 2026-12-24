@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="360" viewBox="0 0 720 360" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#0f5c73" stroke-width="1.6"/></marker></defs>
+<rect width="720" height="360" fill="#f7f4ec"/>
+<path d="M90 50V290H560" fill="none" stroke="#1c1a17" stroke-width="1.4"/>
+<path d="M90 290v5" fill="none" stroke="#1c1a17" stroke-width="1.2"/>
+<text x="90" y="310" fill="#6b665c" font-size="12" text-anchor="middle">1,000</text>
+<path d="M270.769 290v5" fill="none" stroke="#1c1a17" stroke-width="1.2"/>
+<text x="270.769" y="310" fill="#6b665c" font-size="12" text-anchor="middle">10,000</text>
+<path d="M451.538 290v5" fill="none" stroke="#1c1a17" stroke-width="1.2"/>
+<text x="451.538" y="310" fill="#6b665c" font-size="12" text-anchor="middle">100,000</text>
+<path d="M90 290H560" fill="none" stroke="#8a8478" stroke-width="0.5" stroke-dasharray="2 4"/>
+<text x="82" y="294" fill="#6b665c" font-size="12" text-anchor="end">100</text>
+<path d="M90 230H560" fill="none" stroke="#8a8478" stroke-width="0.5" stroke-dasharray="2 4"/>
+<text x="82" y="234" fill="#6b665c" font-size="12" text-anchor="end">1,000</text>
+<path d="M90 170H560" fill="none" stroke="#8a8478" stroke-width="0.5" stroke-dasharray="2 4"/>
+<text x="82" y="174" fill="#6b665c" font-size="12" text-anchor="end">10,000</text>
+<path d="M90 110H560" fill="none" stroke="#8a8478" stroke-width="0.5" stroke-dasharray="2 4"/>
+<text x="82" y="114" fill="#6b665c" font-size="12" text-anchor="end">100,000</text>
+<path d="M90 50H560" fill="none" stroke="#8a8478" stroke-width="0.5" stroke-dasharray="2 4"/>
+<text x="82" y="54" fill="#6b665c" font-size="12" text-anchor="end">1,000,000</text>
+<text x="325" y="332" fill="#6b665c" font-size="12" text-anchor="middle">rows in the table</text>
+<text x="30" y="36" fill="#6b665c" font-size="12" text-anchor="start">steps</text>
+<path d="M104.3 192.0L285.1 136.1L465.9 76.6L537.8 52.7" fill="none" stroke="#1c1a17" stroke-width="2"/>
+<path d="M104.3 274.4L285.1 274.4L465.9 274.4L537.8 274.4" fill="none" stroke="#0f5c73" stroke-width="2.4"/>
+<circle cx="104.314" cy="192.04" r="4" fill="#1c1a17" stroke="none" stroke-width="1.6"/>
+<circle cx="104.314" cy="274.396" r="4" fill="#0f5c73" stroke="none" stroke-width="1.6"/>
+<circle cx="285.083" cy="136.126" r="4" fill="#1c1a17" stroke="none" stroke-width="1.6"/>
+<circle cx="285.083" cy="274.396" r="4" fill="#0f5c73" stroke="none" stroke-width="1.6"/>
+<circle cx="465.852" cy="76.5718" r="4" fill="#1c1a17" stroke="none" stroke-width="1.6"/>
+<circle cx="465.852" cy="274.396" r="4" fill="#0f5c73" stroke="none" stroke-width="1.6"/>
+<circle cx="537.787" cy="52.7254" r="4" fill="#1c1a17" stroke="none" stroke-width="1.6"/>
+<circle cx="537.787" cy="274.396" r="4" fill="#0f5c73" stroke="none" stroke-width="1.6"/>
+<text x="572" y="56.7254" fill="#1c1a17" font-size="12" text-anchor="start">no index:</text>
+<text x="572" y="72.7254" fill="#1c1a17" font-size="12" text-anchor="start">900,692 steps</text>
+<text x="572" y="272.396" fill="#0f5c73" font-size="12" text-anchor="start">with an index:</text>
+<text x="572" y="288.396" fill="#0f5c73" font-size="12" text-anchor="start">182 steps</text>
+</svg>

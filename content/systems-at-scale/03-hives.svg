@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="300" viewBox="0 0 740 300" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#0f5c73" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="300" fill="#f7f4ec"/>
+<rect x="20" y="70" width="200" height="110" rx="4" fill="none" stroke="#0f5c73" stroke-width="1.5"/>
+<text x="120" y="94" fill="#1c1a17" font-size="14" text-anchor="middle">plain rows</text>
+<text x="120" y="118" fill="#6b665c" font-size="12" text-anchor="middle">one table a day</text>
+<text x="120" y="140" fill="#6b665c" font-size="12" text-anchor="middle">14 days</text>
+<text x="120" y="162" fill="#0f5c73" font-size="13" text-anchor="middle">24 GB</text>
+<rect x="270" y="70" width="200" height="110" rx="4" fill="none" stroke="#0f5c73" stroke-width="1.5"/>
+<text x="370" y="94" fill="#1c1a17" font-size="14" text-anchor="middle">packed blocks</text>
+<text x="370" y="118" fill="#6b665c" font-size="12" text-anchor="middle">one row per hive a day</text>
+<text x="370" y="140" fill="#6b665c" font-size="12" text-anchor="middle">for good</text>
+<text x="370" y="162" fill="#0f5c73" font-size="13" text-anchor="middle">28 GB a year</text>
+<rect x="520" y="70" width="200" height="110" rx="4" fill="none" stroke="#0f5c73" stroke-width="1.5"/>
+<text x="620" y="94" fill="#1c1a17" font-size="14" text-anchor="middle">column files</text>
+<text x="620" y="118" fill="#6b665c" font-size="12" text-anchor="middle">one per measure a week</text>
+<text x="620" y="140" fill="#6b665c" font-size="12" text-anchor="middle">for good</text>
+<text x="620" y="162" fill="#0f5c73" font-size="13" text-anchor="middle">object storage</text>
+<path d="M220 125H266" fill="none" stroke="#0f5c73" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M470 125H516" fill="none" stroke="#0f5c73" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="243" y="58" fill="#6b665c" font-size="12" text-anchor="middle">each night</text>
+<text x="493" y="58" fill="#6b665c" font-size="12" text-anchor="middle">each week</text>
+<path d="M120 26V66" fill="none" stroke="#0f5c73" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="130" y="38" fill="#1c1a17" font-size="12" text-anchor="start">500 readings a second</text>
+<path d="M120 182V214" fill="none" stroke="#8a8478" stroke-width="1.4" marker-end="url(#a)"/>
+<text x="120" y="234" fill="#1c1a17" font-size="12" text-anchor="middle">today's chart,</text>
+<text x="120" y="250" fill="#1c1a17" font-size="12" text-anchor="middle">late readings</text>
+<path d="M370 182V214" fill="none" stroke="#8a8478" stroke-width="1.4" marker-end="url(#a)"/>
+<text x="370" y="234" fill="#1c1a17" font-size="12" text-anchor="middle">a month or a year</text>
+<text x="370" y="250" fill="#1c1a17" font-size="12" text-anchor="middle">of one hive</text>
+<path d="M620 182V214" fill="none" stroke="#8a8478" stroke-width="1.4" marker-end="url(#a)"/>
+<text x="620" y="234" fill="#1c1a17" font-size="12" text-anchor="middle">all hives,</text>
+<text x="620" y="250" fill="#1c1a17" font-size="12" text-anchor="middle">one measure</text>
+<rect x="12" y="196" width="216" height="1" rx="0" fill="none" stroke="none" stroke-width="0"/>
+<text x="370" y="284" fill="#6b665c" font-size="12" text-anchor="middle">below each box: the questions it answers</text>
+</svg>

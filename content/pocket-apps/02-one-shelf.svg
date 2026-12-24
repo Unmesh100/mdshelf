@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="330" viewBox="0 0 740 330" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#9c7420" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="330" fill="#f7f4ec"/>
+<text x="180" y="28" text-anchor="middle" font-size="13" fill="#1c1a17">three copies</text>
+<text x="560" y="28" text-anchor="middle" font-size="13" fill="#1c1a17">one shelf</text>
+<path d="M370 20V310" fill="none" stroke="#8a8478" stroke-width="1" stroke-dasharray="2 4"/>
+<rect x="15" y="60" width="100" height="56" rx="4" fill="#e7cf94" stroke="#9c7420" stroke-width="1.5"/>
+<text x="65" y="83" text-anchor="middle" font-size="13" fill="#1c1a17">list</text>
+<text x="65" y="103" text-anchor="middle" font-size="12" fill="#1c1a17">5 May</text>
+<path d="M65 220V120" fill="none" stroke="#9c7420" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#a)"/>
+<rect x="130" y="60" width="100" height="56" rx="4" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5"/>
+<text x="180" y="83" text-anchor="middle" font-size="13" fill="#1c1a17">details</text>
+<text x="180" y="103" text-anchor="middle" font-size="12" fill="#1c1a17">19 May</text>
+<path d="M180 220V120" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="245" y="60" width="100" height="56" rx="4" fill="#e7cf94" stroke="#9c7420" stroke-width="1.5"/>
+<text x="295" y="83" text-anchor="middle" font-size="13" fill="#1c1a17">badge</text>
+<text x="295" y="103" text-anchor="middle" font-size="12" fill="#1c1a17">1 due</text>
+<path d="M295 220V120" fill="none" stroke="#9c7420" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#a)"/>
+<rect x="110" y="222" width="140" height="40" rx="4" fill="none" stroke="#9c7420" stroke-width="1.5"/>
+<text x="180" y="247" text-anchor="middle" font-size="13" fill="#1c1a17">library</text>
+<path d="M110 242H65V220M250 242H295V220" fill="none" stroke="#9c7420" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="180" y="290" text-anchor="middle" font-size="12" fill="#6b665c">dashed: asked before the renewal</text>
+<rect x="395" y="60" width="100" height="56" rx="4" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5"/>
+<text x="445" y="83" text-anchor="middle" font-size="13" fill="#1c1a17">list</text>
+<text x="445" y="103" text-anchor="middle" font-size="12" fill="#1c1a17">19 May</text>
+<rect x="510" y="60" width="100" height="56" rx="4" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5"/>
+<text x="560" y="83" text-anchor="middle" font-size="13" fill="#1c1a17">details</text>
+<text x="560" y="103" text-anchor="middle" font-size="12" fill="#1c1a17">19 May</text>
+<rect x="625" y="60" width="100" height="56" rx="4" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5"/>
+<text x="675" y="83" text-anchor="middle" font-size="13" fill="#1c1a17">badge</text>
+<text x="675" y="103" text-anchor="middle" font-size="12" fill="#1c1a17">0 due</text>
+<rect x="480" y="150" width="160" height="44" rx="4" fill="#e7cf94" stroke="#9c7420" stroke-width="1.5"/>
+<text x="560" y="169" text-anchor="middle" font-size="13" fill="#1c1a17">shelf</text>
+<text x="560" y="185" text-anchor="middle" font-size="11" fill="#1c1a17">b7: 19 May</text>
+<path d="M500 150L452 120" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M560 150V120" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M620 150L668 120" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="490" y="222" width="140" height="40" rx="4" fill="none" stroke="#9c7420" stroke-width="1.5"/>
+<text x="560" y="247" text-anchor="middle" font-size="13" fill="#1c1a17">library</text>
+<path d="M560 222V198" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="560" y="290" text-anchor="middle" font-size="12" fill="#6b665c">a new screen adds one arrow</text>
+</svg>

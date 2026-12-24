@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="290" viewBox="0 0 740 290" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#9c7420" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="290" fill="#f7f4ec"/>
+<text x="92" y="59" text-anchor="end" font-size="13" fill="#1c1a17">member</text>
+<text x="176" y="59" text-anchor="end" font-size="12" fill="#6b665c">61 ms</text>
+<rect x="186" y="44" width="34.16" height="20" rx="3" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5"/>
+<text x="92" y="91" text-anchor="end" font-size="13" fill="#1c1a17">bookings</text>
+<text x="176" y="91" text-anchor="end" font-size="12" fill="#6b665c">103 ms</text>
+<rect x="186" y="76" width="57.68" height="20" rx="3" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5"/>
+<text x="92" y="123" text-anchor="end" font-size="13" fill="#1c1a17">films</text>
+<text x="176" y="123" text-anchor="end" font-size="12" fill="#6b665c">74 ms</text>
+<rect x="186" y="108" width="41.44" height="20" rx="3" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5"/>
+<text x="92" y="155" text-anchor="end" font-size="13" fill="#1c1a17">offers</text>
+<text x="176" y="155" text-anchor="end" font-size="12" fill="#6b665c">?</text>
+<rect x="186" y="140" width="504" height="20" rx="3" fill="none" stroke="#9c7420" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="680" y="155" text-anchor="end" font-size="12" fill="#6b665c">still running</text>
+<text x="92" y="187" text-anchor="end" font-size="13" fill="#1c1a17">news</text>
+<text x="176" y="187" text-anchor="end" font-size="12" fill="#6b665c">48 ms</text>
+<rect x="186" y="172" width="26.88" height="20" rx="3" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5"/>
+<text x="92" y="219" text-anchor="end" font-size="13" fill="#1c1a17">cafe</text>
+<text x="176" y="219" text-anchor="end" font-size="12" fill="#6b665c">88 ms</text>
+<rect x="186" y="204" width="49.28" height="20" rx="3" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5"/>
+<path d="M270 26V250" fill="none" stroke="#1c1a17" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="278" y="32" text-anchor="start" font-size="12" fill="#1c1a17">150 ms: the answer leaves</text>
+<text x="278" y="246" text-anchor="start" font-size="12" fill="#1c1a17">"offers": late</text>
+<path d="M186 262H690" fill="none" stroke="#8a8478" stroke-width="1"/>
+<path d="M186 258V266" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="186" y="281" text-anchor="middle" font-size="11" fill="#6b665c">0</text>
+<path d="M354 258V266" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="354" y="281" text-anchor="middle" font-size="11" fill="#6b665c">300</text>
+<path d="M522 258V266" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="522" y="281" text-anchor="middle" font-size="11" fill="#6b665c">600</text>
+<path d="M690 258V266" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="690" y="281" text-anchor="middle" font-size="11" fill="#6b665c">900</text>
+</svg>

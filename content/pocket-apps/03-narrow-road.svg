@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="300" viewBox="0 0 740 300" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#9c7420" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="300" fill="#f7f4ec"/>
+<path d="M70 252H598" fill="none" stroke="#8a8478" stroke-width="1"/>
+<path d="M66 252H598" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<text x="60" y="256" text-anchor="end" font-size="11" fill="#6b665c">0 s</text>
+<path d="M66 202.0H598" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<text x="60" y="206" text-anchor="end" font-size="11" fill="#6b665c">0.5 s</text>
+<path d="M66 152H598" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<text x="60" y="156" text-anchor="end" font-size="11" fill="#6b665c">1 s</text>
+<path d="M66 102.0H598" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<text x="60" y="106" text-anchor="end" font-size="11" fill="#6b665c">1.5 s</text>
+<path d="M66 52H598" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<text x="60" y="56" text-anchor="end" font-size="11" fill="#6b665c">2 s</text>
+<text x="70" y="270" text-anchor="middle" font-size="11" fill="#6b665c">0</text>
+<text x="136" y="270" text-anchor="middle" font-size="11" fill="#6b665c">2</text>
+<text x="202" y="270" text-anchor="middle" font-size="11" fill="#6b665c">4</text>
+<text x="268" y="270" text-anchor="middle" font-size="11" fill="#6b665c">6</text>
+<text x="334" y="270" text-anchor="middle" font-size="11" fill="#6b665c">8</text>
+<text x="400" y="270" text-anchor="middle" font-size="11" fill="#6b665c">10</text>
+<text x="466" y="270" text-anchor="middle" font-size="11" fill="#6b665c">12</text>
+<text x="532" y="270" text-anchor="middle" font-size="11" fill="#6b665c">14</text>
+<text x="598" y="270" text-anchor="middle" font-size="11" fill="#6b665c">16</text>
+<text x="334" y="290" text-anchor="middle" font-size="12" fill="#6b665c">posters already loading when the film is tapped</text>
+<path d="M70 240L103 228L136 216L169 204L202 192L235 180L268 168L301 156L334 144L367 132L400 120L433 108L466 96L499 84L532 72L565 60L598 48" fill="none" stroke="#9c7420" stroke-width="2.5"/>
+<path d="M70 240L103 228L136 216L169 216L202 216L235 216L268 216L301 216L334 216L367 216L400 216L433 216L466 216L499 216L532 216L565 216L598 216" fill="none" stroke="#9c7420" stroke-width="2" stroke-dasharray="7 4"/>
+<path d="M70 240H598" fill="none" stroke="#1c1a17" stroke-width="2"/>
+<text x="606" y="52" text-anchor="start" font-size="12" fill="#1c1a17">equal shares</text>
+<text x="606" y="216" text-anchor="start" font-size="12" fill="#1c1a17">two at once</text>
+<text x="606" y="246" text-anchor="start" font-size="12" fill="#1c1a17">urgent first</text>
+</svg>

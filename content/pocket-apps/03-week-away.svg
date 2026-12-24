@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="330" viewBox="0 0 740 330" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#9c7420" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="330" fill="#f7f4ec"/>
+<text x="120" y="30" text-anchor="middle" font-size="13" fill="#1c1a17">Monday</text>
+<text x="350" y="30" text-anchor="middle" font-size="13" fill="#1c1a17">a week later</text>
+<text x="580" y="30" text-anchor="middle" font-size="13" fill="#1c1a17">after one more page</text>
+<rect x="60" y="203" width="120" height="84" rx="3" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5"/>
+<text x="188" y="211" text-anchor="start" font-size="12" fill="#6b665c">40</text>
+<text x="188" y="286.8" text-anchor="start" font-size="12" fill="#6b665c">21</text>
+<text x="120" y="245" text-anchor="middle" font-size="12" fill="#1c1a17">20 posts</text>
+<rect x="290" y="56" width="120" height="84" rx="3" fill="#e7cf94" stroke="#9c7420" stroke-width="1.5"/>
+<text x="418" y="64" text-anchor="start" font-size="12" fill="#6b665c">75</text>
+<text x="418" y="139.8" text-anchor="start" font-size="12" fill="#6b665c">56</text>
+<text x="350" y="98" text-anchor="middle" font-size="12" fill="#1c1a17">new page</text>
+<rect x="290" y="141" width="120" height="60.8" rx="3" fill="none" stroke="#8a8478" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="350" y="172.4" text-anchor="middle" font-size="12" fill="#6b665c">15 missing</text>
+<rect x="290" y="203" width="120" height="84" rx="3" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5"/>
+<text x="418" y="211" text-anchor="start" font-size="12" fill="#6b665c">40</text>
+<text x="418" y="286.8" text-anchor="start" font-size="12" fill="#6b665c">21</text>
+<text x="350" y="245" text-anchor="middle" font-size="12" fill="#1c1a17">20 posts</text>
+<rect x="520" y="56" width="120" height="231" rx="3" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5"/>
+<text x="648" y="64" text-anchor="start" font-size="12" fill="#6b665c">75</text>
+<text x="648" y="286.8" text-anchor="start" font-size="12" fill="#6b665c">21</text>
+<text x="580" y="169.4" text-anchor="middle" font-size="12" fill="#1c1a17">55 posts</text>
+<path d="M120 293V307" fill="none" stroke="#8a8478" stroke-width="1.5" stroke-dasharray="3 3"/>
+<text x="120" y="321" text-anchor="middle" font-size="11" fill="#6b665c">open below</text>
+<path d="M350 293V307" fill="none" stroke="#8a8478" stroke-width="1.5" stroke-dasharray="3 3"/>
+<text x="350" y="321" text-anchor="middle" font-size="11" fill="#6b665c">open below</text>
+<path d="M580 293V307" fill="none" stroke="#8a8478" stroke-width="1.5" stroke-dasharray="3 3"/>
+<text x="580" y="321" text-anchor="middle" font-size="11" fill="#6b665c">open below</text>
+</svg>

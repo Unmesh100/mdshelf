@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="300" viewBox="0 0 740 300" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#0f5c73" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="300" fill="#f7f4ec"/>
+<text x="370" y="28" fill="#1c1a17" font-size="14" text-anchor="middle">index on (shop, status, due_date)</text>
+<rect x="28" y="90" width="57" height="72" rx="0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="56.5" y="110" fill="#1c1a17" font-size="12" text-anchor="middle">S06</text>
+<text x="56.5" y="130" fill="#6b665c" font-size="12" text-anchor="middle">open</text>
+<text x="56.5" y="150" fill="#1c1a17" font-size="12" text-anchor="middle">04-27</text>
+<rect x="85" y="90" width="57" height="72" rx="0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="113.5" y="110" fill="#1c1a17" font-size="12" text-anchor="middle">S07</text>
+<text x="113.5" y="130" fill="#6b665c" font-size="12" text-anchor="middle">closed</text>
+<text x="113.5" y="150" fill="#1c1a17" font-size="12" text-anchor="middle">03-01</text>
+<rect x="142" y="90" width="57" height="72" rx="0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="170.5" y="110" fill="#1c1a17" font-size="12" text-anchor="middle">S07</text>
+<text x="170.5" y="130" fill="#6b665c" font-size="12" text-anchor="middle">closed</text>
+<text x="170.5" y="150" fill="#1c1a17" font-size="12" text-anchor="middle">03-01</text>
+<rect x="199" y="90" width="57" height="72" rx="0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="227.5" y="130" fill="#6b665c" font-size="13" text-anchor="middle">...</text>
+<rect x="256" y="90" width="57" height="72" rx="0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="284.5" y="110" fill="#1c1a17" font-size="12" text-anchor="middle">S07</text>
+<text x="284.5" y="130" fill="#6b665c" font-size="12" text-anchor="middle">closed</text>
+<text x="284.5" y="150" fill="#1c1a17" font-size="12" text-anchor="middle">04-29</text>
+<rect x="313" y="90" width="57" height="72" rx="0" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.2"/>
+<text x="341.5" y="110" fill="#1c1a17" font-size="12" text-anchor="middle">S07</text>
+<text x="341.5" y="130" fill="#1c1a17" font-size="12" text-anchor="middle">open</text>
+<text x="341.5" y="150" fill="#1c1a17" font-size="12" text-anchor="middle">03-01</text>
+<rect x="370" y="90" width="57" height="72" rx="0" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.2"/>
+<text x="398.5" y="110" fill="#1c1a17" font-size="12" text-anchor="middle">S07</text>
+<text x="398.5" y="130" fill="#1c1a17" font-size="12" text-anchor="middle">open</text>
+<text x="398.5" y="150" fill="#1c1a17" font-size="12" text-anchor="middle">03-01</text>
+<rect x="427" y="90" width="57" height="72" rx="0" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.2"/>
+<text x="455.5" y="130" fill="#6b665c" font-size="13" text-anchor="middle">...</text>
+<rect x="484" y="90" width="57" height="72" rx="0" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.2"/>
+<text x="512.5" y="110" fill="#1c1a17" font-size="12" text-anchor="middle">S07</text>
+<text x="512.5" y="130" fill="#1c1a17" font-size="12" text-anchor="middle">open</text>
+<text x="512.5" y="150" fill="#1c1a17" font-size="12" text-anchor="middle">03-09</text>
+<rect x="541" y="90" width="57" height="72" rx="0" fill="none" stroke="#0f5c73" stroke-width="1.2"/>
+<text x="569.5" y="110" fill="#1c1a17" font-size="12" text-anchor="middle">S07</text>
+<text x="569.5" y="130" fill="#1c1a17" font-size="12" text-anchor="middle">open</text>
+<text x="569.5" y="150" fill="#1c1a17" font-size="12" text-anchor="middle">03-10</text>
+<rect x="598" y="90" width="57" height="72" rx="0" fill="none" stroke="#0f5c73" stroke-width="1.2"/>
+<text x="626.5" y="130" fill="#6b665c" font-size="13" text-anchor="middle">...</text>
+<rect x="655" y="90" width="57" height="72" rx="0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="683.5" y="110" fill="#1c1a17" font-size="12" text-anchor="middle">S08</text>
+<text x="683.5" y="130" fill="#6b665c" font-size="12" text-anchor="middle">closed</text>
+<text x="683.5" y="150" fill="#1c1a17" font-size="12" text-anchor="middle">03-01</text>
+<path d="M313 82v-8H655v8" fill="none" stroke="#0f5c73" stroke-width="1.6"/>
+<text x="484" y="64" fill="#0f5c73" font-size="12" text-anchor="middle">shop = S07 and status = open: one run</text>
+<path d="M313 172v8H541v-8" fill="none" stroke="#1c1a17" stroke-width="1.6"/>
+<text x="327" y="198" fill="#1c1a17" font-size="12" text-anchor="start">20 entries read, already in order</text>
+<path d="M545 220H655" fill="none" stroke="#8a8478" stroke-width="1.4" stroke-dasharray="4 3" marker-end="url(#a)"/>
+<text x="598" y="240" fill="#6b665c" font-size="12" text-anchor="middle">never looked at</text>
+<path d="M313 220V176" fill="none" stroke="#0f5c73" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="313" y="240" fill="#0f5c73" font-size="12" text-anchor="middle">one jump to here</text>
+<text x="370" y="280" fill="#6b665c" font-size="12" text-anchor="middle">no sort, and no closed repair is read</text>
+</svg>
