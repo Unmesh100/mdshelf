@@ -1,0 +1,11 @@
+[
+  {
+    "slug": "handbook",
+    "folder": "handbook",
+    "title": "The Handbook",
+    "short": "Handbook",
+    "description": "A short sample book that shows how to add chapters, what the markdown can do, and how a worked example reads.",
+    "accent": "#1d5a46",
+    "motif": "network"
+  }
+]

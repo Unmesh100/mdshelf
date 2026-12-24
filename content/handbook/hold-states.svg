@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="260" viewBox="0 0 720 260" font-family="ui-monospace, Menlo, monospace" font-size="15" text-anchor="middle">
+  <rect width="720" height="260" fill="#f7f4ec"/>
+  <g fill="none" stroke="#1d5a46" stroke-width="1.5">
+    <rect x="40" y="105" width="130" height="50" rx="25"/>
+    <rect x="300" y="105" width="130" height="50" rx="25"/>
+    <rect x="550" y="40" width="130" height="50" rx="25"/>
+    <rect x="550" y="170" width="130" height="50" rx="25"/>
+    <path d="M170 130h126M286 122l12 8-12 8"/>
+    <path d="M430 122L546 72M532 69l15 3-9 12"/>
+    <path d="M430 138l116 50M538 176l9 12-15 3"/>
+  </g>
+  <g fill="#1c1a17">
+    <text x="105" y="135">waiting</text>
+    <text x="365" y="135">ready</text>
+    <text x="615" y="70">collected</text>
+    <text x="615" y="200">expired</text>
+  </g>
+  <g fill="#6b665c" font-size="12">
+    <text x="235" y="118">copy returned</text>
+    <text x="470" y="78">picked up</text>
+    <text x="470" y="188">3 days pass</text>
+  </g>
+</svg>
