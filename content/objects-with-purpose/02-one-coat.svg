@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="330" viewBox="0 0 740 330" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#bf4f1f" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="330" fill="#f7f4ec"/>
+<rect x="20" y="28" width="216" height="122" rx="6" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.4"/>
+<text x="32" y="50" fill="#1c1a17" font-size="13" text-anchor="start" font-weight="bold" xml:space="preserve">hire desk</text>
+<text x="32" y="74" fill="#bf4f1f" font-size="12" text-anchor="start" xml:space="preserve">C-101 in the Captain</text>
+<text x="32" y="94" fill="#1c1a17" font-size="12" text-anchor="start" xml:space="preserve">Marle Players</text>
+<text x="32" y="114" fill="#1c1a17" font-size="12" text-anchor="start" xml:space="preserve">days 60 to 64</text>
+<rect x="504" y="28" width="216" height="122" rx="6" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.4"/>
+<text x="516" y="50" fill="#1c1a17" font-size="13" text-anchor="start" font-weight="bold" xml:space="preserve">wardrobe</text>
+<text x="516" y="74" fill="#bf4f1f" font-size="12" text-anchor="start" xml:space="preserve">C-101</text>
+<text x="516" y="94" fill="#1c1a17" font-size="12" text-anchor="start" xml:space="preserve">torn sleeve, day 63 on</text>
+<text x="516" y="114" fill="#1c1a17" font-size="12" text-anchor="start" xml:space="preserve">cleaning, days 65 to 66</text>
+<rect x="262" y="190" width="216" height="122" rx="6" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.4"/>
+<text x="274" y="212" fill="#1c1a17" font-size="13" text-anchor="start" font-weight="bold" xml:space="preserve">insurer&#x27;s list</text>
+<text x="274" y="236" fill="#bf4f1f" font-size="12" text-anchor="start" xml:space="preserve">C-101</text>
+<text x="274" y="256" fill="#1c1a17" font-size="12" text-anchor="start" xml:space="preserve">worth 420.00</text>
+<text x="274" y="276" fill="#1c1a17" font-size="12" text-anchor="start" xml:space="preserve">photograph of 2024</text>
+<rect x="310" y="58" width="120" height="72" rx="10" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.8"/>
+<text x="370" y="88" fill="#1c1a17" font-size="13" text-anchor="middle" xml:space="preserve">one coat</text>
+<text x="370" y="112" fill="#bf4f1f" font-size="15" text-anchor="middle" font-weight="bold" xml:space="preserve">C-101</text>
+<path d="M308 94H240" fill="none" stroke="#bf4f1f" stroke-width="1.5"/>
+<path d="M432 94H500" fill="none" stroke="#bf4f1f" stroke-width="1.5"/>
+<path d="M370 132V188" fill="none" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="128" y="176" fill="#6b665c" font-size="12" text-anchor="middle" xml:space="preserve">Rosalind writes here</text>
+<text x="612" y="176" fill="#6b665c" font-size="12" text-anchor="middle" xml:space="preserve">Kit writes here</text>
+<text x="24" y="290" fill="#bf4f1f" font-size="12" text-anchor="start" xml:space="preserve">nobody writes on</text>
+<text x="24" y="307" fill="#bf4f1f" font-size="12" text-anchor="start" xml:space="preserve">two cards</text>
+</svg>

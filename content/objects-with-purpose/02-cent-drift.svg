@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="340" viewBox="0 0 740 340" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#bf4f1f" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="340" fill="#f7f4ec"/>
+<path d="M80 280H640" fill="none" stroke="#d9d3c5" stroke-width="1"/>
+<text x="70" y="284" fill="#6b665c" font-size="12" text-anchor="end" xml:space="preserve">0%</text>
+<path d="M80 246H640" fill="none" stroke="#d9d3c5" stroke-width="1"/>
+<text x="70" y="250" fill="#6b665c" font-size="12" text-anchor="end" xml:space="preserve">10%</text>
+<path d="M80 212H640" fill="none" stroke="#d9d3c5" stroke-width="1"/>
+<text x="70" y="216" fill="#6b665c" font-size="12" text-anchor="end" xml:space="preserve">20%</text>
+<path d="M80 178H640" fill="none" stroke="#d9d3c5" stroke-width="1"/>
+<text x="70" y="182" fill="#6b665c" font-size="12" text-anchor="end" xml:space="preserve">30%</text>
+<path d="M80 144H640" fill="none" stroke="#d9d3c5" stroke-width="1"/>
+<text x="70" y="148" fill="#6b665c" font-size="12" text-anchor="end" xml:space="preserve">40%</text>
+<path d="M80 110H640" fill="none" stroke="#d9d3c5" stroke-width="1"/>
+<text x="70" y="114" fill="#6b665c" font-size="12" text-anchor="end" xml:space="preserve">50%</text>
+<path d="M80 76H640" fill="none" stroke="#d9d3c5" stroke-width="1"/>
+<text x="70" y="80" fill="#6b665c" font-size="12" text-anchor="end" xml:space="preserve">60%</text>
+<path d="M80 42H640" fill="none" stroke="#d9d3c5" stroke-width="1"/>
+<text x="70" y="46" fill="#6b665c" font-size="12" text-anchor="end" xml:space="preserve">70%</text>
+<text x="80" y="300" fill="#6b665c" font-size="12" text-anchor="middle" xml:space="preserve">1</text>
+<text x="130" y="300" fill="#6b665c" font-size="12" text-anchor="middle" xml:space="preserve">2</text>
+<text x="180" y="300" fill="#6b665c" font-size="12" text-anchor="middle" xml:space="preserve">3</text>
+<text x="230" y="300" fill="#6b665c" font-size="12" text-anchor="middle" xml:space="preserve">4</text>
+<text x="280" y="300" fill="#6b665c" font-size="12" text-anchor="middle" xml:space="preserve">5</text>
+<text x="330" y="300" fill="#6b665c" font-size="12" text-anchor="middle" xml:space="preserve">6</text>
+<text x="380" y="300" fill="#6b665c" font-size="12" text-anchor="middle" xml:space="preserve">7</text>
+<text x="430" y="300" fill="#6b665c" font-size="12" text-anchor="middle" xml:space="preserve">8</text>
+<text x="480" y="300" fill="#6b665c" font-size="12" text-anchor="middle" xml:space="preserve">9</text>
+<text x="530" y="300" fill="#6b665c" font-size="12" text-anchor="middle" xml:space="preserve">10</text>
+<text x="580" y="300" fill="#6b665c" font-size="12" text-anchor="middle" xml:space="preserve">11</text>
+<text x="630" y="300" fill="#6b665c" font-size="12" text-anchor="middle" xml:space="preserve">12</text>
+<text x="360" y="326" fill="#6b665c" font-size="12" text-anchor="middle" xml:space="preserve">lines on the invoice</text>
+<text x="24" y="26" fill="#6b665c" font-size="12" text-anchor="start" xml:space="preserve">invoices on which the page and the books differ by a cent or more</text>
+<path d="M80 280.0L130 195.1L180 166.0L230 144.5L280 127.1L330 113.9L380 101.2L430 91.1L480 82.9L530 76.8L580 70.6L630 63.8" fill="none" stroke="#bf4f1f" stroke-width="2.2"/>
+<circle cx="80" cy="280" r="3" fill="#bf4f1f" stroke="#bf4f1f" stroke-width="1.5"/>
+<circle cx="130" cy="195.102" r="3" fill="#bf4f1f" stroke="#bf4f1f" stroke-width="1.5"/>
+<circle cx="180" cy="166.049" r="3" fill="#bf4f1f" stroke="#bf4f1f" stroke-width="1.5"/>
+<circle cx="230" cy="144.459" r="3" fill="#bf4f1f" stroke="#bf4f1f" stroke-width="1.5"/>
+<circle cx="280" cy="127.068" r="3" fill="#bf4f1f" stroke="#bf4f1f" stroke-width="1.5"/>
+<circle cx="330" cy="113.859" r="3" fill="#bf4f1f" stroke="#bf4f1f" stroke-width="1.5"/>
+<circle cx="380" cy="101.177" r="3" fill="#bf4f1f" stroke="#bf4f1f" stroke-width="1.5"/>
+<circle cx="430" cy="91.13" r="3" fill="#bf4f1f" stroke="#bf4f1f" stroke-width="1.5"/>
+<circle cx="480" cy="82.851" r="3" fill="#bf4f1f" stroke="#bf4f1f" stroke-width="1.5"/>
+<circle cx="530" cy="76.799" r="3" fill="#bf4f1f" stroke="#bf4f1f" stroke-width="1.5"/>
+<circle cx="580" cy="70.56" r="3" fill="#bf4f1f" stroke="#bf4f1f" stroke-width="1.5"/>
+<circle cx="630" cy="63.794" r="3" fill="#bf4f1f" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="646" y="65.794" fill="#bf4f1f" font-size="12" text-anchor="start" xml:space="preserve">tax 5%</text>
+<path d="M80 280.0L130 199.4L180 170.9L230 147.4L280 132.4L330 116.9L380 106.8L430 97.7L480 87.6L530 83.4L580 78.1L630 72.1" fill="none" stroke="#1c1a17" stroke-width="1.6"/>
+<circle cx="80" cy="280" r="3" fill="#1c1a17" stroke="#1c1a17" stroke-width="1.5"/>
+<circle cx="130" cy="199.437" r="3" fill="#1c1a17" stroke="#1c1a17" stroke-width="1.5"/>
+<circle cx="180" cy="170.877" r="3" fill="#1c1a17" stroke="#1c1a17" stroke-width="1.5"/>
+<circle cx="230" cy="147.417" r="3" fill="#1c1a17" stroke="#1c1a17" stroke-width="1.5"/>
+<circle cx="280" cy="132.355" r="3" fill="#1c1a17" stroke="#1c1a17" stroke-width="1.5"/>
+<circle cx="330" cy="116.919" r="3" fill="#1c1a17" stroke="#1c1a17" stroke-width="1.5"/>
+<circle cx="380" cy="106.838" r="3" fill="#1c1a17" stroke="#1c1a17" stroke-width="1.5"/>
+<circle cx="430" cy="97.726" r="3" fill="#1c1a17" stroke="#1c1a17" stroke-width="1.5"/>
+<circle cx="480" cy="87.577" r="3" fill="#1c1a17" stroke="#1c1a17" stroke-width="1.5"/>
+<circle cx="530" cy="83.378" r="3" fill="#1c1a17" stroke="#1c1a17" stroke-width="1.5"/>
+<circle cx="580" cy="78.125" r="3" fill="#1c1a17" stroke="#1c1a17" stroke-width="1.5"/>
+<circle cx="630" cy="72.124" r="3" fill="#1c1a17" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="646" y="86.124" fill="#1c1a17" font-size="12" text-anchor="start" xml:space="preserve">tax 20%</text>
+<path d="M180 180.6V215.4" fill="none" stroke="#8a8478" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="174" y="233" fill="#6b665c" font-size="12" text-anchor="start" xml:space="preserve">three lines, as in the workshop: one invoice in three</text>
+</svg>

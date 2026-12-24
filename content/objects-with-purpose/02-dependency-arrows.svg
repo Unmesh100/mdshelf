@@ -30,7 +30,7 @@
   <rect x="580" y="236" width="150" height="40" rx="6" fill="none" stroke="#bf4f1f" stroke-width="1.5"/>
   <text x="655.0" y="261" fill="#1c1a17" font-size="12">LedgerServiceStore</text>
   <path d="M655.0 234L625 144" fill="none" stroke="#8a8478" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#m)"/>
-  <text x="690" y="200" fill="#8a8478" font-size="12" text-anchor="end">implements</text>
+  <text x="290" y="206" fill="#8a8478" font-size="12" text-anchor="start">implements</text>
   <text x="510" y="306" fill="#bf4f1f" font-size="12">the technology depends on the rule,</text>
   <text x="510" y="324" fill="#bf4f1f" font-size="12">through an interface the rule owns</text>
 </svg>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="430" viewBox="0 0 740 430" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#bf4f1f" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="430" fill="#f7f4ec"/>
+<text x="24" y="28" fill="#1c1a17" font-size="13" text-anchor="start" font-weight="bold" xml:space="preserve">two calls: last(), then add()</text>
+<text x="24" y="71" fill="#6b665c" font-size="12" text-anchor="start" xml:space="preserve">clerk A</text>
+<path d="M110 66H716" fill="none" stroke="#d9d3c5" stroke-width="1.2"/>
+<text x="24" y="121" fill="#6b665c" font-size="12" text-anchor="start" xml:space="preserve">clerk B</text>
+<path d="M110 116H716" fill="none" stroke="#d9d3c5" stroke-width="1.2"/>
+<text x="24" y="171" fill="#6b665c" font-size="12" text-anchor="start" xml:space="preserve">the book</text>
+<path d="M110 166H716" fill="none" stroke="#d9d3c5" stroke-width="1.2"/>
+<rect x="124" y="50" width="96" height="32" rx="6" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="172" y="70.2" fill="#1c1a17" font-size="12" text-anchor="middle" xml:space="preserve">last: 691</text>
+<rect x="196" y="100" width="96" height="32" rx="6" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="244" y="120.2" fill="#1c1a17" font-size="12" text-anchor="middle" xml:space="preserve">last: 691</text>
+<rect x="310" y="50" width="116" height="32" rx="6" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="368" y="70.2" fill="#1c1a17" font-size="12" text-anchor="middle" xml:space="preserve">add 692</text>
+<rect x="446" y="100" width="110" height="32" rx="6" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="501" y="120.2" fill="#1c1a17" font-size="12" text-anchor="middle" xml:space="preserve">add 692</text>
+<rect x="330" y="150" width="100" height="32" rx="6" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.5"/>
+<text x="380" y="170.2" fill="#1c1a17" font-size="12" text-anchor="middle" xml:space="preserve">692 kept</text>
+<rect x="560" y="150" width="156" height="32" rx="6" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="638" y="170.2" fill="#1c1a17" font-size="12" text-anchor="middle" xml:space="preserve">AlreadyIssued</text>
+<path d="M374 82L380 146" fill="none" stroke="#bf4f1f" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M540 134L580 148" fill="none" stroke="#bf4f1f" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M220 66H306" fill="none" stroke="#8a8478" stroke-width="1.2" stroke-dasharray="3 3"/>
+<path d="M292 116H442" fill="none" stroke="#8a8478" stroke-width="1.2" stroke-dasharray="3 3"/>
+<text x="262" y="44" fill="#bf4f1f" font-size="11" text-anchor="middle" xml:space="preserve">anything can happen here</text>
+<path d="M24 210H716" fill="none" stroke="#8a8478" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="24" y="240" fill="#1c1a17" font-size="13" text-anchor="start" font-weight="bold" xml:space="preserve">one call: issue_next()</text>
+<text x="24" y="283" fill="#6b665c" font-size="12" text-anchor="start" xml:space="preserve">clerk A</text>
+<path d="M110 278H716" fill="none" stroke="#d9d3c5" stroke-width="1.2"/>
+<text x="24" y="333" fill="#6b665c" font-size="12" text-anchor="start" xml:space="preserve">clerk B</text>
+<path d="M110 328H716" fill="none" stroke="#d9d3c5" stroke-width="1.2"/>
+<text x="24" y="383" fill="#6b665c" font-size="12" text-anchor="start" xml:space="preserve">the book</text>
+<path d="M110 378H716" fill="none" stroke="#d9d3c5" stroke-width="1.2"/>
+<rect x="124" y="262" width="286" height="32" rx="6" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="267" y="282.2" fill="#1c1a17" font-size="12" text-anchor="middle" xml:space="preserve">issue_next</text>
+<rect x="196" y="312" width="402" height="32" rx="6" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="397" y="332.2" fill="#1c1a17" font-size="12" text-anchor="middle" xml:space="preserve">issue_next      waits, then has its turn</text>
+<rect x="140" y="362" width="266" height="32" rx="6" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.5"/>
+<text x="273" y="382.2" fill="#1c1a17" font-size="12" text-anchor="middle" xml:space="preserve">lock: 691, make 692, keep it</text>
+<rect x="424" y="362" width="266" height="32" rx="6" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.5"/>
+<text x="557" y="382.2" fill="#1c1a17" font-size="12" text-anchor="middle" xml:space="preserve">lock: 692, make 693, keep it</text>
+<path d="M160 294V358" fill="none" stroke="#bf4f1f" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M440 344V358" fill="none" stroke="#bf4f1f" stroke-width="1.4" marker-end="url(#a)"/>
+<text x="716" y="418" fill="#6b665c" font-size="12" text-anchor="end" xml:space="preserve">time</text>
+<path d="M620 414H680" fill="none" stroke="#8a8478" stroke-width="1.2" marker-end="url(#m)"/>
+</svg>

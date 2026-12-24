@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="304" viewBox="0 0 740 304" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#bf4f1f" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="304" fill="#f7f4ec"/>
+<text x="330" y="36" fill="#6b665c" font-size="12" text-anchor="middle" xml:space="preserve">tax rules</text>
+<text x="418" y="36" fill="#6b665c" font-size="12" text-anchor="middle" xml:space="preserve">the page</text>
+<text x="506" y="36" fill="#6b665c" font-size="12" text-anchor="middle" xml:space="preserve">the port</text>
+<text x="594" y="36" fill="#6b665c" font-size="12" text-anchor="middle" xml:space="preserve">stores</text>
+<text x="682" y="36" fill="#6b665c" font-size="12" text-anchor="middle" xml:space="preserve">root</text>
+<rect x="20" y="52" width="700" height="40" rx="6" fill="#fbf8f2" stroke="#d9d3c5" stroke-width="1"/>
+<text x="32" y="77" fill="#1c1a17" font-size="13" text-anchor="start" xml:space="preserve">two: a rate for each job</text>
+<circle cx="330" cy="72" r="9" fill="#bf4f1f" stroke="#bf4f1f" stroke-width="1.5"/>
+<circle cx="418" cy="72" r="9" fill="#bf4f1f" stroke="#bf4f1f" stroke-width="1.5"/>
+<circle cx="506" cy="72" r="1.6" fill="#8a8478" stroke="#8a8478" stroke-width="1"/>
+<circle cx="594" cy="72" r="1.6" fill="#8a8478" stroke="#8a8478" stroke-width="1"/>
+<circle cx="682" cy="72" r="1.6" fill="#8a8478" stroke="#8a8478" stroke-width="1"/>
+<rect x="20" y="100" width="700" height="40" rx="6" fill="#fbf8f2" stroke="#d9d3c5" stroke-width="1"/>
+<text x="32" y="125" fill="#1c1a17" font-size="13" text-anchor="start" xml:space="preserve">three: a reprint</text>
+<circle cx="330" cy="120" r="9" fill="#bf4f1f" stroke="#bf4f1f" stroke-width="1.5"/>
+<circle cx="418" cy="120" r="9" fill="#bf4f1f" stroke="#bf4f1f" stroke-width="1.5"/>
+<circle cx="506" cy="120" r="9" fill="#bf4f1f" stroke="#bf4f1f" stroke-width="1.5"/>
+<circle cx="594" cy="120" r="9" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="2.4"/>
+<circle cx="682" cy="120" r="9" fill="#bf4f1f" stroke="#bf4f1f" stroke-width="1.5"/>
+<rect x="20" y="148" width="700" height="40" rx="6" fill="#fbf8f2" stroke="#d9d3c5" stroke-width="1"/>
+<text x="32" y="173" fill="#1c1a17" font-size="13" text-anchor="start" xml:space="preserve">four: numbers</text>
+<circle cx="330" cy="168" r="1.6" fill="#8a8478" stroke="#8a8478" stroke-width="1"/>
+<circle cx="418" cy="168" r="1.6" fill="#8a8478" stroke="#8a8478" stroke-width="1"/>
+<circle cx="506" cy="168" r="9" fill="#bf4f1f" stroke="#bf4f1f" stroke-width="1.5"/>
+<circle cx="594" cy="168" r="9" fill="#bf4f1f" stroke="#bf4f1f" stroke-width="1.5"/>
+<circle cx="682" cy="168" r="1.6" fill="#8a8478" stroke="#8a8478" stroke-width="1"/>
+<rect x="20" y="196" width="700" height="40" rx="6" fill="#fbf8f2" stroke="#d9d3c5" stroke-width="1"/>
+<text x="32" y="221" fill="#1c1a17" font-size="13" text-anchor="start" xml:space="preserve">five: moving house</text>
+<circle cx="330" cy="216" r="1.6" fill="#8a8478" stroke="#8a8478" stroke-width="1"/>
+<circle cx="418" cy="216" r="1.6" fill="#8a8478" stroke="#8a8478" stroke-width="1"/>
+<circle cx="506" cy="216" r="9" fill="#bf4f1f" stroke="#bf4f1f" stroke-width="1.5"/>
+<circle cx="594" cy="216" r="9" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="2.4"/>
+<circle cx="682" cy="216" r="9" fill="#bf4f1f" stroke="#bf4f1f" stroke-width="1.5"/>
+<circle cx="220" cy="268" r="7" fill="#bf4f1f" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="234" y="272" fill="#6b665c" font-size="12" text-anchor="start" xml:space="preserve">existing code edited</text>
+<circle cx="430" cy="268" r="7" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="2.4"/>
+<text x="444" y="272" fill="#6b665c" font-size="12" text-anchor="start" xml:space="preserve">new code beside the old</text>
+<text x="32" y="272" fill="#6b665c" font-size="12" text-anchor="start" xml:space="preserve">version</text>
+</svg>

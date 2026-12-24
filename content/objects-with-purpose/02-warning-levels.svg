@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="330" viewBox="0 0 740 330" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#bf4f1f" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="330" fill="#f7f4ec"/>
+<text x="24" y="24" fill="#6b665c" font-size="12" text-anchor="start" xml:space="preserve">floods announced at least 20 minutes ahead, of 5</text>
+<text x="700" y="316" fill="#6b665c" font-size="12" text-anchor="end" xml:space="preserve">needless alarms in a winter</text>
+<path d="M70 276H700" fill="none" stroke="#e4dfd3" stroke-width="1"/>
+<text x="60" y="280" fill="#6b665c" font-size="12" text-anchor="end" xml:space="preserve">0</text>
+<path d="M70 230H700" fill="none" stroke="#e4dfd3" stroke-width="1"/>
+<text x="60" y="234" fill="#6b665c" font-size="12" text-anchor="end" xml:space="preserve">1</text>
+<path d="M70 184H700" fill="none" stroke="#e4dfd3" stroke-width="1"/>
+<text x="60" y="188" fill="#6b665c" font-size="12" text-anchor="end" xml:space="preserve">2</text>
+<path d="M70 138H700" fill="none" stroke="#e4dfd3" stroke-width="1"/>
+<text x="60" y="142" fill="#6b665c" font-size="12" text-anchor="end" xml:space="preserve">3</text>
+<path d="M70 92H700" fill="none" stroke="#e4dfd3" stroke-width="1"/>
+<text x="60" y="96" fill="#6b665c" font-size="12" text-anchor="end" xml:space="preserve">4</text>
+<path d="M70 46H700" fill="none" stroke="#e4dfd3" stroke-width="1"/>
+<text x="60" y="50" fill="#6b665c" font-size="12" text-anchor="end" xml:space="preserve">5</text>
+<text x="70" y="296" fill="#6b665c" font-size="12" text-anchor="middle" xml:space="preserve">0</text>
+<text x="150" y="296" fill="#6b665c" font-size="12" text-anchor="middle" xml:space="preserve">10</text>
+<text x="230" y="296" fill="#6b665c" font-size="12" text-anchor="middle" xml:space="preserve">20</text>
+<text x="310" y="296" fill="#6b665c" font-size="12" text-anchor="middle" xml:space="preserve">30</text>
+<text x="390" y="296" fill="#6b665c" font-size="12" text-anchor="middle" xml:space="preserve">40</text>
+<text x="470" y="296" fill="#6b665c" font-size="12" text-anchor="middle" xml:space="preserve">50</text>
+<text x="550" y="296" fill="#6b665c" font-size="12" text-anchor="middle" xml:space="preserve">60</text>
+<text x="630" y="296" fill="#6b665c" font-size="12" text-anchor="middle" xml:space="preserve">70</text>
+<path d="M663.6 64.4L552.0 75.9L390.4 101.2L184.4 156.4L96.0 204.7L79.6 236.9L73.6 269.1" fill="none" stroke="#1c1a17" stroke-width="1.5"/>
+<circle cx="663.6" cy="64.4" r="3.5" fill="#1c1a17" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="672.6" y="78.4" fill="#1c1a17" font-size="12" text-anchor="start" xml:space="preserve">400</text>
+<circle cx="552" cy="75.9" r="3.5" fill="#1c1a17" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="561" y="89.9" fill="#1c1a17" font-size="12" text-anchor="start" xml:space="preserve">405</text>
+<circle cx="390.4" cy="101.2" r="3.5" fill="#1c1a17" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="399.4" y="115.2" fill="#1c1a17" font-size="12" text-anchor="start" xml:space="preserve">410</text>
+<circle cx="184.4" cy="156.4" r="3.5" fill="#1c1a17" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="193.4" y="170.4" fill="#1c1a17" font-size="12" text-anchor="start" xml:space="preserve">415</text>
+<circle cx="96" cy="204.7" r="3.5" fill="#1c1a17" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="105" y="218.7" fill="#1c1a17" font-size="12" text-anchor="start" xml:space="preserve">420</text>
+<circle cx="79.6" cy="236.9" r="3.5" fill="#1c1a17" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="88.6" y="250.9" fill="#1c1a17" font-size="12" text-anchor="start" xml:space="preserve">425</text>
+<circle cx="73.6" cy="269.1" r="3.5" fill="#1c1a17" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="82.6" y="271.1" fill="#1c1a17" font-size="12" text-anchor="start" xml:space="preserve">430</text>
+<circle cx="86.4" cy="119.6" r="6" fill="#bf4f1f" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="100.4" y="123.6" fill="#bf4f1f" font-size="12" text-anchor="start" font-weight="bold" xml:space="preserve">rising towards the edge</text>
+</svg>

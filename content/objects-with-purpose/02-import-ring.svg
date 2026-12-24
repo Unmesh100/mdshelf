@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="330" viewBox="0 0 740 330" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#bf4f1f" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="330" fill="#f7f4ec"/>
+<rect x="290" y="28" width="160" height="44" rx="6" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="370" y="54.9" fill="#1c1a17" font-size="14" text-anchor="middle" font-weight="bold" xml:space="preserve">rules</text>
+<rect x="24" y="150" width="134" height="38" rx="6" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.5"/>
+<text x="91" y="173.55" fill="#1c1a17" font-size="13" text-anchor="middle" xml:space="preserve">page</text>
+<rect x="168" y="150" width="134" height="38" rx="6" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.5"/>
+<text x="235" y="173.55" fill="#1c1a17" font-size="13" text-anchor="middle" xml:space="preserve">reminders</text>
+<rect x="330" y="150" width="150" height="38" rx="6" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.5"/>
+<text x="405" y="173.55" fill="#1c1a17" font-size="13" text-anchor="middle" xml:space="preserve">sqlite_book</text>
+<rect x="556" y="150" width="134" height="38" rx="6" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.5"/>
+<text x="623" y="173.55" fill="#1c1a17" font-size="13" text-anchor="middle" xml:space="preserve">ledger_book</text>
+<path d="M91 148L300 74" fill="none" stroke="#8a8478" stroke-width="1.4" marker-end="url(#m)"/>
+<path d="M235 148L336 74" fill="none" stroke="#8a8478" stroke-width="1.4" marker-end="url(#m)"/>
+<path d="M392 148L384 74" fill="none" stroke="#8a8478" stroke-width="1.4" marker-end="url(#m)"/>
+<path d="M623 148L440 74" fill="none" stroke="#8a8478" stroke-width="1.4" marker-end="url(#m)"/>
+<path d="M430 74C452 98 452 122 436 146" fill="none" stroke="#bf4f1f" stroke-width="2.4" marker-end="url(#a)"/>
+<text x="456" y="116" fill="#bf4f1f" font-size="12" text-anchor="start" xml:space="preserve">new</text>
+<rect x="290" y="262" width="160" height="40" rx="6" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.5"/>
+<text x="370" y="286.55" fill="#1c1a17" font-size="13" text-anchor="middle" xml:space="preserve">main</text>
+<path d="M330 260L91 192" fill="none" stroke="#8a8478" stroke-width="1.1" stroke-dasharray="4 3" marker-end="url(#m)"/>
+<path d="M352 260L235 192" fill="none" stroke="#8a8478" stroke-width="1.1" stroke-dasharray="4 3" marker-end="url(#m)"/>
+<path d="M377 260L405 192" fill="none" stroke="#8a8478" stroke-width="1.1" stroke-dasharray="4 3" marker-end="url(#m)"/>
+<path d="M410 260L623 192" fill="none" stroke="#8a8478" stroke-width="1.1" stroke-dasharray="4 3" marker-end="url(#m)"/>
+<text x="24" y="288" fill="#6b665c" font-size="12" text-anchor="start" xml:space="preserve">main may import</text>
+<text x="24" y="304" fill="#6b665c" font-size="12" text-anchor="start" xml:space="preserve">everything</text>
+<text x="716" y="288" fill="#bf4f1f" font-size="12" text-anchor="end" xml:space="preserve">a ring: rules, sqlite_book, rules</text>
+</svg>

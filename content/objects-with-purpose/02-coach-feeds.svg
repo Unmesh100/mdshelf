@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="344" viewBox="0 0 740 344" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#bf4f1f" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="344" fill="#f7f4ec"/>
+<text x="20" y="28" fill="#6b665c" font-size="12" text-anchor="start" xml:space="preserve">what arrives</text>
+<text x="330" y="28" fill="#6b665c" font-size="12" text-anchor="start" xml:space="preserve">readers</text>
+<text x="500" y="28" fill="#6b665c" font-size="12" text-anchor="start" xml:space="preserve">what the station keeps</text>
+<rect x="20" y="44" width="246" height="48" rx="4" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.2"/>
+<text x="30" y="73" fill="#1c1a17" font-size="12" text-anchor="start" xml:space="preserve">0935;Port Ellis;B4;L12</text>
+<rect x="314" y="50" width="126" height="36" rx="6" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="377" y="72.2" fill="#1c1a17" font-size="12" text-anchor="middle" xml:space="preserve">north_coast</text>
+<path d="M268 68H310" fill="none" stroke="#bf4f1f" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M442 68H484" fill="none" stroke="#bf4f1f" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="488" y="44" width="232" height="48" rx="6" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="500" y="64" fill="#1c1a17" font-size="13" text-anchor="start" font-weight="bold" xml:space="preserve">575 Port Ellis</text>
+<text x="500" y="82" fill="#6b665c" font-size="12" text-anchor="start" xml:space="preserve">B4  late 12</text>
+<rect x="20" y="114" width="246" height="48" rx="4" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.2"/>
+<text x="30" y="134" fill="#1c1a17" font-size="12" text-anchor="start" xml:space="preserve">{&quot;dep&quot;: &quot;…T10:10&quot;, &quot;stand&quot;: 4,</text>
+<text x="30" y="152" fill="#1c1a17" font-size="12" text-anchor="start" xml:space="preserve"> &quot;exp&quot;: null, …}</text>
+<rect x="314" y="120" width="126" height="36" rx="6" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="377" y="142.2" fill="#1c1a17" font-size="12" text-anchor="middle" xml:space="preserve">vale</text>
+<path d="M268 138H310" fill="none" stroke="#bf4f1f" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M442 138H484" fill="none" stroke="#bf4f1f" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="488" y="114" width="232" height="48" rx="6" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="500" y="134" fill="#1c1a17" font-size="13" text-anchor="start" font-weight="bold" xml:space="preserve">610 Port Ellis</text>
+<text x="500" y="152" fill="#6b665c" font-size="12" text-anchor="start" xml:space="preserve">C4  cancelled</text>
+<rect x="20" y="184" width="246" height="48" rx="4" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.2"/>
+<text x="30" y="213" fill="#1c1a17" font-size="12" text-anchor="start" xml:space="preserve">10:00UPPER  MARLE    B2  CNL</text>
+<rect x="314" y="190" width="126" height="36" rx="6" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="377" y="212.2" fill="#1c1a17" font-size="12" text-anchor="middle" xml:space="preserve">pilgrim</text>
+<path d="M268 208H310" fill="none" stroke="#bf4f1f" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M442 208H484" fill="none" stroke="#bf4f1f" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="488" y="184" width="232" height="48" rx="6" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="500" y="204" fill="#1c1a17" font-size="13" text-anchor="start" font-weight="bold" xml:space="preserve">600 Upper Marle</text>
+<text x="500" y="222" fill="#6b665c" font-size="12" text-anchor="start" xml:space="preserve">B2  cancelled</text>
+<rect x="20" y="254" width="246" height="48" rx="4" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.2"/>
+<text x="30" y="283" fill="#1c1a17" font-size="12" text-anchor="start" xml:space="preserve">10:15PORT ELIS       B2</text>
+<rect x="314" y="260" width="126" height="36" rx="6" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="377" y="282.2" fill="#1c1a17" font-size="12" text-anchor="middle" xml:space="preserve">pilgrim</text>
+<path d="M268 278H310" fill="none" stroke="#bf4f1f" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M442 278H484" fill="none" stroke="#bf4f1f" stroke-width="1.5" stroke-dasharray="4 4" marker-end="url(#a)"/>
+<rect x="488" y="254" width="232" height="48" rx="6" fill="none" stroke="#8a8478" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="500" y="274" fill="#bf4f1f" font-size="13" text-anchor="start" font-weight="bold" xml:space="preserve">unreadable</text>
+<text x="500" y="292" fill="#6b665c" font-size="12" text-anchor="start" xml:space="preserve">unknown place</text>
+<text x="370" y="332" fill="#bf4f1f" font-size="12" text-anchor="middle" xml:space="preserve">three companies&#x27; habits on the left, the station&#x27;s words on the right</text>
+</svg>

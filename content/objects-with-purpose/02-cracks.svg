@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="372" viewBox="0 0 740 372" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#bf4f1f" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="372" fill="#f7f4ec"/>
+<text x="24" y="30" fill="#6b665c" font-size="12" text-anchor="start" xml:space="preserve">methods above, the fields they use below</text>
+<rect x="16" y="42" width="296" height="180" rx="8" fill="none" stroke="#8a8478" stroke-width="1.2" stroke-dasharray="5 4"/>
+<path d="M68 88L92 168" fill="none" stroke="#8a8478" stroke-width="1.3"/>
+<path d="M164 88L92 168" fill="none" stroke="#8a8478" stroke-width="1.3"/>
+<path d="M164 88L236 168" fill="none" stroke="#8a8478" stroke-width="1.3"/>
+<path d="M260 88L236 168" fill="none" stroke="#8a8478" stroke-width="1.3"/>
+<path d="M216 73L208 73" fill="none" stroke="#8a8478" stroke-width="1.3"/>
+<rect x="24" y="58" width="88" height="30" rx="6" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="68" y="77.2" fill="#1c1a17" font-size="12" text-anchor="middle" xml:space="preserve">add_hours</text>
+<rect x="120" y="58" width="88" height="30" rx="6" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="164" y="77.2" fill="#1c1a17" font-size="12" text-anchor="middle" xml:space="preserve">cost</text>
+<rect x="216" y="58" width="88" height="30" rx="6" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="260" y="77.2" fill="#1c1a17" font-size="12" text-anchor="middle" xml:space="preserve">quote</text>
+<rect x="24" y="168" width="136" height="30" rx="6" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.5"/>
+<text x="92" y="187.2" fill="#1c1a17" font-size="12" text-anchor="middle" xml:space="preserve">_hours</text>
+<rect x="168" y="168" width="136" height="30" rx="6" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.5"/>
+<text x="236" y="187.2" fill="#1c1a17" font-size="12" text-anchor="middle" xml:space="preserve">_rates</text>
+<rect x="330" y="42" width="116" height="180" rx="8" fill="none" stroke="#8a8478" stroke-width="1.2" stroke-dasharray="5 4"/>
+<path d="M388 88L388 168" fill="none" stroke="#8a8478" stroke-width="1.3"/>
+<rect x="338" y="58" width="100" height="30" rx="6" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="388" y="77.2" fill="#1c1a17" font-size="12" text-anchor="middle" xml:space="preserve">backup</text>
+<rect x="338" y="168" width="100" height="30" rx="6" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.5"/>
+<text x="388" y="187.2" fill="#1c1a17" font-size="12" text-anchor="middle" xml:space="preserve">_db</text>
+<rect x="466" y="42" width="224" height="180" rx="8" fill="none" stroke="#8a8478" stroke-width="1.2" stroke-dasharray="5 4"/>
+<path d="M524 88L524 168" fill="none" stroke="#8a8478" stroke-width="1.3"/>
+<path d="M524 88L632 168" fill="none" stroke="#8a8478" stroke-width="1.3"/>
+<path d="M632 88L524 168" fill="none" stroke="#8a8478" stroke-width="1.3"/>
+<path d="M632 88L632 168" fill="none" stroke="#8a8478" stroke-width="1.3"/>
+<rect x="474" y="58" width="100" height="30" rx="6" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="524" y="77.2" fill="#1c1a17" font-size="12" text-anchor="middle" xml:space="preserve">remind</text>
+<rect x="582" y="58" width="100" height="30" rx="6" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="632" y="77.2" fill="#1c1a17" font-size="12" text-anchor="middle" xml:space="preserve">thank</text>
+<rect x="474" y="168" width="100" height="30" rx="6" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.5"/>
+<text x="524" y="187.2" fill="#1c1a17" font-size="12" text-anchor="middle" xml:space="preserve">_mailer</text>
+<rect x="582" y="168" width="100" height="30" rx="6" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.5"/>
+<text x="632" y="187.2" fill="#1c1a17" font-size="12" text-anchor="middle" xml:space="preserve">_templates</text>
+<rect x="270" y="290" width="200" height="40" rx="6" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="370" y="314.9" fill="#1c1a17" font-size="14" text-anchor="middle" font-weight="bold" xml:space="preserve">close</text>
+<path d="M330 288L164 226" fill="none" stroke="#bf4f1f" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M370 288L388 226" fill="none" stroke="#bf4f1f" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M410 288L578 226" fill="none" stroke="#bf4f1f" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="112" y="262" fill="#bf4f1f" font-size="12" text-anchor="start" xml:space="preserve">quote</text>
+<text x="388" y="262" fill="#bf4f1f" font-size="12" text-anchor="start" xml:space="preserve">write</text>
+<text x="560" y="262" fill="#bf4f1f" font-size="12" text-anchor="start" xml:space="preserve">thank</text>
+<text x="370" y="354" fill="#bf4f1f" font-size="12" text-anchor="middle" xml:space="preserve">the glue: a use case that calls all three parts</text>
+</svg>

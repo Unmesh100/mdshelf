@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="236" viewBox="0 0 740 236" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#bf4f1f" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="236" fill="#f7f4ec"/>
+<text x="40" y="32" fill="#1c1a17" font-size="13" text-anchor="start" font-weight="bold" xml:space="preserve">480 questions of 35 ms</text>
+<rect x="40" y="44" width="638.4" height="40" rx="2" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.2"/>
+<path d="M40.0 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M45.3 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M50.6 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M56.0 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M61.3 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M66.6 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M71.9 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M77.2 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M82.6 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M87.9 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M93.2 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M98.5 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M103.8 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M109.2 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M114.5 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M119.8 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M125.1 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M130.4 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M135.8 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M141.1 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M146.4 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M151.7 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M157.0 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M162.4 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M167.7 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M173.0 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M178.3 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M183.6 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M189.0 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M194.3 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M199.6 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M204.9 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M210.2 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M215.6 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M220.9 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M226.2 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M231.5 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M236.8 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M242.2 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M247.5 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M252.8 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M258.1 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M263.4 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M268.8 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M274.1 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M279.4 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M284.7 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M290.0 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M295.4 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M300.7 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M306.0 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M311.3 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M316.6 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M322.0 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M327.3 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M332.6 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M337.9 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M343.2 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M348.6 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M353.9 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M359.2 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M364.5 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M369.8 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M375.2 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M380.5 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M385.8 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M391.1 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M396.4 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M401.8 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M407.1 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M412.4 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M417.7 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M423.0 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M428.4 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M433.7 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M439.0 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M444.3 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M449.6 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M455.0 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M460.3 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M465.6 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M470.9 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M476.2 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M481.6 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M486.9 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M492.2 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M497.5 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M502.8 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M508.2 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M513.5 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M518.8 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M524.1 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M529.4 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M534.8 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M540.1 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M545.4 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M550.7 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M556.0 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M561.4 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M566.7 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M572.0 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M577.3 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M582.6 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M588.0 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M593.3 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M598.6 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M603.9 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M609.2 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M614.6 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M619.9 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M625.2 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M630.5 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M635.8 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M641.2 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M646.5 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M651.8 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M657.1 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M662.4 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M667.8 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<path d="M673.1 44V84" fill="none" stroke="#bf4f1f" stroke-width="0.7"/>
+<text x="678.4" y="100" fill="#bf4f1f" font-size="13" text-anchor="end" xml:space="preserve">16.8 s</text>
+<text x="40" y="128" fill="#1c1a17" font-size="13" text-anchor="start" font-weight="bold" xml:space="preserve">5 questions of 80 ms, a hundred invoices in each</text>
+<rect x="40" y="140" width="3.04" height="40" rx="0" fill="#bf4f1f" stroke="#f7f4ec" stroke-width="0.5"/>
+<rect x="43.04" y="140" width="3.04" height="40" rx="0" fill="#bf4f1f" stroke="#f7f4ec" stroke-width="0.5"/>
+<rect x="46.08" y="140" width="3.04" height="40" rx="0" fill="#bf4f1f" stroke="#f7f4ec" stroke-width="0.5"/>
+<rect x="49.12" y="140" width="3.04" height="40" rx="0" fill="#bf4f1f" stroke="#f7f4ec" stroke-width="0.5"/>
+<rect x="52.16" y="140" width="3.04" height="40" rx="0" fill="#bf4f1f" stroke="#f7f4ec" stroke-width="0.5"/>
+<text x="65.2" y="165" fill="#bf4f1f" font-size="13" text-anchor="start" xml:space="preserve">0.4 s</text>
+<path d="M40 200H705" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<path d="M40 196V204" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="40" y="220" fill="#6b665c" font-size="12" text-anchor="middle" xml:space="preserve">0 s</text>
+<path d="M116 196V204" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="116" y="220" fill="#6b665c" font-size="12" text-anchor="middle" xml:space="preserve">2 s</text>
+<path d="M192 196V204" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="192" y="220" fill="#6b665c" font-size="12" text-anchor="middle" xml:space="preserve">4 s</text>
+<path d="M268 196V204" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="268" y="220" fill="#6b665c" font-size="12" text-anchor="middle" xml:space="preserve">6 s</text>
+<path d="M344 196V204" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="344" y="220" fill="#6b665c" font-size="12" text-anchor="middle" xml:space="preserve">8 s</text>
+<path d="M420 196V204" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="420" y="220" fill="#6b665c" font-size="12" text-anchor="middle" xml:space="preserve">10 s</text>
+<path d="M496 196V204" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="496" y="220" fill="#6b665c" font-size="12" text-anchor="middle" xml:space="preserve">12 s</text>
+<path d="M572 196V204" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="572" y="220" fill="#6b665c" font-size="12" text-anchor="middle" xml:space="preserve">14 s</text>
+<path d="M648 196V204" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="648" y="220" fill="#6b665c" font-size="12" text-anchor="middle" xml:space="preserve">16 s</text>
+</svg>
