@@ -3,6 +3,7 @@
 Six original books for software engineers, and a board where you draw the systems yourself. Free, open source, and all in one website.
 
 - **Read.** 67 short chapters on coding problems, system design, object-oriented design, machine learning, generative AI and mobile apps. The code in them has been run and tested.
+- **Watch.** 42 interactive lessons in the Lab, where a diagram of a real system changes one step at a time, with 23 exercises, 6 blueprints and 12 cheatsheets.
 - **Draw.** 7 system design puzzles on a drag-and-drop board, each with a worked answer to compare with.
 
 ## The books
@@ -116,6 +117,20 @@ Six original books for software engineers, and a board where you draw the system
 
 You can read every chapter here on GitHub, or run the site for the full layout.
 
+## The Lab
+
+Lessons that show system design instead of describing it. Each one is a single diagram that changes step by step: requests travel, queues fill, a database runs hot, and every step fixes one problem and shows you the next.
+
+| Page | What it is |
+| --- | --- |
+| `/lab/` | The course in 8 parts, with your progress and a resume button. |
+| `/lab/learn/<lesson>/` | A lesson. ← → to step, Space to pause, R to replay, F for full screen. Every step has its own link. |
+| `/lab/practice/` | Fix an incident, spot the weak point in a design, do quick estimates, answer short quizzes. |
+| `/lab/blueprints/` | Six products at six sizes each, on a slider. Click a part to see why it is there. |
+| `/lab/cheatsheets/` | Each part of the course on one printable page. |
+
+Lessons link to the book chapters on the same subject, and those chapters link back. Progress stays in your browser. How to write a lesson is described in [lib/lab/AUTHORING.md](lib/lab/AUTHORING.md).
+
 ## The Board
 
 Pick a puzzle, read the brief, and build your answer:
@@ -135,7 +150,7 @@ The puzzles: Spread the Load (easy), Short Links (easy), File Drop (easy), Chat 
 - A cover, colour and chapter navigation for every book
 - Maths (KaTeX), syntax highlighting (Shiki) and language tabs that remember your choice
 - Zoomable figures, interview-style conversations and an "On this page" outline
-- Search across chapters, headings and puzzles with ⌘K
+- Search across chapters, lessons and puzzles with ⌘K, with synonyms and typo tolerance
 - Light and dark themes, and support for `prefers-reduced-motion`
 - Works on phones, and exports to plain static files that can be hosted anywhere
 
@@ -156,6 +171,7 @@ npm start        # serve out/
 | --- | --- |
 | `content/` | The books: one folder each, with chapters and figures. |
 | `lib/books.json` | Book list: folder, title, description, colour and cover drawing. |
+| `lib/lab/`, `components/lab/` | The Lab: lessons, exercises, blueprints and sheets as typed data, and the animated diagrams. |
 | `lib/board/` | The board's components, puzzles and saved designs. |
 | `lib/site.ts` | Site name, home page copy and repository link. |
 | `lib/content.ts`, `lib/markdown.ts` | Read the chapters and turn them into pages. |
@@ -177,10 +193,14 @@ npm start        # serve out/
 
 </details>
 
+## Credits
+
+The idea of teaching system design with a diagram that changes step by step comes from [Designed to Scale](https://designed-to-scale.vercel.app/) by Dilum Sanjaya. The Lab's code, artwork and text were written for this project. The Board grew out of [UnmeshSD](https://github.com/Unmesh100/UnmeshSD).
+
 ## Contributing
 
 Corrections, new chapters and new puzzles are welcome. Text, code and figures must be your own work. Run `npm run lint` and `npm run build` before you open a pull request.
 
 ## License
 
-[MIT](LICENSE), covering the code, the books and the puzzles. Adapted third-party code is listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+[MIT](LICENSE), covering the code, the books, the lessons and the puzzles. Adapted third-party code is listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

@@ -1,10 +1,11 @@
 "use client";
 
 import { useRouter } from "next/navigation";
-import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { Fragment, useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import { bookStyle, pad } from "@/lib/format";
-import type { SearchEntry } from "@/lib/search";
+import { useProgress } from "@/lib/lab/progress";
+import { isLab, KIND_LABEL, search, type SearchEntry, termsOf } from "@/lib/search";
 import { usePresence } from "@/lib/use-presence";
 import { ArrowRight, SearchIcon } from "./icons";
 
@@ -23,25 +24,6 @@ function loadIndex() {
   return indexPromise;
 }
 
-function score(entry: SearchEntry, terms: string[]): number {
-  const title = entry.title.toLowerCase();
-  const context = `${entry.chapter} ${entry.bookShort}`.toLowerCase();
-  let total = 0;
-  for (const t of terms) {
-    const at = title.indexOf(t);
-    if (at !== -1) {
-      total += at === 0 ? 12 : /\W/.test(title[at - 1]) ? 8 : 4;
-    } else if (context.includes(t)) {
-      total += 1;
-    } else {
-      return 0;
-    }
-  }
-  if (entry.kind !== "section") total += 6;
-  if (title === terms.join(" ")) total += 10;
-  return total - title.length / 100;
-}
-
 /** Wrap the matched query terms in <mark>. */
 function highlight(text: string, terms: string[]) {
   if (!terms.length) return text;
@@ -56,6 +38,9 @@ function highlight(text: string, terms: string[]) {
     ),
   );
 }
+
+const SUGGESTIONS = ["caching", "sharding", "rate limiting", "load balancing", "message queues"];
+const PAGE = 7;
 
 export function Search() {
   const router = useRouter();
@@ -110,17 +95,21 @@ export function Search() {
     return () => document.removeEventListener("keydown", onKey, true);
   }, [open]);
 
-  const terms = useMemo(() => query.toLowerCase().trim().split(/\s+/).filter(Boolean), [query]);
+  const terms = useMemo(() => termsOf(query), [query]);
+  const { lessons: progress } = useProgress();
 
   const results = useMemo(() => {
-    if (!terms.length) return index.filter((e) => e.kind === "chapter" && e.number === 1);
-    return index
-      .map((e) => ({ e, s: score(e, terms) }))
-      .filter((r) => r.s > 0)
-      .sort((a, b) => b.s - a.s)
-      .slice(0, 40)
-      .map((r) => r.e);
-  }, [index, terms]);
+    if (terms.length) return search(index, terms);
+    // Nothing typed yet: unfinished lessons (or the first one), then the volumes.
+    const lessons = index.filter((e) => e.kind === "lesson");
+    const open = lessons
+      .map((e) => ({ e, p: progress[e.href.split("/")[3]] }))
+      .filter((l) => l.p && !l.p.done)
+      .sort((a, b) => b.p.when - a.p.when)
+      .slice(0, 3)
+      .map(({ e, p }) => ({ ...e, href: `${e.href}#step-${p.at}`, chapter: `Step ${p.at}` }));
+    return [...(open.length ? open : lessons.slice(0, 1)), ...index.filter((e) => e.kind === "chapter" && e.number === 1)];
+  }, [index, terms, progress]);
 
   useEffect(() => setSelected(0), [query]);
 
@@ -135,7 +124,10 @@ export function Search() {
 
   const go = (entry: SearchEntry) => {
     close();
-    router.push(entry.href);
+    const [path, hash] = entry.href.split("#");
+    // Another step of the lesson already open: only the hash changes, and the player listens for that.
+    if (isLab(entry) && hash && window.location.pathname === path) window.location.hash = hash;
+    else router.push(entry.href);
   };
 
   const onInputKey = (e: React.KeyboardEvent) => {
@@ -146,6 +138,10 @@ export function Search() {
     } else if (e.key === "ArrowUp") {
       e.preventDefault();
       if (results.length) setSelected((s) => (s - 1 + results.length) % results.length);
+    } else if (e.key === "PageDown" || e.key === "PageUp") {
+      e.preventDefault();
+      const by = e.key === "PageDown" ? PAGE : -PAGE;
+      setSelected((s) => Math.max(0, Math.min(results.length - 1, s + by)));
     } else if (e.key === "Enter" && results[selected]) {
       go(results[selected]);
     }
@@ -184,7 +180,7 @@ export function Search() {
                   value={query}
                   onChange={(e) => setQuery(e.target.value)}
                   onKeyDown={onInputKey}
-                  placeholder="Search the library…"
+                  placeholder="Search books, lessons and puzzles…"
                   className="h-16 w-full bg-transparent font-serif focus-visible:outline-none text-[1.6rem] tracking-[-0.01em] outline-none placeholder:text-fg-subtle sm:h-20 sm:text-[1.9rem]"
                   aria-label="Search query"
                   aria-controls="search-results"
@@ -200,7 +196,6 @@ export function Search() {
               </div>
 
               <ul ref={listRef} id="search-results" role="listbox" className="scroll-thin flex-1 overflow-y-auto overscroll-contain px-2 py-2 sm:px-3 sm:py-3">
-                {!query && results.length > 0 && <li className="label px-3 pb-2 pt-2 text-fg-subtle">Begin a volume</li>}
                 {status === "error" && (
                   <li className="px-3 py-14 text-center">
                     <p className="font-serif text-2xl">The index didn’t load.</p>
@@ -208,34 +203,40 @@ export function Search() {
                   </li>
                 )}
                 {results.map((r, i) => (
-                  <li
-                    key={r.href}
-                    id={`search-result-${i}`}
-                    data-index={i}
-                    role="option"
-                    aria-selected={i === selected}
-                    onMouseMove={() => setSelected(i)}
-                    onClick={() => go(r)}
-                    style={bookStyle(r.accent)}
-                    className={`relative flex cursor-pointer items-center gap-4 rounded-xl px-3 py-3 transition-colors ${
-                      i === selected ? "bg-sunken" : ""
-                    }`}
-                  >
-                    <span className="label w-7 shrink-0 text-book">{pad(r.number)}</span>
-                    <span className="min-w-0 flex-1">
-                      <span className={`block truncate ${r.kind !== "section" ? "font-serif text-xl leading-tight" : "text-[0.95rem]"}`}>
-                        {highlight(r.title, terms)}
+                  <Fragment key={`${r.kind}${r.title}${r.href}`}>
+                    {(i === 0 || isLab(r) !== isLab(results[i - 1])) && (
+                      <li role="presentation" className="label px-3 pb-2 pt-3 text-fg-subtle first:pt-2">
+                        {query ? (isLab(r) ? "In the Lab and the Board" : "In the library") : isLab(r) ? (r.chapter.startsWith("Step") ? "Continue in the Lab" : "Start the Lab") : "Begin a volume"}
+                      </li>
+                    )}
+                    <li
+                      id={`search-result-${i}`}
+                      data-index={i}
+                      role="option"
+                      aria-selected={i === selected}
+                      onMouseMove={() => setSelected(i)}
+                      onClick={() => go(r)}
+                      style={bookStyle(r.accent)}
+                      className={`relative flex cursor-pointer items-center gap-4 rounded-xl px-3 py-3 transition-colors ${
+                        i === selected ? "bg-sunken" : ""
+                      }`}
+                    >
+                      <span className="label w-7 shrink-0 text-book">{pad(r.number)}</span>
+                      <span className="min-w-0 flex-1">
+                        <span className={`block truncate ${r.kind === "chapter" || r.kind === "lesson" || r.kind === "blueprint" || r.kind === "puzzle" ? "font-serif text-xl leading-tight" : "text-[0.95rem]"}`}>
+                          {highlight(r.title, terms)}
+                        </span>
+                        <span className="label mt-1 block truncate text-fg-subtle">
+                          {r.kind === "chapter" ? r.bookShort : isLab(r) ? `${KIND_LABEL[r.kind]} / ${r.chapter}` : `${r.bookShort} / ${r.chapter}`}
+                        </span>
                       </span>
-                      <span className="label mt-1 block truncate text-fg-subtle">
-                        {r.kind === "chapter" ? r.bookShort : `${r.bookShort} / ${r.chapter}`}
-                      </span>
-                    </span>
-                    <ArrowRight
-                      width={16}
-                      height={16}
-                      className={`shrink-0 text-fg-subtle transition-all duration-300 ${i === selected ? "translate-x-0 opacity-100" : "-translate-x-1 opacity-0"}`}
-                    />
-                  </li>
+                      <ArrowRight
+                        width={16}
+                        height={16}
+                        className={`shrink-0 text-fg-subtle transition-all duration-300 ${i === selected ? "translate-x-0 opacity-100" : "-translate-x-1 opacity-0"}`}
+                      />
+                    </li>
+                  </Fragment>
                 ))}
                 {status === "loading" && (
                   <li className="label px-3 py-14 text-center text-fg-subtle">Loading the index…</li>
@@ -243,7 +244,22 @@ export function Search() {
                 {status === "ready" && query && results.length === 0 && (
                   <li className="px-3 py-14 text-center">
                     <p className="font-serif text-2xl">Nothing found for “{query.trim()}”.</p>
-                    <p className="label mt-2 text-fg-subtle">Try a broader term</p>
+                    <p className="label mt-2 text-fg-subtle">Try one of these</p>
+                    <p className="mt-4 flex flex-wrap justify-center gap-2">
+                      {SUGGESTIONS.map((s) => (
+                        <button
+                          key={s}
+                          type="button"
+                          onClick={() => {
+                            setQuery(s);
+                            inputRef.current?.focus();
+                          }}
+                          className="rounded-full border border-line-strong px-3.5 py-1.5 text-[0.86rem] text-fg-muted transition-colors hover:bg-sunken hover:text-fg"
+                        >
+                          {s}
+                        </button>
+                      ))}
+                    </p>
                   </li>
                 )}
               </ul>

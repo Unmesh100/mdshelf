@@ -42,3 +42,27 @@ export const ChevronDown = (p: IconProps) => (
 export const ListIcon = (p: IconProps) => (
   <svg {...base(p)}><path d="M4 7h16M4 12h10M4 17h13" /></svg>
 );
+export const PlayIcon = (p: IconProps) => (
+  <svg {...base(p)}><path d="M8 5.500v13l10.500-6.500z" /></svg>
+);
+export const PauseIcon = (p: IconProps) => (
+  <svg {...base(p)}><path d="M9 5.500v13M15 5.500v13" /></svg>
+);
+export const ReplayIcon = (p: IconProps) => (
+  <svg {...base(p)}><path d="M4.500 12a7.500 7.500 0 1 0 2.400-5.500M4.500 4.500v3.800h3.800" /></svg>
+);
+export const FitIcon = (p: IconProps) => (
+  <svg {...base(p)}><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" /></svg>
+);
+export const ExpandIcon = (p: IconProps) => (
+  <svg {...base(p)}><path d="M14 4h6v6M20 4l-7 7M10 20H4v-6M4 20l7-7" /></svg>
+);
+export const ShrinkIcon = (p: IconProps) => (
+  <svg {...base(p)}><path d="M20 10h-6V4M14 10l6-6M4 14h6v6M10 14l-6 6" /></svg>
+);
+export const CheckIcon = (p: IconProps) => (
+  <svg {...base(p)}><path d="m5 12.500 4.500 4.500L19 7.500" /></svg>
+);
+export const PrintIcon = (p: IconProps) => (
+  <svg {...base(p)}><path d="M7 9V4h10v5M7 17H4V9h16v8h-3M7 14h10v6H7z" /></svg>
+);

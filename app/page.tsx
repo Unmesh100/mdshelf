@@ -3,8 +3,11 @@ import { BookCover, MiniCover } from "@/components/BookCover";
 import { MorphingHeadline } from "@/components/MorphingHeadline";
 import { ArrowDown, ArrowRight, ArrowUpRight } from "@/components/icons";
 import { BoardPreview } from "@/components/board/BoardPreview";
+import { HeroStage } from "@/components/lab/HeroStage";
 import { Tilt } from "@/components/Tilt";
 import { puzzles } from "@/lib/board/puzzles";
+import { blueprints, exercises, lessons } from "@/lib/lab/catalog";
+import "./lab/lab.css";
 import { books, getChapters, volumeOf } from "@/lib/content";
 import { bookStyle, count, duration, pad } from "@/lib/format";
 import { SITE } from "@/lib/site";
@@ -63,8 +66,8 @@ export default function HomePage() {
                   <ArrowDown width={16} height={16} />
                 </span>
               </a>
-              <Link href="/board/" className="px-3 py-3 text-[0.9rem] font-medium text-fg-muted transition-colors hover:text-fg">
-                <span className="link-sweep pb-0.5">or open the Board</span>
+              <Link href="/lab/" className="px-3 py-3 text-[0.9rem] font-medium text-fg-muted transition-colors hover:text-fg">
+                <span className="link-sweep pb-0.5">or open the Lab</span>
               </Link>
             </div>
           </div>
@@ -127,11 +130,51 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* ------------------------------------------------------------ Lab */}
+      <section className="border-t border-line" aria-labelledby="lab">
+        <div className="mx-auto max-w-[100rem] px-5 py-20 sm:px-8 sm:py-28">
+          <div className="reveal grid gap-6 lg:grid-cols-12">
+            <p className="label text-fg-subtle lg:col-span-3">(02) The Lab</p>
+            <h2 id="lab" className="display text-[clamp(2.6rem,6vw,5.4rem)] lg:col-span-9">
+              Read it, <em>then watch it run.</em>
+            </h2>
+          </div>
+          <div className="mt-14 grid items-center gap-x-14 gap-y-10 sm:mt-20 lg:grid-cols-12">
+            <div className="min-w-0 lg:col-span-8">
+              <HeroStage />
+            </div>
+            <div className="lg:col-span-4">
+              <p className="max-w-md text-lg leading-relaxed text-fg-muted text-pretty">
+                Interactive lessons build real systems one step at a time. Requests travel, queues fill, databases struggle, and you see why each part is there.
+              </p>
+              <dl className="mt-9 border-t border-line">
+                {[
+                  ["Lessons", lessons.length],
+                  ["Exercises", exercises.length],
+                  ["Blueprints", blueprints.length],
+                ].map(([k, v]) => (
+                  <div key={k} className="flex items-baseline justify-between border-b border-line py-3">
+                    <dt className="label text-fg-subtle">{k}</dt>
+                    <dd className="font-serif text-[1.7rem] leading-none">{v}</dd>
+                  </div>
+                ))}
+              </dl>
+              <Link href="/lab/" className="btn-ink mt-9">
+                Open the Lab
+                <span className="btn-arrow">
+                  <ArrowRight width={16} height={16} />
+                </span>
+              </Link>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* ------------------------------------------------------------ Board */}
       <section className="border-t border-line" aria-labelledby="board">
         <div className="mx-auto max-w-[100rem] px-5 py-20 sm:px-8 sm:py-28">
           <div className="reveal grid gap-6 lg:grid-cols-12">
-            <p className="label text-fg-subtle lg:col-span-3">(02) The Board</p>
+            <p className="label text-fg-subtle lg:col-span-3">(03) The Board</p>
             <h2 id="board" className="display text-[clamp(2.6rem,6vw,5.4rem)] lg:col-span-9">
               Now draw it <em>yourself.</em>
             </h2>
@@ -174,7 +217,7 @@ export default function HomePage() {
       {/* ------------------------------------------------------------ Index */}
       <section id="index" className="mx-auto max-w-[100rem] px-5 py-20 sm:px-8 sm:py-28" aria-labelledby="index-title">
         <div className="reveal grid gap-6 lg:grid-cols-12">
-          <p className="label text-fg-subtle lg:col-span-3">(03) Index</p>
+          <p className="label text-fg-subtle lg:col-span-3">(04) Index</p>
           <h2 id="index-title" className="display text-[clamp(2.6rem,6vw,5.4rem)] lg:col-span-9">
             Every chapter, <em>at a glance.</em>
           </h2>

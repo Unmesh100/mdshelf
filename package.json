@@ -1,7 +1,7 @@
 {
   "name": "mdshelf",
   "version": "1.0.0",
-  "description": "Six original books for software engineers and a board for drawing system designs. Free and open source.",
+  "description": "Six original books for software engineers, interactive system design lessons and a board for drawing designs. Free and open source.",
   "private": true,
   "license": "MIT",
   "scripts": {
