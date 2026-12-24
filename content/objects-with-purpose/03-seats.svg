@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="350" viewBox="0 0 740 350" font-family="ui-monospace, Menlo, monospace" font-size="13">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#bf4f1f" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker><marker id="tri" viewBox="0 0 14 14" refX="13" refY="7" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M1 1L13 7L1 13Z" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.2"/></marker></defs>
+  <rect width="740" height="350" fill="#f7f4ec"/>
+  <text x="187" y="28" font-size="14" fill="#1c1a17" text-anchor="middle" font-weight="bold">the first who fits</text>
+  <rect x="14" y="48" width="140" height="48" rx="6" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.3"/>
+  <text x="84.0" y="67.7" font-size="12" fill="#1c1a17" text-anchor="middle">Ines</text>
+  <text x="84.0" y="84.7" font-size="12" fill="#6b665c" text-anchor="middle">drive, command</text>
+  <rect x="14" y="112" width="140" height="48" rx="6" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.3"/>
+  <text x="84.0" y="131.7" font-size="12" fill="#1c1a17" text-anchor="middle">Tomas</text>
+  <text x="84.0" y="148.7" font-size="12" fill="#6b665c" text-anchor="middle">drive, breathe</text>
+  <rect x="14" y="176" width="140" height="48" rx="6" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.3"/>
+  <text x="84.0" y="195.7" font-size="12" fill="#1c1a17" text-anchor="middle">Bea</text>
+  <text x="84.0" y="212.7" font-size="12" fill="#6b665c" text-anchor="middle">breathe</text>
+  <rect x="14" y="240" width="140" height="48" rx="6" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.3"/>
+  <text x="84.0" y="259.7" font-size="12" fill="#1c1a17" text-anchor="middle">Olek</text>
+  <text x="84.0" y="276.7" font-size="12" fill="#6b665c" text-anchor="middle">breathe</text>
+  <rect x="260" y="48" width="100" height="48" rx="6" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.3"/>
+  <text x="310.0" y="76.2" font-size="12" fill="#1c1a17" text-anchor="middle">drive</text>
+  <rect x="260" y="112" width="100" height="48" rx="6" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.3" stroke-dasharray="4 4"/>
+  <text x="310.0" y="131.7" font-size="12" fill="#1c1a17" text-anchor="middle">command</text>
+  <text x="310.0" y="148.7" font-size="12" fill="#6b665c" text-anchor="middle">empty</text>
+  <rect x="260" y="176" width="100" height="48" rx="6" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.3"/>
+  <text x="310.0" y="204.2" font-size="12" fill="#1c1a17" text-anchor="middle">breathe</text>
+  <rect x="260" y="240" width="100" height="48" rx="6" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.3"/>
+  <text x="310.0" y="268.2" font-size="12" fill="#1c1a17" text-anchor="middle">breathe</text>
+  <path d="M156 72L256 72" fill="none" stroke="#8a8478" stroke-width="1.5" marker-end="url(#m)"/>
+  <path d="M156 136L256 200" fill="none" stroke="#8a8478" stroke-width="1.5" marker-end="url(#m)"/>
+  <path d="M156 200L256 264" fill="none" stroke="#8a8478" stroke-width="1.5" marker-end="url(#m)"/>
+  <text x="553" y="28" font-size="14" fill="#1c1a17" text-anchor="middle" font-weight="bold">moving somebody</text>
+  <rect x="380" y="48" width="140" height="48" rx="6" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.3"/>
+  <text x="450.0" y="67.7" font-size="12" fill="#1c1a17" text-anchor="middle">Ines</text>
+  <text x="450.0" y="84.7" font-size="12" fill="#6b665c" text-anchor="middle">drive, command</text>
+  <rect x="380" y="112" width="140" height="48" rx="6" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.3"/>
+  <text x="450.0" y="131.7" font-size="12" fill="#1c1a17" text-anchor="middle">Tomas</text>
+  <text x="450.0" y="148.7" font-size="12" fill="#6b665c" text-anchor="middle">drive, breathe</text>
+  <rect x="380" y="176" width="140" height="48" rx="6" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.3"/>
+  <text x="450.0" y="195.7" font-size="12" fill="#1c1a17" text-anchor="middle">Bea</text>
+  <text x="450.0" y="212.7" font-size="12" fill="#6b665c" text-anchor="middle">breathe</text>
+  <rect x="380" y="240" width="140" height="48" rx="6" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.3"/>
+  <text x="450.0" y="259.7" font-size="12" fill="#1c1a17" text-anchor="middle">Olek</text>
+  <text x="450.0" y="276.7" font-size="12" fill="#6b665c" text-anchor="middle">breathe</text>
+  <rect x="626" y="48" width="100" height="48" rx="6" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.3"/>
+  <text x="676.0" y="76.2" font-size="12" fill="#1c1a17" text-anchor="middle">drive</text>
+  <rect x="626" y="112" width="100" height="48" rx="6" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.3"/>
+  <text x="676.0" y="140.2" font-size="12" fill="#1c1a17" text-anchor="middle">command</text>
+  <rect x="626" y="176" width="100" height="48" rx="6" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.3"/>
+  <text x="676.0" y="204.2" font-size="12" fill="#1c1a17" text-anchor="middle">breathe</text>
+  <rect x="626" y="240" width="100" height="48" rx="6" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.3"/>
+  <text x="676.0" y="268.2" font-size="12" fill="#1c1a17" text-anchor="middle">breathe</text>
+  <path d="M522 72L622 136" fill="none" stroke="#bf4f1f" stroke-width="2" marker-end="url(#a)"/>
+  <path d="M522 136L622 72" fill="none" stroke="#bf4f1f" stroke-width="2" marker-end="url(#a)"/>
+  <path d="M522 200L622 200" fill="none" stroke="#8a8478" stroke-width="1.5" marker-end="url(#m)"/>
+  <path d="M522 264L622 264" fill="none" stroke="#8a8478" stroke-width="1.5" marker-end="url(#m)"/>
+  <text x="187" y="326" font-size="12" fill="#6b665c" text-anchor="middle">Olek is left over; the engine stays</text>
+  <text x="553" y="326" font-size="12" fill="#6b665c" text-anchor="middle">four seats filled; the engine goes</text>
+</svg>

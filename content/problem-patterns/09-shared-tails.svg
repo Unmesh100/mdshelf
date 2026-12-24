@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="250" viewBox="0 0 760 250" font-family="ui-monospace, Menlo, monospace" font-size="14">
+<rect width="760" height="250" fill="#f7f4ec"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#2a43c4" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker><marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#1c1a17" stroke-width="1.6"/></marker></defs>
+<rect x="24" y="105" width="126" height="38" rx="4" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.5"/>
+<text x="87" y="128.42" fill="#1c1a17" font-size="13" text-anchor="middle">plums, sugar</text>
+<text x="87" y="160" fill="#6b665c" font-size="11.5" text-anchor="middle">depth 1</text>
+<rect x="204" y="105" width="126" height="38" rx="4" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.5"/>
+<text x="267" y="128.42" fill="#1c1a17" font-size="13" text-anchor="middle">add lemon</text>
+<text x="267" y="160" fill="#6b665c" font-size="11.5" text-anchor="middle">depth 2</text>
+<rect x="400" y="45" width="126" height="38" rx="4" fill="none" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="463" y="68.42" fill="#1c1a17" font-size="13" text-anchor="middle">add ginger</text>
+<text x="463" y="100" fill="#6b665c" font-size="11.5" text-anchor="middle">depth 3</text>
+<rect x="600" y="45" width="126" height="38" rx="4" fill="none" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="663" y="68.42" fill="#1c1a17" font-size="13" text-anchor="middle">boil longer</text>
+<text x="663" y="100" fill="#6b665c" font-size="11.5" text-anchor="middle">depth 4</text>
+<rect x="400" y="165" width="126" height="38" rx="4" fill="none" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="463" y="188.42" fill="#1c1a17" font-size="13" text-anchor="middle">less sugar</text>
+<text x="463" y="220" fill="#6b665c" font-size="11.5" text-anchor="middle">depth 3</text>
+<rect x="600" y="165" width="126" height="38" rx="4" fill="none" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="663" y="188.42" fill="#1c1a17" font-size="13" text-anchor="middle">bottle hot</text>
+<text x="663" y="220" fill="#6b665c" font-size="11.5" text-anchor="middle">depth 4</text>
+<path d="M203 124L153 124" stroke="#1c1a17" stroke-width="1.5" fill="none" marker-end="url(#k)"/>
+<path d="M399 64L333 112" stroke="#1c1a17" stroke-width="1.5" fill="none" marker-end="url(#k)"/>
+<path d="M399 184L333 137" stroke="#1c1a17" stroke-width="1.5" fill="none" marker-end="url(#k)"/>
+<path d="M599 64L529 64" stroke="#1c1a17" stroke-width="1.5" fill="none" marker-end="url(#k)"/>
+<path d="M599 184L529 184" stroke="#1c1a17" stroke-width="1.5" fill="none" marker-end="url(#k)"/>
+<text x="178" y="86" fill="#2a43c4" font-size="13" text-anchor="middle">shared by both</text>
+</svg>

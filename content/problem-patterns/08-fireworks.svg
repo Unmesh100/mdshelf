@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="246" viewBox="0 0 760 246" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="middle">
+  <rect width="760" height="246" fill="#f7f4ec"/>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#2a43c4" stroke-width="1.6"/></marker><pattern id="h" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="7" stroke="#8a8478" stroke-width="1.4"/></pattern></defs>
+  <text x="110.0" y="210.0" fill="#6b665c" font-size="12" text-anchor="middle">0</text>
+  <text x="184.0" y="210.0" fill="#6b665c" font-size="12" text-anchor="middle">1</text>
+  <text x="258.0" y="210.0" fill="#6b665c" font-size="12" text-anchor="middle">2</text>
+  <text x="332.0" y="210.0" fill="#6b665c" font-size="12" text-anchor="middle">3</text>
+  <text x="406.0" y="210.0" fill="#6b665c" font-size="12" text-anchor="middle">4</text>
+  <text x="480.0" y="210.0" fill="#6b665c" font-size="12" text-anchor="middle">5</text>
+  <text x="554.0" y="210.0" fill="#6b665c" font-size="12" text-anchor="middle">6</text>
+  <text x="628.0" y="210.0" fill="#6b665c" font-size="12" text-anchor="middle">7</text>
+  <text x="702.0" y="210.0" fill="#6b665c" font-size="12" text-anchor="middle">8</text>
+  <text x="96.0" y="63.0" fill="#1c1a17" font-size="14" text-anchor="end">red</text>
+  <line x1="110.0" y1="76.0" x2="702.0" y2="76.0" stroke="#e6e0d2" stroke-width="1"/>
+  <rect x="112.0" y="43.0" width="70.0" height="29.0" fill="#2a43c4" stroke="#2a43c4" stroke-width="1.0"/>
+  <text x="147.0" y="62.0" fill="#ffffff" font-size="13" text-anchor="middle">fired</text>
+  <rect x="186.0" y="43.0" width="144.0" height="29.0" fill="url(#h)" stroke="#8a8478" stroke-width="1.0"/>
+  <rect x="334.0" y="43.0" width="70.0" height="29.0" fill="#2a43c4" stroke="#2a43c4" stroke-width="1.0"/>
+  <text x="369.0" y="62.0" fill="#ffffff" font-size="13" text-anchor="middle">fired</text>
+  <rect x="408.0" y="43.0" width="144.0" height="29.0" fill="url(#h)" stroke="#8a8478" stroke-width="1.0"/>
+  <rect x="556.0" y="43.0" width="70.0" height="29.0" fill="#2a43c4" stroke="#2a43c4" stroke-width="1.0"/>
+  <text x="591.0" y="62.0" fill="#ffffff" font-size="13" text-anchor="middle">fired</text>
+  <text x="96.0" y="101.0" fill="#1c1a17" font-size="14" text-anchor="end">blue</text>
+  <line x1="110.0" y1="114.0" x2="702.0" y2="114.0" stroke="#e6e0d2" stroke-width="1"/>
+  <rect x="186.0" y="81.0" width="70.0" height="29.0" fill="#2a43c4" stroke="#2a43c4" stroke-width="1.0"/>
+  <text x="221.0" y="100.0" fill="#ffffff" font-size="13" text-anchor="middle">fired</text>
+  <rect x="260.0" y="81.0" width="144.0" height="29.0" fill="url(#h)" stroke="#8a8478" stroke-width="1.0"/>
+  <rect x="408.0" y="81.0" width="70.0" height="29.0" fill="#2a43c4" stroke="#2a43c4" stroke-width="1.0"/>
+  <text x="443.0" y="100.0" fill="#ffffff" font-size="13" text-anchor="middle">fired</text>
+  <text x="96.0" y="139.0" fill="#1c1a17" font-size="14" text-anchor="end">gold</text>
+  <line x1="110.0" y1="152.0" x2="702.0" y2="152.0" stroke="#e6e0d2" stroke-width="1"/>
+  <rect x="260.0" y="119.0" width="70.0" height="29.0" fill="#2a43c4" stroke="#2a43c4" stroke-width="1.0"/>
+  <text x="295.0" y="138.0" fill="#ffffff" font-size="13" text-anchor="middle">fired</text>
+  <rect x="334.0" y="119.0" width="144.0" height="29.0" fill="url(#h)" stroke="#8a8478" stroke-width="1.0"/>
+  <rect x="482.0" y="119.0" width="70.0" height="29.0" fill="#2a43c4" stroke="#2a43c4" stroke-width="1.0"/>
+  <text x="517.0" y="138.0" fill="#ffffff" font-size="13" text-anchor="middle">fired</text>
+  <text x="96.0" y="177.0" fill="#1c1a17" font-size="14" text-anchor="end">white</text>
+  <line x1="110.0" y1="190.0" x2="702.0" y2="190.0" stroke="#e6e0d2" stroke-width="1"/>
+  <rect x="630.0" y="157.0" width="70.0" height="29.0" fill="#2a43c4" stroke="#2a43c4" stroke-width="1.0"/>
+  <text x="665.0" y="176.0" fill="#ffffff" font-size="13" text-anchor="middle">fired</text>
+  <text x="406.0" y="234.0" fill="#6b665c" font-size="13" text-anchor="middle">second</text>
+  <text x="110.0" y="24.0" fill="#6b665c" font-size="13" text-anchor="start">solid: a shell goes up</text>
+  <text x="410.0" y="24.0" fill="#6b665c" font-size="13" text-anchor="start">hatched: the tube is cooling</text>
+</svg>

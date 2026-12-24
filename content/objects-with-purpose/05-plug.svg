@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="296" viewBox="0 0 740 296" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#bf4f1f" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="296" fill="#f7f4ec"/>
+<text x="20" y="28" fill="#6b665c" font-size="12" text-anchor="start">power fails after</text>
+<text x="270" y="28" fill="#6b665c" font-size="12" text-anchor="middle">0 steps</text>
+<text x="366" y="28" fill="#6b665c" font-size="12" text-anchor="middle">1 step</text>
+<text x="462" y="28" fill="#6b665c" font-size="12" text-anchor="middle">2 steps</text>
+<text x="558" y="28" fill="#6b665c" font-size="12" text-anchor="middle">3 steps</text>
+<text x="654" y="28" fill="#6b665c" font-size="12" text-anchor="middle">4 steps</text>
+<text x="20" y="84" fill="#1c1a17" font-size="13" text-anchor="start" font-weight="bold">save, then act</text>
+<rect x="226" y="44" width="88" height="66" rx="5" fill="#fbf8f2" stroke="#8a8478" stroke-width="1"/>
+<text x="234" y="71" fill="#6b665c" font-size="12" text-anchor="start">plants</text>
+<text x="306" y="71" fill="#1c1a17" font-size="14" text-anchor="end">1</text>
+<text x="234" y="94" fill="#6b665c" font-size="12" text-anchor="start">refund</text>
+<text x="306" y="94" fill="#1c1a17" font-size="14" text-anchor="end">1</text>
+<rect x="322" y="44" width="88" height="66" rx="5" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.8"/>
+<text x="330" y="71" fill="#6b665c" font-size="12" text-anchor="start">plants</text>
+<text x="402" y="71" fill="#bf4f1f" font-size="14" text-anchor="end" font-weight="bold">0</text>
+<text x="330" y="94" fill="#6b665c" font-size="12" text-anchor="start">refund</text>
+<text x="402" y="94" fill="#bf4f1f" font-size="14" text-anchor="end" font-weight="bold">0</text>
+<rect x="418" y="44" width="88" height="66" rx="5" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.8"/>
+<text x="426" y="71" fill="#6b665c" font-size="12" text-anchor="start">plants</text>
+<text x="498" y="71" fill="#1c1a17" font-size="14" text-anchor="end">1</text>
+<text x="426" y="94" fill="#6b665c" font-size="12" text-anchor="start">refund</text>
+<text x="498" y="94" fill="#bf4f1f" font-size="14" text-anchor="end" font-weight="bold">0</text>
+<text x="20" y="166" fill="#1c1a17" font-size="13" text-anchor="start" font-weight="bold">act, then save</text>
+<rect x="226" y="126" width="88" height="66" rx="5" fill="#fbf8f2" stroke="#8a8478" stroke-width="1"/>
+<text x="234" y="153" fill="#6b665c" font-size="12" text-anchor="start">plants</text>
+<text x="306" y="153" fill="#1c1a17" font-size="14" text-anchor="end">1</text>
+<text x="234" y="176" fill="#6b665c" font-size="12" text-anchor="start">refund</text>
+<text x="306" y="176" fill="#1c1a17" font-size="14" text-anchor="end">1</text>
+<rect x="322" y="126" width="88" height="66" rx="5" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.8"/>
+<text x="330" y="153" fill="#6b665c" font-size="12" text-anchor="start">plants</text>
+<text x="402" y="153" fill="#bf4f1f" font-size="14" text-anchor="end" font-weight="bold">2</text>
+<text x="330" y="176" fill="#6b665c" font-size="12" text-anchor="start">refund</text>
+<text x="402" y="176" fill="#1c1a17" font-size="14" text-anchor="end">1</text>
+<rect x="418" y="126" width="88" height="66" rx="5" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.8"/>
+<text x="426" y="153" fill="#6b665c" font-size="12" text-anchor="start">plants</text>
+<text x="498" y="153" fill="#bf4f1f" font-size="14" text-anchor="end" font-weight="bold">2</text>
+<text x="426" y="176" fill="#6b665c" font-size="12" text-anchor="start">refund</text>
+<text x="498" y="176" fill="#bf4f1f" font-size="14" text-anchor="end" font-weight="bold">2</text>
+<text x="20" y="248" fill="#1c1a17" font-size="13" text-anchor="start" font-weight="bold">save with a list</text>
+<rect x="226" y="208" width="88" height="66" rx="5" fill="#fbf8f2" stroke="#8a8478" stroke-width="1"/>
+<text x="234" y="235" fill="#6b665c" font-size="12" text-anchor="start">plants</text>
+<text x="306" y="235" fill="#1c1a17" font-size="14" text-anchor="end">1</text>
+<text x="234" y="258" fill="#6b665c" font-size="12" text-anchor="start">refund</text>
+<text x="306" y="258" fill="#1c1a17" font-size="14" text-anchor="end">1</text>
+<rect x="322" y="208" width="88" height="66" rx="5" fill="#fbf8f2" stroke="#8a8478" stroke-width="1"/>
+<text x="330" y="235" fill="#6b665c" font-size="12" text-anchor="start">plants</text>
+<text x="402" y="235" fill="#1c1a17" font-size="14" text-anchor="end">1</text>
+<text x="330" y="258" fill="#6b665c" font-size="12" text-anchor="start">refund</text>
+<text x="402" y="258" fill="#1c1a17" font-size="14" text-anchor="end">1</text>
+<rect x="418" y="208" width="88" height="66" rx="5" fill="#fbf8f2" stroke="#8a8478" stroke-width="1"/>
+<text x="426" y="235" fill="#6b665c" font-size="12" text-anchor="start">plants</text>
+<text x="498" y="235" fill="#1c1a17" font-size="14" text-anchor="end">1</text>
+<text x="426" y="258" fill="#6b665c" font-size="12" text-anchor="start">refund</text>
+<text x="498" y="258" fill="#1c1a17" font-size="14" text-anchor="end">1</text>
+<rect x="514" y="208" width="88" height="66" rx="5" fill="#fbf8f2" stroke="#8a8478" stroke-width="1"/>
+<text x="522" y="235" fill="#6b665c" font-size="12" text-anchor="start">plants</text>
+<text x="594" y="235" fill="#1c1a17" font-size="14" text-anchor="end">1</text>
+<text x="522" y="258" fill="#6b665c" font-size="12" text-anchor="start">refund</text>
+<text x="594" y="258" fill="#1c1a17" font-size="14" text-anchor="end">1</text>
+<rect x="610" y="208" width="88" height="66" rx="5" fill="#fbf8f2" stroke="#8a8478" stroke-width="1"/>
+<text x="618" y="235" fill="#6b665c" font-size="12" text-anchor="start">plants</text>
+<text x="690" y="235" fill="#1c1a17" font-size="14" text-anchor="end">1</text>
+<text x="618" y="258" fill="#6b665c" font-size="12" text-anchor="start">refund</text>
+<text x="690" y="258" fill="#1c1a17" font-size="14" text-anchor="end">1</text>
+</svg>

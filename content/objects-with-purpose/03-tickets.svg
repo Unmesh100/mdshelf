@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="420" viewBox="0 0 740 420" font-family="ui-monospace, Menlo, monospace" font-size="13">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#bf4f1f" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker><marker id="tri" viewBox="0 0 14 14" refX="13" refY="7" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M1 1L13 7L1 13Z" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.2"/></marker></defs>
+  <rect width="740" height="420" fill="#f7f4ec"/>
+  <path d="M130.0 34L130.0 374" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+  <text x="136.0" y="28" font-size="12" fill="#6b665c" text-anchor="start">May</text>
+  <path d="M229.3 34L229.3 374" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+  <text x="235.3" y="28" font-size="12" fill="#6b665c" text-anchor="start">Jun</text>
+  <path d="M325.3 34L325.3 374" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+  <text x="331.3" y="28" font-size="12" fill="#6b665c" text-anchor="start">Jul</text>
+  <path d="M424.6 34L424.6 374" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+  <text x="430.6" y="28" font-size="12" fill="#6b665c" text-anchor="start">Aug</text>
+  <path d="M523.9 34L523.9 374" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+  <text x="529.9" y="28" font-size="12" fill="#6b665c" text-anchor="start">Sep</text>
+  <path d="M619.9 34L619.9 374" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+  <text x="625.9" y="28" font-size="12" fill="#6b665c" text-anchor="start">Oct</text>
+  <rect x="229.3" y="34" width="44.8" height="340" rx="0" fill="#f6e2d6" stroke="#f6e2d6" stroke-width="0"/>
+  <path d="M16 104L724 104" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+  <text x="20" y="76" font-size="14" fill="#1c1a17" text-anchor="start" font-weight="bold">Ines</text>
+  <rect x="130.0" y="50" width="586.0" height="19" rx="3" fill="#1c1a17" stroke="#1c1a17" stroke-width="0"/>
+  <text x="138.0" y="64" font-size="12" fill="#ffffff" text-anchor="start">drive</text>
+  <rect x="130.0" y="75" width="586.0" height="19" rx="3" fill="#8a8478" stroke="#8a8478" stroke-width="0"/>
+  <text x="138.0" y="89" font-size="12" fill="#ffffff" text-anchor="start">command</text>
+  <path d="M16 170L724 170" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+  <text x="20" y="142" font-size="14" fill="#1c1a17" text-anchor="start" font-weight="bold">Tomas</text>
+  <rect x="130.0" y="116" width="586.0" height="19" rx="3" fill="#1c1a17" stroke="#1c1a17" stroke-width="0"/>
+  <text x="138.0" y="130" font-size="12" fill="#ffffff" text-anchor="start">drive</text>
+  <rect x="130.0" y="141" width="390.7" height="19" rx="3" fill="#bf4f1f" stroke="#bf4f1f" stroke-width="0"/>
+  <text x="138.0" y="155" font-size="12" fill="#ffffff" text-anchor="start">breathe</text>
+  <path d="M16 236L724 236" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+  <text x="20" y="208" font-size="14" fill="#1c1a17" text-anchor="start" font-weight="bold">Bea</text>
+  <rect x="130.0" y="182" width="586.0" height="19" rx="3" fill="#bf4f1f" stroke="#bf4f1f" stroke-width="0"/>
+  <text x="138.0" y="196" font-size="12" fill="#ffffff" text-anchor="start">breathe</text>
+  <path d="M16 302L724 302" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+  <text x="20" y="274" font-size="14" fill="#1c1a17" text-anchor="start" font-weight="bold">Olek</text>
+  <rect x="130.0" y="248" width="96.1" height="19" rx="3" fill="#bf4f1f" stroke="#bf4f1f" stroke-width="0"/>
+  <text x="138.0" y="262" font-size="12" fill="#ffffff" text-anchor="start">breathe</text>
+  <rect x="274.1" y="248" width="441.9" height="19" rx="3" fill="#bf4f1f" stroke="#bf4f1f" stroke-width="0"/>
+  <text x="298.1" y="262" font-size="12" fill="#ffffff" text-anchor="start">breathe</text>
+  <path d="M16 368L724 368" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+  <text x="20" y="340" font-size="14" fill="#1c1a17" text-anchor="start" font-weight="bold">Ruth</text>
+  <rect x="130.0" y="314" width="586.0" height="19" rx="3" fill="#8a8478" stroke="#8a8478" stroke-width="0"/>
+  <text x="138.0" y="328" font-size="12" fill="#ffffff" text-anchor="start">command</text>
+  <rect x="130.0" y="339" width="586.0" height="19" rx="3" fill="#bf4f1f" stroke="#bf4f1f" stroke-width="0"/>
+  <text x="138.0" y="353" font-size="12" fill="#ffffff" text-anchor="start">breathe</text>
+  <path d="M290.1 34L290.1 380" fill="none" stroke="#1c1a17" stroke-width="1.6" stroke-dasharray="5 4"/>
+  <text x="294.1" y="394" font-size="12" fill="#1c1a17" text-anchor="start">20 June</text>
+  <text x="225.3" y="394" font-size="12" fill="#bf4f1f" text-anchor="end">1 to 14 June</text>
+  <text x="370" y="413" font-size="12" fill="#6b665c" text-anchor="middle">in the shaded days Olek has no ticket, and nobody else can be spared</text>
+</svg>

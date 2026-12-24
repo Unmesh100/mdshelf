@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="400" viewBox="0 0 740 400" font-family="ui-monospace, Menlo, monospace" font-size="13">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#bf4f1f" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker><marker id="tri" viewBox="0 0 14 14" refX="13" refY="7" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M1 1L13 7L1 13Z" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.2"/></marker></defs>
+  <rect width="740" height="400" fill="#f7f4ec"/>
+  <path d="M70 340.0L710 340.0" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+  <text x="60" y="344.0" font-size="12" fill="#6b665c" text-anchor="end">0</text>
+  <path d="M70 247.5L710 247.5" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+  <text x="60" y="251.5" font-size="12" fill="#6b665c" text-anchor="end">50</text>
+  <path d="M70 155.0L710 155.0" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+  <text x="60" y="159.0" font-size="12" fill="#6b665c" text-anchor="end">100</text>
+  <path d="M70 62.5L710 62.5" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+  <text x="60" y="66.5" font-size="12" fill="#6b665c" text-anchor="end">150</text>
+  <path d="M70 47.7L710 47.7" fill="none" stroke="#1c1a17" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <text x="706" y="39.7" font-size="12" fill="#1c1a17" text-anchor="end">all 158 pairs</text>
+  <text x="70.0" y="360" font-size="12" fill="#6b665c" text-anchor="middle">0</text>
+  <text x="176.0" y="360" font-size="12" fill="#6b665c" text-anchor="middle">10</text>
+  <text x="282.0" y="360" font-size="12" fill="#6b665c" text-anchor="middle">20</text>
+  <text x="388.0" y="360" font-size="12" fill="#6b665c" text-anchor="middle">30</text>
+  <text x="494.0" y="360" font-size="12" fill="#6b665c" text-anchor="middle">40</text>
+  <text x="600.0" y="360" font-size="12" fill="#6b665c" text-anchor="middle">50</text>
+  <text x="706.0" y="360" font-size="12" fill="#6b665c" text-anchor="middle">60</text>
+  <path d="M70.0 340.0L80.6 312.2L91.2 287.6L101.8 265.7L112.4 246.1L123.0 229.3L133.6 213.8L144.2 200.0L154.8 188.0L165.4 176.8L176.0 167.0L186.6 157.8L197.2 149.8L207.8 142.9L218.4 136.1L229.0 130.2L239.6 124.4L250.2 119.0L260.8 114.4L271.4 110.3L282.0 106.4L292.6 102.9L303.2 99.6L313.8 96.6L324.4 93.5L335.0 91.3L345.6 89.1L356.2 87.0L366.8 85.0L377.4 83.4L388.0 81.7L398.6 80.0L409.2 78.5L419.8 77.0L430.4 75.8L441.0 74.5L451.6 73.4L462.2 72.5L472.8 71.5L483.4 70.5L494.0 69.6L504.6 68.7L515.2 68.0L525.8 67.3L536.4 66.6L547.0 65.9L557.6 65.2L568.2 64.6L578.8 64.0L589.4 63.6L600.0 63.0L610.6 62.4L621.2 61.9L631.8 61.4L642.4 61.0L653.0 60.7L663.6 60.4L674.2 60.0L684.8 59.6L695.4 59.3L706.0 59.0" fill="none" stroke="#8a8478" stroke-width="2"/>
+  <path d="M70.0 340.0L80.6 312.2L91.2 284.5L101.8 256.8L112.4 229.0L123.0 203.1L133.6 179.0L144.2 160.5L154.8 142.0L165.4 125.4L176.0 112.4L186.6 101.3L197.2 92.1L207.8 82.8L218.4 73.6L229.0 68.1L239.6 62.5L250.2 58.8L260.8 56.9L271.4 55.1L282.0 53.2L292.6 51.4L303.2 49.6L313.8 47.7" fill="none" stroke="#bf4f1f" stroke-width="2.4"/>
+  <circle cx="313.8" cy="47.7" r="5" fill="#bf4f1f"/><circle cx="313.8" cy="96.6" r="5" fill="#8a8478"/>
+  <path d="M313.8 47.7L313.8 340" fill="none" stroke="#8a8478" stroke-width="1" stroke-dasharray="3 4"/>
+  <text x="323.8" y="118.6" font-size="12" fill="#6b665c" text-anchor="start">23 drinks at random: 132</text>
+  <text x="303.8" y="37.7" font-size="12" fill="#bf4f1f" text-anchor="end">23 chosen drinks</text>
+  <text x="390" y="386" font-size="12" fill="#6b665c" text-anchor="middle">drinks tested</text>
+  <text x="20" y="20" font-size="12" fill="#6b665c" text-anchor="start">pairs covered</text>
+</svg>

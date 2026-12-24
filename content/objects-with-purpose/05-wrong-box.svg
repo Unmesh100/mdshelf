@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="272" viewBox="0 0 740 272" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#bf4f1f" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="272" fill="#f7f4ec"/>
+<text x="20" y="26" fill="#1c1a17" font-size="13" text-anchor="start" font-weight="bold">Tuesday, order N-1005</text>
+<text x="120" y="74" fill="#1c1a17" font-size="12" text-anchor="end">Marta's</text>
+<text x="120" y="90" fill="#1c1a17" font-size="12" text-anchor="end">tablet</text>
+<text x="120" y="164" fill="#1c1a17" font-size="12" text-anchor="end">database</text>
+<rect x="191.053" y="60" width="427.368" height="40" rx="4" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="404.737" y="85" fill="#1c1a17" font-size="12" text-anchor="middle">packed, version 3 (what she read at 08:55)</text>
+<rect x="130" y="140" width="91.5789" height="40" rx="4" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="175.789" y="157" fill="#1c1a17" font-size="12" text-anchor="middle">packed</text>
+<text x="175.789" y="173" fill="#6b665c" font-size="12" text-anchor="middle">v. 3</text>
+<rect x="221.579" y="140" width="366.316" height="40" rx="4" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.5"/>
+<text x="404.737" y="157" fill="#1c1a17" font-size="12" text-anchor="middle">paid</text>
+<text x="404.737" y="173" fill="#6b665c" font-size="12" text-anchor="middle">version 4</text>
+<rect x="587.895" y="140" width="122.105" height="40" rx="4" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="648.947" y="157" fill="#1c1a17" font-size="12" text-anchor="middle">packed</text>
+<text x="648.947" y="173" fill="#6b665c" font-size="12" text-anchor="middle">version 5</text>
+<path d="M191.1 138V104" fill="none" stroke="#8a8478" stroke-width="1.4" marker-end="url(#m)"/>
+<path d="M618.4 102V136" fill="none" stroke="#bf4f1f" stroke-width="1.8" marker-end="url(#a)"/>
+<text x="624.421" y="122" fill="#bf4f1f" font-size="12" text-anchor="start" font-weight="bold">send 10:05</text>
+<text x="221.579" y="200" fill="#6b665c" font-size="12" text-anchor="middle">09:00 dropped</text>
+<text x="587.895" y="200" fill="#6b665c" font-size="12" text-anchor="middle">10:00 new box</text>
+<text x="130" y="236" fill="#1c1a17" font-size="12" text-anchor="start">WHERE state = 'packed'</text>
+<text x="320" y="236" fill="#1c1a17" font-size="12" text-anchor="start">1 row: the wrong label is saved</text>
+<text x="130" y="256" fill="#bf4f1f" font-size="12" text-anchor="start" font-weight="bold">WHERE version = 3</text>
+<text x="320" y="256" fill="#bf4f1f" font-size="12" text-anchor="start" font-weight="bold">0 rows: look again</text>
+</svg>

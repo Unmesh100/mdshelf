@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="270" viewBox="0 0 760 270" font-family="ui-monospace, Menlo, monospace" font-size="14">
+<rect width="760" height="270" fill="#f7f4ec"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#2a43c4" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker><marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#1c1a17" stroke-width="1.6"/></marker></defs>
+<rect x="31" y="113" width="88" height="44" rx="4" fill="none" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="75" y="139.76" fill="#1c1a17" font-size="14" text-anchor="middle">Beans</text>
+<text x="75" y="177" fill="#6b665c" font-size="12" text-anchor="middle">original</text>
+<path d="M121 135L150 135" stroke="#1c1a17" stroke-width="1.5" fill="none" marker-end="url(#k)"/>
+<rect x="153" y="113" width="88" height="44" rx="4" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.5"/>
+<text x="197" y="139.76" fill="#1c1a17" font-size="14" text-anchor="middle">Beans</text>
+<text x="197" y="177" fill="#2a43c4" font-size="12" text-anchor="middle">copy</text>
+<path d="M243 135L272 135" stroke="#1c1a17" stroke-width="1.5" fill="none" marker-end="url(#k)"/>
+<rect x="275" y="113" width="88" height="44" rx="4" fill="none" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="319" y="139.76" fill="#1c1a17" font-size="14" text-anchor="middle">Compost</text>
+<text x="319" y="177" fill="#6b665c" font-size="12" text-anchor="middle">original</text>
+<path d="M365 135L394 135" stroke="#1c1a17" stroke-width="1.5" fill="none" marker-end="url(#k)"/>
+<rect x="397" y="113" width="88" height="44" rx="4" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.5"/>
+<text x="441" y="139.76" fill="#1c1a17" font-size="14" text-anchor="middle">Compost</text>
+<text x="441" y="177" fill="#2a43c4" font-size="12" text-anchor="middle">copy</text>
+<path d="M487 135L516 135" stroke="#1c1a17" stroke-width="1.5" fill="none" marker-end="url(#k)"/>
+<rect x="519" y="113" width="88" height="44" rx="4" fill="none" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="563" y="139.76" fill="#1c1a17" font-size="14" text-anchor="middle">Soil</text>
+<text x="563" y="177" fill="#6b665c" font-size="12" text-anchor="middle">original</text>
+<path d="M609 135L638 135" stroke="#1c1a17" stroke-width="1.5" fill="none" marker-end="url(#k)"/>
+<rect x="641" y="113" width="88" height="44" rx="4" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.5"/>
+<text x="685" y="139.76" fill="#1c1a17" font-size="14" text-anchor="middle">Soil</text>
+<text x="685" y="177" fill="#2a43c4" font-size="12" text-anchor="middle">copy</text>
+<path d="M65 111C65 33 553 33 553 109" stroke="#1c1a17" stroke-width="1.5" fill="none" marker-end="url(#k)"/>
+<path d="M577 111C577 33 89 33 89 109" stroke="#1c1a17" stroke-width="1.5" fill="none" marker-end="url(#k)"/>
+<path d="M187 185C187 247 675 247 675 187" stroke="#2a43c4" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+<path d="M699 185C699 247 211 247 211 187" stroke="#2a43c4" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+<text x="319" y="32" fill="#1c1a17" font-size="13" text-anchor="middle">see also, originals</text>
+<text x="441" y="262" fill="#2a43c4" font-size="13" text-anchor="middle">see also, copies</text>
+</svg>

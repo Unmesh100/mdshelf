@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="350" viewBox="0 0 740 350" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#0f5c73" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="350" fill="#f7f4ec"/>
+<rect x="24.0" y="130.0" width="192.0" height="130.0" rx="6" fill="none" stroke="#1c1a17" stroke-width="1.4"/>
+<text x="120.0" y="152.0" fill="#1c1a17" font-size="14" text-anchor="middle">Bogotá</text>
+<rect x="36.0" y="164.0" width="168.0" height="34.0" rx="0" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.6"/>
+<text x="120.0" y="185.0" fill="#0f5c73" font-size="12" text-anchor="middle">leads its hostels</text>
+<rect x="36.0" y="208.0" width="82.0" height="40.0" rx="0" fill="none" stroke="#8a8478" stroke-width="1.1" stroke-dasharray="3 3"/>
+<text x="77.0" y="225.0" fill="#6b665c" font-size="11" text-anchor="middle">copy of</text>
+<text x="77.0" y="240.0" fill="#6b665c" font-size="11" text-anchor="middle">Lyon</text>
+<rect x="122.0" y="208.0" width="82.0" height="40.0" rx="0" fill="none" stroke="#8a8478" stroke-width="1.1" stroke-dasharray="3 3"/>
+<text x="163.0" y="225.0" fill="#6b665c" font-size="11" text-anchor="middle">copy of</text>
+<text x="163.0" y="240.0" fill="#6b665c" font-size="11" text-anchor="middle">Osaka</text>
+<rect x="274.0" y="130.0" width="192.0" height="130.0" rx="6" fill="none" stroke="#1c1a17" stroke-width="1.4"/>
+<text x="370.0" y="152.0" fill="#1c1a17" font-size="14" text-anchor="middle">Lyon</text>
+<rect x="286.0" y="164.0" width="168.0" height="34.0" rx="0" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.6"/>
+<text x="370.0" y="185.0" fill="#0f5c73" font-size="12" text-anchor="middle">leads its hostels</text>
+<rect x="286.0" y="208.0" width="82.0" height="40.0" rx="0" fill="none" stroke="#8a8478" stroke-width="1.1" stroke-dasharray="3 3"/>
+<text x="327.0" y="225.0" fill="#6b665c" font-size="11" text-anchor="middle">copy of</text>
+<text x="327.0" y="240.0" fill="#6b665c" font-size="11" text-anchor="middle">Osaka</text>
+<rect x="372.0" y="208.0" width="82.0" height="40.0" rx="0" fill="none" stroke="#8a8478" stroke-width="1.1" stroke-dasharray="3 3"/>
+<text x="413.0" y="225.0" fill="#6b665c" font-size="11" text-anchor="middle">copy of</text>
+<text x="413.0" y="240.0" fill="#6b665c" font-size="11" text-anchor="middle">Bogotá</text>
+<rect x="524.0" y="130.0" width="192.0" height="130.0" rx="6" fill="none" stroke="#1c1a17" stroke-width="1.4"/>
+<text x="620.0" y="152.0" fill="#1c1a17" font-size="14" text-anchor="middle">Osaka</text>
+<rect x="536.0" y="164.0" width="168.0" height="34.0" rx="0" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.6"/>
+<text x="620.0" y="185.0" fill="#0f5c73" font-size="12" text-anchor="middle">leads its hostels</text>
+<rect x="536.0" y="208.0" width="82.0" height="40.0" rx="0" fill="none" stroke="#8a8478" stroke-width="1.1" stroke-dasharray="3 3"/>
+<text x="577.0" y="225.0" fill="#6b665c" font-size="11" text-anchor="middle">copy of</text>
+<text x="577.0" y="240.0" fill="#6b665c" font-size="11" text-anchor="middle">Lyon</text>
+<rect x="622.0" y="208.0" width="82.0" height="40.0" rx="0" fill="none" stroke="#8a8478" stroke-width="1.1" stroke-dasharray="3 3"/>
+<text x="663.0" y="225.0" fill="#6b665c" font-size="11" text-anchor="middle">copy of</text>
+<text x="663.0" y="240.0" fill="#6b665c" font-size="11" text-anchor="middle">Bogotá</text>
+<path marker-start="url(#m)" d="M218 196H272" fill="none" stroke="#8a8478" stroke-width="1.3" marker-end="url(#m)"/>
+<text x="245.0" y="216.0" fill="#6b665c" font-size="12" text-anchor="middle">170</text>
+<path marker-start="url(#m)" d="M468 196H522" fill="none" stroke="#8a8478" stroke-width="1.3" marker-end="url(#m)"/>
+<text x="495.0" y="216.0" fill="#6b665c" font-size="12" text-anchor="middle">230</text>
+<path marker-start="url(#m)" d="M120 264V300H620V264" fill="none" stroke="#8a8478" stroke-width="1.3" marker-end="url(#m)"/>
+<text x="370.0" y="318.0" fill="#6b665c" font-size="12" text-anchor="middle">290</text>
+<text x="370.0" y="338.0" fill="#6b665c" font-size="12" text-anchor="middle">round trips in milliseconds</text>
+<text x="370.0" y="28.0" fill="#1c1a17" font-size="13" text-anchor="middle">guest in Berlin</text>
+<path d="M340 38V126" fill="none" stroke="#8a8478" stroke-width="1.4" stroke-dasharray="4 3" marker-end="url(#m)"/>
+<text x="332.0" y="76.0" fill="#6b665c" font-size="12" text-anchor="end">browse:</text>
+<text x="332.0" y="92.0" fill="#6b665c" font-size="12" text-anchor="end">copy in Lyon</text>
+<path d="M400 38V76H620V126" fill="none" stroke="#0f5c73" stroke-width="1.8" marker-end="url(#a)"/>
+<text x="412.0" y="68.0" fill="#0f5c73" font-size="12" text-anchor="start">book Kyoto: one message</text>
+<text x="632.0" y="98.0" fill="#0f5c73" font-size="12" text-anchor="start">6 statements</text>
+<text x="632.0" y="114.0" fill="#0f5c73" font-size="12" text-anchor="start">run here</text>
+</svg>

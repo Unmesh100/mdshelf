@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="380" viewBox="0 0 740 380" font-family="ui-monospace, Menlo, monospace" font-size="13">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#bf4f1f" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker><marker id="tri" viewBox="0 0 14 14" refX="13" refY="7" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M1 1L13 7L1 13Z" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.2"/></marker></defs>
+  <rect width="740" height="380" fill="#f7f4ec"/>
+  <text x="165" y="28" font-size="14" fill="#6b665c" text-anchor="middle">on paper</text>
+  <text x="545" y="28" font-size="14" fill="#6b665c" text-anchor="middle">when it runs</text>
+  <rect x="95" y="50" width="140" height="40" rx="6" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.3"/>
+  <text x="165.0" y="74.5" font-size="13" fill="#1c1a17" text-anchor="middle" font-weight="bold">Beverage</text>
+  <rect x="20" y="170" width="135" height="40" rx="6" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.3"/>
+  <text x="87.5" y="194.6" font-size="13" fill="#1c1a17" text-anchor="middle">OatBeverage</text>
+  <rect x="175" y="170" width="140" height="40" rx="6" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.3"/>
+  <text x="245.0" y="194.6" font-size="13" fill="#1c1a17" text-anchor="middle">IcedBeverage</text>
+  <rect x="95" y="290" width="140" height="40" rx="6" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.3"/>
+  <text x="165.0" y="314.6" font-size="13" fill="#1c1a17" text-anchor="middle">OatThenIced</text>
+  <path d="M88 170L140 92" fill="none" stroke="#8a8478" stroke-width="1.4" marker-end="url(#tri)"/>
+  <path d="M245 170L190 92" fill="none" stroke="#8a8478" stroke-width="1.4" marker-end="url(#tri)"/>
+  <path d="M140 290L92 212" fill="none" stroke="#8a8478" stroke-width="1.4" marker-end="url(#tri)"/>
+  <path d="M190 290L240 212" fill="none" stroke="#8a8478" stroke-width="1.4" marker-end="url(#tri)"/>
+  <rect x="435" y="50" width="220" height="46" rx="6" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.3"/>
+  <text x="545.0" y="68.5" font-size="13" fill="#1c1a17" text-anchor="middle">OatThenIced</text>
+  <text x="545.0" y="86.5" font-size="13" fill="#6b665c" text-anchor="middle">no total of its own</text>
+  <rect x="435" y="130" width="220" height="46" rx="6" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.3"/>
+  <text x="545.0" y="148.6" font-size="13" fill="#1c1a17" text-anchor="middle">OatBeverage</text>
+  <text x="545.0" y="166.6" font-size="13" fill="#6b665c" text-anchor="middle">super().total() + 40</text>
+  <rect x="435" y="210" width="220" height="46" rx="6" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.3"/>
+  <text x="545.0" y="228.6" font-size="13" fill="#1c1a17" text-anchor="middle">IcedBeverage</text>
+  <text x="545.0" y="246.6" font-size="13" fill="#6b665c" text-anchor="middle">super().total() + 30</text>
+  <rect x="435" y="290" width="220" height="46" rx="6" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.3"/>
+  <text x="545.0" y="308.6" font-size="13" fill="#1c1a17" text-anchor="middle">Beverage</text>
+  <text x="545.0" y="326.6" font-size="13" fill="#6b665c" text-anchor="middle">self.price</text>
+  <path d="M500 98L500 128" fill="none" stroke="#bf4f1f" stroke-width="1.4" marker-end="url(#a)"/>
+  <text x="490" y="118" font-size="12" fill="#bf4f1f" text-anchor="end">total()</text>
+  <path d="M590 128L590 98" fill="none" stroke="#8a8478" stroke-width="1.4" marker-end="url(#m)"/>
+  <text x="600" y="118" font-size="13" fill="#1c1a17" text-anchor="start" font-weight="bold">450</text>
+  <path d="M500 178L500 208" fill="none" stroke="#bf4f1f" stroke-width="1.4" marker-end="url(#a)"/>
+  <text x="490" y="198" font-size="12" fill="#bf4f1f" text-anchor="end">super()</text>
+  <path d="M590 208L590 178" fill="none" stroke="#8a8478" stroke-width="1.4" marker-end="url(#m)"/>
+  <text x="600" y="198" font-size="13" fill="#1c1a17" text-anchor="start" font-weight="bold">410</text>
+  <path d="M500 258L500 288" fill="none" stroke="#bf4f1f" stroke-width="1.4" marker-end="url(#a)"/>
+  <text x="490" y="278" font-size="12" fill="#bf4f1f" text-anchor="end">super()</text>
+  <path d="M590 288L590 258" fill="none" stroke="#8a8478" stroke-width="1.4" marker-end="url(#m)"/>
+  <text x="600" y="278" font-size="13" fill="#1c1a17" text-anchor="start" font-weight="bold">380</text>
+  <text x="370" y="364" font-size="12" fill="#6b665c" text-anchor="middle">OatBeverage does not know that IcedBeverage comes next; the object's class decides</text>
+</svg>

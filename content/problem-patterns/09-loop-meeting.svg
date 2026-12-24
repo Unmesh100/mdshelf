@@ -24,8 +24,8 @@
   <text x="215" y="256" fill="#6b665c" font-size="13">tail: a = 2 steps</text>
   <text x="470" y="186" fill="#6b665c" font-size="13">loop:</text>
   <text x="470" y="204" fill="#6b665c" font-size="13">L = 4 steps</text>
-  <text x="600" y="238" fill="#2a43c4" font-size="13">walkers first meet</text>
-  <text x="600" y="255" fill="#2a43c4" font-size="13">here, after 4 turns</text>
+  <text x="598" y="238" fill="#2a43c4" font-size="13" text-anchor="start">walkers first meet</text>
+  <text x="598" y="255" fill="#2a43c4" font-size="13" text-anchor="start">here, after 4 turns</text>
   <text x="316" y="122" fill="#2a43c4" font-size="13">loop starts;</text>
   <text x="316" y="140" fill="#2a43c4" font-size="13">both arrive here</text>
   <text x="30" y="356" fill="#6b665c" font-size="13" text-anchor="start">second phase: 1 → 2 → 3 from the head, 5 → 6 → 3 from the meeting point</text>

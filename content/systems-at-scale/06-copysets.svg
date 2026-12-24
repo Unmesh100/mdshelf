@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="752" height="330" viewBox="0 0 752 330" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#0f5c73" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+<rect width="752" height="330" fill="#f7f4ec"/>
+<text x="80.0" y="286.0" fill="#6b665c" font-size="12" text-anchor="middle">2</text>
+<path d="M80.0 266V271" fill="none" stroke="#8a8478" stroke-width="1.3"/>
+<text x="192.0" y="286.0" fill="#6b665c" font-size="12" text-anchor="middle">4</text>
+<path d="M192.0 266V271" fill="none" stroke="#8a8478" stroke-width="1.3"/>
+<text x="304.0" y="286.0" fill="#6b665c" font-size="12" text-anchor="middle">6</text>
+<path d="M304.0 266V271" fill="none" stroke="#8a8478" stroke-width="1.3"/>
+<text x="416.0" y="286.0" fill="#6b665c" font-size="12" text-anchor="middle">8</text>
+<path d="M416.0 266V271" fill="none" stroke="#8a8478" stroke-width="1.3"/>
+<text x="528.0" y="286.0" fill="#6b665c" font-size="12" text-anchor="middle">10</text>
+<path d="M528.0 266V271" fill="none" stroke="#8a8478" stroke-width="1.3"/>
+<text x="640.0" y="286.0" fill="#6b665c" font-size="12" text-anchor="middle">12</text>
+<path d="M640.0 266V271" fill="none" stroke="#8a8478" stroke-width="1.3"/>
+<path d="M80 266.0H640" fill="none" stroke="#8a8478" stroke-width="0.7" stroke-dasharray="3 4"/>
+<text x="70.0" y="270.0" fill="#6b665c" font-size="12" text-anchor="end">0%</text>
+<path d="M80 211.0H640" fill="none" stroke="#8a8478" stroke-width="0.7" stroke-dasharray="3 4"/>
+<text x="70.0" y="215.0" fill="#6b665c" font-size="12" text-anchor="end">20%</text>
+<path d="M80 156.0H640" fill="none" stroke="#8a8478" stroke-width="0.7" stroke-dasharray="3 4"/>
+<text x="70.0" y="160.0" fill="#6b665c" font-size="12" text-anchor="end">40%</text>
+<path d="M80 101.0H640" fill="none" stroke="#8a8478" stroke-width="0.7" stroke-dasharray="3 4"/>
+<text x="70.0" y="105.0" fill="#6b665c" font-size="12" text-anchor="end">60%</text>
+<path d="M80 46.0H640" fill="none" stroke="#8a8478" stroke-width="0.7" stroke-dasharray="3 4"/>
+<text x="70.0" y="50.0" fill="#6b665c" font-size="12" text-anchor="end">80%</text>
+<path d="M80.0 266.0L136.0 263.0L192.0 257.2L248.0 245.4L304.0 231.4L360.0 203.2L416.0 173.5L472.0 140.8L528.0 109.9L584.0 75.0L640.0 46.7" fill="none" stroke="#0f5c73" stroke-width="2.4"/>
+<circle cx="80.0" cy="266.0" r="2.8" fill="#0f5c73" stroke="none" stroke-width="1.5"/>
+<circle cx="136.0" cy="263.0" r="2.8" fill="#0f5c73" stroke="none" stroke-width="1.5"/>
+<circle cx="192.0" cy="257.2" r="2.8" fill="#0f5c73" stroke="none" stroke-width="1.5"/>
+<circle cx="248.0" cy="245.4" r="2.8" fill="#0f5c73" stroke="none" stroke-width="1.5"/>
+<circle cx="304.0" cy="231.4" r="2.8" fill="#0f5c73" stroke="none" stroke-width="1.5"/>
+<circle cx="360.0" cy="203.2" r="2.8" fill="#0f5c73" stroke="none" stroke-width="1.5"/>
+<circle cx="416.0" cy="173.5" r="2.8" fill="#0f5c73" stroke="none" stroke-width="1.5"/>
+<circle cx="472.0" cy="140.8" r="2.8" fill="#0f5c73" stroke="none" stroke-width="1.5"/>
+<circle cx="528.0" cy="109.9" r="2.8" fill="#0f5c73" stroke="none" stroke-width="1.5"/>
+<circle cx="584.0" cy="75.0" r="2.8" fill="#0f5c73" stroke="none" stroke-width="1.5"/>
+<circle cx="640.0" cy="46.7" r="2.8" fill="#0f5c73" stroke="none" stroke-width="1.5"/>
+<path d="M80.0 266.0L136.0 265.9L192.0 265.4L248.0 264.2L304.0 262.1L360.0 258.2L416.0 254.3L472.0 247.0L528.0 240.2L584.0 228.5L640.0 218.8" fill="none" stroke="#1c1a17" stroke-width="2.4"/>
+<circle cx="80.0" cy="266.0" r="2.8" fill="#1c1a17" stroke="none" stroke-width="1.5"/>
+<circle cx="136.0" cy="265.9" r="2.8" fill="#1c1a17" stroke="none" stroke-width="1.5"/>
+<circle cx="192.0" cy="265.4" r="2.8" fill="#1c1a17" stroke="none" stroke-width="1.5"/>
+<circle cx="248.0" cy="264.2" r="2.8" fill="#1c1a17" stroke="none" stroke-width="1.5"/>
+<circle cx="304.0" cy="262.1" r="2.8" fill="#1c1a17" stroke="none" stroke-width="1.5"/>
+<circle cx="360.0" cy="258.2" r="2.8" fill="#1c1a17" stroke="none" stroke-width="1.5"/>
+<circle cx="416.0" cy="254.3" r="2.8" fill="#1c1a17" stroke="none" stroke-width="1.5"/>
+<circle cx="472.0" cy="247.0" r="2.8" fill="#1c1a17" stroke="none" stroke-width="1.5"/>
+<circle cx="528.0" cy="240.2" r="2.8" fill="#1c1a17" stroke="none" stroke-width="1.5"/>
+<circle cx="584.0" cy="228.5" r="2.8" fill="#1c1a17" stroke="none" stroke-width="1.5"/>
+<circle cx="640.0" cy="218.8" r="2.8" fill="#1c1a17" stroke="none" stroke-width="1.5"/>
+<path d="M80.0 266.0L136.0 265.9L192.0 265.5L248.0 265.2L304.0 265.0L360.0 263.7L416.0 262.3L472.0 260.6L528.0 258.8L584.0 255.9L640.0 252.7" fill="none" stroke="#8a8478" stroke-width="2.4"/>
+<circle cx="80.0" cy="266.0" r="2.8" fill="#8a8478" stroke="none" stroke-width="1.5"/>
+<circle cx="136.0" cy="265.9" r="2.8" fill="#8a8478" stroke="none" stroke-width="1.5"/>
+<circle cx="192.0" cy="265.5" r="2.8" fill="#8a8478" stroke="none" stroke-width="1.5"/>
+<circle cx="248.0" cy="265.2" r="2.8" fill="#8a8478" stroke="none" stroke-width="1.5"/>
+<circle cx="304.0" cy="265.0" r="2.8" fill="#8a8478" stroke="none" stroke-width="1.5"/>
+<circle cx="360.0" cy="263.7" r="2.8" fill="#8a8478" stroke="none" stroke-width="1.5"/>
+<circle cx="416.0" cy="262.3" r="2.8" fill="#8a8478" stroke="none" stroke-width="1.5"/>
+<circle cx="472.0" cy="260.6" r="2.8" fill="#8a8478" stroke="none" stroke-width="1.5"/>
+<circle cx="528.0" cy="258.8" r="2.8" fill="#8a8478" stroke="none" stroke-width="1.5"/>
+<circle cx="584.0" cy="255.9" r="2.8" fill="#8a8478" stroke="none" stroke-width="1.5"/>
+<circle cx="640.0" cy="252.7" r="2.8" fill="#8a8478" stroke="none" stroke-width="1.5"/>
+<text x="483.2" y="123.0" fill="#0f5c73" font-size="13" text-anchor="end">scattered</text>
+<text x="648.0" y="222.7" fill="#1c1a17" font-size="12" text-anchor="start">four sets</text>
+<text x="648.0" y="256.2" fill="#6b665c" font-size="12" text-anchor="start">fixed threes</text>
+<text x="80.0" y="28.0" fill="#6b665c" font-size="12" text-anchor="start">chance that some slot loses all three copies</text>
+<text x="360.0" y="310.0" fill="#6b665c" font-size="12" text-anchor="middle">machines of 96 that die at the same moment</text>
+</svg>

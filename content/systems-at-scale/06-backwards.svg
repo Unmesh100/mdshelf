@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="300" viewBox="0 0 720 300" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#0f5c73" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+<rect width="720" height="300" fill="#f7f4ec"/>
+<rect x="168.0" y="110.0" width="124.0" height="54.0" rx="6" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.5"/>
+<text x="230.0" y="132.0" fill="#1c1a17" font-size="13" text-anchor="middle">copy 1</text>
+<text x="230.0" y="152.0" fill="#0f5c73" font-size="13" text-anchor="middle">new</text>
+<rect x="348.0" y="110.0" width="124.0" height="54.0" rx="6" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+<text x="410.0" y="132.0" fill="#1c1a17" font-size="13" text-anchor="middle">copy 2</text>
+<text x="410.0" y="152.0" fill="#6b665c" font-size="13" text-anchor="middle">old</text>
+<rect x="528.0" y="110.0" width="124.0" height="54.0" rx="6" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+<text x="590.0" y="132.0" fill="#1c1a17" font-size="13" text-anchor="middle">copy 3</text>
+<text x="590.0" y="152.0" fill="#6b665c" font-size="13" text-anchor="middle">old</text>
+<text x="24.0" y="46.0" fill="#1c1a17" font-size="13" text-anchor="start">first reader</text>
+<text x="24.0" y="66.0" fill="#6b665c" font-size="12" text-anchor="start">asks 1 and 2</text>
+<text x="24.0" y="240.0" fill="#1c1a17" font-size="13" text-anchor="start">second reader</text>
+<text x="24.0" y="260.0" fill="#6b665c" font-size="12" text-anchor="start">asks 2 and 3</text>
+<path d="M170 48H230V106" fill="none" stroke="#0f5c73" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M230 48H410V106" fill="none" stroke="#0f5c73" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M170 242H410V168" fill="none" stroke="#8a8478" stroke-width="1.6" marker-end="url(#m)"/>
+<path d="M410 242H590V168" fill="none" stroke="#8a8478" stroke-width="1.6" marker-end="url(#m)"/>
+<text x="430.0" y="44.0" fill="#6b665c" font-size="12" text-anchor="start">finds one new, one old:</text>
+<text x="430.0" y="62.0" fill="#0f5c73" font-size="13" text-anchor="start">answers "new"</text>
+<text x="605.0" y="238.0" fill="#6b665c" font-size="12" text-anchor="start">finds only old:</text>
+<text x="605.0" y="256.0" fill="#1c1a17" font-size="13" text-anchor="start">answers "old"</text>
+<text x="24.0" y="132.0" fill="#6b665c" font-size="12" text-anchor="start">the write is</text>
+<text x="24.0" y="150.0" fill="#6b665c" font-size="12" text-anchor="start">on its way</text>
+</svg>

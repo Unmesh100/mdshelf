@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="290" viewBox="0 0 760 290" font-family="ui-monospace, Menlo, monospace" font-size="14">
+<rect width="760" height="290" fill="#f7f4ec"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#2a43c4" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker><marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#1c1a17" stroke-width="1.6"/></marker></defs>
+<text x="24" y="28" fill="#6b665c" font-size="14" text-anchor="start">as given</text>
+<rect x="82" y="45" width="76" height="40" rx="4" fill="none" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="120" y="69.76" fill="#1c1a17" font-size="14" text-anchor="middle">red</text>
+<text x="120" y="103" fill="#6b665c" font-size="12" text-anchor="middle">1</text>
+<rect x="212" y="45" width="76" height="40" rx="4" fill="none" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="250" y="69.76" fill="#1c1a17" font-size="14" text-anchor="middle">cream</text>
+<text x="250" y="103" fill="#6b665c" font-size="12" text-anchor="middle">2</text>
+<rect x="342" y="45" width="76" height="40" rx="4" fill="none" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="380" y="69.76" fill="#1c1a17" font-size="14" text-anchor="middle">green</text>
+<text x="380" y="103" fill="#6b665c" font-size="12" text-anchor="middle">3</text>
+<rect x="472" y="45" width="76" height="40" rx="4" fill="none" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="510" y="69.76" fill="#1c1a17" font-size="14" text-anchor="middle">cream</text>
+<text x="510" y="103" fill="#6b665c" font-size="12" text-anchor="middle">4</text>
+<rect x="602" y="45" width="76" height="40" rx="4" fill="none" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="640" y="69.76" fill="#1c1a17" font-size="14" text-anchor="middle">red</text>
+<text x="640" y="103" fill="#6b665c" font-size="12" text-anchor="middle">5</text>
+<path d="M160 65L209 65" stroke="#1c1a17" stroke-width="1.5" fill="none" marker-end="url(#k)"/>
+<path d="M290 65L339 65" stroke="#1c1a17" stroke-width="1.5" fill="none" marker-end="url(#k)"/>
+<path d="M420 65L469 65" stroke="#1c1a17" stroke-width="1.5" fill="none" marker-end="url(#k)"/>
+<path d="M550 65L599 65" stroke="#1c1a17" stroke-width="1.5" fill="none" marker-end="url(#k)"/>
+<text x="24" y="142" fill="#6b665c" font-size="14" text-anchor="start">during the check</text>
+<rect x="82" y="185" width="76" height="40" rx="4" fill="none" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="120" y="209.76" fill="#1c1a17" font-size="14" text-anchor="middle">red</text>
+<text x="120" y="243" fill="#6b665c" font-size="12" text-anchor="middle">1</text>
+<rect x="212" y="185" width="76" height="40" rx="4" fill="none" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="250" y="209.76" fill="#1c1a17" font-size="14" text-anchor="middle">cream</text>
+<text x="250" y="243" fill="#6b665c" font-size="12" text-anchor="middle">2</text>
+<rect x="342" y="185" width="76" height="40" rx="4" fill="none" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="380" y="209.76" fill="#1c1a17" font-size="14" text-anchor="middle">green</text>
+<text x="380" y="243" fill="#6b665c" font-size="12" text-anchor="middle">3</text>
+<rect x="472" y="185" width="76" height="40" rx="4" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.5"/>
+<text x="510" y="209.76" fill="#1c1a17" font-size="14" text-anchor="middle">cream</text>
+<text x="510" y="243" fill="#6b665c" font-size="12" text-anchor="middle">4</text>
+<rect x="602" y="185" width="76" height="40" rx="4" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.5"/>
+<text x="640" y="209.76" fill="#1c1a17" font-size="14" text-anchor="middle">red</text>
+<text x="640" y="243" fill="#6b665c" font-size="12" text-anchor="middle">5</text>
+<path d="M160 205L209 205" stroke="#1c1a17" stroke-width="1.5" fill="none" marker-end="url(#k)"/>
+<path d="M290 205L339 205" stroke="#1c1a17" stroke-width="1.5" fill="none" marker-end="url(#k)"/>
+<path d="M420 205L469 205" stroke="#1c1a17" stroke-width="1.5" fill="none" marker-end="url(#k)"/>
+<path d="M600 205L551 205" stroke="#2a43c4" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+<text x="120" y="172" fill="#1c1a17" font-size="13" text-anchor="middle">left</text>
+<text x="640" y="172" fill="#2a43c4" font-size="13" text-anchor="middle">right, rear</text>
+<path d="M510 252V262H575" stroke="#2a43c4" stroke-width="1.5" fill="none"/>
+<text x="583" y="266" fill="#2a43c4" font-size="12" text-anchor="start">next: None</text>
+<path d="M510 249L510 254" stroke="#2a43c4" stroke-width="1.5" fill="none"/>
+</svg>

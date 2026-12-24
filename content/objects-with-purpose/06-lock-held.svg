@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="380" viewBox="0 0 740 380" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#bf4f1f" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="380" fill="#f7f4ec"/>
+<rect x="100" y="14" width="220" height="30" rx="4" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="210" y="34" fill="#1c1a17" font-size="13" text-anchor="middle" font-weight="bold">till thread</text>
+<rect x="430" y="14" width="220" height="30" rx="4" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="540" y="34" fill="#1c1a17" font-size="13" text-anchor="middle" font-weight="bold">screen thread</text>
+<path d="M210 44V262" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<path d="M540 44V262" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<rect x="60" y="58" width="300" height="30" rx="4" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="210" y="78" fill="#1c1a17" font-size="12" text-anchor="middle">announce: takes the bulletin's lock</text>
+<rect x="390" y="98" width="300" height="30" rx="4" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="540" y="118" fill="#1c1a17" font-size="12" text-anchor="middle">close(): takes the screen's lock</text>
+<rect x="60" y="138" width="300" height="30" rx="4" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.5"/>
+<text x="210" y="158" fill="#1c1a17" font-size="12" text-anchor="middle">calls the screen's refresh()</text>
+<rect x="60" y="178" width="300" height="30" rx="4" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="210" y="198" fill="#1c1a17" font-size="12" text-anchor="middle">refresh wants the screen's lock: waits</text>
+<rect x="390" y="218" width="300" height="30" rx="4" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="540" y="238" fill="#1c1a17" font-size="12" text-anchor="middle">stop() wants the bulletin's lock: waits</text>
+<path d="M360 200C410 200 340 120 387 114" fill="none" stroke="#bf4f1f" stroke-width="1.8" marker-end="url(#a)"/>
+<path d="M390 236C320 250 440 90 363 76" fill="none" stroke="#bf4f1f" stroke-width="1.8" marker-end="url(#a)"/>
+<text x="370" y="290" fill="#bf4f1f" font-size="13" text-anchor="middle" font-weight="bold">each holds what the other one needs, and neither lets go</text>
+<text x="370" y="340" fill="#1c1a17" font-size="12" text-anchor="middle">remedy: read the list under the lock, let go of it, and only then call the listeners</text>
+<text x="370" y="360" fill="#6b665c" font-size="12" text-anchor="middle">a lock that is never held while calling out cannot be part of a circle</text>
+</svg>

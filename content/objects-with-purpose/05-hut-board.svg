@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="252" viewBox="0 0 740 252" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#bf4f1f" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="252" fill="#f7f4ec"/>
+<text x="178" y="34" fill="#6b665c" font-size="12" text-anchor="middle">Thu</text>
+<path d="M120 44V208" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<text x="294" y="34" fill="#6b665c" font-size="12" text-anchor="middle">Fri</text>
+<path d="M236 44V208" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<text x="410" y="34" fill="#6b665c" font-size="12" text-anchor="middle">Sat</text>
+<path d="M352 44V208" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<text x="526" y="34" fill="#6b665c" font-size="12" text-anchor="middle">Sun</text>
+<path d="M468 44V208" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<text x="642" y="34" fill="#6b665c" font-size="12" text-anchor="middle">Mon</text>
+<path d="M584 44V208" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<path d="M700 44V208" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<text x="106" y="73" fill="#1c1a17" font-size="12" text-anchor="end">bunk 4</text>
+<path d="M120 88H700" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<text x="106" y="113" fill="#1c1a17" font-size="12" text-anchor="end">bunk 5</text>
+<path d="M120 128H700" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<text x="106" y="153" fill="#1c1a17" font-size="12" text-anchor="end">bunk 6</text>
+<path d="M120 168H700" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<text x="106" y="193" fill="#1c1a17" font-size="12" text-anchor="end">bunk 7</text>
+<path d="M120 208H700" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<rect x="124" y="53" width="224" height="30" rx="6" fill="#eccbb9" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="210" y="73" fill="#1c1a17" font-size="12" text-anchor="middle">here</text>
+<rect x="356" y="53" width="224" height="30" rx="6" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="468" y="73" fill="#1c1a17" font-size="12" text-anchor="middle">reserved</text>
+<rect x="588" y="53" width="108" height="30" rx="6" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="642" y="73" fill="#1c1a17" font-size="12" text-anchor="middle">reserved</text>
+<rect x="240" y="93" width="224" height="30" rx="6" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="352" y="113" fill="#1c1a17" font-size="12" text-anchor="middle">reserved</text>
+<rect x="124" y="173" width="108" height="30" rx="6" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.5"/>
+<text x="178" y="193" fill="#1c1a17" font-size="12" text-anchor="middle">left</text>
+<rect x="356" y="173" width="340" height="30" rx="6" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="526" y="193" fill="#1c1a17" font-size="12" text-anchor="middle">reserved</text>
+<path d="M307.9 42V218" fill="none" stroke="#bf4f1f" stroke-width="2.2"/>
+<text x="120" y="236" fill="#bf4f1f" font-size="12" text-anchor="start" font-weight="bold">tonight, Friday: 4 is occupied, 5 is reserved, 6 and 7 are free</text>
+</svg>

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" viewBox="0 0 760 330" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="middle">
+  <rect width="760" height="330" fill="#f7f4ec"/>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2a43c4"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8a8478"/></marker></defs>
+  <text x="400.0" y="24.0" fill="#6b665c" font-size="13" text-anchor="middle">last section of the trip</text>
+  <text x="232.0" y="52.0" fill="#1c1a17" font-size="13" text-anchor="middle">0 (5 m)</text>
+  <text x="316.0" y="52.0" fill="#1c1a17" font-size="13" text-anchor="middle">1 (3 m)</text>
+  <text x="400.0" y="52.0" fill="#1c1a17" font-size="13" text-anchor="middle">2 (4 m)</text>
+  <text x="484.0" y="52.0" fill="#1c1a17" font-size="13" text-anchor="middle">3 (2 m)</text>
+  <text x="568.0" y="52.0" fill="#1c1a17" font-size="13" text-anchor="middle">4 (4 m)</text>
+  <text x="176.0" y="91.0" fill="#1c1a17" font-size="13" text-anchor="end">0 (5 m)</text>
+  <rect x="190.0" y="66.0" width="84.0" height="40.0" rx="0" fill="#dfe3f7" stroke="#8a8478" stroke-width="1"/>
+  <text x="232.0" y="92.0" fill="#1c1a17" font-size="15" text-anchor="middle">5</text>
+  <rect x="274.0" y="66.0" width="84.0" height="40.0" rx="0" fill="#ebe6da" stroke="#8a8478" stroke-width="1"/>
+  <text x="316.0" y="92.0" fill="#1c1a17" font-size="15" text-anchor="middle">3</text>
+  <rect x="358.0" y="66.0" width="84.0" height="40.0" rx="0" fill="#ebe6da" stroke="#8a8478" stroke-width="1"/>
+  <text x="400.0" y="92.0" fill="#1c1a17" font-size="15" text-anchor="middle">3</text>
+  <rect x="442.0" y="66.0" width="84.0" height="40.0" rx="0" fill="#ddd6c4" stroke="#8a8478" stroke-width="1"/>
+  <text x="484.0" y="92.0" fill="#1c1a17" font-size="15" text-anchor="middle">2</text>
+  <rect x="526.0" y="66.0" width="84.0" height="40.0" rx="0" fill="#ddd6c4" stroke="#8a8478" stroke-width="1"/>
+  <text x="568.0" y="92.0" fill="#1c1a17" font-size="15" text-anchor="middle">2</text>
+  <text x="176.0" y="131.0" fill="#1c1a17" font-size="13" text-anchor="end">1 (3 m)</text>
+  <rect x="274.0" y="106.0" width="84.0" height="40.0" rx="0" fill="#ebe6da" stroke="#8a8478" stroke-width="1"/>
+  <text x="316.0" y="132.0" fill="#1c1a17" font-size="15" text-anchor="middle">3</text>
+  <rect x="358.0" y="106.0" width="84.0" height="40.0" rx="0" fill="#ebe6da" stroke="#8a8478" stroke-width="1"/>
+  <text x="400.0" y="132.0" fill="#1c1a17" font-size="15" text-anchor="middle">3</text>
+  <rect x="442.0" y="106.0" width="84.0" height="40.0" rx="0" fill="#ddd6c4" stroke="#8a8478" stroke-width="1"/>
+  <text x="484.0" y="132.0" fill="#1c1a17" font-size="15" text-anchor="middle">2</text>
+  <rect x="526.0" y="106.0" width="84.0" height="40.0" rx="0" fill="#ddd6c4" stroke="#8a8478" stroke-width="1"/>
+  <text x="568.0" y="132.0" fill="#1c1a17" font-size="15" text-anchor="middle">2</text>
+  <text x="176.0" y="171.0" fill="#1c1a17" font-size="13" text-anchor="end">2 (4 m)</text>
+  <rect x="358.0" y="146.0" width="84.0" height="40.0" rx="0" fill="#c3cbf0" stroke="#8a8478" stroke-width="1"/>
+  <text x="400.0" y="172.0" fill="#1c1a17" font-size="15" text-anchor="middle">4</text>
+  <rect x="442.0" y="146.0" width="84.0" height="40.0" rx="0" fill="#ddd6c4" stroke="#8a8478" stroke-width="1"/>
+  <text x="484.0" y="172.0" fill="#1c1a17" font-size="15" text-anchor="middle">2</text>
+  <rect x="526.0" y="146.0" width="84.0" height="40.0" rx="0" fill="#ddd6c4" stroke="#8a8478" stroke-width="1"/>
+  <text x="568.0" y="172.0" fill="#1c1a17" font-size="15" text-anchor="middle">2</text>
+  <text x="176.0" y="211.0" fill="#1c1a17" font-size="13" text-anchor="end">3 (2 m)</text>
+  <rect x="442.0" y="186.0" width="84.0" height="40.0" rx="0" fill="#ddd6c4" stroke="#8a8478" stroke-width="1"/>
+  <text x="484.0" y="212.0" fill="#1c1a17" font-size="15" text-anchor="middle">2</text>
+  <rect x="526.0" y="186.0" width="84.0" height="40.0" rx="0" fill="#ddd6c4" stroke="#8a8478" stroke-width="1"/>
+  <text x="568.0" y="212.0" fill="#1c1a17" font-size="15" text-anchor="middle">2</text>
+  <text x="176.0" y="251.0" fill="#1c1a17" font-size="13" text-anchor="end">4 (4 m)</text>
+  <rect x="526.0" y="226.0" width="84.0" height="40.0" rx="0" fill="#f0ddd0" stroke="#8a8478" stroke-width="1"/>
+  <text x="568.0" y="252.0" fill="#1c1a17" font-size="15" text-anchor="middle">4</text>
+  <rect x="442.0" y="66.0" width="168.0" height="160.0" rx="0" fill="none" stroke="#2a43c4" stroke-width="2.6"/>
+  <text x="16.0" y="156.0" fill="#6b665c" font-size="13" text-anchor="start">first</text>
+  <text x="16.0" y="174.0" fill="#6b665c" font-size="13" text-anchor="start">section</text>
+  <text x="232.0" y="292.0" fill="#2a43c4" font-size="15" text-anchor="middle">5</text>
+  <text x="316.0" y="292.0" fill="#2a43c4" font-size="15" text-anchor="middle">6</text>
+  <text x="400.0" y="292.0" fill="#2a43c4" font-size="15" text-anchor="middle">10</text>
+  <text x="484.0" y="292.0" fill="#2a43c4" font-size="15" text-anchor="middle">8</text>
+  <text x="568.0" y="292.0" fill="#2a43c4" font-size="15" text-anchor="middle">12</text>
+  <text x="176.0" y="292.0" fill="#2a43c4" font-size="13" text-anchor="end">column sum</text>
+  <text x="622.0" y="140.0" fill="#2a43c4" font-size="12" text-anchor="start">section 3 sets</text>
+  <text x="622.0" y="158.0" fill="#2a43c4" font-size="12" text-anchor="start">4 × 2 trips</text>
+</svg>

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="270" viewBox="0 0 760 270" font-family="ui-monospace, Menlo, monospace" font-size="14">
+<rect width="760" height="270" fill="#f7f4ec"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#2a43c4" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker><marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#1c1a17" stroke-width="1.6"/></marker></defs>
+<text x="14" y="176" fill="#6b665c" font-size="12" text-anchor="start">level 0</text>
+<path d="M72 200L107 200" stroke="#8a8478" stroke-width="1.2" fill="none" marker-end="url(#m)"/>
+<path d="M152 200L177 200" stroke="#8a8478" stroke-width="1.2" fill="none" marker-end="url(#m)"/>
+<path d="M222 200L247 200" stroke="#8a8478" stroke-width="1.2" fill="none" marker-end="url(#m)"/>
+<path d="M292 200L317 200" stroke="#8a8478" stroke-width="1.2" fill="none" marker-end="url(#m)"/>
+<path d="M362 200L387 200" stroke="#8a8478" stroke-width="1.2" fill="none" marker-end="url(#m)"/>
+<path d="M432 200L457 200" stroke="#8a8478" stroke-width="1.2" fill="none" marker-end="url(#m)"/>
+<path d="M502 200L527 200" stroke="#2a43c4" stroke-width="2.6" fill="none" marker-end="url(#a)"/>
+<path d="M572 200L597 200" stroke="#8a8478" stroke-width="1.2" fill="none" marker-end="url(#m)"/>
+<path d="M642 200L667 200" stroke="#8a8478" stroke-width="1.2" fill="none" marker-end="url(#m)"/>
+<path d="M712 200L734 200" stroke="#8a8478" stroke-width="1.2" fill="none" marker-end="url(#m)"/>
+<rect x="30" y="185" width="40" height="30" rx="4" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.5"/>
+<rect x="110" y="185" width="40" height="30" rx="4" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="130" y="204.42" fill="#1c1a17" font-size="13" text-anchor="middle">35</text>
+<rect x="180" y="185" width="40" height="30" rx="4" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="200" y="204.42" fill="#1c1a17" font-size="13" text-anchor="middle">80</text>
+<rect x="250" y="185" width="40" height="30" rx="4" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="270" y="204.42" fill="#1c1a17" font-size="13" text-anchor="middle">120</text>
+<rect x="320" y="185" width="40" height="30" rx="4" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="340" y="204.42" fill="#1c1a17" font-size="13" text-anchor="middle">190</text>
+<rect x="390" y="185" width="40" height="30" rx="4" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="410" y="204.42" fill="#1c1a17" font-size="13" text-anchor="middle">245</text>
+<rect x="460" y="185" width="40" height="30" rx="4" fill="#dfe3f7" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="480" y="204.42" fill="#1c1a17" font-size="13" text-anchor="middle">290</text>
+<rect x="530" y="185" width="40" height="30" rx="4" fill="#dfe3f7" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="550" y="204.42" fill="#1c1a17" font-size="13" text-anchor="middle">310</text>
+<rect x="600" y="185" width="40" height="30" rx="4" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="620" y="204.42" fill="#1c1a17" font-size="13" text-anchor="middle">355</text>
+<rect x="670" y="185" width="40" height="30" rx="4" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="690" y="204.42" fill="#1c1a17" font-size="13" text-anchor="middle">410</text>
+<text x="14" y="111" fill="#6b665c" font-size="12" text-anchor="start">level 1</text>
+<path d="M72 135L177 135" stroke="#8a8478" stroke-width="1.2" fill="none" marker-end="url(#m)"/>
+<path d="M222 135L317 135" stroke="#8a8478" stroke-width="1.2" fill="none" marker-end="url(#m)"/>
+<path d="M362 135L457 135" stroke="#2a43c4" stroke-width="2.6" fill="none" marker-end="url(#a)"/>
+<path d="M502 135L597 135" stroke="#8a8478" stroke-width="1.2" fill="none" marker-end="url(#m)"/>
+<path d="M642 135L664 135" stroke="#8a8478" stroke-width="1.2" fill="none" marker-end="url(#m)"/>
+<rect x="30" y="120" width="40" height="30" rx="4" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.5"/>
+<rect x="180" y="120" width="40" height="30" rx="4" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="200" y="139.42" fill="#1c1a17" font-size="13" text-anchor="middle">80</text>
+<rect x="320" y="120" width="40" height="30" rx="4" fill="#dfe3f7" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="340" y="139.42" fill="#1c1a17" font-size="13" text-anchor="middle">190</text>
+<rect x="460" y="120" width="40" height="30" rx="4" fill="#dfe3f7" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="480" y="139.42" fill="#1c1a17" font-size="13" text-anchor="middle">290</text>
+<rect x="600" y="120" width="40" height="30" rx="4" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="620" y="139.42" fill="#1c1a17" font-size="13" text-anchor="middle">355</text>
+<text x="14" y="46" fill="#6b665c" font-size="12" text-anchor="start">level 2</text>
+<path d="M72 70L317 70" stroke="#2a43c4" stroke-width="2.6" fill="none" marker-end="url(#a)"/>
+<path d="M362 70L384 70" stroke="#8a8478" stroke-width="1.2" fill="none" marker-end="url(#m)"/>
+<rect x="30" y="55" width="40" height="30" rx="4" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.5"/>
+<rect x="320" y="55" width="40" height="30" rx="4" fill="#dfe3f7" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="340" y="74.42" fill="#1c1a17" font-size="13" text-anchor="middle">190</text>
+<path d="M340 86L340 118" stroke="#2a43c4" stroke-width="2.6" fill="none" marker-end="url(#a)"/>
+<path d="M480 151L480 183" stroke="#2a43c4" stroke-width="2.6" fill="none" marker-end="url(#a)"/>
+<text x="620" y="238" fill="#2a43c4" font-size="13" text-anchor="middle">answer</text>
+<text x="50" y="238" fill="#6b665c" font-size="12" text-anchor="middle">start</text>
+<rect x="596" y="181" width="48" height="38" rx="4" fill="none" stroke="#2a43c4" stroke-width="1.6"/>
+</svg>

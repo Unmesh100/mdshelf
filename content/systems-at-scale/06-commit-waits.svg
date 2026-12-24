@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="300" viewBox="0 0 720 300" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#0f5c73" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+<rect width="720" height="300" fill="#f7f4ec"/>
+<path d="M210.1 44V262" fill="none" stroke="#8a8478" stroke-width="0.8" stroke-dasharray="3 4"/>
+<text x="210.1" y="280.0" fill="#6b665c" font-size="12" text-anchor="middle">0.5 ms</text>
+<path d="M264.4 44V262" fill="none" stroke="#8a8478" stroke-width="0.8" stroke-dasharray="3 4"/>
+<text x="264.4" y="280.0" fill="#6b665c" font-size="12" text-anchor="middle">1 ms</text>
+<path d="M318.8 44V262" fill="none" stroke="#8a8478" stroke-width="0.8" stroke-dasharray="3 4"/>
+<text x="318.8" y="280.0" fill="#6b665c" font-size="12" text-anchor="middle">2 ms</text>
+<path d="M390.7 44V262" fill="none" stroke="#8a8478" stroke-width="0.8" stroke-dasharray="3 4"/>
+<text x="390.7" y="280.0" fill="#6b665c" font-size="12" text-anchor="middle">5 ms</text>
+<path d="M445.0 44V262" fill="none" stroke="#8a8478" stroke-width="0.8" stroke-dasharray="3 4"/>
+<text x="445.0" y="280.0" fill="#6b665c" font-size="12" text-anchor="middle">10 ms</text>
+<path d="M499.4 44V262" fill="none" stroke="#8a8478" stroke-width="0.8" stroke-dasharray="3 4"/>
+<text x="499.4" y="280.0" fill="#6b665c" font-size="12" text-anchor="middle">20 ms</text>
+<path d="M571.3 44V262" fill="none" stroke="#8a8478" stroke-width="0.8" stroke-dasharray="3 4"/>
+<text x="571.3" y="280.0" fill="#6b665c" font-size="12" text-anchor="middle">50 ms</text>
+<path d="M625.6 44V262" fill="none" stroke="#8a8478" stroke-width="0.8" stroke-dasharray="3 4"/>
+<text x="625.6" y="280.0" fill="#6b665c" font-size="12" text-anchor="middle">100 ms</text>
+<text x="158.0" y="69.0" fill="#1c1a17" font-size="13" text-anchor="end">any 1 of 3</text>
+<rect x="220.3" y="57.0" width="59.3" height="15.0" rx="3" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.2"/>
+<circle cx="220.3" cy="64.5" r="5" fill="#0f5c73" stroke="none" stroke-width="1.5"/>
+<path d="M262.0 54V75" fill="none" stroke="#0f5c73" stroke-width="2.4"/>
+<text x="158.0" y="104.0" fill="#1c1a17" font-size="13" text-anchor="end">any 1 of 2</text>
+<rect x="225.1" y="92.0" width="77.9" height="15.0" rx="3" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.2"/>
+<circle cx="225.1" cy="99.5" r="5" fill="#0f5c73" stroke="none" stroke-width="1.5"/>
+<path d="M280.1 89V110" fill="none" stroke="#0f5c73" stroke-width="2.4"/>
+<text x="158.0" y="139.0" fill="#1c1a17" font-size="13" text-anchor="end">any 2 of 3</text>
+<rect x="237.8" y="127.0" width="76.0" height="15.0" rx="3" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.2"/>
+<circle cx="237.8" cy="134.5" r="5" fill="#0f5c73" stroke="none" stroke-width="1.5"/>
+<path d="M291.1 124V145" fill="none" stroke="#0f5c73" stroke-width="2.4"/>
+<text x="158.0" y="174.0" fill="#1c1a17" font-size="13" text-anchor="end">the only one</text>
+<rect x="237.8" y="162.0" width="377.4" height="15.0" rx="3" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.2"/>
+<circle cx="237.8" cy="169.5" r="5" fill="#0f5c73" stroke="none" stroke-width="1.5"/>
+<path d="M341.5 159V180" fill="none" stroke="#0f5c73" stroke-width="2.4"/>
+<text x="158.0" y="209.0" fill="#1c1a17" font-size="13" text-anchor="end">both of 2</text>
+<rect x="254.0" y="197.0" width="379.7" height="15.0" rx="3" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.2"/>
+<circle cx="254.0" cy="204.5" r="5" fill="#0f5c73" stroke="none" stroke-width="1.5"/>
+<path d="M519.5 194V215" fill="none" stroke="#0f5c73" stroke-width="2.4"/>
+<text x="158.0" y="244.0" fill="#1c1a17" font-size="13" text-anchor="end">all 3</text>
+<rect x="263.3" y="232.0" width="382.6" height="15.0" rx="3" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.2"/>
+<circle cx="263.3" cy="239.5" r="5" fill="#0f5c73" stroke="none" stroke-width="1.5"/>
+<path d="M559.6 229V250" fill="none" stroke="#0f5c73" stroke-width="2.4"/>
+<circle cx="180.0" cy="24.0" r="5" fill="#0f5c73" stroke="none" stroke-width="1.5"/>
+<text x="192.0" y="28.0" fill="#6b665c" font-size="12" text-anchor="start">median</text>
+<path d="M262 14V34" fill="none" stroke="#0f5c73" stroke-width="2.4"/>
+<text x="272.0" y="28.0" fill="#6b665c" font-size="12" text-anchor="start">99th percentile</text>
+<rect x="412.0" y="17.0" width="30.0" height="14.0" rx="3" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.2"/>
+<text x="450.0" y="28.0" fill="#6b665c" font-size="12" text-anchor="start">right end: 99.9th percentile</text>
+</svg>

@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="356" viewBox="0 0 740 356" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#bf4f1f" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="356" fill="#f7f4ec"/>
+<text x="16" y="30" fill="#1c1a17" font-size="12" text-anchor="start" font-weight="bold">1  the boat comes in</text>
+<rect x="14" y="134" width="66" height="24" rx="0" fill="#d9dccf" stroke="none" stroke-width="1.5"/>
+<rect x="80" y="134" width="98" height="24" rx="0" fill="#d9dccf" stroke="none" stroke-width="1.5"/>
+<rect x="178" y="78" width="64" height="38" rx="0" fill="#d9dccf" stroke="none" stroke-width="1.5"/>
+<path d="M14 134H80M80 134H178M178 78H242" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<path d="M14 158H178V116H242" fill="none" stroke="#1c1a17" stroke-width="2"/>
+<path d="M80 56V68" fill="none" stroke="#bf4f1f" stroke-width="5"/>
+<path d="M178 56V116" fill="none" stroke="#1c1a17" stroke-width="5"/>
+<path d="M102 127h46l-6 11h-34z" fill="#fbf8f2" stroke="#1c1a17" stroke-width="1.2"/>
+<path d="M114 127v-9h18v9" fill="none" stroke="#1c1a17" stroke-width="1.2"/>
+<text x="258" y="30" fill="#1c1a17" font-size="12" text-anchor="start" font-weight="bold">2  shut the bottom gate</text>
+<rect x="256" y="134" width="66" height="24" rx="0" fill="#d9dccf" stroke="none" stroke-width="1.5"/>
+<rect x="322" y="134" width="98" height="24" rx="0" fill="#d9dccf" stroke="none" stroke-width="1.5"/>
+<rect x="420" y="78" width="64" height="38" rx="0" fill="#d9dccf" stroke="none" stroke-width="1.5"/>
+<path d="M256 134H322M322 134H420M420 78H484" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<path d="M256 158H420V116H484" fill="none" stroke="#1c1a17" stroke-width="2"/>
+<path d="M322 56V158" fill="none" stroke="#bf4f1f" stroke-width="5"/>
+<path d="M420 56V116" fill="none" stroke="#1c1a17" stroke-width="5"/>
+<path d="M344 127h46l-6 11h-34z" fill="#fbf8f2" stroke="#1c1a17" stroke-width="1.2"/>
+<path d="M356 127v-9h18v9" fill="none" stroke="#1c1a17" stroke-width="1.2"/>
+<text x="500" y="30" fill="#1c1a17" font-size="12" text-anchor="start" font-weight="bold">3  raise the top paddle</text>
+<rect x="498" y="134" width="66" height="24" rx="0" fill="#d9dccf" stroke="none" stroke-width="1.5"/>
+<rect x="564" y="134" width="98" height="24" rx="0" fill="#d9dccf" stroke="none" stroke-width="1.5"/>
+<rect x="662" y="78" width="64" height="38" rx="0" fill="#d9dccf" stroke="none" stroke-width="1.5"/>
+<path d="M498 134H564M564 134H662M662 78H726" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<path d="M498 158H662V116H726" fill="none" stroke="#1c1a17" stroke-width="2"/>
+<path d="M564 56V158" fill="none" stroke="#1c1a17" stroke-width="5"/>
+<path d="M662 56V116" fill="none" stroke="#1c1a17" stroke-width="5"/>
+<rect x="657" y="100" width="10" height="12" rx="1" fill="#f7f4ec" stroke="#bf4f1f" stroke-width="1.6"/>
+<path d="M688 106H638" fill="none" stroke="#bf4f1f" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M586 127h46l-6 11h-34z" fill="#fbf8f2" stroke="#1c1a17" stroke-width="1.2"/>
+<path d="M598 127v-9h18v9" fill="none" stroke="#1c1a17" stroke-width="1.2"/>
+<text x="16" y="206" fill="#1c1a17" font-size="12" text-anchor="start" font-weight="bold">4  the water rises</text>
+<rect x="14" y="310" width="66" height="24" rx="0" fill="#d9dccf" stroke="none" stroke-width="1.5"/>
+<rect x="80" y="282" width="98" height="52" rx="0" fill="#d9dccf" stroke="none" stroke-width="1.5"/>
+<rect x="178" y="254" width="64" height="38" rx="0" fill="#d9dccf" stroke="none" stroke-width="1.5"/>
+<path d="M14 310H80M80 282.0H178M178 254H242" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<path d="M14 334H178V292H242" fill="none" stroke="#1c1a17" stroke-width="2"/>
+<path d="M80 232V334" fill="none" stroke="#1c1a17" stroke-width="5"/>
+<path d="M178 232V292" fill="none" stroke="#1c1a17" stroke-width="5"/>
+<rect x="173" y="276" width="10" height="12" rx="1" fill="#f7f4ec" stroke="#bf4f1f" stroke-width="1.6"/>
+<path d="M204 282H154" fill="none" stroke="#bf4f1f" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M125 329V291.0" fill="none" stroke="#bf4f1f" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M102 275.0h46l-6 11h-34z" fill="#fbf8f2" stroke="#1c1a17" stroke-width="1.2"/>
+<path d="M114 275.0v-9h18v9" fill="none" stroke="#1c1a17" stroke-width="1.2"/>
+<text x="258" y="206" fill="#1c1a17" font-size="12" text-anchor="start" font-weight="bold">5  level with the top</text>
+<rect x="256" y="310" width="66" height="24" rx="0" fill="#d9dccf" stroke="none" stroke-width="1.5"/>
+<rect x="322" y="254" width="98" height="80" rx="0" fill="#d9dccf" stroke="none" stroke-width="1.5"/>
+<rect x="420" y="254" width="64" height="38" rx="0" fill="#d9dccf" stroke="none" stroke-width="1.5"/>
+<path d="M256 310H322M322 254H420M420 254H484" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<path d="M256 334H420V292H484" fill="none" stroke="#1c1a17" stroke-width="2"/>
+<path d="M322 232V334" fill="none" stroke="#1c1a17" stroke-width="5"/>
+<path d="M420 232V292" fill="none" stroke="#1c1a17" stroke-width="5"/>
+<rect x="415" y="276" width="10" height="12" rx="1" fill="#f7f4ec" stroke="#bf4f1f" stroke-width="1.6"/>
+<path d="M446 282H396" fill="none" stroke="#bf4f1f" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M367 329V263" fill="none" stroke="#bf4f1f" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M344 247h46l-6 11h-34z" fill="#fbf8f2" stroke="#1c1a17" stroke-width="1.2"/>
+<path d="M356 247v-9h18v9" fill="none" stroke="#1c1a17" stroke-width="1.2"/>
+<text x="500" y="206" fill="#1c1a17" font-size="12" text-anchor="start" font-weight="bold">6  open the top gate</text>
+<rect x="498" y="310" width="66" height="24" rx="0" fill="#d9dccf" stroke="none" stroke-width="1.5"/>
+<rect x="564" y="254" width="98" height="80" rx="0" fill="#d9dccf" stroke="none" stroke-width="1.5"/>
+<rect x="662" y="254" width="64" height="38" rx="0" fill="#d9dccf" stroke="none" stroke-width="1.5"/>
+<path d="M498 310H564M564 254H662M662 254H726" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<path d="M498 334H662V292H726" fill="none" stroke="#1c1a17" stroke-width="2"/>
+<path d="M564 232V334" fill="none" stroke="#1c1a17" stroke-width="5"/>
+<path d="M662 232V244" fill="none" stroke="#bf4f1f" stroke-width="5"/>
+<path d="M586 247h46l-6 11h-34z" fill="#fbf8f2" stroke="#1c1a17" stroke-width="1.2"/>
+<path d="M598 247v-9h18v9" fill="none" stroke="#1c1a17" stroke-width="1.2"/>
+</svg>

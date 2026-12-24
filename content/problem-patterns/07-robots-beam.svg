@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" viewBox="0 0 760 330" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="middle">
+  <rect width="760" height="330" fill="#f7f4ec"/>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2a43c4"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8a8478"/></marker></defs>
+  <line x1="60.0" y1="60.0" x2="305.0" y2="285.4" stroke="#2a43c4" stroke-width="2.6"/>
+  <text x="60.0" y="48.0" fill="#2a43c4" font-size="15" text-anchor="middle">5</text>
+  <line x1="130.0" y1="60.0" x2="300.0" y2="216.4" stroke="#8a8478" stroke-width="1.6"/>
+  <text x="130.0" y="48.0" fill="#1c1a17" font-size="15" text-anchor="middle">8</text>
+  <line x1="294.0" y1="210.4" x2="306.0" y2="222.4" stroke="#1c1a17" stroke-width="2"/>
+  <line x1="294.0" y1="222.4" x2="306.0" y2="210.4" stroke="#1c1a17" stroke-width="2"/>
+  <line x1="250.0" y1="60.0" x2="190.0" y2="115.2" stroke="#8a8478" stroke-width="1.6"/>
+  <text x="250.0" y="48.0" fill="#1c1a17" font-size="15" text-anchor="middle">−5</text>
+  <line x1="184.0" y1="109.2" x2="196.0" y2="121.2" stroke="#1c1a17" stroke-width="2"/>
+  <line x1="184.0" y1="121.2" x2="196.0" y2="109.2" stroke="#1c1a17" stroke-width="2"/>
+  <line x1="330.0" y1="60.0" x2="400.0" y2="124.4" stroke="#8a8478" stroke-width="1.6"/>
+  <text x="330.0" y="48.0" fill="#1c1a17" font-size="15" text-anchor="middle">3</text>
+  <line x1="394.0" y1="118.4" x2="406.0" y2="130.4" stroke="#1c1a17" stroke-width="2"/>
+  <line x1="394.0" y1="130.4" x2="406.0" y2="118.4" stroke="#1c1a17" stroke-width="2"/>
+  <line x1="470.0" y1="60.0" x2="300.0" y2="216.4" stroke="#8a8478" stroke-width="1.6"/>
+  <text x="470.0" y="48.0" fill="#1c1a17" font-size="15" text-anchor="middle">−8</text>
+  <line x1="294.0" y1="210.4" x2="306.0" y2="222.4" stroke="#1c1a17" stroke-width="2"/>
+  <line x1="294.0" y1="222.4" x2="306.0" y2="210.4" stroke="#1c1a17" stroke-width="2"/>
+  <line x1="560.0" y1="60.0" x2="740.0" y2="225.6" stroke="#2a43c4" stroke-width="2.6"/>
+  <text x="560.0" y="48.0" fill="#2a43c4" font-size="15" text-anchor="middle">2</text>
+  <line x1="690.0" y1="60.0" x2="625.0" y2="119.8" stroke="#8a8478" stroke-width="1.6"/>
+  <text x="690.0" y="48.0" fill="#1c1a17" font-size="15" text-anchor="middle">−1</text>
+  <line x1="619.0" y1="113.8" x2="631.0" y2="125.8" stroke="#1c1a17" stroke-width="2"/>
+  <line x1="619.0" y1="125.8" x2="631.0" y2="113.8" stroke="#1c1a17" stroke-width="2"/>
+  <line x1="24.0" y1="60.0" x2="740.0" y2="60.0" stroke="#8a8478" stroke-width="1"/>
+  <line x1="24.0" y1="66.0" x2="24.0" y2="210.0" stroke="#8a8478" stroke-width="1.2" marker-end="url(#m)"/>
+  <text x="32.0" y="200.0" fill="#6b665c" font-size="12" text-anchor="start">time</text>
+  <text x="24.0" y="22.0" fill="#6b665c" font-size="12" text-anchor="start">place on the beam</text>
+  <text x="316.0" y="290.0" fill="#2a43c4" font-size="13" text-anchor="start">5 walks on</text>
+  <text x="690.0" y="260.0" fill="#2a43c4" font-size="13" text-anchor="end">2 walks off the end</text>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="360" viewBox="0 0 740 360" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#bf4f1f" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="360" fill="#f7f4ec"/>
+<path d="M134.0 189.8L182.3 171.7" fill="none" stroke="#8a8478" stroke-width="1.5" marker-end="url(#m)"/>
+<path d="M134.0 110.2L182.3 128.3" fill="none" stroke="#bf4f1f" stroke-width="1.8" marker-end="url(#a)"/>
+<circle cx="160" cy="120" r="10" fill="#bf4f1f" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="160" y="124" fill="#fff" font-size="12" text-anchor="middle" font-weight="bold">1</text>
+<path d="M294.0 128.4L362.3 101.1" fill="none" stroke="#bf4f1f" stroke-width="1.8" marker-end="url(#a)"/>
+<circle cx="330" cy="114" r="10" fill="#bf4f1f" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="330" y="118" fill="#fff" font-size="12" text-anchor="middle" font-weight="bold">2</text>
+<path d="M474.0 87.0L602.1 108.3" fill="none" stroke="#bf4f1f" stroke-width="1.8" marker-end="url(#a)"/>
+<circle cx="540" cy="98" r="10" fill="#bf4f1f" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="540" y="102" fill="#fff" font-size="12" text-anchor="middle" font-weight="bold">3</text>
+<path d="M294.0 171.6L362.3 198.9" fill="none" stroke="#bf4f1f" stroke-width="1.8" marker-end="url(#a)"/>
+<circle cx="330" cy="186" r="10" fill="#bf4f1f" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="330" y="190" fill="#fff" font-size="12" text-anchor="middle" font-weight="bold">4</text>
+<path d="M474.0 222.0L502.0 222.0" fill="none" stroke="#bf4f1f" stroke-width="1.8" marker-end="url(#a)"/>
+<path d="M584.0 197.0L633.2 145.9" fill="none" stroke="#bf4f1f" stroke-width="1.8" marker-end="url(#a)"/>
+<circle cx="610" cy="170" r="10" fill="#bf4f1f" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="610" y="174" fill="#fff" font-size="12" text-anchor="middle" font-weight="bold">6</text>
+<circle cx="490" cy="252" r="10" fill="#bf4f1f" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="490" y="256" fill="#fff" font-size="12" text-anchor="middle" font-weight="bold">5</text>
+<rect x="26" y="65" width="108" height="50" rx="4" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="80" y="83" fill="#6b665c" font-size="12" text-anchor="middle">copper</text>
+<text x="80" y="103" fill="#1c1a17" font-size="12" text-anchor="middle" font-weight="bold">9.00→10.00</text>
+<rect x="26" y="185" width="108" height="50" rx="4" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.5"/>
+<text x="80" y="203" fill="#6b665c" font-size="12" text-anchor="middle">tin</text>
+<text x="80" y="223" fill="#1c1a17" font-size="12" text-anchor="middle" font-weight="bold">30.00</text>
+<rect x="186" y="125" width="108" height="50" rx="4" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="240" y="143" fill="#6b665c" font-size="12" text-anchor="middle">bronze</text>
+<text x="240" y="163" fill="#1c1a17" font-size="12" text-anchor="middle" font-weight="bold">13.62→14.40</text>
+<rect x="366" y="53" width="108" height="50" rx="4" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="420" y="71" fill="#6b665c" font-size="12" text-anchor="middle">cost</text>
+<text x="420" y="91" fill="#1c1a17" font-size="12" text-anchor="middle" font-weight="bold">→ 181.40</text>
+<rect x="366" y="197" width="108" height="50" rx="4" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="420" y="215" fill="#6b665c" font-size="12" text-anchor="middle">surcharge</text>
+<text x="420" y="235" fill="#1c1a17" font-size="12" text-anchor="middle" font-weight="bold">11.34→16.80</text>
+<rect x="506" y="197" width="108" height="50" rx="4" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="560" y="215" fill="#6b665c" font-size="12" text-anchor="middle">price</text>
+<text x="560" y="235" fill="#1c1a17" font-size="12" text-anchor="middle" font-weight="bold">→ 215.80</text>
+<rect x="606" y="93" width="108" height="50" rx="4" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="660" y="111" fill="#6b665c" font-size="12" text-anchor="middle">margin</text>
+<text x="660" y="131" fill="#1c1a17" font-size="12" text-anchor="middle" font-weight="bold">33.62→34.40</text>
+<text x="26" y="300" fill="#bf4f1f" font-size="12" text-anchor="start" font-weight="bold">step 3: margin = old price 210.34 - new cost 181.40 = 28.94, and the alarm goes off</text>
+<text x="26" y="320" fill="#1c1a17" font-size="12" text-anchor="start">step 6: margin = new price 215.80 - new cost 181.40 = 34.40</text>
+<text x="26" y="340" fill="#6b665c" font-size="12" text-anchor="start">copper has gone up by 1.00; the margin has gone up by 0.78</text>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="300" viewBox="0 0 760 300" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="middle">
+  <rect width="760" height="300" fill="#f7f4ec"/>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#2a43c4" stroke-width="1.6"/></marker><pattern id="h" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="7" stroke="#8a8478" stroke-width="1.4"/></pattern></defs>
+  <text x="215.0" y="26.0" fill="#1c1a17" font-size="14" text-anchor="middle">sinking: heapify</text>
+  <text x="590.0" y="26.0" fill="#1c1a17" font-size="14" text-anchor="middle">rising: pushing one by one</text>
+  <text x="400.0" y="26.0" fill="#6b665c" font-size="13" text-anchor="middle">items</text>
+  <text x="400.0" y="64.0" fill="#1c1a17" font-size="14" text-anchor="middle">1</text>
+  <rect x="309.0" y="44.0" width="56.0" height="28.0" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="301.0" y="63.0" fill="#1c1a17" font-size="13" text-anchor="end">1 × 4 = 4</text>
+  <text x="443.0" y="63.0" fill="#1c1a17" font-size="13" text-anchor="start">0</text>
+  <text x="400.0" y="104.0" fill="#1c1a17" font-size="14" text-anchor="middle">2</text>
+  <rect x="281.0" y="84.0" width="84.0" height="28.0" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="273.0" y="103.0" fill="#1c1a17" font-size="13" text-anchor="end">2 × 3 = 6</text>
+  <rect x="435.0" y="84.0" width="9.2" height="28.0" fill="#e6e0d2" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="452.2" y="103.0" fill="#1c1a17" font-size="13" text-anchor="start">2 × 1 = 2</text>
+  <text x="400.0" y="144.0" fill="#1c1a17" font-size="14" text-anchor="middle">4</text>
+  <rect x="253.0" y="124.0" width="112.0" height="28.0" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="245.0" y="143.0" fill="#1c1a17" font-size="13" text-anchor="end">4 × 2 = 8</text>
+  <rect x="435.0" y="124.0" width="36.8" height="28.0" fill="#e6e0d2" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="479.8" y="143.0" fill="#1c1a17" font-size="13" text-anchor="start">4 × 2 = 8</text>
+  <text x="400.0" y="184.0" fill="#1c1a17" font-size="14" text-anchor="middle">8</text>
+  <rect x="253.0" y="164.0" width="112.0" height="28.0" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="245.0" y="183.0" fill="#1c1a17" font-size="13" text-anchor="end">8 × 1 = 8</text>
+  <rect x="435.0" y="164.0" width="110.4" height="28.0" fill="#e6e0d2" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="553.4" y="183.0" fill="#1c1a17" font-size="13" text-anchor="start">8 × 3 = 24</text>
+  <text x="400.0" y="224.0" fill="#1c1a17" font-size="14" text-anchor="middle">16</text>
+  <text x="357.0" y="223.0" fill="#1c1a17" font-size="13" text-anchor="end">0</text>
+  <rect x="435.0" y="204.0" width="294.4" height="28.0" fill="#e6e0d2" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="582.2" y="223.0" fill="#1c1a17" font-size="13" text-anchor="middle">16 × 4 = 64</text>
+  <text x="365.0" y="268.0" fill="#2a43c4" font-size="14" text-anchor="end">at most 26 swaps</text>
+  <text x="435.0" y="268.0" fill="#1c1a17" font-size="14" text-anchor="start">at most 98 swaps</text>
+  <text x="400.0" y="290.0" fill="#6b665c" font-size="12" text-anchor="middle">top row: the root; bottom row: the 16 leaves</text>
+</svg>

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" viewBox="0 0 760 330" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="middle">
+  <rect width="760" height="330" fill="#f7f4ec"/>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#2a43c4" stroke-width="1.6"/></marker><pattern id="h" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="7" stroke="#8a8478" stroke-width="1.4"/></pattern></defs>
+  <line x1="90.0" y1="276.0" x2="684.0" y2="276.0" stroke="#8a8478" stroke-width="1.2"/>
+  <line x1="85.0" y1="270.0" x2="90.0" y2="270.0" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="80.0" y="274.0" fill="#6b665c" font-size="12" text-anchor="end">100</text>
+  <line x1="85.0" y1="208.0" x2="90.0" y2="208.0" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="80.0" y="212.0" fill="#6b665c" font-size="12" text-anchor="end">200</text>
+  <line x1="85.0" y1="146.0" x2="90.0" y2="146.0" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="80.0" y="150.0" fill="#6b665c" font-size="12" text-anchor="end">300</text>
+  <line x1="85.0" y1="84.0" x2="90.0" y2="84.0" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="80.0" y="88.0" fill="#6b665c" font-size="12" text-anchor="end">400</text>
+  <line x1="90.0" y1="276.0" x2="90.0" y2="40.0" stroke="#8a8478" stroke-width="1.2"/>
+  <line x1="90.0" y1="276.0" x2="90.0" y2="281.0" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="90.0" y="296.0" fill="#6b665c" font-size="12" text-anchor="middle">0</text>
+  <line x1="156.0" y1="276.0" x2="156.0" y2="281.0" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="156.0" y="296.0" fill="#6b665c" font-size="12" text-anchor="middle">1</text>
+  <line x1="222.0" y1="276.0" x2="222.0" y2="281.0" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="222.0" y="296.0" fill="#6b665c" font-size="12" text-anchor="middle">2</text>
+  <line x1="288.0" y1="276.0" x2="288.0" y2="281.0" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="288.0" y="296.0" fill="#6b665c" font-size="12" text-anchor="middle">3</text>
+  <line x1="354.0" y1="276.0" x2="354.0" y2="281.0" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="354.0" y="296.0" fill="#6b665c" font-size="12" text-anchor="middle">4</text>
+  <line x1="420.0" y1="276.0" x2="420.0" y2="281.0" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="420.0" y="296.0" fill="#6b665c" font-size="12" text-anchor="middle">5</text>
+  <line x1="486.0" y1="276.0" x2="486.0" y2="281.0" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="486.0" y="296.0" fill="#6b665c" font-size="12" text-anchor="middle">6</text>
+  <line x1="552.0" y1="276.0" x2="552.0" y2="281.0" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="552.0" y="296.0" fill="#6b665c" font-size="12" text-anchor="middle">7</text>
+  <line x1="618.0" y1="276.0" x2="618.0" y2="281.0" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="618.0" y="296.0" fill="#6b665c" font-size="12" text-anchor="middle">8</text>
+  <line x1="684.0" y1="276.0" x2="684.0" y2="281.0" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="684.0" y="296.0" fill="#6b665c" font-size="12" text-anchor="middle">9</text>
+  <text x="387.0" y="318.0" fill="#6b665c" font-size="13" text-anchor="middle">evenings before the changeover</text>
+  <path d="M288.0 232.8 L354.0 195.6 L420.0 195.6 L486.0 180.1 L552.0 180.1 L618.0 180.1 L684.0 180.1" fill="none" stroke="#8a8478" stroke-width="2.2"/>
+  <circle cx="288.0" cy="232.8" r="4" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.6"/>
+  <circle cx="354.0" cy="195.6" r="4" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.6"/>
+  <circle cx="420.0" cy="195.6" r="4" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.6"/>
+  <circle cx="486.0" cy="180.1" r="4" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.6"/>
+  <circle cx="552.0" cy="180.1" r="4" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.6"/>
+  <circle cx="618.0" cy="180.1" r="4" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.6"/>
+  <circle cx="684.0" cy="180.1" r="4" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.6"/>
+  <path d="M90.0 183.2 L156.0 183.2 L222.0 183.2 L288.0 183.2 L354.0 192.5 L420.0 220.4 L486.0 229.7" fill="none" stroke="#8a8478" stroke-width="2.2" stroke-dasharray="6 4"/>
+  <circle cx="90.0" cy="183.2" r="4" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.6"/>
+  <circle cx="156.0" cy="183.2" r="4" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.6"/>
+  <circle cx="222.0" cy="183.2" r="4" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.6"/>
+  <circle cx="288.0" cy="183.2" r="4" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.6"/>
+  <circle cx="354.0" cy="192.5" r="4" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.6"/>
+  <circle cx="420.0" cy="220.4" r="4" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.6"/>
+  <circle cx="486.0" cy="229.7" r="4" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.6"/>
+  <path d="M288.0 84.0 L354.0 56.1 L420.0 84.0 L486.0 77.8" fill="none" stroke="#2a43c4" stroke-width="2.2"/>
+  <circle cx="288.0" cy="84.0" r="4" fill="#2a43c4" stroke="#2a43c4" stroke-width="1.6"/>
+  <circle cx="354.0" cy="56.1" r="4" fill="#2a43c4" stroke="#2a43c4" stroke-width="1.6"/>
+  <circle cx="420.0" cy="84.0" r="4" fill="#2a43c4" stroke="#2a43c4" stroke-width="1.6"/>
+  <circle cx="486.0" cy="77.8" r="4" fill="#2a43c4" stroke="#2a43c4" stroke-width="1.6"/>
+  <text x="618.0" y="166.1" fill="#6b665c" font-size="13" text-anchor="middle">best three old</text>
+  <text x="156.0" y="169.2" fill="#6b665c" font-size="13" text-anchor="middle">best three new</text>
+  <text x="354.0" y="42.1" fill="#2a43c4" font-size="14" text-anchor="middle">445</text>
+  <text x="500.0" y="69.8" fill="#2a43c4" font-size="13" text-anchor="start">sum of the two</text>
+  <text x="354.0" y="215.6" fill="#1c1a17" font-size="13" text-anchor="middle">220</text>
+  <text x="354.0" y="180.5" fill="#1c1a17" font-size="13" text-anchor="middle">225</text>
+</svg>

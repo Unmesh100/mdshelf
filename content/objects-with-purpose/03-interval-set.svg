@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="330" viewBox="0 0 740 330" font-family="ui-monospace, Menlo, monospace" font-size="13">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#bf4f1f" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker><marker id="tri" viewBox="0 0 14 14" refX="13" refY="7" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M1 1L13 7L1 13Z" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.2"/></marker></defs>
+  <rect width="740" height="330" fill="#f7f4ec"/>
+  <rect x="230" y="18" width="280" height="54" rx="6" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.3"/>
+  <text x="370" y="40" font-size="14" fill="#1c1a17" text-anchor="middle" font-weight="bold">school party: 1,860</text>
+  <text x="370" y="60" font-size="12" fill="#6b665c" text-anchor="middle">890 + 890 + 180 - 100</text>
+  <rect x="20" y="130" width="240" height="54" rx="6" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.3"/>
+  <text x="140" y="152" font-size="13" fill="#1c1a17" text-anchor="middle" font-weight="bold">interval set: 890</text>
+  <text x="140" y="172" font-size="12" fill="#6b665c" text-anchor="middle">420 + 300 + 320 - 150</text>
+  <path d="M140 130L330 74" fill="none" stroke="#8a8478" stroke-width="1.4" marker-end="url(#m)"/>
+  <rect x="20" y="240" width="76" height="50" rx="6" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.3"/>
+  <text x="58.0" y="260.7" font-size="12" fill="#1c1a17" text-anchor="middle">latte</text>
+  <text x="58.0" y="277.7" font-size="12" fill="#6b665c" text-anchor="middle">420</text>
+  <path d="M58 240L80 186" fill="none" stroke="#8a8478" stroke-width="1.4" marker-end="url(#m)"/>
+  <rect x="102" y="240" width="76" height="50" rx="6" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.3"/>
+  <text x="140.0" y="260.7" font-size="12" fill="#1c1a17" text-anchor="middle">tea</text>
+  <text x="140.0" y="277.7" font-size="12" fill="#6b665c" text-anchor="middle">300</text>
+  <path d="M140 240L140 186" fill="none" stroke="#8a8478" stroke-width="1.4" marker-end="url(#m)"/>
+  <rect x="184" y="240" width="76" height="50" rx="6" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.3"/>
+  <text x="222.0" y="260.7" font-size="12" fill="#1c1a17" text-anchor="middle">cake</text>
+  <text x="222.0" y="277.7" font-size="12" fill="#6b665c" text-anchor="middle">320</text>
+  <path d="M222 240L200 186" fill="none" stroke="#8a8478" stroke-width="1.4" marker-end="url(#m)"/>
+  <rect x="280" y="130" width="240" height="54" rx="6" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.3"/>
+  <text x="400" y="152" font-size="13" fill="#1c1a17" text-anchor="middle" font-weight="bold">interval set: 890</text>
+  <text x="400" y="172" font-size="12" fill="#6b665c" text-anchor="middle">420 + 300 + 320 - 150</text>
+  <path d="M400 130L380 74" fill="none" stroke="#8a8478" stroke-width="1.4" marker-end="url(#m)"/>
+  <rect x="280" y="240" width="76" height="50" rx="6" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.3"/>
+  <text x="318.0" y="260.7" font-size="12" fill="#1c1a17" text-anchor="middle">latte</text>
+  <text x="318.0" y="277.7" font-size="12" fill="#6b665c" text-anchor="middle">420</text>
+  <path d="M318 240L340 186" fill="none" stroke="#8a8478" stroke-width="1.4" marker-end="url(#m)"/>
+  <rect x="362" y="240" width="76" height="50" rx="6" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.3"/>
+  <text x="400.0" y="260.7" font-size="12" fill="#1c1a17" text-anchor="middle">tea</text>
+  <text x="400.0" y="277.7" font-size="12" fill="#6b665c" text-anchor="middle">300</text>
+  <path d="M400 240L400 186" fill="none" stroke="#8a8478" stroke-width="1.4" marker-end="url(#m)"/>
+  <rect x="444" y="240" width="76" height="50" rx="6" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.3"/>
+  <text x="482.0" y="260.7" font-size="12" fill="#1c1a17" text-anchor="middle">cake</text>
+  <text x="482.0" y="277.7" font-size="12" fill="#6b665c" text-anchor="middle">320</text>
+  <path d="M482 240L460 186" fill="none" stroke="#8a8478" stroke-width="1.4" marker-end="url(#m)"/>
+  <rect x="580" y="130" width="130" height="54" rx="6" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.3"/>
+  <text x="645.0" y="152.6" font-size="13" fill="#1c1a17" text-anchor="middle">shortbread</text>
+  <text x="645.0" y="170.6" font-size="13" fill="#6b665c" text-anchor="middle">180</text>
+  <path d="M640 130L450 74" fill="none" stroke="#8a8478" stroke-width="1.4" marker-end="url(#m)"/>
+  <text x="370" y="316" font-size="12" fill="#6b665c" text-anchor="middle">each latte has oat milk; an arrow carries an answer up</text>
+</svg>

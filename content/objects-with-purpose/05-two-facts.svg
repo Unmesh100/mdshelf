@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="360" viewBox="0 0 740 360" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#bf4f1f" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="360" fill="#f7f4ec"/>
+<text x="20" y="30" fill="#bf4f1f" font-size="13" text-anchor="start" font-weight="bold">three flags of version one: is_paid and is_packed across, is_sent down</text>
+<text x="171" y="58" fill="#6b665c" font-size="12" text-anchor="middle">no, no</text>
+<rect x="112" y="66" width="118" height="34" rx="5" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="171" y="88" fill="#1c1a17" font-size="12" text-anchor="middle">placed</text>
+<rect x="112" y="106" width="118" height="34" rx="5" fill="#f7f4ec" stroke="#8a8478" stroke-width="1"/>
+<text x="171" y="128" fill="#6b665c" font-size="12" text-anchor="middle">x</text>
+<text x="295" y="58" fill="#6b665c" font-size="12" text-anchor="middle">paid only</text>
+<rect x="236" y="66" width="118" height="34" rx="5" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="295" y="88" fill="#1c1a17" font-size="12" text-anchor="middle">paid</text>
+<rect x="236" y="106" width="118" height="34" rx="5" fill="#f7f4ec" stroke="#8a8478" stroke-width="1"/>
+<text x="295" y="128" fill="#6b665c" font-size="12" text-anchor="middle">x</text>
+<text x="419" y="58" fill="#6b665c" font-size="12" text-anchor="middle">packed only</text>
+<rect x="360" y="66" width="118" height="34" rx="5" fill="#f7f4ec" stroke="#8a8478" stroke-width="1"/>
+<text x="419" y="88" fill="#6b665c" font-size="12" text-anchor="middle">x</text>
+<rect x="360" y="106" width="118" height="34" rx="5" fill="#f7f4ec" stroke="#8a8478" stroke-width="1"/>
+<text x="419" y="128" fill="#6b665c" font-size="12" text-anchor="middle">x</text>
+<text x="543" y="58" fill="#6b665c" font-size="12" text-anchor="middle">both</text>
+<rect x="484" y="66" width="118" height="34" rx="5" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="543" y="88" fill="#1c1a17" font-size="12" text-anchor="middle">packed</text>
+<rect x="484" y="106" width="118" height="34" rx="5" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="543" y="128" fill="#1c1a17" font-size="12" text-anchor="middle">sent</text>
+<text x="100" y="88" fill="#6b665c" font-size="12" text-anchor="end">not sent</text>
+<text x="100" y="128" fill="#6b665c" font-size="12" text-anchor="end">sent</text>
+<text x="616" y="96" fill="#1c1a17" font-size="12" text-anchor="start" font-weight="bold">four of eight:</text>
+<text x="616" y="114" fill="#6b665c" font-size="12" text-anchor="start">steps on one</text>
+<text x="616" y="130" fill="#6b665c" font-size="12" text-anchor="start">road</text>
+<path d="M20 164H720" fill="none" stroke="#8a8478" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="20" y="196" fill="#bf4f1f" font-size="13" text-anchor="start" font-weight="bold">the state across, on hold down</text>
+<text x="160" y="224" fill="#6b665c" font-size="12" text-anchor="middle">placed</text>
+<rect x="112" y="234" width="96" height="34" rx="5" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="160" y="256" fill="#1c1a17" font-size="12" text-anchor="middle">yes</text>
+<rect x="112" y="276" width="96" height="34" rx="5" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="160" y="298" fill="#1c1a17" font-size="12" text-anchor="middle">yes</text>
+<text x="262" y="224" fill="#6b665c" font-size="12" text-anchor="middle">paid</text>
+<rect x="214" y="234" width="96" height="34" rx="5" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="262" y="256" fill="#1c1a17" font-size="12" text-anchor="middle">yes</text>
+<rect x="214" y="276" width="96" height="34" rx="5" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="262" y="298" fill="#1c1a17" font-size="12" text-anchor="middle">yes</text>
+<text x="364" y="224" fill="#6b665c" font-size="12" text-anchor="middle">packed</text>
+<rect x="316" y="234" width="96" height="34" rx="5" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="364" y="256" fill="#1c1a17" font-size="12" text-anchor="middle">yes</text>
+<rect x="316" y="276" width="96" height="34" rx="5" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="364" y="298" fill="#1c1a17" font-size="12" text-anchor="middle">yes</text>
+<text x="466" y="224" fill="#6b665c" font-size="12" text-anchor="middle">sent</text>
+<rect x="418" y="234" width="96" height="34" rx="5" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="466" y="256" fill="#1c1a17" font-size="12" text-anchor="middle">yes</text>
+<rect x="418" y="276" width="96" height="34" rx="5" fill="#f7f4ec" stroke="#8a8478" stroke-width="1"/>
+<text x="466" y="298" fill="#6b665c" font-size="12" text-anchor="middle">x</text>
+<text x="568" y="224" fill="#6b665c" font-size="12" text-anchor="middle">refunding</text>
+<rect x="520" y="234" width="96" height="34" rx="5" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="568" y="256" fill="#1c1a17" font-size="12" text-anchor="middle">yes</text>
+<rect x="520" y="276" width="96" height="34" rx="5" fill="#f7f4ec" stroke="#8a8478" stroke-width="1"/>
+<text x="568" y="298" fill="#6b665c" font-size="12" text-anchor="middle">x</text>
+<text x="670" y="224" fill="#6b665c" font-size="12" text-anchor="middle">cancelled</text>
+<rect x="622" y="234" width="96" height="34" rx="5" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="670" y="256" fill="#1c1a17" font-size="12" text-anchor="middle">yes</text>
+<rect x="622" y="276" width="96" height="34" rx="5" fill="#f7f4ec" stroke="#8a8478" stroke-width="1"/>
+<text x="670" y="298" fill="#6b665c" font-size="12" text-anchor="middle">x</text>
+<text x="100" y="256" fill="#6b665c" font-size="12" text-anchor="end">not held</text>
+<text x="100" y="298" fill="#6b665c" font-size="12" text-anchor="end">held</text>
+<text x="112" y="340" fill="#1c1a17" font-size="12" text-anchor="start" font-weight="bold">nine of twelve combinations can happen: two facts, two fields</text>
+</svg>

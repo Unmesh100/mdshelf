@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="226" viewBox="0 0 760 226" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="middle">
+  <rect width="760" height="226" fill="#f7f4ec"/>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#2a43c4" stroke-width="1.6"/></marker><pattern id="h" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="7" stroke="#8a8478" stroke-width="1.4"/></pattern></defs>
+  <text x="86.0" y="61.0" fill="#1c1a17" font-size="14" text-anchor="end">wheel</text>
+  <line x1="100.0" y1="78.0" x2="734.5" y2="78.0" stroke="#e6e0d2" stroke-width="1.2"/>
+  <rect x="100.0" y="40.0" width="54.0" height="32.0" fill="#2a43c4" stroke="#2a43c4" stroke-width="1.2"/>
+  <text x="127.0" y="61.0" fill="#ffffff" font-size="13" text-anchor="middle">vase</text>
+  <rect x="154.0" y="40.0" width="40.5" height="32.0" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2"/>
+  <text x="174.2" y="61.0" fill="#1c1a17" font-size="13" text-anchor="middle">bowl</text>
+  <text x="86.0" y="107.0" fill="#1c1a17" font-size="14" text-anchor="end">glazing</text>
+  <line x1="100.0" y1="124.0" x2="734.5" y2="124.0" stroke="#e6e0d2" stroke-width="1.2"/>
+  <rect x="127.0" y="86.0" width="40.5" height="32.0" fill="#e6e0d2" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="147.2" y="107.0" fill="#1c1a17" font-size="13" text-anchor="middle">tile</text>
+  <rect x="316.0" y="86.0" width="27.0" height="32.0" fill="#2a43c4" stroke="#2a43c4" stroke-width="1.2"/>
+  <text x="86.0" y="153.0" fill="#1c1a17" font-size="14" text-anchor="end">kiln</text>
+  <line x1="100.0" y1="170.0" x2="734.5" y2="170.0" stroke="#e6e0d2" stroke-width="1.2"/>
+  <rect x="154.0" y="132.0" width="162.0" height="32.0" fill="#2a43c4" stroke="#2a43c4" stroke-width="1.2"/>
+  <text x="235.0" y="153.0" fill="#ffffff" font-size="13" text-anchor="middle">vase</text>
+  <rect x="316.0" y="132.0" width="135.0" height="32.0" fill="#e6e0d2" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="383.5" y="153.0" fill="#1c1a17" font-size="13" text-anchor="middle">tile</text>
+  <rect x="451.0" y="132.0" width="162.0" height="32.0" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2"/>
+  <text x="532.0" y="153.0" fill="#1c1a17" font-size="13" text-anchor="middle">bowl</text>
+  <rect x="613.0" y="132.0" width="108.0" height="32.0" fill="#2a43c4" stroke="#2a43c4" stroke-width="1.2"/>
+  <text x="667.0" y="153.0" fill="#ffffff" font-size="13" text-anchor="middle">vase</text>
+  <text x="348.4" y="107.0" fill="#2a43c4" font-size="13" text-anchor="start">vase</text>
+  <line x1="100.0" y1="184.0" x2="734.5" y2="184.0" stroke="#8a8478" stroke-width="1.2"/>
+  <line x1="100.0" y1="184.0" x2="100.0" y2="190.0" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="100.0" y="204.0" fill="#6b665c" font-size="12" text-anchor="middle">0</text>
+  <line x1="154.0" y1="184.0" x2="154.0" y2="190.0" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="154.0" y="204.0" fill="#6b665c" font-size="12" text-anchor="middle">20</text>
+  <line x1="194.5" y1="184.0" x2="194.5" y2="190.0" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="194.5" y="204.0" fill="#6b665c" font-size="12" text-anchor="middle">35</text>
+  <line x1="316.0" y1="184.0" x2="316.0" y2="190.0" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="312.0" y="204.0" fill="#6b665c" font-size="12" text-anchor="middle">80</text>
+  <line x1="343.0" y1="184.0" x2="343.0" y2="190.0" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="349.0" y="204.0" fill="#6b665c" font-size="12" text-anchor="middle">90</text>
+  <line x1="451.0" y1="184.0" x2="451.0" y2="190.0" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="451.0" y="204.0" fill="#6b665c" font-size="12" text-anchor="middle">130</text>
+  <line x1="613.0" y1="184.0" x2="613.0" y2="190.0" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="613.0" y="204.0" fill="#6b665c" font-size="12" text-anchor="middle">190</text>
+  <line x1="721.0" y1="184.0" x2="721.0" y2="190.0" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="721.0" y="204.0" fill="#6b665c" font-size="12" text-anchor="middle">230</text>
+  <text x="734.5" y="220.0" fill="#6b665c" font-size="12" text-anchor="end">minutes</text>
+  <text x="100.0" y="24.0" fill="#6b665c" font-size="13" text-anchor="start">one row for each station</text>
+</svg>

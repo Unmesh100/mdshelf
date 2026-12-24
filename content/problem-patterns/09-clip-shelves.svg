@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="300" viewBox="0 0 760 300" font-family="ui-monospace, Menlo, monospace" font-size="14">
+<rect width="760" height="300" fill="#f7f4ec"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#2a43c4" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker><marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#1c1a17" stroke-width="1.6"/></marker></defs>
+<text x="24" y="28" fill="#6b665c" font-size="13" text-anchor="start">ring of shelves</text>
+<text x="24" y="268" fill="#6b665c" font-size="13" text-anchor="start">map</text>
+<rect x="30" y="60" width="80" height="40" rx="4" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+<text x="70" y="84.42" fill="#6b665c" font-size="13" text-anchor="middle">stand-in</text>
+<rect x="170" y="60" width="110" height="40" rx="4" fill="none" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="225" y="84.76" fill="#1c1a17" font-size="14" text-anchor="middle">0 plays</text>
+<rect x="180" y="150" width="90" height="38" rx="4" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.5"/>
+<text x="225" y="173.76" fill="#1c1a17" font-size="14" text-anchor="middle">sea</text>
+<path d="M210 102L210 147" stroke="#1c1a17" stroke-width="1.5" fill="none" marker-end="url(#k)"/>
+<path d="M240 148L240 103" stroke="#1c1a17" stroke-width="1.5" fill="none" marker-end="url(#k)"/>
+<rect x="180" y="244" width="90" height="34" rx="4" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+<text x="225" y="265.76" fill="#1c1a17" font-size="14" text-anchor="middle">sea</text>
+<path d="M225 243L225 191" stroke="#2a43c4" stroke-width="1.5" fill="none" marker-end="url(#a)" stroke-dasharray="4 3"/>
+<rect x="370" y="60" width="110" height="40" rx="4" fill="none" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="425" y="84.76" fill="#1c1a17" font-size="14" text-anchor="middle">1 play</text>
+<rect x="380" y="150" width="90" height="38" rx="4" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.5"/>
+<text x="425" y="173.76" fill="#1c1a17" font-size="14" text-anchor="middle">bell</text>
+<path d="M410 102L410 147" stroke="#1c1a17" stroke-width="1.5" fill="none" marker-end="url(#k)"/>
+<path d="M440 148L440 103" stroke="#1c1a17" stroke-width="1.5" fill="none" marker-end="url(#k)"/>
+<rect x="380" y="244" width="90" height="34" rx="4" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+<text x="425" y="265.76" fill="#1c1a17" font-size="14" text-anchor="middle">bell</text>
+<path d="M425 243L425 191" stroke="#2a43c4" stroke-width="1.5" fill="none" marker-end="url(#a)" stroke-dasharray="4 3"/>
+<rect x="570" y="60" width="110" height="40" rx="4" fill="none" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="625" y="84.76" fill="#1c1a17" font-size="14" text-anchor="middle">2 plays</text>
+<rect x="580" y="150" width="90" height="38" rx="4" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.5"/>
+<text x="625" y="173.76" fill="#1c1a17" font-size="14" text-anchor="middle">rain</text>
+<path d="M610 102L610 147" stroke="#1c1a17" stroke-width="1.5" fill="none" marker-end="url(#k)"/>
+<path d="M640 148L640 103" stroke="#1c1a17" stroke-width="1.5" fill="none" marker-end="url(#k)"/>
+<rect x="580" y="244" width="90" height="34" rx="4" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+<text x="625" y="265.76" fill="#1c1a17" font-size="14" text-anchor="middle">rain</text>
+<path d="M625 243L625 191" stroke="#2a43c4" stroke-width="1.5" fill="none" marker-end="url(#a)" stroke-dasharray="4 3"/>
+<path d="M113 74L167 74" stroke="#1c1a17" stroke-width="1.5" fill="none" marker-end="url(#k)"/>
+<path d="M167 86L113 86" stroke="#1c1a17" stroke-width="1.5" fill="none" marker-end="url(#k)"/>
+<path d="M283 74L367 74" stroke="#1c1a17" stroke-width="1.5" fill="none" marker-end="url(#k)"/>
+<path d="M367 86L283 86" stroke="#1c1a17" stroke-width="1.5" fill="none" marker-end="url(#k)"/>
+<path d="M483 74L567 74" stroke="#1c1a17" stroke-width="1.5" fill="none" marker-end="url(#k)"/>
+<path d="M567 86L483 86" stroke="#1c1a17" stroke-width="1.5" fill="none" marker-end="url(#k)"/>
+<path d="M683 80H715V38H70V57" stroke="#8a8478" stroke-width="1.5" fill="none" marker-end="url(#m)" stroke-dasharray="4 3"/>
+<text x="715" y="172" fill="#6b665c" font-size="13" text-anchor="middle"></text>
+<text x="24" y="173" fill="#6b665c" font-size="13" text-anchor="start">row of clips</text>
+</svg>

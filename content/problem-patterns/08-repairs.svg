@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="276" viewBox="0 0 760 276" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="middle">
+  <rect width="760" height="276" fill="#f7f4ec"/>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#2a43c4" stroke-width="1.6"/></marker><pattern id="h" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="7" stroke="#8a8478" stroke-width="1.4"/></pattern></defs>
+  <text x="60.0" y="28.0" fill="#1c1a17" font-size="13" text-anchor="start">the cello arrives, due at 12: finished at 15, three hours late</text>
+  <rect x="60.0" y="36.0" width="231.0" height="32.0" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.4"/>
+  <text x="175.5" y="57.0" fill="#1c1a17" font-size="13" text-anchor="middle">violin 7</text>
+  <rect x="291.0" y="36.0" width="99.0" height="32.0" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.4"/>
+  <text x="340.5" y="57.0" fill="#1c1a17" font-size="13" text-anchor="middle">viola 3</text>
+  <rect x="390.0" y="36.0" width="165.0" height="32.0" fill="#e6e0d2" stroke="#1c1a17" stroke-width="1.4"/>
+  <text x="472.5" y="57.0" fill="#1c1a17" font-size="13" text-anchor="middle">cello 5</text>
+  <line x1="456.0" y1="69.0" x2="456.0" y2="79.0" stroke="#2a43c4" stroke-width="2"/>
+  <text x="464.0" y="82.0" fill="#2a43c4" font-size="12" text-anchor="start">due 12</text>
+  <text x="60.0" y="110.0" fill="#1c1a17" font-size="13" text-anchor="start">the violin is given up: done at 8</text>
+  <rect x="60.0" y="118.0" width="99.0" height="32.0" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.4"/>
+  <text x="109.5" y="139.0" fill="#1c1a17" font-size="13" text-anchor="middle">viola 3</text>
+  <rect x="159.0" y="118.0" width="165.0" height="32.0" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.4"/>
+  <text x="241.5" y="139.0" fill="#1c1a17" font-size="13" text-anchor="middle">cello 5</text>
+  <text x="60.0" y="192.0" fill="#1c1a17" font-size="13" text-anchor="start">at the end: four repairs, done at 16, and every one on time</text>
+  <rect x="60.0" y="200.0" width="99.0" height="32.0" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.4"/>
+  <text x="109.5" y="221.0" fill="#1c1a17" font-size="13" text-anchor="middle">viola 3</text>
+  <rect x="159.0" y="200.0" width="165.0" height="32.0" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.4"/>
+  <text x="241.5" y="221.0" fill="#1c1a17" font-size="13" text-anchor="middle">cello 5</text>
+  <rect x="324.0" y="200.0" width="198.0" height="32.0" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.4"/>
+  <text x="423.0" y="221.0" fill="#1c1a17" font-size="13" text-anchor="middle">lute 6</text>
+  <rect x="522.0" y="200.0" width="66.0" height="32.0" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.4"/>
+  <text x="555.0" y="221.0" fill="#1c1a17" font-size="13" text-anchor="middle">zither 2</text>
+  <line x1="390.0" y1="238.0" x2="390.0" y2="248.0" stroke="#2a43c4" stroke-width="2"/>
+  <line x1="456.0" y1="238.0" x2="456.0" y2="248.0" stroke="#2a43c4" stroke-width="2"/>
+  <line x1="588.0" y1="238.0" x2="588.0" y2="248.0" stroke="#2a43c4" stroke-width="2"/>
+  <line x1="621.0" y1="238.0" x2="621.0" y2="248.0" stroke="#2a43c4" stroke-width="2"/>
+  <text x="390.0" y="262.0" fill="#2a43c4" font-size="12" text-anchor="middle">10</text>
+  <text x="456.0" y="262.0" fill="#2a43c4" font-size="12" text-anchor="middle">12</text>
+  <text x="582.0" y="262.0" fill="#2a43c4" font-size="12" text-anchor="middle">16</text>
+  <text x="629.0" y="262.0" fill="#2a43c4" font-size="12" text-anchor="middle">17</text>
+  <text x="231.6" y="262.0" fill="#2a43c4" font-size="12" text-anchor="middle">due at hour</text>
+</svg>

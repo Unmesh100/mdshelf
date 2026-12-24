@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="264" viewBox="0 0 740 264" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#bf4f1f" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="264" fill="#f7f4ec"/>
+<path d="M110.0 40V216" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<path d="M140.5 40V216" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<path d="M171.1 40V216" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<path d="M201.6 40V216" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<path d="M232.1 40V216" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<path d="M262.6 40V216" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<path d="M293.2 40V216" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<path d="M323.7 40V216" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<path d="M354.2 40V216" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<path d="M384.7 40V216" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<path d="M415.3 40V216" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<path d="M445.8 40V216" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<path d="M476.3 40V216" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<path d="M506.8 40V216" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<path d="M537.4 40V216" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<path d="M567.9 40V216" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<path d="M598.4 40V216" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<path d="M628.9 40V216" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<path d="M659.5 40V216" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<path d="M690.0 40V216" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<text x="110" y="30" fill="#6b665c" font-size="12" text-anchor="middle">100</text>
+<text x="201.579" y="30" fill="#6b665c" font-size="12" text-anchor="middle">103</text>
+<text x="415.263" y="30" fill="#6b665c" font-size="12" text-anchor="middle">110</text>
+<text x="537.368" y="30" fill="#6b665c" font-size="12" text-anchor="middle">114</text>
+<text x="628.947" y="30" fill="#6b665c" font-size="12" text-anchor="middle">117</text>
+<text x="84" y="30" fill="#6b665c" font-size="12" text-anchor="end">day</text>
+<text x="96" y="67" fill="#1c1a17" font-size="12" text-anchor="end">roads</text>
+<path d="M110.0 62H201.6" fill="none" stroke="#8a8478" stroke-width="1.6" stroke-dasharray="4 4"/>
+<circle cx="201.6" cy="62" r="6" fill="#bf4f1f" stroke="#bf4f1f" stroke-width="1.8"/>
+<text x="213.579" y="67" fill="#1c1a17" font-size="12" text-anchor="start">yes, keep three metres free</text>
+<text x="96" y="111" fill="#1c1a17" font-size="12" text-anchor="end">fire</text>
+<path d="M110.0 106H415.3" fill="none" stroke="#8a8478" stroke-width="1.6" stroke-dasharray="4 4"/>
+<circle cx="415.3" cy="106" r="6" fill="#bf4f1f" stroke="#bf4f1f" stroke-width="1.8"/>
+<text x="427.263" y="111" fill="#1c1a17" font-size="12" text-anchor="start">yes</text>
+<text x="96" y="155" fill="#1c1a17" font-size="12" text-anchor="end">buses</text>
+<path d="M110.0 150H537.4" fill="none" stroke="#8a8478" stroke-width="1.6" stroke-dasharray="4 4"/>
+<circle cx="537.4" cy="150" r="6" fill="#f7f4ec" stroke="#bf4f1f" stroke-width="1.8"/>
+<text x="525.368" y="142" fill="#1c1a17" font-size="12" text-anchor="end">silence: yes</text>
+<circle cx="628.9" cy="150" r="6" fill="#1c1a17"/>
+<text x="628.947" y="136" fill="#1c1a17" font-size="12" text-anchor="middle">no</text>
+<path d="M567.9 44V218" fill="none" stroke="#bf4f1f" stroke-width="2"/>
+<text x="573.895" y="52" fill="#bf4f1f" font-size="12" text-anchor="start" font-weight="bold">signed</text>
+<rect x="110" y="196" width="427.368" height="34" rx="4" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="323.684" y="218" fill="#1c1a17" font-size="12" text-anchor="middle">waiting</text>
+<rect x="537.368" y="196" width="30.5263" height="34" rx="4" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+<rect x="567.895" y="196" width="122.105" height="34" rx="4" fill="#eccbb9" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="628.947" y="218" fill="#1c1a17" font-size="12" text-anchor="middle">granted</text>
+<text x="96" y="218" fill="#1c1a17" font-size="12" text-anchor="end">standing</text>
+<text x="552.632" y="248" fill="#1c1a17" font-size="12" text-anchor="middle">to be granted</text>
+<path d="M552.6 236v-4" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="110" y="248" fill="#6b665c" font-size="12" text-anchor="start">worked out from the facts</text>
+<text x="690" y="248" fill="#6b665c" font-size="12" text-anchor="end">a promise</text>
+</svg>

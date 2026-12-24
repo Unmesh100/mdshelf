@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="310" viewBox="0 0 720 310" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#0f5c73" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+<rect width="720" height="310" fill="#f7f4ec"/>
+<rect x="262.0" y="142.0" width="338.0" height="36.0" rx="0" fill="#d6e7ec" stroke="none" stroke-width="0"/>
+<rect x="322.0" y="212.0" width="338.0" height="36.0" rx="0" fill="#d6e7ec" stroke="none" stroke-width="0"/>
+<text x="112.0" y="74.0" fill="#1c1a17" font-size="13" text-anchor="end">coordinator</text>
+<text x="112.0" y="164.0" fill="#1c1a17" font-size="13" text-anchor="end">part A</text>
+<text x="112.0" y="234.0" fill="#1c1a17" font-size="13" text-anchor="end">part B</text>
+<path d="M126 70H392" fill="none" stroke="#8a8478" stroke-width="1.3"/>
+<path d="M392 70H540" fill="none" stroke="#8a8478" stroke-width="1.3" stroke-dasharray="2 5"/>
+<path d="M540 70H690" fill="none" stroke="#8a8478" stroke-width="1.3"/>
+<path d="M126 160H690" fill="none" stroke="#8a8478" stroke-width="1.3"/>
+<path d="M126 230H690" fill="none" stroke="#8a8478" stroke-width="1.3"/>
+<path d="M170 72L200 156" fill="none" stroke="#0f5c73" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M262 158L290 74" fill="none" stroke="#0f5c73" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M170 72L226 226" fill="none" stroke="#8a8478" stroke-width="1.4" marker-end="url(#m)"/>
+<path d="M322 228L350 74" fill="none" stroke="#8a8478" stroke-width="1.4" marker-end="url(#m)"/>
+<text x="150.0" y="54.0" fill="#6b665c" font-size="12" text-anchor="start">prepare</text>
+<text x="290.0" y="54.0" fill="#0f5c73" font-size="12" text-anchor="middle">yes</text>
+<text x="338.0" y="54.0" fill="#6b665c" font-size="12" text-anchor="middle">yes</text>
+<circle cx="372.0" cy="70.0" r="5" fill="#0f5c73" stroke="none" stroke-width="1.5"/>
+<text x="372.0" y="30.0" fill="#0f5c73" font-size="12" text-anchor="middle">writes: commit</text>
+<path d="M372 36V62" fill="none" stroke="#0f5c73" stroke-width="1"/>
+<path d="M386 64l12 12M398 64l-12 12" fill="none" stroke="#1c1a17" stroke-width="2"/>
+<text x="404.0" y="54.0" fill="#1c1a17" font-size="12" text-anchor="start">dies</text>
+<text x="540.0" y="54.0" fill="#6b665c" font-size="12" text-anchor="middle">is back, reads its notes</text>
+<circle cx="540.0" cy="70.0" r="5" fill="#f7f4ec" stroke="#0f5c73" stroke-width="1.5"/>
+<path d="M560 72L598 156" fill="none" stroke="#0f5c73" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M560 72L658 226" fill="none" stroke="#0f5c73" stroke-width="1.4" marker-end="url(#a)"/>
+<text x="612.0" y="120.0" fill="#0f5c73" font-size="12" text-anchor="start">commit</text>
+<text x="440.0" y="155.0" fill="#1c1a17" font-size="12" text-anchor="middle">in doubt, locks held</text>
+<text x="491.0" y="225.0" fill="#1c1a17" font-size="12" text-anchor="middle">in doubt, locks held</text>
+<text x="126.0" y="284.0" fill="#6b665c" font-size="12" text-anchor="start">shaded: a part has said yes and does not know the decision</text>
+</svg>

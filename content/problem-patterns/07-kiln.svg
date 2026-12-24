@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="300" viewBox="0 0 760 300" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="middle">
+  <rect width="760" height="300" fill="#f7f4ec"/>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2a43c4"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8a8478"/></marker></defs>
+  <line x1="70.0" y1="236.0" x2="730.0" y2="236.0" stroke="#8a8478" stroke-width="0.6" stroke-dasharray="2 5"/>
+  <text x="60.0" y="240.0" fill="#6b665c" font-size="12" text-anchor="end">560</text>
+  <line x1="70.0" y1="180.0" x2="730.0" y2="180.0" stroke="#8a8478" stroke-width="0.6" stroke-dasharray="2 5"/>
+  <text x="60.0" y="184.0" fill="#6b665c" font-size="12" text-anchor="end">600</text>
+  <line x1="70.0" y1="124.0" x2="730.0" y2="124.0" stroke="#8a8478" stroke-width="0.6" stroke-dasharray="2 5"/>
+  <text x="60.0" y="128.0" fill="#6b665c" font-size="12" text-anchor="end">640</text>
+  <line x1="70.0" y1="68.0" x2="730.0" y2="68.0" stroke="#8a8478" stroke-width="0.6" stroke-dasharray="2 5"/>
+  <text x="60.0" y="72.0" fill="#6b665c" font-size="12" text-anchor="end">680</text>
+  <path d="M110 166.0 L222 54.0 L334 208.0 L446 110.0 L558 222.0 L670 236.0" fill="none" stroke="#1c1a17" stroke-width="1.6"/>
+  <line x1="110.0" y1="110.0" x2="446.0" y2="110.0" stroke="#2a43c4" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <circle cx="110.0" cy="166.0" r="6" fill="#2a43c4" stroke="#2a43c4" stroke-width="1.6"/>
+  <text x="110.0" y="286.0" fill="#6b665c" font-size="12" text-anchor="middle">0</text>
+  <circle cx="222.0" cy="54.0" r="6" fill="#2a43c4" stroke="#2a43c4" stroke-width="1.6"/>
+  <text x="222.0" y="286.0" fill="#6b665c" font-size="12" text-anchor="middle">1</text>
+  <circle cx="334.0" cy="208.0" r="4.5" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.6"/>
+  <text x="334.0" y="286.0" fill="#6b665c" font-size="12" text-anchor="middle">2</text>
+  <circle cx="446.0" cy="110.0" r="6" fill="#2a43c4" stroke="#2a43c4" stroke-width="1.6"/>
+  <text x="446.0" y="286.0" fill="#6b665c" font-size="12" text-anchor="middle">3</text>
+  <circle cx="558.0" cy="222.0" r="4.5" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.6"/>
+  <text x="558.0" y="286.0" fill="#6b665c" font-size="12" text-anchor="middle">4</text>
+  <circle cx="670.0" cy="236.0" r="4.5" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.6"/>
+  <text x="670.0" y="286.0" fill="#6b665c" font-size="12" text-anchor="middle">5</text>
+  <text x="106.0" y="192.0" fill="#2a43c4" font-size="13" text-anchor="middle">start 610</text>
+  <text x="222.0" y="40.0" fill="#2a43c4" font-size="13" text-anchor="middle">peak 690</text>
+  <text x="460.0" y="102.0" fill="#2a43c4" font-size="13" text-anchor="start">between: 650</text>
+  <text x="334.0" y="232.0" fill="#6b665c" font-size="12" text-anchor="middle">new lowest</text>
+  <text x="16.0" y="286.0" fill="#6b665c" font-size="12" text-anchor="start">position</text>
+</svg>

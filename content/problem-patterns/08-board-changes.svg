@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="310" viewBox="0 0 760 310" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="middle">
+  <rect width="760" height="310" fill="#f7f4ec"/>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#2a43c4" stroke-width="1.6"/></marker><pattern id="h" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="7" stroke="#8a8478" stroke-width="1.4"/></pattern></defs>
+  <line x1="80.0" y1="250.0" x2="690.0" y2="250.0" stroke="#8a8478" stroke-width="1.2"/>
+  <line x1="80.0" y1="250.0" x2="80.0" y2="34.0" stroke="#8a8478" stroke-width="1.2"/>
+  <line x1="75.0" y1="250.0" x2="80.0" y2="250.0" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="70.0" y="254.0" fill="#6b665c" font-size="12" text-anchor="end">0</text>
+  <line x1="75.0" y1="172.5" x2="80.0" y2="172.5" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="70.0" y="176.5" fill="#6b665c" font-size="12" text-anchor="end">50</text>
+  <line x1="75.0" y1="95.0" x2="80.0" y2="95.0" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="70.0" y="99.0" fill="#6b665c" font-size="12" text-anchor="end">100</text>
+  <line x1="80.0" y1="250.0" x2="80.0" y2="255.0" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="80.0" y="270.0" fill="#6b665c" font-size="12" text-anchor="middle">10</text>
+  <line x1="198.0" y1="250.0" x2="198.0" y2="255.0" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="198.0" y="270.0" fill="#6b665c" font-size="12" text-anchor="middle">100</text>
+  <line x1="316.0" y1="250.0" x2="316.0" y2="255.0" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="316.0" y="270.0" fill="#6b665c" font-size="12" text-anchor="middle">1,000</text>
+  <line x1="434.0" y1="250.0" x2="434.0" y2="255.0" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="434.0" y="270.0" fill="#6b665c" font-size="12" text-anchor="middle">10,000</text>
+  <line x1="552.0" y1="250.0" x2="552.0" y2="255.0" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="552.0" y="270.0" fill="#6b665c" font-size="12" text-anchor="middle">100,000</text>
+  <line x1="670.0" y1="250.0" x2="670.0" y2="255.0" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="670.0" y="270.0" fill="#6b665c" font-size="12" text-anchor="middle">1,000,000</text>
+  <path d="M80.0 234.5 L136.3 218.0 L198.0 199.5 L254.3 182.5 L316.0 163.9 L372.3 146.9 L434.0 128.2 L552.0 92.5 L670.0 56.8" fill="none" stroke="#8a8478" stroke-width="2"/>
+  <circle cx="198.0" cy="208.2" r="5" fill="#2a43c4" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="207.0" y="224.2" fill="#2a43c4" font-size="13" text-anchor="start">27</text>
+  <circle cx="316.0" cy="158.6" r="5" fill="#2a43c4" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="307.0" y="150.6" fill="#2a43c4" font-size="13" text-anchor="end">59</text>
+  <circle cx="434.0" cy="127.5" r="5" fill="#2a43c4" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="425.0" y="119.5" fill="#2a43c4" font-size="13" text-anchor="end">79</text>
+  <circle cx="552.0" cy="110.5" r="5" fill="#2a43c4" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="561.0" y="126.5" fill="#2a43c4" font-size="13" text-anchor="start">90</text>
+  <circle cx="670.0" cy="67.1" r="5" fill="#2a43c4" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="679.0" y="83.1" fill="#2a43c4" font-size="13" text-anchor="start">118</text>
+  <text x="375.0" y="292.0" fill="#6b665c" font-size="13" text-anchor="middle">length of the stream</text>
+  <text x="88.0" y="26.0" fill="#6b665c" font-size="13" text-anchor="start">changes to a board of ten</text>
+</svg>

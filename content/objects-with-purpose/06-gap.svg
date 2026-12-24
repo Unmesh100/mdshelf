@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="440" viewBox="0 0 740 440" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#bf4f1f" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="440" fill="#f7f4ec"/>
+<rect x="70" y="14" width="180" height="30" rx="4" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="160" y="34" fill="#1c1a17" font-size="13" text-anchor="middle" font-weight="bold">judges' table</text>
+<rect x="470" y="14" width="180" height="30" rx="4" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="560" y="34" fill="#1c1a17" font-size="13" text-anchor="middle" font-weight="bold">a phone</text>
+<path d="M160 44V424" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<path d="M560 44V424" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<path d="M160 76H557" fill="none" stroke="#bf4f1f" stroke-width="1.8" marker-end="url(#a)"/>
+<text x="360" y="69" fill="#1c1a17" font-size="12" text-anchor="middle">mark 211</text>
+<text x="572" y="80" fill="#6b665c" font-size="12" text-anchor="start">has 211</text>
+<path d="M160 116H370" fill="none" stroke="#bf4f1f" stroke-width="1.8" stroke-dasharray="5 4"/>
+<path d="M364 110l12 12m0 -12l-12 12" fill="none" stroke="#bf4f1f" stroke-width="2"/>
+<text x="270" y="109" fill="#1c1a17" font-size="12" text-anchor="middle">mark 212</text>
+<path d="M160 156H557" fill="none" stroke="#bf4f1f" stroke-width="1.8" marker-end="url(#a)"/>
+<text x="360" y="149" fill="#1c1a17" font-size="12" text-anchor="middle">mark 213</text>
+<text x="572" y="160" fill="#6b665c" font-size="12" text-anchor="start">212 missing</text>
+<path d="M560 188H163" fill="none" stroke="#1c1a17" stroke-width="1.5" marker-end="url(#m)"/>
+<text x="360" y="181" fill="#1c1a17" font-size="12" text-anchor="middle">since(211)?</text>
+<path d="M160 220H557" fill="none" stroke="#bf4f1f" stroke-width="1.8" marker-end="url(#a)"/>
+<text x="360" y="213" fill="#1c1a17" font-size="12" text-anchor="middle">marks 212, 213</text>
+<text x="572" y="224" fill="#6b665c" font-size="12" text-anchor="start">has 213</text>
+<path d="M160 268H370" fill="none" stroke="#bf4f1f" stroke-width="1.8" stroke-dasharray="5 4"/>
+<path d="M364 262l12 12m0 -12l-12 12" fill="none" stroke="#bf4f1f" stroke-width="2"/>
+<text x="270" y="261" fill="#1c1a17" font-size="12" text-anchor="middle">mark 214</text>
+<text x="572" y="272" fill="#bf4f1f" font-size="12" text-anchor="start">sees nothing</text>
+<text x="148" y="294" fill="#6b665c" font-size="12" text-anchor="end">nobody writes</text>
+<text x="148" y="310" fill="#6b665c" font-size="12" text-anchor="end">for ten minutes</text>
+<path d="M160 336H557" fill="none" stroke="#bf4f1f" stroke-width="1.8" marker-end="url(#a)"/>
+<text x="360" y="329" fill="#1c1a17" font-size="12" text-anchor="middle">beat: the last was 214</text>
+<text x="572" y="340" fill="#6b665c" font-size="12" text-anchor="start">214 missing</text>
+<path d="M560 368H163" fill="none" stroke="#1c1a17" stroke-width="1.5" marker-end="url(#m)"/>
+<text x="360" y="361" fill="#1c1a17" font-size="12" text-anchor="middle">since(213)?</text>
+<path d="M160 400H557" fill="none" stroke="#bf4f1f" stroke-width="1.8" marker-end="url(#a)"/>
+<text x="360" y="393" fill="#1c1a17" font-size="12" text-anchor="middle">mark 214</text>
+<text x="572" y="404" fill="#6b665c" font-size="12" text-anchor="start">has 214</text>
+</svg>

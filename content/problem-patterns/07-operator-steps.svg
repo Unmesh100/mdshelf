@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="264" viewBox="0 0 760 264" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="middle">
+  <rect width="760" height="264" fill="#f7f4ec"/>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2a43c4"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8a8478"/></marker></defs>
+  <text x="12.0" y="178.0" fill="#6b665c" font-size="12" text-anchor="start">strength 1</text>
+  <line x1="96.0" y1="152.0" x2="748.0" y2="152.0" stroke="#8a8478" stroke-width="0.6" stroke-dasharray="2 5"/>
+  <text x="12.0" y="134.0" fill="#6b665c" font-size="12" text-anchor="start">strength 2</text>
+  <line x1="96.0" y1="108.0" x2="748.0" y2="108.0" stroke="#8a8478" stroke-width="0.6" stroke-dasharray="2 5"/>
+  <text x="12.0" y="90.0" fill="#6b665c" font-size="12" text-anchor="start">strength 3</text>
+  <line x1="96.0" y1="64.0" x2="748.0" y2="64.0" stroke="#8a8478" stroke-width="0.6" stroke-dasharray="2 5"/>
+  <line x1="96.0" y1="196.0" x2="748.0" y2="196.0" stroke="#1c1a17" stroke-width="1.2"/>
+  <rect x="108.0" y="152.0" width="34.0" height="44.0" rx="0" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.4"/>
+  <text x="125.0" y="178.0" fill="#1c1a17" font-size="17" text-anchor="middle">-</text>
+  <text x="159.0" y="222.0" fill="#1c1a17" font-size="13" text-anchor="middle">after 100 - 2</text>
+  <rect x="240.0" y="152.0" width="34.0" height="44.0" rx="0" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.4"/>
+  <text x="257.0" y="178.0" fill="#1c1a17" font-size="17" text-anchor="middle">-</text>
+  <rect x="274.0" y="108.0" width="34.0" height="88.0" rx="0" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.4"/>
+  <text x="291.0" y="134.0" fill="#1c1a17" font-size="17" text-anchor="middle">*</text>
+  <text x="291.0" y="222.0" fill="#1c1a17" font-size="13" text-anchor="middle">after * 3</text>
+  <rect x="372.0" y="152.0" width="34.0" height="44.0" rx="0" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.4"/>
+  <text x="389.0" y="178.0" fill="#1c1a17" font-size="17" text-anchor="middle">-</text>
+  <rect x="406.0" y="108.0" width="34.0" height="88.0" rx="0" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.4"/>
+  <text x="423.0" y="134.0" fill="#1c1a17" font-size="17" text-anchor="middle">*</text>
+  <rect x="440.0" y="64.0" width="34.0" height="132.0" rx="0" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.4"/>
+  <text x="457.0" y="90.0" fill="#1c1a17" font-size="17" text-anchor="middle">^</text>
+  <text x="423.0" y="222.0" fill="#1c1a17" font-size="13" text-anchor="middle">after ^ 2</text>
+  <rect x="504.0" y="152.0" width="34.0" height="44.0" rx="0" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.4" stroke-dasharray="4 3"/>
+  <text x="521.0" y="178.0" fill="#6b665c" font-size="17" text-anchor="middle">-</text>
+  <rect x="538.0" y="108.0" width="34.0" height="88.0" rx="0" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.4" stroke-dasharray="4 3"/>
+  <text x="555.0" y="134.0" fill="#6b665c" font-size="17" text-anchor="middle">*</text>
+  <rect x="572.0" y="64.0" width="34.0" height="132.0" rx="0" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.4" stroke-dasharray="4 3"/>
+  <text x="589.0" y="90.0" fill="#6b665c" font-size="17" text-anchor="middle">^</text>
+  <text x="555.0" y="50.0" fill="#2a43c4" font-size="12" text-anchor="middle">+ settles all</text>
+  <text x="555.0" y="222.0" fill="#2a43c4" font-size="13" text-anchor="middle">+ arrives</text>
+  <rect x="636.0" y="152.0" width="34.0" height="44.0" rx="0" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.4"/>
+  <text x="653.0" y="178.0" fill="#1c1a17" font-size="17" text-anchor="middle">+</text>
+  <text x="687.0" y="222.0" fill="#1c1a17" font-size="13" text-anchor="middle">+ waits</text>
+  <text x="422.0" y="250.0" fill="#6b665c" font-size="13" text-anchor="middle">written out by the + sign: ^ first, then *, then -</text>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="348" viewBox="0 0 740 348" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#bf4f1f" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="348" fill="#f7f4ec"/>
+<path d="M70 200.0H710" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<path d="M70 150.0H710" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<path d="M70 100.0H710" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<path d="M70 50.0H710" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<text x="62" y="254" fill="#6b665c" font-size="12" text-anchor="end">0</text>
+<text x="62" y="204" fill="#6b665c" font-size="12" text-anchor="end">250</text>
+<text x="62" y="154" fill="#6b665c" font-size="12" text-anchor="end">500</text>
+<text x="62" y="104" fill="#6b665c" font-size="12" text-anchor="end">750</text>
+<text x="62" y="54" fill="#6b665c" font-size="12" text-anchor="end">1,000</text>
+<path d="M70 250H712M70 250V30" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="76" y="24" fill="#6b665c" font-size="12" text-anchor="start">degrees</text>
+<path d="M70.0 250v5" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<path d="M168.5 250v5" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<path d="M266.9 250v5" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<path d="M365.4 250v5" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<path d="M463.8 250v5" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<path d="M562.3 250v5" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<path d="M660.8 250v5" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="70" y="270" fill="#6b665c" font-size="12" text-anchor="middle">0 h</text>
+<text x="168.462" y="270" fill="#6b665c" font-size="12" text-anchor="middle">4 h</text>
+<text x="266.923" y="270" fill="#6b665c" font-size="12" text-anchor="middle">8 h</text>
+<text x="365.385" y="270" fill="#6b665c" font-size="12" text-anchor="middle">12 h</text>
+<text x="463.846" y="270" fill="#6b665c" font-size="12" text-anchor="middle">16 h</text>
+<text x="562.308" y="270" fill="#6b665c" font-size="12" text-anchor="middle">20 h</text>
+<text x="660.769" y="270" fill="#6b665c" font-size="12" text-anchor="middle">24 h</text>
+<path d="M70.0 246.0L72.5 239.5L74.9 233.1L77.4 231.1L79.8 231.4L82.3 231.6L84.8 231.9L87.2 231.1L89.7 231.3L92.2 231.6L94.6 231.9L97.1 231.0L99.5 231.3L102.0 231.5L104.5 231.8L106.9 231.0L109.4 231.2L111.8 231.5L114.3 231.7L116.8 232.0L119.2 231.2L121.7 224.9L124.2 218.8L126.6 212.7L129.1 206.8L131.5 200.9L134.0 195.2L136.5 189.6L138.9 184.1L141.4 178.6L143.8 173.3L146.3 168.1L148.8 162.9L151.2 157.9L153.7 152.9L156.2 148.1L158.6 143.3L161.1 138.6L163.5 134.0L166.0 129.5L168.5 125.0L170.9 120.6L173.4 116.3L175.8 112.1L178.3 108.0L180.8 103.9L183.2 99.9L185.7 96.0L188.2 92.2L190.6 88.4L193.1 84.7L195.5 81.0L198.0 77.4L200.5 73.9L202.9 70.5L205.4 67.1L207.8 63.7L210.3 60.4L212.8 57.2L215.2 54.1L217.7 51.0L220.2 50.1L222.6 50.3L225.1 50.6L227.5 50.8L230.0 54.3L232.5 57.7L234.9 61.1L237.4 64.4L239.8 67.6L242.3 70.8L244.8 74.0L247.2 77.0L249.7 80.1L252.2 83.0L254.6 85.9L257.1 88.8L259.5 91.6L262.0 94.4L264.5 97.1L266.9 99.7L269.4 102.3L271.8 104.9L274.3 107.4L276.8 109.9L279.2 112.3L281.7 114.7L284.2 117.1L286.6 119.4L289.1 121.6L291.5 123.9L294.0 126.0L296.5 128.2L298.9 130.3L301.4 132.4L303.8 134.4L306.3 136.4L308.8 138.3L311.2 140.3L313.7 142.1L316.2 144.0L318.6 145.8L321.1 147.6L323.5 149.4L326.0 151.1L328.5 152.8L330.9 154.5L333.4 156.1L335.8 157.7L338.3 159.3L340.8 160.8L343.2 162.3L345.7 163.8L348.2 165.3L350.6 166.8L353.1 168.2L355.5 169.6L358.0 170.9L360.5 172.3L362.9 173.6L365.4 174.9L367.8 176.1L370.3 177.4L372.8 178.6L375.2 179.8L377.7 181.0L380.2 182.2L382.6 183.3L385.1 184.4L387.5 185.5L390.0 186.6L392.5 187.7L394.9 188.7L397.4 189.7L399.8 190.7L402.3 191.7L404.8 192.7L407.2 193.7L409.7 194.6L412.2 195.5L414.6 196.4L417.1 197.3L419.5 198.2L422.0 199.0L424.5 199.9L426.9 200.7L429.4 201.5L431.8 202.3L434.3 203.1L436.8 203.8L439.2 204.6L441.7 205.3L444.2 206.1L446.6 206.8L449.1 207.5L451.5 208.2L454.0 208.8L456.5 209.5L458.9 210.1L461.4 210.8L463.8 211.4L466.3 212.0L468.8 212.6L471.2 213.2L473.7 213.8L476.2 214.4L478.6 215.0L481.1 215.5L483.5 216.1L486.0 216.6L488.5 217.1L490.9 217.6L493.4 218.1L495.8 218.6L498.3 219.1L500.8 219.6L503.2 220.1L505.7 220.5L508.2 221.0L510.6 221.4L513.1 221.9L515.5 222.3L518.0 222.7L520.5 223.2L522.9 223.6L525.4 224.0L527.8 224.4L530.3 224.7L532.8 225.1L535.2 225.5L537.7 225.9L540.2 226.2L542.6 226.6L545.1 226.9L547.5 227.3L550.0 227.6L552.5 227.9L554.9 228.3L557.4 228.6L559.8 228.9L562.3 229.2L564.8 229.5L567.2 229.8L569.7 230.1L572.2 230.4L574.6 230.6L577.1 230.9L579.5 231.2L582.0 231.4L584.5 231.7L586.9 232.0L589.4 232.2L591.8 232.5L594.3 232.7L596.8 232.9L599.2 233.2L601.7 233.4L604.2 233.6L606.6 233.8L609.1 234.1L611.5 234.3L614.0 234.5L616.5 234.7L618.9 234.9L621.4 235.1L623.8 235.3L626.3 235.5L628.8 235.7L631.2 235.8L633.7 236.0L636.2 236.2L638.6 236.4L641.1 236.6L643.5 236.7L646.0 236.9L648.5 237.1L650.9 237.2L653.4 237.4L655.8 237.5L658.3 237.7L660.8 237.8L663.2 238.0L665.7 238.1L668.2 238.3L670.6 238.4L673.1 238.5L675.5 238.7L678.0 238.8L680.5 238.9L682.9 239.0L685.4 239.2L687.8 239.3L690.3 239.4L692.8 239.5L695.2 239.6L697.7 239.8L700.2 239.9L702.6 240.0" fill="none" stroke="#bf4f1f" stroke-width="2.4"/>
+<text x="97.0769" y="211" fill="#1c1a17" font-size="12" text-anchor="middle">warming</text>
+<text x="182.564" y="170" fill="#1c1a17" font-size="12" text-anchor="start">climbing</text>
+<text x="234.103" y="45" fill="#1c1a17" font-size="12" text-anchor="start">soaking</text>
+<text x="398.205" y="146" fill="#1c1a17" font-size="12" text-anchor="start">cooling</text>
+<text x="62" y="301" fill="#6b665c" font-size="12" text-anchor="end">power</text>
+<rect x="70" y="288" width="156.718" height="18" rx="4" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="234.718" y="302" fill="#6b665c" font-size="12" text-anchor="start">off after 6 h 22 min</text>
+<text x="62" y="329" fill="#6b665c" font-size="12" text-anchor="end">lock</text>
+<rect x="70" y="316" width="633.026" height="18" rx="4" fill="#eccbb9" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="695.026" y="330" fill="#1c1a17" font-size="12" text-anchor="end">locked until 25 h 43 min, below 50 degrees</text>
+</svg>
