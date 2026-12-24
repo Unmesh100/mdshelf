@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="250" viewBox="0 0 740 250" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#9c7420" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="250" fill="#f7f4ec"/>
+<path d="M150.0 200V206" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="150" y="220" text-anchor="middle" font-size="12" fill="#6b665c">0 min</text>
+<path d="M241.2 200V206" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="241.2" y="220" text-anchor="middle" font-size="12" fill="#6b665c">2 min</text>
+<path d="M332.4 200V206" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="332.4" y="220" text-anchor="middle" font-size="12" fill="#6b665c">4 min</text>
+<path d="M423.6 200V206" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="423.6" y="220" text-anchor="middle" font-size="12" fill="#6b665c">6 min</text>
+<path d="M514.8 200V206" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="514.8" y="220" text-anchor="middle" font-size="12" fill="#6b665c">8 min</text>
+<path d="M606.0 200V206" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="606" y="220" text-anchor="middle" font-size="12" fill="#6b665c">10 min</text>
+<path d="M697.2 200V206" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="697.2" y="220" text-anchor="middle" font-size="12" fill="#6b665c">12 min</text>
+<text x="24" y="66" text-anchor="start" font-size="12" fill="#1c1a17">originals</text>
+<text x="24" y="82" text-anchor="start" font-size="12" fill="#1c1a17">in order</text>
+<rect x="150" y="52" width="91.2" height="34" rx="0" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5"/>
+<text x="195.6" y="74" text-anchor="middle" font-size="12" fill="#1c1a17">1</text>
+<rect x="241.2" y="52" width="91.2" height="34" rx="0" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5"/>
+<text x="286.8" y="74" text-anchor="middle" font-size="12" fill="#1c1a17">2</text>
+<rect x="332.4" y="52" width="91.2" height="34" rx="0" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5"/>
+<text x="378" y="74" text-anchor="middle" font-size="12" fill="#1c1a17">3</text>
+<rect x="423.6" y="52" width="91.2" height="34" rx="0" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5"/>
+<text x="469.2" y="74" text-anchor="middle" font-size="12" fill="#1c1a17">4</text>
+<rect x="514.8" y="52" width="91.2" height="34" rx="0" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5"/>
+<text x="560.4" y="74" text-anchor="middle" font-size="12" fill="#1c1a17">5</text>
+<rect x="606" y="52" width="91.2" height="34" rx="0" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5"/>
+<text x="651.6" y="74" text-anchor="middle" font-size="12" fill="#1c1a17">6</text>
+<text x="24" y="146" text-anchor="start" font-size="12" fill="#1c1a17">small first</text>
+<rect x="150" y="130" width="4.56" height="34" rx="0" fill="#9c7420" stroke="#f7f4ec" stroke-width="0.5"/>
+<rect x="154.56" y="130" width="4.56" height="34" rx="0" fill="#9c7420" stroke="#f7f4ec" stroke-width="0.5"/>
+<rect x="159.12" y="130" width="4.56" height="34" rx="0" fill="#9c7420" stroke="#f7f4ec" stroke-width="0.5"/>
+<rect x="163.68" y="130" width="4.56" height="34" rx="0" fill="#9c7420" stroke="#f7f4ec" stroke-width="0.5"/>
+<rect x="168.24" y="130" width="4.56" height="34" rx="0" fill="#9c7420" stroke="#f7f4ec" stroke-width="0.5"/>
+<rect x="172.8" y="130" width="4.56" height="34" rx="0" fill="#9c7420" stroke="#f7f4ec" stroke-width="0.5"/>
+<rect x="207.76" y="130" width="6.08" height="34" rx="0" fill="#1c1a17" stroke="#1c1a17" stroke-width="1.5"/>
+<path d="M163.7 170V182" fill="none" stroke="#1c1a17" stroke-width="1"/>
+<text x="150" y="194" text-anchor="start" font-size="12" fill="#1c1a17">six previews</text>
+<path d="M210.8 126V116H226.0" fill="none" stroke="#1c1a17" stroke-width="1"/>
+<text x="229.04" y="120" text-anchor="start" font-size="12" fill="#1c1a17">the wound, cut from photo 4 at full detail</text>
+<text x="256.4" y="152" text-anchor="start" font-size="12" fill="#6b665c">originals wait for Wi-Fi</text>
+<path d="M150.0 206H697.2" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="150" y="40" text-anchor="start" font-size="12" fill="#1c1a17">first picture complete after 120 s</text>
+</svg>

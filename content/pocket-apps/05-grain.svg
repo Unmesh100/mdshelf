@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="310" viewBox="0 0 740 310" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#9c7420" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="310" fill="#f7f4ec"/>
+<path d="M70 34V250H710" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="60" y="254" text-anchor="end" font-size="12" fill="#6b665c">0</text>
+<path d="M70 250H710" fill="none" stroke="#8a8478" stroke-width="0.5" stroke-dasharray="2 4"/>
+<text x="60" y="190" text-anchor="end" font-size="12" fill="#6b665c">2</text>
+<path d="M70 186H710" fill="none" stroke="#8a8478" stroke-width="0.5" stroke-dasharray="2 4"/>
+<text x="60" y="126" text-anchor="end" font-size="12" fill="#6b665c">4</text>
+<path d="M70 122H710" fill="none" stroke="#8a8478" stroke-width="0.5" stroke-dasharray="2 4"/>
+<text x="60" y="62" text-anchor="end" font-size="12" fill="#6b665c">6</text>
+<path d="M70 58H710" fill="none" stroke="#8a8478" stroke-width="0.5" stroke-dasharray="2 4"/>
+<text x="70" y="268" text-anchor="middle" font-size="12" fill="#6b665c">1 KB</text>
+<text x="198" y="268" text-anchor="middle" font-size="12" fill="#6b665c">2 KB</text>
+<text x="326" y="268" text-anchor="middle" font-size="12" fill="#6b665c">4 KB</text>
+<text x="454" y="268" text-anchor="middle" font-size="12" fill="#6b665c">8 KB</text>
+<text x="582" y="268" text-anchor="middle" font-size="12" fill="#6b665c">16 KB</text>
+<text x="710" y="268" text-anchor="middle" font-size="12" fill="#6b665c">32 KB</text>
+<path d="M692.2 221.9L626.6 196.5L531.5 149.5L355.7 110.1L218.2 92.5L166.3 61.5" fill="none" stroke="#9c7420" stroke-width="2"/>
+<path d="M692.2 99.6L626.6 92.9L531.5 85.5L355.7 138.9L218.2 171.4L166.3 123.0L107.7 48.1" fill="none" stroke="#1c1a17" stroke-width="2" stroke-dasharray="6 4"/>
+<circle cx="692.219" cy="221.872" r="4" fill="#9c7420" stroke="none" stroke-width="1.5"/>
+<circle cx="692.219" cy="99.568" r="4" fill="#1c1a17" stroke="none" stroke-width="1.5"/>
+<circle cx="626.566" cy="196.528" r="4" fill="#9c7420" stroke="none" stroke-width="1.5"/>
+<circle cx="626.566" cy="92.88" r="4" fill="#1c1a17" stroke="none" stroke-width="1.5"/>
+<circle cx="531.457" cy="149.488" r="4" fill="#9c7420" stroke="none" stroke-width="1.5"/>
+<circle cx="531.457" cy="85.52" r="4" fill="#1c1a17" stroke="none" stroke-width="1.5"/>
+<circle cx="355.75" cy="110.064" r="4" fill="#9c7420" stroke="none" stroke-width="1.5"/>
+<circle cx="355.75" cy="138.864" r="4" fill="#1c1a17" stroke="none" stroke-width="1.5"/>
+<circle cx="218.221" cy="92.464" r="4" fill="#9c7420" stroke="none" stroke-width="1.5"/>
+<circle cx="218.221" cy="171.408" r="4" fill="#1c1a17" stroke="none" stroke-width="1.5"/>
+<circle cx="166.305" cy="61.488" r="4" fill="#9c7420" stroke="none" stroke-width="1.5"/>
+<circle cx="166.305" cy="122.992" r="4" fill="#1c1a17" stroke="none" stroke-width="1.5"/>
+<circle cx="107.711" cy="48.08" r="4" fill="#1c1a17" stroke="none" stroke-width="1.5"/>
+<text x="80" y="24" text-anchor="start" font-size="12" fill="#6b665c">typical error, grey levels</text>
+<text x="390" y="296" text-anchor="middle" font-size="12" fill="#6b665c">size of the file</text>
+<text x="302.164" y="83.6" text-anchor="middle" font-size="12" fill="#1c1a17">against the photo</text>
+<text x="614.152" y="74" text-anchor="middle" font-size="12" fill="#1c1a17">against the scene itself</text>
+<text x="218.221" y="194" text-anchor="middle" font-size="12" fill="#1c1a17">step 16</text>
+</svg>

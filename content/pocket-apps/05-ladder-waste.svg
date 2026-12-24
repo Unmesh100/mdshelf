@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="300" viewBox="0 0 740 300" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#9c7420" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="300" fill="#f7f4ec"/>
+<path d="M70 30V240H710" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="60" y="244" text-anchor="end" font-size="12" fill="#6b665c">1.0</text>
+<path d="M70 240.0H710" fill="none" stroke="#8a8478" stroke-width="0.5" stroke-dasharray="2 4"/>
+<text x="60" y="189" text-anchor="end" font-size="12" fill="#6b665c">1.5</text>
+<path d="M70 185.0H710" fill="none" stroke="#8a8478" stroke-width="0.5" stroke-dasharray="2 4"/>
+<text x="60" y="134" text-anchor="end" font-size="12" fill="#6b665c">2.0</text>
+<path d="M70 130.0H710" fill="none" stroke="#8a8478" stroke-width="0.5" stroke-dasharray="2 4"/>
+<text x="60" y="79" text-anchor="end" font-size="12" fill="#6b665c">2.5</text>
+<path d="M70 75.0H710" fill="none" stroke="#8a8478" stroke-width="0.5" stroke-dasharray="2 4"/>
+<path d="M106.0 54.5L178.0 189.6L250.0 208.2L322.0 218.0L394.0 226.1L466.0 231.2L538.0 235.3L610.0 237.4L682.0 239.0" fill="none" stroke="#9c7420" stroke-width="2"/>
+<circle cx="106" cy="54.54" r="4" fill="#9c7420" stroke="none" stroke-width="1.5"/>
+<text x="106" y="260" text-anchor="middle" font-size="12" fill="#6b665c">2</text>
+<circle cx="178" cy="189.62" r="4" fill="#9c7420" stroke="none" stroke-width="1.5"/>
+<text x="178" y="260" text-anchor="middle" font-size="12" fill="#6b665c">3</text>
+<circle cx="250" cy="208.21" r="4" fill="#9c7420" stroke="none" stroke-width="1.5"/>
+<text x="250" y="260" text-anchor="middle" font-size="12" fill="#6b665c">4</text>
+<circle cx="322" cy="218" r="4" fill="#9c7420" stroke="none" stroke-width="1.5"/>
+<text x="322" y="260" text-anchor="middle" font-size="12" fill="#6b665c">5</text>
+<circle cx="394" cy="226.14" r="4" fill="#9c7420" stroke="none" stroke-width="1.5"/>
+<text x="394" y="260" text-anchor="middle" font-size="12" fill="#6b665c">6</text>
+<circle cx="466" cy="231.2" r="4" fill="#9c7420" stroke="none" stroke-width="1.5"/>
+<text x="466" y="260" text-anchor="middle" font-size="12" fill="#6b665c">7</text>
+<circle cx="538" cy="235.27" r="4" fill="#9c7420" stroke="none" stroke-width="1.5"/>
+<text x="538" y="260" text-anchor="middle" font-size="12" fill="#6b665c">8</text>
+<circle cx="610" cy="237.36" r="4" fill="#9c7420" stroke="none" stroke-width="1.5"/>
+<text x="610" y="260" text-anchor="middle" font-size="12" fill="#6b665c">9</text>
+<circle cx="682" cy="239.01" r="4" fill="#9c7420" stroke="none" stroke-width="1.5"/>
+<text x="682" y="260" text-anchor="middle" font-size="12" fill="#6b665c">10</text>
+<text x="390" y="284" text-anchor="middle" font-size="12" fill="#6b665c">number of sizes the service offers</text>
+<text x="80" y="24" text-anchor="start" font-size="12" fill="#6b665c">pixels sent for each pixel needed</text>
+<path d="M316.0 176.69L328.0 188.69M328.0 176.69L316.0 188.69" fill="none" stroke="#1c1a17" stroke-width="2"/>
+<text x="336" y="186.69" text-anchor="start" font-size="13" fill="#1c1a17">200, 400, 800, 1200, 2000: 1.52</text>
+<circle cx="322" cy="210.52" r="5" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="336" y="206.52" text-anchor="start" font-size="13" fill="#1c1a17">200, 430, 850, 1300, 2000: 1.27</text>
+</svg>

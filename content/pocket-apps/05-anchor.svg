@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="420" viewBox="0 0 740 420" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#9c7420" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="420" fill="#f7f4ec"/>
+<text x="130" y="24" text-anchor="middle" font-size="13" fill="#1c1a17">before</text>
+<rect x="40" y="96" width="180" height="41" rx="3" fill="#efe4c8" stroke="#8a8478" stroke-width="1.2"/>
+<text x="130" y="117" text-anchor="middle" font-size="12" fill="#1c1a17">review 86</text>
+<rect x="40" y="141" width="180" height="41" rx="3" fill="#efe4c8" stroke="#8a8478" stroke-width="1.2"/>
+<text x="130" y="162" text-anchor="middle" font-size="12" fill="#1c1a17">review 87</text>
+<rect x="40" y="186" width="180" height="66" rx="3" fill="#e7cf94" stroke="#9c7420" stroke-width="1.2"/>
+<text x="130" y="207" text-anchor="middle" font-size="12" fill="#1c1a17">review 88</text>
+<rect x="40" y="256" width="180" height="66" rx="3" fill="#efe4c8" stroke="#8a8478" stroke-width="1.2"/>
+<text x="130" y="277" text-anchor="middle" font-size="12" fill="#1c1a17">review 89</text>
+<rect x="32" y="182" width="196" height="150" rx="6" fill="none" stroke="#1c1a17" stroke-width="2"/>
+<text x="130" y="406" text-anchor="middle" font-size="12" fill="#6b665c">87 is only estimated</text>
+<text x="370" y="24" text-anchor="middle" font-size="13" fill="#1c1a17">distance kept</text>
+<rect x="280" y="96" width="180" height="41" rx="3" fill="#efe4c8" stroke="#8a8478" stroke-width="1.2"/>
+<text x="370" y="117" text-anchor="middle" font-size="12" fill="#1c1a17">review 86</text>
+<rect x="280" y="141" width="180" height="91" rx="3" fill="#efe4c8" stroke="#8a8478" stroke-width="1.2"/>
+<text x="370" y="162" text-anchor="middle" font-size="12" fill="#1c1a17">review 87</text>
+<rect x="280" y="236" width="180" height="66" rx="3" fill="#e7cf94" stroke="#9c7420" stroke-width="1.2"/>
+<text x="370" y="257" text-anchor="middle" font-size="12" fill="#1c1a17">review 88</text>
+<rect x="280" y="306" width="180" height="66" rx="3" fill="#efe4c8" stroke="#8a8478" stroke-width="1.2"/>
+<text x="370" y="327" text-anchor="middle" font-size="12" fill="#1c1a17">review 89</text>
+<rect x="272" y="182" width="196" height="150" rx="6" fill="none" stroke="#1c1a17" stroke-width="2"/>
+<text x="370" y="406" text-anchor="middle" font-size="12" fill="#6b665c">the words jump 50 points</text>
+<text x="610" y="24" text-anchor="middle" font-size="13" fill="#1c1a17">row kept</text>
+<rect x="520" y="46" width="180" height="41" rx="3" fill="#efe4c8" stroke="#8a8478" stroke-width="1.2"/>
+<text x="610" y="67" text-anchor="middle" font-size="12" fill="#1c1a17">review 86</text>
+<rect x="520" y="91" width="180" height="91" rx="3" fill="#efe4c8" stroke="#8a8478" stroke-width="1.2"/>
+<text x="610" y="112" text-anchor="middle" font-size="12" fill="#1c1a17">review 87</text>
+<rect x="520" y="186" width="180" height="66" rx="3" fill="#e7cf94" stroke="#9c7420" stroke-width="1.2"/>
+<text x="610" y="207" text-anchor="middle" font-size="12" fill="#1c1a17">review 88</text>
+<rect x="520" y="256" width="180" height="66" rx="3" fill="#efe4c8" stroke="#8a8478" stroke-width="1.2"/>
+<text x="610" y="277" text-anchor="middle" font-size="12" fill="#1c1a17">review 89</text>
+<rect x="512" y="182" width="196" height="150" rx="6" fill="none" stroke="#1c1a17" stroke-width="2"/>
+<text x="610" y="406" text-anchor="middle" font-size="12" fill="#6b665c">the words stay still</text>
+</svg>

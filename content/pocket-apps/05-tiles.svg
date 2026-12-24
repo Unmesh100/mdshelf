@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="320" viewBox="0 0 740 320" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#9c7420" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="320" fill="#f7f4ec"/>
+<rect x="24" y="50" width="330" height="220" rx="0" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5"/>
+<rect x="164.4" y="118.8" width="28.1" height="41.2" fill="#e7cf94"/>
+<path d="M31.0 50V270" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M38.0 50V270" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M45.1 50V270" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M52.1 50V270" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M59.1 50V270" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M66.1 50V270" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M73.1 50V270" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M80.2 50V270" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M87.2 50V270" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M94.2 50V270" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M101.2 50V270" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M108.3 50V270" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M115.3 50V270" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M122.3 50V270" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M129.3 50V270" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M136.3 50V270" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M143.4 50V270" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M150.4 50V270" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M157.4 50V270" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M164.4 50V270" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M171.4 50V270" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M178.5 50V270" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M185.5 50V270" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M192.5 50V270" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M199.5 50V270" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M206.6 50V270" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M213.6 50V270" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M220.6 50V270" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M227.6 50V270" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M234.6 50V270" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M241.7 50V270" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M248.7 50V270" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M255.7 50V270" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M262.7 50V270" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M269.7 50V270" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M276.8 50V270" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M283.8 50V270" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M290.8 50V270" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M297.8 50V270" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M304.9 50V270" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M311.9 50V270" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M318.9 50V270" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M325.9 50V270" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M332.9 50V270" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M340.0 50V270" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M347.0 50V270" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M24 56.9H354" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M24 63.8H354" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M24 70.6H354" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M24 77.5H354" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M24 84.4H354" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M24 91.2H354" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M24 98.1H354" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M24 105.0H354" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M24 111.9H354" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M24 118.8H354" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M24 125.6H354" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M24 132.5H354" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M24 139.4H354" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M24 146.2H354" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M24 153.1H354" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M24 160.0H354" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M24 166.9H354" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M24 173.8H354" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M24 180.6H354" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M24 187.5H354" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M24 194.4H354" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M24 201.2H354" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M24 208.1H354" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M24 215.0H354" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M24 221.9H354" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M24 228.8H354" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M24 235.6H354" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M24 242.5H354" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M24 249.4H354" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M24 256.2H354" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M24 263.1H354" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<text x="24" y="40" text-anchor="start" font-size="13" fill="#1c1a17">level 0: 24,000 × 16,000</text>
+<text x="24" y="290" text-anchor="start" font-size="12" fill="#6b665c">1,504 tiles, 24 of them on screen</text>
+<rect x="400" y="50" width="165" height="110" rx="0" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5"/>
+<rect x="455.0" y="77.5" width="55.0" height="82.5" fill="#e7cf94"/>
+<path d="M413.8 50V160" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M427.5 50V160" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M441.2 50V160" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M455.0 50V160" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M468.8 50V160" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M482.5 50V160" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M496.2 50V160" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M510.0 50V160" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M523.8 50V160" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M537.5 50V160" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M551.2 50V160" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M400 63.8H565" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M400 77.5H565" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M400 91.2H565" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M400 105.0H565" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M400 118.8H565" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M400 132.5H565" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M400 146.2H565" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<text x="400" y="40" text-anchor="start" font-size="13" fill="#1c1a17">level 2: 6,000 × 4,000</text>
+<text x="400" y="180" text-anchor="start" font-size="12" fill="#6b665c">96 tiles, 24 on screen</text>
+<rect x="612" y="50" width="62" height="41" rx="0" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5"/>
+<rect x="612.0" y="50.0" width="62.0" height="41.0" fill="#e7cf94"/>
+<path d="M632.7 50V91" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M653.3 50V91" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<path d="M612 70.5H674" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<text x="612" y="40" text-anchor="start" font-size="13" fill="#1c1a17">level 4</text>
+<text x="612" y="111" text-anchor="start" font-size="12" fill="#6b665c">6 tiles, all</text>
+<text x="400" y="220" text-anchor="start" font-size="12" fill="#1c1a17">seven levels: 2,017 tiles</text>
+<text x="400" y="240" text-anchor="start" font-size="12" fill="#1c1a17">whole picture unpacked: 1,536 MB</text>
+<text x="400" y="260" text-anchor="start" font-size="12" fill="#1c1a17">24 tiles unpacked: 25 MB</text>
+</svg>

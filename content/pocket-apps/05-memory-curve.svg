@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="300" viewBox="0 0 740 300" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#9c7420" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="300" fill="#f7f4ec"/>
+<path d="M70 34V240H710" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="60" y="244" text-anchor="end" font-size="12" fill="#6b665c">0%</text>
+<path d="M70 240H710" fill="none" stroke="#8a8478" stroke-width="0.5" stroke-dasharray="2 4"/>
+<text x="60" y="210" text-anchor="end" font-size="12" fill="#6b665c">10%</text>
+<path d="M70 206.0H710" fill="none" stroke="#8a8478" stroke-width="0.5" stroke-dasharray="2 4"/>
+<text x="60" y="176" text-anchor="end" font-size="12" fill="#6b665c">20%</text>
+<path d="M70 172.0H710" fill="none" stroke="#8a8478" stroke-width="0.5" stroke-dasharray="2 4"/>
+<text x="60" y="142" text-anchor="end" font-size="12" fill="#6b665c">30%</text>
+<path d="M70 138.0H710" fill="none" stroke="#8a8478" stroke-width="0.5" stroke-dasharray="2 4"/>
+<text x="60" y="108" text-anchor="end" font-size="12" fill="#6b665c">40%</text>
+<path d="M70 104.0H710" fill="none" stroke="#8a8478" stroke-width="0.5" stroke-dasharray="2 4"/>
+<text x="60" y="74" text-anchor="end" font-size="12" fill="#6b665c">50%</text>
+<path d="M70 70.0H710" fill="none" stroke="#8a8478" stroke-width="0.5" stroke-dasharray="2 4"/>
+<path d="M85.5 240.0L101.0 240.0L110.3 240.0L116.5 240.0L125.8 213.8L132.0 202.3L138.2 192.1L144.4 182.2L153.7 165.2L163.0 158.1L178.5 139.0L194.0 128.5L209.5 115.9L225.0 105.4L256.0 91.8L302.5 76.5L349.0 68.0L380.0 63.2L457.5 56.4L535.0 52.3L690.0 49.3" fill="none" stroke="#9c7420" stroke-width="2"/>
+<text x="70" y="258" text-anchor="middle" font-size="12" fill="#6b665c">0</text>
+<text x="147.5" y="258" text-anchor="middle" font-size="12" fill="#6b665c">25</text>
+<text x="225" y="258" text-anchor="middle" font-size="12" fill="#6b665c">50</text>
+<text x="302.5" y="258" text-anchor="middle" font-size="12" fill="#6b665c">75</text>
+<text x="380" y="258" text-anchor="middle" font-size="12" fill="#6b665c">100</text>
+<text x="535" y="258" text-anchor="middle" font-size="12" fill="#6b665c">150</text>
+<text x="690" y="258" text-anchor="middle" font-size="12" fill="#6b665c">200</text>
+<text x="390" y="284" text-anchor="middle" font-size="12" fill="#6b665c">memory limit, MB</text>
+<text x="80" y="24" text-anchor="start" font-size="12" fill="#6b665c">newly appearing pictures found in memory</text>
+<circle cx="110.3" cy="240" r="5" fill="#9c7420" stroke="none" stroke-width="1.5"/>
+<text x="124.3" y="232" text-anchor="start" font-size="12" fill="#1c1a17">one screen: 0%</text>
+<circle cx="144.4" cy="182.2" r="5" fill="#9c7420" stroke="none" stroke-width="1.5"/>
+<text x="158.4" y="194.2" text-anchor="start" font-size="12" fill="#1c1a17">two screens: 17%</text>
+<circle cx="225" cy="105.36" r="5" fill="#9c7420" stroke="none" stroke-width="1.5"/>
+<text x="239" y="121.36" text-anchor="start" font-size="12" fill="#1c1a17">50 MB: 40%</text>
+<circle cx="380" cy="63.2" r="5" fill="#9c7420" stroke="none" stroke-width="1.5"/>
+<text x="388" y="85.2" text-anchor="start" font-size="12" fill="#1c1a17">100 MB: 52%</text>
+</svg>

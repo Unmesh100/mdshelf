@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="330" viewBox="0 0 740 330" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#9c7420" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="330" fill="#f7f4ec"/>
+<text x="24" y="64" text-anchor="start" font-size="12" fill="#1c1a17">row</text>
+<path d="M120 60H716" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="24" y="144" text-anchor="start" font-size="12" fill="#1c1a17">loader</text>
+<path d="M120 140H716" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="24" y="224" text-anchor="start" font-size="12" fill="#1c1a17">download 1</text>
+<path d="M120 220H716" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="24" y="284" text-anchor="start" font-size="12" fill="#1c1a17">download 2</text>
+<path d="M120 280H716" fill="none" stroke="#8a8478" stroke-width="1"/>
+<circle cx="150" cy="60" r="4" fill="#9c7420" stroke="none" stroke-width="1.5"/>
+<text x="150" y="48" text-anchor="middle" font-size="12" fill="#1c1a17">asks</text>
+<circle cx="270" cy="60" r="4" fill="#9c7420" stroke="none" stroke-width="1.5"/>
+<text x="270" y="48" text-anchor="middle" font-size="12" fill="#1c1a17">cancels</text>
+<circle cx="370" cy="60" r="4" fill="#9c7420" stroke="none" stroke-width="1.5"/>
+<text x="370" y="48" text-anchor="middle" font-size="12" fill="#1c1a17">asks again</text>
+<path d="M150 64V134" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M150 146V214" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M270 64V134" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M270 146V214" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M370 64V134" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M370 146V274" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="150" y="212" width="120" height="16" rx="2" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5"/>
+<path d="M270 220H470" fill="none" stroke="#1c1a17" stroke-width="1.5" stroke-dasharray="4 4"/>
+<rect x="370" y="272" width="320" height="16" rx="2" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5"/>
+<path d="M470 214V146" fill="none" stroke="#1c1a17" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="478" y="196" text-anchor="start" font-size="12" fill="#1c1a17">"cancelled", reported late</text>
+<path d="M470 134V66" fill="none" stroke="#1c1a17" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="478" y="104" text-anchor="start" font-size="12" fill="#1c1a17">passed on as a failure</text>
+<path d="M464 44L476 56M476 44L464 56" fill="none" stroke="#1c1a17" stroke-width="2"/>
+<text x="484" y="46" text-anchor="start" font-size="12" fill="#1c1a17">shows "could not load"</text>
+<path d="M690 272V146" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="680" y="252" text-anchor="end" font-size="12" fill="#1c1a17">arrives; nobody is waiting</text>
+<text x="418" y="312" text-anchor="middle" font-size="12" fill="#6b665c">time</text>
+<path d="M440 308H500" fill="none" stroke="#6b665c" stroke-width="1.5" marker-end="url(#a)"/>
+</svg>

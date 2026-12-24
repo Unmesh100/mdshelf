@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="330" viewBox="0 0 740 330" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#9c7420" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="330" fill="#f7f4ec"/>
+<text x="170" y="26" text-anchor="middle" font-size="13" fill="#1c1a17">before</text>
+<text x="570" y="26" text-anchor="middle" font-size="13" fill="#1c1a17">after</text>
+<rect x="80" y="40" width="180" height="36" rx="4" fill="#e7cf94" stroke="#9c7420" stroke-width="1.5"/>
+<text x="170" y="63" text-anchor="middle" font-size="13" fill="#1c1a17">lamp</text>
+<path d="M262 58C360 58 380 104 476 104" fill="none" stroke="#9c7420" stroke-width="2"/>
+<rect x="80" y="86" width="180" height="36" rx="4" fill="none" stroke="#9c7420" stroke-width="1.5"/>
+<text x="170" y="109" text-anchor="middle" font-size="13" fill="#1c1a17">desk</text>
+<path d="M262 104C360 104 380 288 476 288" fill="none" stroke="#1c1a17" stroke-width="1.3" stroke-dasharray="6 4"/>
+<rect x="80" y="132" width="180" height="36" rx="4" fill="#e7cf94" stroke="#9c7420" stroke-width="1.5"/>
+<text x="170" y="155" text-anchor="middle" font-size="13" fill="#1c1a17">bike</text>
+<path d="M262 150C360 150 380 150 476 150" fill="none" stroke="#9c7420" stroke-width="2"/>
+<rect x="80" y="178" width="180" height="36" rx="4" fill="none" stroke="#8a8478" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="170" y="201" text-anchor="middle" font-size="13" fill="#1c1a17">cot</text>
+<text x="272" y="201" text-anchor="start" font-size="12" fill="#6b665c">taken out</text>
+<rect x="80" y="224" width="180" height="36" rx="4" fill="#e7cf94" stroke="#9c7420" stroke-width="1.5"/>
+<text x="170" y="247" text-anchor="middle" font-size="13" fill="#1c1a17">stool</text>
+<path d="M262 242C360 242 380 196 476 196" fill="none" stroke="#9c7420" stroke-width="2"/>
+<rect x="80" y="270" width="180" height="36" rx="4" fill="none" stroke="#9c7420" stroke-width="1.5"/>
+<text x="170" y="293" text-anchor="middle" font-size="13" fill="#1c1a17">rug</text>
+<path d="M262 288C360 288 380 58 476 58" fill="none" stroke="#1c1a17" stroke-width="1.3" stroke-dasharray="6 4"/>
+<rect x="480" y="40" width="180" height="36" rx="4" fill="none" stroke="#9c7420" stroke-width="1.5"/>
+<text x="570" y="63" text-anchor="middle" font-size="13" fill="#1c1a17">rug</text>
+<rect x="480" y="86" width="180" height="36" rx="4" fill="#e7cf94" stroke="#9c7420" stroke-width="1.5"/>
+<text x="570" y="109" text-anchor="middle" font-size="13" fill="#1c1a17">lamp</text>
+<rect x="480" y="132" width="180" height="36" rx="4" fill="#e7cf94" stroke="#9c7420" stroke-width="1.5"/>
+<text x="570" y="155" text-anchor="middle" font-size="13" fill="#1c1a17">bike</text>
+<rect x="480" y="178" width="180" height="36" rx="4" fill="#e7cf94" stroke="#9c7420" stroke-width="1.5"/>
+<text x="570" y="201" text-anchor="middle" font-size="13" fill="#1c1a17">stool</text>
+<rect x="480" y="224" width="180" height="36" rx="4" fill="none" stroke="#9c7420" stroke-width="1.5" stroke-dasharray="2 3"/>
+<text x="570" y="247" text-anchor="middle" font-size="13" fill="#1c1a17">vase</text>
+<text x="670" y="247" text-anchor="start" font-size="12" fill="#6b665c">put in</text>
+<rect x="480" y="270" width="180" height="36" rx="4" fill="none" stroke="#9c7420" stroke-width="1.5"/>
+<text x="570" y="293" text-anchor="middle" font-size="13" fill="#1c1a17">desk</text>
+</svg>
