@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="500" viewBox="0 0 740 500" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="middle">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#bf4f1f" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+  <rect width="740" height="500" fill="#f7f4ec"/>
+  <rect x="20" y="16" width="320" height="164" rx="6" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+  <rect x="20" y="16" width="320" height="28" rx="6" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="180.0" y="35" fill="#1c1a17" font-size="14" font-weight="bold">Ledger</text>
+  <text x="30" y="62" fill="#1c1a17" font-size="12" text-anchor="start">members, entries</text>
+  <text x="30" y="80" fill="#1c1a17" font-size="12" text-anchor="start">add_expense(what, payer, total, rule)</text>
+  <text x="30" y="98" fill="#1c1a17" font-size="12" text-anchor="start">record_payment(payer, payee, amount)</text>
+  <text x="30" y="116" fill="#1c1a17" font-size="12" text-anchor="start">remove(entry_id)</text>
+  <text x="30" y="134" fill="#1c1a17" font-size="12" text-anchor="start">balances()</text>
+  <text x="30" y="152" fill="#1c1a17" font-size="12" text-anchor="start">explain(name)</text>
+  <text x="30" y="170" fill="#1c1a17" font-size="12" text-anchor="start">settle()</text>
+  <rect x="430" y="30" width="290" height="74" rx="6" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+  <rect x="430" y="30" width="290" height="28" rx="6" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="575.0" y="49" fill="#1c1a17" font-size="14" font-weight="bold">planning functions</text>
+  <text x="440" y="76" fill="#1c1a17" font-size="12" text-anchor="start">plan_payments(balances)</text>
+  <text x="440" y="94" fill="#1c1a17" font-size="12" text-anchor="start">fewest_payments(balances)</text>
+  <path d="M342 72L426 72" fill="none" stroke="#bf4f1f" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#a)"/>
+  <text x="384" y="92" fill="#8a8478" font-size="12">settle()</text>
+  <text x="384" y="108" fill="#8a8478" font-size="12">uses one</text>
+  <rect x="400" y="236" width="150" height="92" rx="6" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+  <rect x="400" y="236" width="150" height="28" rx="6" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="475.0" y="255" fill="#1c1a17" font-size="14" font-weight="bold">Expense</text>
+  <text x="410" y="282" fill="#1c1a17" font-size="12" text-anchor="start">id, what, payer</text>
+  <text x="410" y="300" fill="#1c1a17" font-size="12" text-anchor="start">total, shares</text>
+  <text x="410" y="318" fill="#1c1a17" font-size="12" text-anchor="start">effects()</text>
+  <rect x="570" y="236" width="150" height="92" rx="6" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+  <rect x="570" y="236" width="150" height="28" rx="6" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="645.0" y="255" fill="#1c1a17" font-size="14" font-weight="bold">Payment</text>
+  <text x="580" y="282" fill="#1c1a17" font-size="12" text-anchor="start">id, payer, payee</text>
+  <text x="580" y="300" fill="#1c1a17" font-size="12" text-anchor="start">amount, what</text>
+  <text x="580" y="318" fill="#1c1a17" font-size="12" text-anchor="start">effects()</text>
+  <path d="M340 150l10-7 10 7-10 7z" fill="#bf4f1f"/>
+  <path d="M360 150L475 234" fill="none" stroke="#bf4f1f" stroke-width="1.3"/>
+  <path d="M360 150L645 234" fill="none" stroke="#bf4f1f" stroke-width="1.3"/>
+  <text x="490" y="226" fill="#8a8478" font-size="12" text-anchor="start">0..*</text>
+  <text x="660" y="226" fill="#8a8478" font-size="12" text-anchor="start">0..*</text>
+  <text x="560" y="356" fill="#bf4f1f" font-size="12">each entry: effects() -&gt; {name: cents}</text>
+  <rect x="20" y="254" width="300" height="56" rx="6" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+  <rect x="20" y="254" width="300" height="28" rx="6" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="170.0" y="273" fill="#1c1a17" font-size="13" font-weight="bold">«interface» SplitRule</text>
+  <text x="30" y="300" fill="#1c1a17" font-size="12" text-anchor="start">shares(total) -&gt; {name: cents}</text>
+  <path d="M110 182L110 250" fill="none" stroke="#bf4f1f" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#a)"/>
+  <text x="120" y="222" fill="#8a8478" font-size="12" text-anchor="start">asks a rule</text>
+  <text x="120" y="238" fill="#8a8478" font-size="12" text-anchor="start">for shares</text>
+  <path d="M170 310l8 12h-16z" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.4"/>
+  <path d="M170 322L170 352" fill="none" stroke="#bf4f1f" stroke-width="1.3" stroke-dasharray="5 4"/>
+  <path d="M60 352L312 352" fill="none" stroke="#bf4f1f" stroke-width="1.3" stroke-dasharray="5 4"/>
+  <rect x="20" y="380" width="80" height="56" rx="6" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+  <rect x="20" y="380" width="80" height="28" rx="6" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="60.0" y="399" fill="#1c1a17" font-size="13" font-weight="bold">Equal</text>
+  <text x="30" y="426" fill="#1c1a17" font-size="12" text-anchor="start">names</text>
+  <path d="M60 352L60 378" fill="none" stroke="#bf4f1f" stroke-width="1.3" stroke-dasharray="5 4"/>
+  <rect x="104" y="380" width="80" height="56" rx="6" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+  <rect x="104" y="380" width="80" height="28" rx="6" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="144.0" y="399" fill="#1c1a17" font-size="13" font-weight="bold">Shares</text>
+  <text x="114" y="426" fill="#1c1a17" font-size="12" text-anchor="start">weights</text>
+  <path d="M144 352L144 378" fill="none" stroke="#bf4f1f" stroke-width="1.3" stroke-dasharray="5 4"/>
+  <rect x="188" y="380" width="80" height="56" rx="6" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+  <rect x="188" y="380" width="80" height="28" rx="6" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="228.0" y="399" fill="#1c1a17" font-size="13" font-weight="bold">Exact</text>
+  <text x="198" y="426" fill="#1c1a17" font-size="12" text-anchor="start">amounts</text>
+  <path d="M228 352L228 378" fill="none" stroke="#bf4f1f" stroke-width="1.3" stroke-dasharray="5 4"/>
+  <rect x="272" y="380" width="80" height="56" rx="6" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+  <rect x="272" y="380" width="80" height="28" rx="6" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="312.0" y="399" fill="#1c1a17" font-size="13" font-weight="bold">Itemised</text>
+  <text x="282" y="426" fill="#1c1a17" font-size="12" text-anchor="start">lines</text>
+  <path d="M312 352L312 378" fill="none" stroke="#bf4f1f" stroke-width="1.3" stroke-dasharray="5 4"/>
+  <text x="20" y="468" fill="#8a8478" font-size="12" text-anchor="start">percent(parts) checks the parts make 100, then returns a Shares</text>
+  <text x="20" y="488" fill="#8a8478" font-size="12" text-anchor="start">Itemised holds a rule for each line of a receipt</text>
+</svg>

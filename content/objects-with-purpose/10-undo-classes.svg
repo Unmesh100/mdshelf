@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="480" viewBox="0 0 740 480" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="middle">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#bf4f1f" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+  <rect width="740" height="480" fill="#f7f4ec"/>
+  <rect x="20" y="20" width="300" height="146" rx="6" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+  <rect x="20" y="20" width="300" height="28" rx="6" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="170.0" y="39" fill="#1c1a17" font-size="14" font-weight="bold">ScriptEditor</text>
+  <text x="30" y="66" fill="#1c1a17" font-size="12" text-anchor="start">text</text>
+  <text x="30" y="84" fill="#1c1a17" font-size="12" text-anchor="start">type_text(at, text, now)</text>
+  <text x="30" y="102" fill="#1c1a17" font-size="12" text-anchor="start">paste(at, text, now)</text>
+  <text x="30" y="120" fill="#1c1a17" font-size="12" text-anchor="start">delete(at, length, now)</text>
+  <text x="30" y="138" fill="#1c1a17" font-size="12" text-anchor="start">replace_all(old, new, now)</text>
+  <text x="30" y="156" fill="#1c1a17" font-size="12" text-anchor="start">undo(), redo(), save()</text>
+  <rect x="420" y="20" width="300" height="146" rx="6" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+  <rect x="420" y="20" width="300" height="28" rx="6" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="570.0" y="39" fill="#1c1a17" font-size="14" font-weight="bold">History</text>
+  <text x="430" y="66" fill="#1c1a17" font-size="12" text-anchor="start">steps done, steps undone</text>
+  <text x="430" y="84" fill="#1c1a17" font-size="12" text-anchor="start">limit, pause, floor, saved</text>
+  <text x="430" y="102" fill="#1c1a17" font-size="12" text-anchor="start">record(action, now, join)</text>
+  <text x="430" y="120" fill="#1c1a17" font-size="12" text-anchor="start">undo(text), redo(text)</text>
+  <text x="430" y="138" fill="#1c1a17" font-size="12" text-anchor="start">mark_saved(), unsaved</text>
+  <text x="430" y="156" fill="#1c1a17" font-size="12" text-anchor="start">can_undo, can_redo</text>
+  <path d="M320 70l10-7 10 7-10 7z" fill="#bf4f1f"/>
+  <path d="M340 70L418 70" fill="none" stroke="#bf4f1f" stroke-width="1.3"/>
+  <text x="404" y="62" fill="#8a8478" font-size="12">1</text>
+  <rect x="250" y="250" width="240" height="74" rx="6" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+  <rect x="250" y="250" width="240" height="28" rx="6" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="370.0" y="269" fill="#1c1a17" font-size="13" font-weight="bold">«interface» EditAction</text>
+  <text x="260" y="296" fill="#1c1a17" font-size="12" text-anchor="start">apply(text) -&gt; text</text>
+  <text x="260" y="314" fill="#1c1a17" font-size="12" text-anchor="start">reverse(text) -&gt; text</text>
+  <path d="M570 166l7 10-7 10-7-10z" fill="#bf4f1f"/>
+  <path d="M570 186L470 248" fill="none" stroke="#bf4f1f" stroke-width="1.3"/>
+  <text x="560" y="222" fill="#8a8478" font-size="12" text-anchor="start">0..* steps,</text>
+  <text x="560" y="238" fill="#8a8478" font-size="12" text-anchor="start">each 1..* actions</text>
+  <path d="M170 168L300 246" fill="none" stroke="#bf4f1f" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#a)"/>
+  <text x="248" y="202" fill="#8a8478" font-size="12" text-anchor="start">creates actions</text>
+  <path d="M370 324l8 12h-16z" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.4"/>
+  <path d="M370 336L370 356" fill="none" stroke="#bf4f1f" stroke-width="1.3" stroke-dasharray="5 4"/>
+  <path d="M130 356L610 356" fill="none" stroke="#bf4f1f" stroke-width="1.3" stroke-dasharray="5 4"/>
+  <rect x="60" y="380" width="140" height="56" rx="6" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+  <rect x="60" y="380" width="140" height="28" rx="6" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="130.0" y="399" fill="#1c1a17" font-size="13" font-weight="bold">Insert</text>
+  <text x="70" y="426" fill="#1c1a17" font-size="12" text-anchor="start">at, text</text>
+  <path d="M130 356L130 378" fill="none" stroke="#bf4f1f" stroke-width="1.3" stroke-dasharray="5 4"/>
+  <rect x="300" y="380" width="140" height="74" rx="6" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+  <rect x="300" y="380" width="140" height="28" rx="6" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="370.0" y="399" fill="#1c1a17" font-size="13" font-weight="bold">Delete</text>
+  <text x="310" y="426" fill="#1c1a17" font-size="12" text-anchor="start">at, length</text>
+  <text x="310" y="444" fill="#1c1a17" font-size="12" text-anchor="start">removed</text>
+  <path d="M370 356L370 378" fill="none" stroke="#bf4f1f" stroke-width="1.3" stroke-dasharray="5 4"/>
+  <rect x="540" y="380" width="140" height="56" rx="6" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+  <rect x="540" y="380" width="140" height="28" rx="6" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="610.0" y="399" fill="#1c1a17" font-size="13" font-weight="bold">Batch</text>
+  <text x="550" y="426" fill="#1c1a17" font-size="12" text-anchor="start">actions</text>
+  <path d="M610 356L610 378" fill="none" stroke="#bf4f1f" stroke-width="1.3" stroke-dasharray="5 4"/>
+  <path d="M680 380l7-10 7 10-7 10z" fill="#bf4f1f"/>
+  <path d="M687 370V285H494" fill="none" stroke="#bf4f1f" stroke-width="1.3"/>
+  <text x="696" y="330" fill="#8a8478" font-size="12" text-anchor="start">1..*</text>
+  <text x="20" y="470" fill="#8a8478" font-size="12" text-anchor="start">replace() and replace_every() build Batches; the first Editor still stands</text>
+</svg>
