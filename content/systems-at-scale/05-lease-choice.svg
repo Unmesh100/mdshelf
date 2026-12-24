@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="370" viewBox="0 0 720 370" font-family="ui-monospace, Menlo, monospace" font-size="14">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#0f5c73" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker><marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#1c1a17" stroke-width="1.6"/></marker></defs>
+<rect width="720" height="370" fill="#f7f4ec"/>
+<path d="M90.0 290.0L640.0 290.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="80.0" y="294.0" fill="#6b665c" font-size="12" text-anchor="end">0%</text>
+<path d="M90.0 244.0L640.0 244.0" fill="none" stroke="#d9d3c4" stroke-width="1"/>
+<text x="80.0" y="248.0" fill="#6b665c" font-size="12" text-anchor="end">10%</text>
+<path d="M90.0 198.0L640.0 198.0" fill="none" stroke="#d9d3c4" stroke-width="1"/>
+<text x="80.0" y="202.0" fill="#6b665c" font-size="12" text-anchor="end">20%</text>
+<path d="M90.0 152.0L640.0 152.0" fill="none" stroke="#d9d3c4" stroke-width="1"/>
+<text x="80.0" y="156.0" fill="#6b665c" font-size="12" text-anchor="end">30%</text>
+<path d="M90.0 106.0L640.0 106.0" fill="none" stroke="#d9d3c4" stroke-width="1"/>
+<text x="80.0" y="110.0" fill="#6b665c" font-size="12" text-anchor="end">40%</text>
+<path d="M90.0 60.0L640.0 60.0" fill="none" stroke="#d9d3c4" stroke-width="1"/>
+<text x="80.0" y="64.0" fill="#6b665c" font-size="12" text-anchor="end">50%</text>
+<text x="650.0" y="294.0" fill="#6b665c" font-size="12" text-anchor="start">0 s</text>
+<text x="650.0" y="236.5" fill="#6b665c" font-size="12" text-anchor="start">30 s</text>
+<text x="650.0" y="179.0" fill="#6b665c" font-size="12" text-anchor="start">60 s</text>
+<text x="650.0" y="121.5" fill="#6b665c" font-size="12" text-anchor="start">90 s</text>
+<text x="650.0" y="64.0" fill="#6b665c" font-size="12" text-anchor="start">120 s</text>
+<path d="M90.0 290.0L90.0 296.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="90.0" y="312.0" fill="#6b665c" font-size="12" text-anchor="middle">10 s</text>
+<path d="M190.0 290.0L190.0 296.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="190.0" y="312.0" fill="#6b665c" font-size="12" text-anchor="middle">30 s</text>
+<path d="M340.0 290.0L340.0 296.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="340.0" y="312.0" fill="#6b665c" font-size="12" text-anchor="middle">60 s</text>
+<path d="M490.0 290.0L490.0 296.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="490.0" y="312.0" fill="#6b665c" font-size="12" text-anchor="middle">90 s</text>
+<path d="M640.0 290.0L640.0 296.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="640.0" y="312.0" fill="#6b665c" font-size="12" text-anchor="middle">120 s</text>
+<polyline points="90.0,60.0 92.5,74.9 95.0,89.0 97.5,102.4 100.0,114.9 102.5,126.7 105.0,137.8 107.5,148.1 110.0,157.8 112.5,166.8 115.0,175.2 117.5,183.0 120.0,190.3 122.5,197.1 125.0,203.4 127.5,209.3 130.0,214.7 132.5,219.8 135.0,224.5 137.5,228.9 140.0,233.0 142.5,236.7 145.0,240.3 147.5,243.5 150.0,246.6 152.5,249.4 155.0,252.0 157.5,254.5 160.0,256.8 162.5,258.9 165.0,260.9 167.5,262.7 170.0,264.4 172.5,266.0 175.0,267.5 177.5,268.9 180.0,270.2 182.5,271.4 185.0,272.5 187.5,273.6 190.0,274.6 192.5,275.5 195.0,276.4 197.5,277.2 200.0,277.9 202.5,278.6 205.0,279.3 207.5,279.9 210.0,280.5 212.5,281.0 215.0,281.5 217.5,282.0 220.0,282.5 222.5,282.9 225.0,283.3 227.5,283.7 230.0,284.0 232.5,284.3 235.0,284.6 237.5,284.9 240.0,285.2 242.5,285.5 245.0,285.7 247.5,285.9 250.0,286.1 252.5,286.3 255.0,286.5 257.5,286.7 260.0,286.9 262.5,287.0 265.0,287.2 267.5,287.3 270.0,287.5 272.5,287.6 275.0,287.7 277.5,287.8 280.0,287.9 282.5,288.0 285.0,288.1 287.5,288.2 290.0,288.3 292.5,288.4 295.0,288.5 297.5,288.6 300.0,288.6 302.5,288.7 305.0,288.7 307.5,288.8 310.0,288.9 312.5,288.9 315.0,289.0 317.5,289.0 320.0,289.1 322.5,289.1 325.0,289.1 327.5,289.2 330.0,289.2 332.5,289.3 335.0,289.3 337.5,289.3 340.0,289.4 342.5,289.4 345.0,289.4 347.5,289.4 350.0,289.5 352.5,289.5 355.0,289.5 357.5,289.5 360.0,289.5 362.5,289.6 365.0,289.6 367.5,289.6 370.0,289.6 372.5,289.6 375.0,289.6 377.5,289.7 380.0,289.7 382.5,289.7 385.0,289.7 387.5,289.7 390.0,289.7 392.5,289.7 395.0,289.7 397.5,289.8 400.0,289.8 402.5,289.8 405.0,289.8 407.5,289.8 410.0,289.8 412.5,289.8 415.0,289.8 417.5,289.8 420.0,289.8 422.5,289.8 425.0,289.8 427.5,289.9 430.0,289.9 432.5,289.9 435.0,289.9 437.5,289.9 440.0,289.9 442.5,289.9 445.0,289.9 447.5,289.9 450.0,289.9 452.5,289.9 455.0,289.9 457.5,289.9 460.0,289.9 462.5,289.9 465.0,289.9 467.5,289.9 470.0,289.9 472.5,289.9 475.0,289.9 477.5,289.9 480.0,289.9 482.5,289.9 485.0,289.9 487.5,289.9 490.0,289.9 492.5,289.9 495.0,289.9 497.5,289.9 500.0,290.0 502.5,290.0 505.0,290.0 507.5,290.0 510.0,290.0 512.5,290.0 515.0,290.0 517.5,290.0 520.0,290.0 522.5,290.0 525.0,290.0 527.5,290.0 530.0,290.0 532.5,290.0 535.0,290.0 537.5,290.0 540.0,290.0 542.5,290.0 545.0,290.0 547.5,290.0 550.0,290.0 552.5,290.0 555.0,290.0 557.5,290.0 560.0,290.0 562.5,290.0 565.0,290.0 567.5,290.0 570.0,290.0 572.5,290.0 575.0,290.0 577.5,290.0 580.0,290.0 582.5,290.0 585.0,290.0 587.5,290.0 590.0,290.0 592.5,290.0 595.0,290.0 597.5,290.0 600.0,290.0 602.5,290.0 605.0,290.0 607.5,290.0 610.0,290.0 612.5,290.0 615.0,290.0 617.5,290.0 620.0,290.0 622.5,290.0 625.0,290.0 627.5,290.0 630.0,290.0 632.5,290.0 635.0,290.0 637.5,290.0 640.0,290.0" fill="none" stroke="#0f5c73" stroke-width="2.2"/>
+<polyline points="90.0,270.8 640.0,60.0" fill="none" stroke="#1c1a17" stroke-width="1.8" stroke-dasharray="6 4"/>
+<text x="117.5" y="133.0" fill="#0f5c73" font-size="12" text-anchor="start">jobs that can never finish</text>
+<text x="450.0" y="166.8" fill="#1c1a17" font-size="12" text-anchor="start">delay after a crash</text>
+<circle cx="115.0" cy="290.0" r="5" fill="#1c1a17"/>
+<path d="M119.0 284.0L220.0 262.0" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="225.0" y="260.0" fill="#1c1a17" font-size="12" text-anchor="start">15 s, renewed: none lost, 23 s after a crash</text>
+<text x="360.0" y="340.0" fill="#6b665c" font-size="12" text-anchor="middle">length of the lease; planting plans take 10 s at the median</text>
+<text x="24.0" y="34.0" fill="#6b665c" font-size="12" text-anchor="start">share of jobs</text>
+<text x="700.0" y="34.0" fill="#6b665c" font-size="12" text-anchor="end">seconds</text>
+</svg>

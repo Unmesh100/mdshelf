@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="300" viewBox="0 0 720 300" font-family="ui-monospace, Menlo, monospace" font-size="14">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#0f5c73" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker><marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#1c1a17" stroke-width="1.6"/></marker></defs>
+<rect width="720" height="300" fill="#f7f4ec"/>
+<path d="M190.0 40.0L190.0 250.0" fill="none" stroke="#d9d3c4" stroke-width="1"/>
+<text x="190.0" y="270.0" fill="#6b665c" font-size="12" text-anchor="middle">0</text>
+<path d="M310.0 40.0L310.0 250.0" fill="none" stroke="#d9d3c4" stroke-width="1"/>
+<text x="310.0" y="270.0" fill="#6b665c" font-size="12" text-anchor="middle">10</text>
+<path d="M430.0 40.0L430.0 250.0" fill="none" stroke="#d9d3c4" stroke-width="1"/>
+<text x="430.0" y="270.0" fill="#6b665c" font-size="12" text-anchor="middle">20</text>
+<path d="M550.0 40.0L550.0 250.0" fill="none" stroke="#d9d3c4" stroke-width="1"/>
+<text x="550.0" y="270.0" fill="#6b665c" font-size="12" text-anchor="middle">30</text>
+<path d="M670.0 40.0L670.0 250.0" fill="none" stroke="#d9d3c4" stroke-width="1"/>
+<text x="670.0" y="270.0" fill="#6b665c" font-size="12" text-anchor="middle">40</text>
+<text x="430.0" y="290.0" fill="#6b665c" font-size="12" text-anchor="middle">minutes from pressing the button to the last report</text>
+<text x="178.0" y="70.0" fill="#1c1a17" font-size="13" text-anchor="end">the trust</text>
+<text x="178.0" y="86.0" fill="#6b665c" font-size="12" text-anchor="end">22,000 reports</text>
+<rect x="190.0" y="52.0" width="440.0" height="20.0" rx="0" fill="#b9b2a2"/>
+<text x="200.0" y="67.0" fill="#1c1a17" font-size="12" text-anchor="start">one line, 36 min 40 s</text>
+<rect x="190.0" y="76.0" width="449.2" height="20.0" rx="0" fill="#0f5c73"/>
+<text x="200.0" y="91.0" fill="#f7f4ec" font-size="12" text-anchor="start">taking turns, 37 min 26 s</text>
+<text x="178.0" y="136.0" fill="#1c1a17" font-size="13" text-anchor="end">the village</text>
+<text x="178.0" y="152.0" fill="#6b665c" font-size="12" text-anchor="end">60 reports</text>
+<rect x="190.0" y="118.0" width="429.2" height="20.0" rx="0" fill="#b9b2a2"/>
+<text x="200.0" y="133.0" fill="#1c1a17" font-size="12" text-anchor="start">one line, 35 min 46 s</text>
+<rect x="190.0" y="142.0" width="2.4" height="20.0" rx="0" fill="#0f5c73"/>
+<text x="200.4" y="157.0" fill="#1c1a17" font-size="12" text-anchor="start">taking turns, 12 s</text>
+<text x="178.0" y="202.0" fill="#1c1a17" font-size="13" text-anchor="end">the town</text>
+<text x="178.0" y="218.0" fill="#6b665c" font-size="12" text-anchor="end">400 reports</text>
+<rect x="190.0" y="184.0" width="389.2" height="20.0" rx="0" fill="#b9b2a2"/>
+<text x="200.0" y="199.0" fill="#1c1a17" font-size="12" text-anchor="start">one line, 32 min 26 s</text>
+<rect x="190.0" y="208.0" width="16.0" height="20.0" rx="0" fill="#0f5c73"/>
+<text x="214.0" y="223.0" fill="#1c1a17" font-size="12" text-anchor="start">taking turns, 1 min 20 s</text>
+</svg>

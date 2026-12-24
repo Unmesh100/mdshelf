@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" viewBox="0 0 760 330" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<rect width="760" height="330" fill="#f7f4ec"/>
+<text x="200.5" y="30" fill="#2a43c4" font-size="14" text-anchor="middle">13 seats: 3 trips</text>
+<text x="56" y="74" fill="#6b665c" font-size="12" text-anchor="end">1</text>
+<rect x="64" y="52" width="273" height="32" fill="none" stroke="#8a8478" stroke-width="1.2" />
+<rect x="64" y="52" width="126" height="32" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2" />
+<text x="127" y="73" fill="#1c1a17" font-size="13" text-anchor="middle">6</text>
+<rect x="190" y="52" width="42" height="32" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2" />
+<text x="211" y="73" fill="#1c1a17" font-size="13" text-anchor="middle">2</text>
+<rect x="232" y="52" width="105" height="32" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2" />
+<text x="284.5" y="73" fill="#1c1a17" font-size="13" text-anchor="middle">5</text>
+<text x="56" y="120" fill="#6b665c" font-size="12" text-anchor="end">2</text>
+<rect x="64" y="98" width="273" height="32" fill="none" stroke="#8a8478" stroke-width="1.2" />
+<rect x="64" y="98" width="168" height="32" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2" />
+<text x="148" y="119" fill="#1c1a17" font-size="13" text-anchor="middle">8</text>
+<rect x="232" y="98" width="105" height="32" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2" />
+<text x="284.5" y="119" fill="#1c1a17" font-size="13" text-anchor="middle">5</text>
+<text x="56" y="166" fill="#6b665c" font-size="12" text-anchor="end">3</text>
+<rect x="64" y="144" width="273" height="32" fill="none" stroke="#8a8478" stroke-width="1.2" />
+<rect x="64" y="144" width="168" height="32" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2" />
+<text x="148" y="165" fill="#1c1a17" font-size="13" text-anchor="middle">8</text>
+<rect x="232" y="144" width="105" height="32" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2" />
+<text x="284.5" y="165" fill="#1c1a17" font-size="13" text-anchor="middle">5</text>
+<text x="581" y="30" fill="#1c1a17" font-size="14" text-anchor="middle">14 seats: 4 trips</text>
+<text x="426" y="74" fill="#6b665c" font-size="12" text-anchor="end">1</text>
+<rect x="434" y="52" width="294" height="32" fill="none" stroke="#8a8478" stroke-width="1.2" />
+<rect x="434" y="52" width="126" height="32" fill="#eae6da" stroke="#8a8478" stroke-width="1.2" />
+<text x="497" y="73" fill="#1c1a17" font-size="13" text-anchor="middle">6</text>
+<rect x="560" y="52" width="168" height="32" fill="#eae6da" stroke="#8a8478" stroke-width="1.2" />
+<text x="644" y="73" fill="#1c1a17" font-size="13" text-anchor="middle">8</text>
+<text x="426" y="120" fill="#6b665c" font-size="12" text-anchor="end">2</text>
+<rect x="434" y="98" width="294" height="32" fill="none" stroke="#8a8478" stroke-width="1.2" />
+<rect x="434" y="98" width="168" height="32" fill="#eae6da" stroke="#8a8478" stroke-width="1.2" />
+<text x="518" y="119" fill="#1c1a17" font-size="13" text-anchor="middle">8</text>
+<rect x="602" y="98" width="42" height="32" fill="#eae6da" stroke="#8a8478" stroke-width="1.2" />
+<text x="623" y="119" fill="#1c1a17" font-size="13" text-anchor="middle">2</text>
+<text x="686" y="119" fill="#6b665c" font-size="12" text-anchor="middle">4 free</text>
+<text x="426" y="166" fill="#6b665c" font-size="12" text-anchor="end">3</text>
+<rect x="434" y="144" width="294" height="32" fill="none" stroke="#8a8478" stroke-width="1.2" />
+<rect x="434" y="144" width="105" height="32" fill="#eae6da" stroke="#8a8478" stroke-width="1.2" />
+<text x="486.5" y="165" fill="#1c1a17" font-size="13" text-anchor="middle">5</text>
+<rect x="539" y="144" width="105" height="32" fill="#eae6da" stroke="#8a8478" stroke-width="1.2" />
+<text x="591.5" y="165" fill="#1c1a17" font-size="13" text-anchor="middle">5</text>
+<text x="686" y="165" fill="#6b665c" font-size="12" text-anchor="middle">4 free</text>
+<text x="426" y="212" fill="#6b665c" font-size="12" text-anchor="end">4</text>
+<rect x="434" y="190" width="294" height="32" fill="none" stroke="#8a8478" stroke-width="1.2" />
+<rect x="434" y="190" width="105" height="32" fill="#eae6da" stroke="#8a8478" stroke-width="1.2" />
+<text x="486.5" y="211" fill="#1c1a17" font-size="13" text-anchor="middle">5</text>
+<text x="633.5" y="211" fill="#6b665c" font-size="12" text-anchor="middle">9 free</text>
+<text x="380" y="250" fill="#6b665c" font-size="12" text-anchor="middle">enough for 3 trips?</text>
+<rect x="62" y="262" width="42" height="28" fill="#eae6da" stroke="#8a8478" stroke-width="1.2" />
+<text x="83" y="281" fill="#1c1a17" font-size="13" text-anchor="middle">8</text>
+<text x="83" y="308" fill="#6b665c" font-size="12" text-anchor="middle">no</text>
+<rect x="104" y="262" width="42" height="28" fill="#eae6da" stroke="#8a8478" stroke-width="1.2" />
+<text x="125" y="281" fill="#1c1a17" font-size="13" text-anchor="middle">9</text>
+<text x="125" y="308" fill="#6b665c" font-size="12" text-anchor="middle">no</text>
+<rect x="146" y="262" width="42" height="28" fill="#eae6da" stroke="#8a8478" stroke-width="1.2" />
+<text x="167" y="281" fill="#1c1a17" font-size="13" text-anchor="middle">10</text>
+<text x="167" y="308" fill="#6b665c" font-size="12" text-anchor="middle">no</text>
+<rect x="188" y="262" width="42" height="28" fill="#eae6da" stroke="#8a8478" stroke-width="1.2" />
+<text x="209" y="281" fill="#1c1a17" font-size="13" text-anchor="middle">11</text>
+<text x="209" y="308" fill="#6b665c" font-size="12" text-anchor="middle">no</text>
+<rect x="230" y="262" width="42" height="28" fill="#eae6da" stroke="#8a8478" stroke-width="1.2" />
+<text x="251" y="281" fill="#1c1a17" font-size="13" text-anchor="middle">12</text>
+<text x="251" y="308" fill="#6b665c" font-size="12" text-anchor="middle">no</text>
+<rect x="272" y="262" width="42" height="28" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2" />
+<text x="293" y="281" fill="#1c1a17" font-size="13" text-anchor="middle">13</text>
+<text x="293" y="308" fill="#2a43c4" font-size="12" text-anchor="middle">yes</text>
+<rect x="314" y="262" width="42" height="28" fill="#eae6da" stroke="#8a8478" stroke-width="1.2" />
+<text x="335" y="281" fill="#1c1a17" font-size="13" text-anchor="middle">14</text>
+<text x="335" y="308" fill="#6b665c" font-size="12" text-anchor="middle">no</text>
+<rect x="356" y="262" width="42" height="28" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2" />
+<text x="377" y="281" fill="#1c1a17" font-size="13" text-anchor="middle">15</text>
+<text x="377" y="308" fill="#2a43c4" font-size="12" text-anchor="middle">yes</text>
+<rect x="398" y="262" width="42" height="28" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2" />
+<text x="419" y="281" fill="#1c1a17" font-size="13" text-anchor="middle">16</text>
+<text x="419" y="308" fill="#2a43c4" font-size="12" text-anchor="middle">yes</text>
+<rect x="440" y="262" width="42" height="28" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2" />
+<text x="461" y="281" fill="#1c1a17" font-size="13" text-anchor="middle">17</text>
+<text x="461" y="308" fill="#2a43c4" font-size="12" text-anchor="middle">yes</text>
+<rect x="482" y="262" width="42" height="28" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2" />
+<text x="503" y="281" fill="#1c1a17" font-size="13" text-anchor="middle">18</text>
+<text x="503" y="308" fill="#2a43c4" font-size="12" text-anchor="middle">yes</text>
+<rect x="524" y="262" width="42" height="28" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2" />
+<text x="545" y="281" fill="#1c1a17" font-size="13" text-anchor="middle">19</text>
+<text x="545" y="308" fill="#2a43c4" font-size="12" text-anchor="middle">yes</text>
+<rect x="566" y="262" width="42" height="28" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2" />
+<text x="587" y="281" fill="#1c1a17" font-size="13" text-anchor="middle">20</text>
+<text x="587" y="308" fill="#2a43c4" font-size="12" text-anchor="middle">yes</text>
+<rect x="608" y="262" width="42" height="28" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2" />
+<text x="629" y="281" fill="#1c1a17" font-size="13" text-anchor="middle">21</text>
+<text x="629" y="308" fill="#2a43c4" font-size="12" text-anchor="middle">yes</text>
+<rect x="650" y="262" width="42" height="28" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2" />
+<text x="671" y="281" fill="#1c1a17" font-size="13" text-anchor="middle">22</text>
+<text x="671" y="308" fill="#2a43c4" font-size="12" text-anchor="middle">yes</text>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="350" viewBox="0 0 760 350" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<rect width="760" height="350" fill="#f7f4ec"/>
+<line x1="90" y1="170" x2="200" y2="60" stroke="#2a43c4" stroke-width="2.6"/>
+<line x1="200" y1="60" x2="370" y2="170" stroke="#2a43c4" stroke-width="2.6"/>
+<line x1="370" y1="170" x2="530" y2="60" stroke="#2a43c4" stroke-width="2.6"/>
+<line x1="530" y1="60" x2="660" y2="170" stroke="#2a43c4" stroke-width="2.6"/>
+<line x1="90" y1="170" x2="370" y2="170" stroke="#8a8478" stroke-width="1.4" stroke-dasharray="5 4"/>
+<line x1="200" y1="60" x2="430" y2="290" stroke="#8a8478" stroke-width="1.4" stroke-dasharray="5 4"/>
+<line x1="430" y1="290" x2="660" y2="170" stroke="#8a8478" stroke-width="1.4"/>
+<line x1="90" y1="170" x2="430" y2="290" stroke="#8a8478" stroke-width="1.4" stroke-dasharray="5 4"/>
+<line x1="530" y1="60" x2="430" y2="290" stroke="#8a8478" stroke-width="1.4" stroke-dasharray="5 4"/>
+<rect x="126" y="104" width="38" height="22" fill="#f7f4ec" stroke="none" stroke-width="1.2" />
+<text x="145" y="120" fill="#2a43c4" font-size="13" text-anchor="middle">180</text>
+<rect x="266" y="104" width="38" height="22" fill="#f7f4ec" stroke="none" stroke-width="1.2" />
+<text x="285" y="120" fill="#2a43c4" font-size="13" text-anchor="middle">150</text>
+<rect x="431" y="104" width="38" height="22" fill="#f7f4ec" stroke="none" stroke-width="1.2" />
+<text x="450" y="120" fill="#2a43c4" font-size="13" text-anchor="middle">160</text>
+<rect x="576" y="104" width="38" height="22" fill="#f7f4ec" stroke="none" stroke-width="1.2" />
+<text x="595" y="120" fill="#2a43c4" font-size="13" text-anchor="middle">140</text>
+<rect x="211" y="159" width="38" height="22" fill="#f7f4ec" stroke="none" stroke-width="1.2" />
+<text x="230" y="175" fill="#1c1a17" font-size="13" text-anchor="middle">120</text>
+<rect x="346.6" y="214.6" width="38" height="22" fill="#f7f4ec" stroke="none" stroke-width="1.2" />
+<text x="365.6" y="230.6" fill="#1c1a17" font-size="13" text-anchor="middle">110</text>
+<rect x="526" y="219" width="38" height="22" fill="#f7f4ec" stroke="none" stroke-width="1.2" />
+<text x="545" y="235" fill="#1c1a17" font-size="13" text-anchor="middle">170</text>
+<rect x="241" y="219" width="38" height="22" fill="#f7f4ec" stroke="none" stroke-width="1.2" />
+<text x="260" y="235" fill="#1c1a17" font-size="13" text-anchor="middle">90</text>
+<rect x="469" y="145.6" width="38" height="22" fill="#f7f4ec" stroke="none" stroke-width="1.2" />
+<text x="488" y="161.6" fill="#1c1a17" font-size="13" text-anchor="middle">100</text>
+<rect x="34" y="153" width="112" height="34" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2" />
+<text x="90" y="175" fill="#1c1a17" font-size="13" text-anchor="middle">loading bay</text>
+<rect x="156" y="43" width="88" height="34" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.2" />
+<text x="200" y="65" fill="#1c1a17" font-size="13" text-anchor="middle">workshop</text>
+<rect x="338" y="153" width="64" height="34" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.2" />
+<text x="370" y="175" fill="#1c1a17" font-size="13" text-anchor="middle">store</text>
+<rect x="502" y="43" width="56" height="34" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.2" />
+<text x="530" y="65" fill="#1c1a17" font-size="13" text-anchor="middle">hall</text>
+<rect x="394" y="273" width="72" height="34" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.2" />
+<text x="430" y="295" fill="#1c1a17" font-size="13" text-anchor="middle">annexe</text>
+<rect x="620" y="153" width="80" height="34" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2" />
+<text x="660" y="175" fill="#1c1a17" font-size="13" text-anchor="middle">gallery</text>
+<text x="20" y="338" fill="#6b665c" font-size="12" text-anchor="start">solid: at least 140 cm wide; dashed: narrower</text>
+</svg>

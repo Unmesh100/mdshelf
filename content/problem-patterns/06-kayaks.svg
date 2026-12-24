@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="214" viewBox="0 0 760 214" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<rect width="760" height="214" fill="#f7f4ec"/>
+<text x="18" y="62" fill="#6b665c" font-size="12" text-anchor="start">kayaks, kg</text>
+<text x="18" y="166" fill="#6b665c" font-size="12" text-anchor="start">paddlers, kg</text>
+<line x1="594" y1="76" x2="594" y2="142" stroke="#2a43c4" stroke-width="2.4" stroke-dasharray="6 4"/>
+<line x1="506" y1="76" x2="682" y2="142" stroke="#2a43c4" stroke-width="1.6"/>
+<line x1="418" y1="76" x2="506" y2="142" stroke="#2a43c4" stroke-width="1.6"/>
+<line x1="330" y1="76" x2="418" y2="142" stroke="#2a43c4" stroke-width="1.6"/>
+<line x1="242" y1="76" x2="330" y2="142" stroke="#2a43c4" stroke-width="1.6"/>
+<line x1="154" y1="76" x2="242" y2="142" stroke="#2a43c4" stroke-width="1.6"/>
+<rect x="128" y="40" width="52" height="36" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2" />
+<text x="154" y="63" fill="#1c1a17" font-size="13" text-anchor="middle">16</text>
+<rect x="216" y="40" width="52" height="36" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2" />
+<text x="242" y="63" fill="#1c1a17" font-size="13" text-anchor="middle">18</text>
+<rect x="304" y="40" width="52" height="36" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2" />
+<text x="330" y="63" fill="#1c1a17" font-size="13" text-anchor="middle">21</text>
+<rect x="392" y="40" width="52" height="36" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2" />
+<text x="418" y="63" fill="#1c1a17" font-size="13" text-anchor="middle">24</text>
+<rect x="480" y="40" width="52" height="36" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2" />
+<text x="506" y="63" fill="#1c1a17" font-size="13" text-anchor="middle">27</text>
+<rect x="568" y="40" width="52" height="36" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2" />
+<text x="594" y="63" fill="#1c1a17" font-size="13" text-anchor="middle">33</text>
+<rect x="656" y="40" width="52" height="36" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.2" />
+<text x="682" y="63" fill="#6b665c" font-size="13" text-anchor="middle">35</text>
+<rect x="128" y="142" width="52" height="36" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.2" />
+<text x="154" y="165" fill="#6b665c" font-size="13" text-anchor="middle">14</text>
+<rect x="216" y="142" width="52" height="36" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2" />
+<text x="242" y="165" fill="#1c1a17" font-size="13" text-anchor="middle">17</text>
+<rect x="304" y="142" width="52" height="36" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2" />
+<text x="330" y="165" fill="#1c1a17" font-size="13" text-anchor="middle">19</text>
+<rect x="392" y="142" width="52" height="36" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2" />
+<text x="418" y="165" fill="#1c1a17" font-size="13" text-anchor="middle">22</text>
+<rect x="480" y="142" width="52" height="36" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2" />
+<text x="506" y="165" fill="#1c1a17" font-size="13" text-anchor="middle">26</text>
+<rect x="568" y="142" width="52" height="36" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2" />
+<text x="594" y="165" fill="#1c1a17" font-size="13" text-anchor="middle">28</text>
+<rect x="656" y="142" width="52" height="36" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2" />
+<text x="682" y="165" fill="#1c1a17" font-size="13" text-anchor="middle">30</text>
+<text x="686" y="20" fill="#6b665c" font-size="12" text-anchor="middle">left behind</text>
+<text x="154" y="202" fill="#6b665c" font-size="12" text-anchor="middle">not needed</text>
+<text x="598" y="202" fill="#2a43c4" font-size="12" text-anchor="middle">28 + 6 with the harness</text>
+</svg>

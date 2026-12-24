@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="300" viewBox="0 0 740 300" font-family="ui-monospace, Menlo, monospace">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#7a2340" stroke-width="1.6"/></marker></defs>
+  <rect width="740" height="300" fill="#f7f4ec"/>
+  <path d="M52.0 56.0 L52.0 240.0 L242.0 240.0" fill="none" stroke="#8a8478" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M52.0 240.0 L52.0 245.0" fill="none" stroke="#8a8478" stroke-width="1" stroke-linejoin="round"/>
+  <text x="52.0" y="260.0" fill="#6b665c" font-size="12" text-anchor="middle">1</text>
+  <path d="M99.5 240.0 L99.5 245.0" fill="none" stroke="#8a8478" stroke-width="1" stroke-linejoin="round"/>
+  <text x="99.5" y="260.0" fill="#6b665c" font-size="12" text-anchor="middle">3</text>
+  <path d="M147.0 240.0 L147.0 245.0" fill="none" stroke="#8a8478" stroke-width="1" stroke-linejoin="round"/>
+  <text x="147.0" y="260.0" fill="#6b665c" font-size="12" text-anchor="middle">5</text>
+  <path d="M194.5 240.0 L194.5 245.0" fill="none" stroke="#8a8478" stroke-width="1" stroke-linejoin="round"/>
+  <text x="194.5" y="260.0" fill="#6b665c" font-size="12" text-anchor="middle">7</text>
+  <path d="M242.0 240.0 L242.0 245.0" fill="none" stroke="#8a8478" stroke-width="1" stroke-linejoin="round"/>
+  <text x="242.0" y="260.0" fill="#6b665c" font-size="12" text-anchor="middle">9</text>
+  <path d="M47.0 240.0 L52.0 240.0" fill="none" stroke="#8a8478" stroke-width="1" stroke-linejoin="round"/>
+  <text x="43.0" y="244.0" fill="#6b665c" font-size="12" text-anchor="end">0</text>
+  <path d="M47.0 156.4 L52.0 156.4" fill="none" stroke="#8a8478" stroke-width="1" stroke-linejoin="round"/>
+  <text x="43.0" y="160.4" fill="#6b665c" font-size="12" text-anchor="end">10</text>
+  <path d="M47.0 72.7 L52.0 72.7" fill="none" stroke="#8a8478" stroke-width="1" stroke-linejoin="round"/>
+  <text x="43.0" y="76.7" fill="#6b665c" font-size="12" text-anchor="end">20</text>
+  <text x="32.0" y="28.0" fill="#1c1a17" font-size="13" text-anchor="start">keep the most sign-ups</text>
+  <path d="M52.0 139.0 L75.8 128.3 L99.5 119.1 L123.2 109.8 L147.0 102.1 L170.8 94.1 L194.5 86.1 L218.2 78.4 L242.0 70.9" fill="none" stroke="#8a8478" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M52.0 182.3 L75.8 179.1 L99.5 177.9 L123.2 178.4 L147.0 180.9 L170.8 183.8 L194.5 188.1 L218.2 192.8 L242.0 197.4" fill="none" stroke="#7a2340" stroke-width="2.5" stroke-linejoin="round"/>
+  <text x="242.0" y="62.9" fill="#6b665c" font-size="12" text-anchor="end">20.2</text>
+  <text x="242.0" y="215.4" fill="#7a2340" font-size="12" text-anchor="end">5.1</text>
+  <path d="M286.0 56.0 L286.0 240.0 L476.0 240.0" fill="none" stroke="#8a8478" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M286.0 240.0 L286.0 245.0" fill="none" stroke="#8a8478" stroke-width="1" stroke-linejoin="round"/>
+  <text x="286.0" y="260.0" fill="#6b665c" font-size="12" text-anchor="middle">1</text>
+  <path d="M333.5 240.0 L333.5 245.0" fill="none" stroke="#8a8478" stroke-width="1" stroke-linejoin="round"/>
+  <text x="333.5" y="260.0" fill="#6b665c" font-size="12" text-anchor="middle">3</text>
+  <path d="M381.0 240.0 L381.0 245.0" fill="none" stroke="#8a8478" stroke-width="1" stroke-linejoin="round"/>
+  <text x="381.0" y="260.0" fill="#6b665c" font-size="12" text-anchor="middle">5</text>
+  <path d="M428.5 240.0 L428.5 245.0" fill="none" stroke="#8a8478" stroke-width="1" stroke-linejoin="round"/>
+  <text x="428.5" y="260.0" fill="#6b665c" font-size="12" text-anchor="middle">7</text>
+  <path d="M476.0 240.0 L476.0 245.0" fill="none" stroke="#8a8478" stroke-width="1" stroke-linejoin="round"/>
+  <text x="476.0" y="260.0" fill="#6b665c" font-size="12" text-anchor="middle">9</text>
+  <path d="M281.0 240.0 L286.0 240.0" fill="none" stroke="#8a8478" stroke-width="1" stroke-linejoin="round"/>
+  <text x="277.0" y="244.0" fill="#6b665c" font-size="12" text-anchor="end">0</text>
+  <path d="M281.0 156.4 L286.0 156.4" fill="none" stroke="#8a8478" stroke-width="1" stroke-linejoin="round"/>
+  <text x="277.0" y="160.4" fill="#6b665c" font-size="12" text-anchor="end">10</text>
+  <path d="M281.0 72.7 L286.0 72.7" fill="none" stroke="#8a8478" stroke-width="1" stroke-linejoin="round"/>
+  <text x="277.0" y="76.7" fill="#6b665c" font-size="12" text-anchor="end">20</text>
+  <text x="266.0" y="28.0" fill="#1c1a17" font-size="13" text-anchor="start">keep the highest share</text>
+  <path d="M286.0 139.0 L309.8 142.1 L333.5 146.2 L357.2 149.7 L381.0 153.2 L404.8 156.4 L428.5 161.2 L452.2 164.8 L476.0 169.0" fill="none" stroke="#8a8478" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M286.0 182.3 L309.8 174.0 L333.5 170.7 L357.2 169.2 L381.0 169.3 L404.8 170.1 L428.5 172.4 L452.2 174.4 L476.0 177.3" fill="none" stroke="#7a2340" stroke-width="2.5" stroke-linejoin="round"/>
+  <text x="476.0" y="161.0" fill="#6b665c" font-size="12" text-anchor="end">8.5</text>
+  <text x="476.0" y="195.3" fill="#7a2340" font-size="12" text-anchor="end">7.5</text>
+  <path d="M520.0 56.0 L520.0 240.0 L710.0 240.0" fill="none" stroke="#8a8478" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M520.0 240.0 L520.0 245.0" fill="none" stroke="#8a8478" stroke-width="1" stroke-linejoin="round"/>
+  <text x="520.0" y="260.0" fill="#6b665c" font-size="12" text-anchor="middle">1</text>
+  <path d="M567.5 240.0 L567.5 245.0" fill="none" stroke="#8a8478" stroke-width="1" stroke-linejoin="round"/>
+  <text x="567.5" y="260.0" fill="#6b665c" font-size="12" text-anchor="middle">3</text>
+  <path d="M615.0 240.0 L615.0 245.0" fill="none" stroke="#8a8478" stroke-width="1" stroke-linejoin="round"/>
+  <text x="615.0" y="260.0" fill="#6b665c" font-size="12" text-anchor="middle">5</text>
+  <path d="M662.5 240.0 L662.5 245.0" fill="none" stroke="#8a8478" stroke-width="1" stroke-linejoin="round"/>
+  <text x="662.5" y="260.0" fill="#6b665c" font-size="12" text-anchor="middle">7</text>
+  <path d="M710.0 240.0 L710.0 245.0" fill="none" stroke="#8a8478" stroke-width="1" stroke-linejoin="round"/>
+  <text x="710.0" y="260.0" fill="#6b665c" font-size="12" text-anchor="middle">9</text>
+  <path d="M515.0 240.0 L520.0 240.0" fill="none" stroke="#8a8478" stroke-width="1" stroke-linejoin="round"/>
+  <text x="511.0" y="244.0" fill="#6b665c" font-size="12" text-anchor="end">0</text>
+  <path d="M515.0 156.4 L520.0 156.4" fill="none" stroke="#8a8478" stroke-width="1" stroke-linejoin="round"/>
+  <text x="511.0" y="160.4" fill="#6b665c" font-size="12" text-anchor="end">10</text>
+  <path d="M515.0 72.7 L520.0 72.7" fill="none" stroke="#8a8478" stroke-width="1" stroke-linejoin="round"/>
+  <text x="511.0" y="76.7" fill="#6b665c" font-size="12" text-anchor="end">20</text>
+  <text x="500.0" y="28.0" fill="#7a2340" font-size="13" text-anchor="start">keep the most finishers</text>
+  <path d="M520.0 139.0 L543.8 135.7 L567.5 132.1 L591.2 129.0 L615.0 126.4 L638.8 124.0 L662.5 122.0 L686.2 119.6 L710.0 117.1" fill="none" stroke="#8a8478" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M520.0 182.3 L543.8 172.9 L567.5 166.3 L591.2 161.4 L615.0 158.2 L638.8 155.3 L662.5 153.2 L686.2 150.8 L710.0 148.8" fill="none" stroke="#7a2340" stroke-width="2.5" stroke-linejoin="round"/>
+  <text x="710.0" y="109.1" fill="#6b665c" font-size="12" text-anchor="end">14.7</text>
+  <text x="710.0" y="166.8" fill="#7a2340" font-size="12" text-anchor="end">10.9</text>
+  <text x="147.0" y="280.0" fill="#6b665c" font-size="12" text-anchor="middle">term</text>
+  <path d="M330.0 276.0 L356.0 276.0" fill="none" stroke="#8a8478" stroke-width="2" stroke-linejoin="round"/>
+  <text x="362.0" y="280.0" fill="#6b665c" font-size="12" text-anchor="start">sign-ups per class</text>
+  <path d="M530.0 276.0 L556.0 276.0" fill="none" stroke="#7a2340" stroke-width="2.5" stroke-linejoin="round"/>
+  <text x="562.0" y="280.0" fill="#6b665c" font-size="12" text-anchor="start">finishers</text>
+</svg>

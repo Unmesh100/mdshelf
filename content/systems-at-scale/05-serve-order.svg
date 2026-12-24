@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="290" viewBox="0 0 720 290" font-family="ui-monospace, Menlo, monospace" font-size="14">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#0f5c73" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker><marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#1c1a17" stroke-width="1.6"/></marker></defs>
+<rect width="720" height="290" fill="#f7f4ec"/>
+<rect x="160.0" y="22.0" width="14.0" height="14.0" rx="0" fill="#0f5c73" stroke="#1c1a17" stroke-width="1"/>
+<text x="180.0" y="34.0" fill="#1c1a17" font-size="12" text-anchor="start">within a minute</text>
+<rect x="309.5" y="22.0" width="14.0" height="14.0" rx="0" fill="#d6e7ec" stroke="#1c1a17" stroke-width="1"/>
+<text x="329.5" y="34.0" fill="#1c1a17" font-size="12" text-anchor="start">within 10 minutes</text>
+<rect x="473.6" y="22.0" width="14.0" height="14.0" rx="0" fill="#b9b2a2" stroke="#1c1a17" stroke-width="1"/>
+<text x="493.6" y="34.0" fill="#1c1a17" font-size="12" text-anchor="start">too late to use</text>
+<rect x="623.1" y="22.0" width="14.0" height="14.0" rx="0" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1"/>
+<text x="643.1" y="34.0" fill="#1c1a17" font-size="12" text-anchor="start">not sent</text>
+<text x="148.0" y="79.0" fill="#1c1a17" font-size="12" text-anchor="end">oldest first</text>
+<rect x="160.0" y="58.0" width="40.7" height="34.0" rx="0" fill="#0f5c73" stroke="#1c1a17" stroke-width="1"/>
+<text x="180.3" y="80.0" fill="#f7f4ec" font-size="12" text-anchor="middle">7.6%</text>
+<rect x="200.7" y="58.0" width="361.1" height="34.0" rx="0" fill="#d6e7ec" stroke="#1c1a17" stroke-width="1"/>
+<text x="381.2" y="80.0" fill="#1c1a17" font-size="12" text-anchor="middle">67.5%</text>
+<rect x="561.8" y="58.0" width="133.2" height="34.0" rx="0" fill="#b9b2a2" stroke="#1c1a17" stroke-width="1"/>
+<text x="628.4" y="80.0" fill="#1c1a17" font-size="12" text-anchor="middle">24.9%</text>
+<text x="148.0" y="121.0" fill="#1c1a17" font-size="12" text-anchor="end">oldest first,</text>
+<text x="148.0" y="136.0" fill="#1c1a17" font-size="12" text-anchor="end">expired dropped</text>
+<rect x="160.0" y="108.0" width="40.7" height="34.0" rx="0" fill="#0f5c73" stroke="#1c1a17" stroke-width="1"/>
+<text x="180.3" y="130.0" fill="#f7f4ec" font-size="12" text-anchor="middle">7.6%</text>
+<rect x="200.7" y="108.0" width="440.8" height="34.0" rx="0" fill="#d6e7ec" stroke="#1c1a17" stroke-width="1"/>
+<text x="421.1" y="130.0" fill="#1c1a17" font-size="12" text-anchor="middle">82.4%</text>
+<rect x="641.5" y="108.0" width="53.5" height="34.0" rx="0" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1"/>
+<text x="668.2" y="130.0" fill="#1c1a17" font-size="12" text-anchor="middle">10%</text>
+<text x="148.0" y="179.0" fill="#1c1a17" font-size="12" text-anchor="end">newest first</text>
+<rect x="160.0" y="158.0" width="326.3" height="34.0" rx="0" fill="#0f5c73" stroke="#1c1a17" stroke-width="1"/>
+<text x="323.2" y="180.0" fill="#f7f4ec" font-size="12" text-anchor="middle">61%</text>
+<rect x="486.3" y="158.0" width="48.1" height="34.0" rx="0" fill="#d6e7ec" stroke="#1c1a17" stroke-width="1"/>
+<text x="510.4" y="180.0" fill="#1c1a17" font-size="12" text-anchor="middle">9%</text>
+<rect x="534.5" y="158.0" width="160.5" height="34.0" rx="0" fill="#b9b2a2" stroke="#1c1a17" stroke-width="1"/>
+<text x="614.8" y="180.0" fill="#1c1a17" font-size="12" text-anchor="middle">30%</text>
+<text x="148.0" y="221.0" fill="#1c1a17" font-size="12" text-anchor="end">at most 180</text>
+<text x="148.0" y="236.0" fill="#1c1a17" font-size="12" text-anchor="end">waiting</text>
+<rect x="160.0" y="208.0" width="336.5" height="34.0" rx="0" fill="#0f5c73" stroke="#1c1a17" stroke-width="1"/>
+<text x="328.3" y="230.0" fill="#f7f4ec" font-size="12" text-anchor="middle">62.9%</text>
+<rect x="496.5" y="208.0" width="197.9" height="34.0" rx="0" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1"/>
+<text x="595.5" y="230.0" fill="#1c1a17" font-size="12" text-anchor="middle">37%</text>
+<text x="427.0" y="276.0" fill="#6b665c" font-size="12" text-anchor="middle">6,000 requests made during a 20-minute rush</text>
+</svg>

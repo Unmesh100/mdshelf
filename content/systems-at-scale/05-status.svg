@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="370" viewBox="0 0 720 370" font-family="ui-monospace, Menlo, monospace" font-size="14">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#0f5c73" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker><marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#1c1a17" stroke-width="1.6"/></marker></defs>
+<rect width="720" height="370" fill="#f7f4ec"/>
+<text x="150.0" y="32.0" fill="#1c1a17" font-size="14" text-anchor="middle">browser</text>
+<text x="570.0" y="32.0" fill="#1c1a17" font-size="14" text-anchor="middle">server</text>
+<path d="M150.0 44.0L150.0 356.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<path d="M570.0 44.0L570.0 356.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<path d="M150.0 74.0L566.0 74.0" fill="none" stroke="#0f5c73" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="360.0" y="67.0" fill="#1c1a17" font-size="12" text-anchor="middle">POST /planting-plans</text>
+<path d="M570.0 106.0L154.0 106.0" fill="none" stroke="#1c1a17" stroke-width="1.5" marker-end="url(#k)"/>
+<text x="360.0" y="99.0" fill="#1c1a17" font-size="12" text-anchor="middle">202  Location: /planting-plans/9f2c4e</text>
+<path d="M150.0 148.0L566.0 148.0" fill="none" stroke="#0f5c73" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="360.0" y="141.0" fill="#1c1a17" font-size="12" text-anchor="middle">GET /planting-plans/9f2c4e</text>
+<path d="M570.0 180.0L154.0 180.0" fill="none" stroke="#1c1a17" stroke-width="1.5" marker-end="url(#k)"/>
+<text x="360.0" y="173.0" fill="#1c1a17" font-size="12" text-anchor="middle">200  waiting, 7 ahead, ask again in 5 s</text>
+<path d="M150.0 222.0L566.0 222.0" fill="none" stroke="#0f5c73" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="360.0" y="215.0" fill="#1c1a17" font-size="12" text-anchor="middle">GET /planting-plans/9f2c4e</text>
+<path d="M570.0 254.0L154.0 254.0" fill="none" stroke="#1c1a17" stroke-width="1.5" marker-end="url(#k)"/>
+<text x="360.0" y="247.0" fill="#1c1a17" font-size="12" text-anchor="middle">200  working</text>
+<path d="M150.0 296.0L566.0 296.0" fill="none" stroke="#0f5c73" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="360.0" y="289.0" fill="#1c1a17" font-size="12" text-anchor="middle">GET /planting-plans/9f2c4e</text>
+<path d="M570.0 328.0L154.0 328.0" fill="none" stroke="#1c1a17" stroke-width="1.5" marker-end="url(#k)"/>
+<text x="360.0" y="321.0" fill="#1c1a17" font-size="12" text-anchor="middle">303  Location: /files/plan-3107.pdf</text>
+<rect x="580.0" y="84.0" width="116.0" height="200.0" rx="0" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.2"/>
+<text x="638.0" y="178.0" fill="#1c1a17" font-size="12" text-anchor="middle">a worker</text>
+<text x="638.0" y="194.0" fill="#1c1a17" font-size="12" text-anchor="middle">draws the plan</text>
+<text x="138.0" y="96.0" fill="#6b665c" font-size="12" text-anchor="end">done waiting</text>
+<text x="138.0" y="112.0" fill="#6b665c" font-size="12" text-anchor="end">on the form</text>
+</svg>

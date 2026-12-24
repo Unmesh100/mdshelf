@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="300" viewBox="0 0 740 300" font-family="ui-monospace, Menlo, monospace">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#7a2340" stroke-width="1.6"/></marker></defs>
+  <rect width="740" height="300" fill="#f7f4ec"/>
+  <text x="20.0" y="70.0" fill="#1c1a17" font-size="13" text-anchor="start">today</text>
+  <rect x="160.0" y="50.0" width="327.6" height="30.0" rx="0" fill="#7a2340" stroke="#7a2340" stroke-width="1"/>
+  <text x="323.8" y="70.0" fill="#f7f4ec" font-size="12.5" text-anchor="middle">26</text>
+  <rect x="487.6" y="50.0" width="63.0" height="30.0" rx="0" fill="#c58a9c" stroke="#7a2340" stroke-width="1"/>
+  <text x="519.1" y="70.0" fill="#1c1a17" font-size="12.5" text-anchor="middle">5</text>
+  <rect x="550.6" y="50.0" width="113.4" height="30.0" rx="0" fill="#f1e1e6" stroke="#7a2340" stroke-width="1"/>
+  <text x="607.3" y="70.0" fill="#1c1a17" font-size="12.5" text-anchor="middle">9</text>
+  <text x="674.0" y="70.0" fill="#1c1a17" font-size="13" text-anchor="start">40 days</text>
+  <text x="20.0" y="120.0" fill="#1c1a17" font-size="13" text-anchor="start">night rule</text>
+  <rect x="160.0" y="100.0" width="37.8" height="30.0" rx="0" fill="#7a2340" stroke="#7a2340" stroke-width="1"/>
+  <text x="178.9" y="120.0" fill="#f7f4ec" font-size="12.5" text-anchor="middle">3</text>
+  <rect x="197.8" y="100.0" width="63.0" height="30.0" rx="0" fill="#c58a9c" stroke="#7a2340" stroke-width="1"/>
+  <text x="229.3" y="120.0" fill="#1c1a17" font-size="12.5" text-anchor="middle">5</text>
+  <rect x="260.8" y="100.0" width="113.4" height="30.0" rx="0" fill="#f1e1e6" stroke="#7a2340" stroke-width="1"/>
+  <text x="317.5" y="120.0" fill="#1c1a17" font-size="12.5" text-anchor="middle">9</text>
+  <text x="384.2" y="120.0" fill="#1c1a17" font-size="13" text-anchor="start">17 days</text>
+  <text x="20.0" y="170.0" fill="#1c1a17" font-size="13" text-anchor="start">rule and model</text>
+  <rect x="160.0" y="150.0" width="25.2" height="30.0" rx="0" fill="#7a2340" stroke="#7a2340" stroke-width="1"/>
+  <text x="172.6" y="170.0" fill="#f7f4ec" font-size="12.5" text-anchor="middle">2</text>
+  <rect x="185.2" y="150.0" width="63.0" height="30.0" rx="0" fill="#c58a9c" stroke="#7a2340" stroke-width="1"/>
+  <text x="216.7" y="170.0" fill="#1c1a17" font-size="12.5" text-anchor="middle">5</text>
+  <rect x="248.2" y="150.0" width="113.4" height="30.0" rx="0" fill="#f1e1e6" stroke="#7a2340" stroke-width="1"/>
+  <text x="304.9" y="170.0" fill="#1c1a17" font-size="12.5" text-anchor="middle">9</text>
+  <text x="371.6" y="170.0" fill="#1c1a17" font-size="13" text-anchor="start">16 days</text>
+  <text x="20.0" y="220.0" fill="#1c1a17" font-size="13" text-anchor="start">rule and permit</text>
+  <rect x="160.0" y="200.0" width="37.8" height="30.0" rx="0" fill="#7a2340" stroke="#7a2340" stroke-width="1"/>
+  <text x="178.9" y="220.0" fill="#f7f4ec" font-size="12.5" text-anchor="middle">3</text>
+  <rect x="197.8" y="200.0" width="63.0" height="30.0" rx="0" fill="#c58a9c" stroke="#7a2340" stroke-width="1"/>
+  <text x="229.3" y="220.0" fill="#1c1a17" font-size="12.5" text-anchor="middle">5</text>
+  <rect x="260.8" y="200.0" width="50.4" height="30.0" rx="0" fill="#f1e1e6" stroke="#7a2340" stroke-width="1"/>
+  <text x="286.0" y="220.0" fill="#1c1a17" font-size="12.5" text-anchor="middle">4</text>
+  <text x="321.2" y="220.0" fill="#1c1a17" font-size="13" text-anchor="start">12 days</text>
+  <rect x="160.0" y="268.0" width="14.0" height="14.0" rx="0" fill="#7a2340" stroke="#7a2340" stroke-width="1"/>
+  <text x="181.0" y="280.0" fill="#6b665c" font-size="12.5" text-anchor="start">nobody knows</text>
+  <rect x="310.0" y="268.0" width="14.0" height="14.0" rx="0" fill="#c58a9c" stroke="#7a2340" stroke-width="1"/>
+  <text x="331.0" y="280.0" fill="#6b665c" font-size="12.5" text-anchor="start">locating it</text>
+  <rect x="450.0" y="268.0" width="14.0" height="14.0" rx="0" fill="#f1e1e6" stroke="#7a2340" stroke-width="1"/>
+  <text x="471.0" y="280.0" fill="#6b665c" font-size="12.5" text-anchor="start">waiting for the repair</text>
+  <text x="20.0" y="28.0" fill="#6b665c" font-size="12" text-anchor="start">days that an average leak runs</text>
+</svg>

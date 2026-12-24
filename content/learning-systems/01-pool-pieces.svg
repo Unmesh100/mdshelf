@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="350" viewBox="0 0 740 350" font-family="ui-monospace, Menlo, monospace">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#7a2340" stroke-width="1.6"/></marker></defs>
+  <rect width="740" height="350" fill="#f7f4ec"/>
+  <text x="20.0" y="64.0" fill="#6b665c" font-size="13" text-anchor="start">weather,</text>
+  <text x="20.0" y="82.0" fill="#6b665c" font-size="13" text-anchor="start">calendar</text>
+  <path d="M92.0 69.0 L122.0 69.0" fill="none" stroke="#7a2340" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a)"/>
+  <rect x="126.0" y="24.0" width="186.0" height="90.0" rx="8" fill="#f1e1e6" stroke="#7a2340" stroke-width="1.5"/>
+  <text x="219.0" y="47.0" fill="#1c1a17" font-size="13" text-anchor="middle">how many swimmers</text>
+  <text x="219.0" y="65.0" fill="#1c1a17" font-size="13" text-anchor="middle">each hour?</text>
+  <text x="219.0" y="103.0" fill="#7a2340" font-size="12" text-anchor="middle">LEARNING</text>
+  <path d="M312.0 69.0 L346.0 69.0" fill="none" stroke="#7a2340" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a)"/>
+  <rect x="350.0" y="24.0" width="170.0" height="90.0" rx="8" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="435.0" y="47.0" fill="#1c1a17" font-size="13" text-anchor="middle">how many guards</text>
+  <text x="435.0" y="65.0" fill="#1c1a17" font-size="13" text-anchor="middle">for that many?</text>
+  <text x="435.0" y="103.0" fill="#7a2340" font-size="12" text-anchor="middle">RULE</text>
+  <path d="M520.0 69.0 L620.0 69.0 L620.0 136.0" fill="none" stroke="#7a2340" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a)"/>
+  <rect x="126.0" y="150.0" width="186.0" height="90.0" rx="8" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="219.0" y="173.0" fill="#1c1a17" font-size="13" text-anchor="middle">who is trained,</text>
+  <text x="219.0" y="191.0" fill="#1c1a17" font-size="13" text-anchor="middle">and who is free?</text>
+  <text x="219.0" y="229.0" fill="#7a2340" font-size="12" text-anchor="middle">QUERY</text>
+  <path d="M312.0 195.0 L526.0 195.0" fill="none" stroke="#7a2340" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a)"/>
+  <rect x="530.0" y="140.0" width="186.0" height="110.0" rx="8" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="623.0" y="163.0" fill="#1c1a17" font-size="13" text-anchor="middle">who works which</text>
+  <text x="623.0" y="181.0" fill="#1c1a17" font-size="13" text-anchor="middle">shift, within</text>
+  <text x="623.0" y="199.0" fill="#1c1a17" font-size="13" text-anchor="middle">the limits?</text>
+  <text x="623.0" y="239.0" fill="#7a2340" font-size="12" text-anchor="middle">OPTIMISATION</text>
+  <path d="M623.0 250.0 L623.0 284.0" fill="none" stroke="#7a2340" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a)"/>
+  <rect x="500.0" y="288.0" width="226.0" height="44.0" rx="4" fill="none" stroke="#1c1a17" stroke-width="1.5"/>
+  <text x="613.0" y="315.0" fill="#1c1a17" font-size="13" text-anchor="middle">the manager changes it</text>
+  <text x="126.0" y="300.0" fill="#6b665c" font-size="12" text-anchor="start">Error here is measured in guards,</text>
+  <text x="126.0" y="317.0" fill="#6b665c" font-size="12" text-anchor="start">not in swimmers.</text>
+  <path d="M110.0 296.0 L60.0 296.0 L60.0 140.0 L219.0 140.0 L219.0 118.0" fill="none" stroke="#8a8478" stroke-width="1" stroke-linejoin="round" stroke-dasharray="4 4"/>
+</svg>

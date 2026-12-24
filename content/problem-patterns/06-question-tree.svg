@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="300" viewBox="0 0 760 300" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<rect width="760" height="300" fill="#f7f4ec"/>
+<path d="M392.5 46L212.5 106M392.5 46L572.5 106" stroke="#8a8478" stroke-width="1.2" fill="none"/>
+<path d="M212.5 122L125 182M212.5 122L300 182" stroke="#8a8478" stroke-width="1.2" fill="none"/>
+<path d="M125 198L70 258M125 198L180 258" stroke="#8a8478" stroke-width="1.2" fill="none"/>
+<rect x="26" y="258" width="88" height="32" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2" />
+<text x="70" y="279" fill="#1c1a17" font-size="13" text-anchor="middle">answer 0</text>
+<rect x="136" y="258" width="88" height="32" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2" />
+<text x="180" y="279" fill="#1c1a17" font-size="13" text-anchor="middle">answer 1</text>
+<rect x="77" y="182" width="96" height="32" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.2" />
+<text x="125" y="203" fill="#1c1a17" font-size="13" text-anchor="middle">cell 0?</text>
+<text x="79.5" y="232" fill="#6b665c" font-size="12" text-anchor="middle">yes</text>
+<text x="168.5" y="232" fill="#6b665c" font-size="12" text-anchor="middle">no</text>
+<rect x="256" y="182" width="88" height="32" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2" />
+<text x="300" y="203" fill="#1c1a17" font-size="13" text-anchor="middle">answer 2</text>
+<rect x="164.5" y="106" width="96" height="32" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.2" />
+<text x="212.5" y="127" fill="#1c1a17" font-size="13" text-anchor="middle">cell 1?</text>
+<text x="150.75" y="156" fill="#6b665c" font-size="12" text-anchor="middle">yes</text>
+<text x="272.25" y="156" fill="#6b665c" font-size="12" text-anchor="middle">no</text>
+<path d="M572.5 122L485 182M572.5 122L660 182" stroke="#8a8478" stroke-width="1.2" fill="none"/>
+<path d="M485 198L430 258M485 198L540 258" stroke="#8a8478" stroke-width="1.2" fill="none"/>
+<rect x="386" y="258" width="88" height="32" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2" />
+<text x="430" y="279" fill="#1c1a17" font-size="13" text-anchor="middle">answer 3</text>
+<rect x="496" y="258" width="88" height="32" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2" />
+<text x="540" y="279" fill="#1c1a17" font-size="13" text-anchor="middle">answer 4</text>
+<rect x="437" y="182" width="96" height="32" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.2" />
+<text x="485" y="203" fill="#1c1a17" font-size="13" text-anchor="middle">cell 3?</text>
+<text x="439.5" y="232" fill="#6b665c" font-size="12" text-anchor="middle">yes</text>
+<text x="528.5" y="232" fill="#6b665c" font-size="12" text-anchor="middle">no</text>
+<rect x="616" y="182" width="88" height="32" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2" />
+<text x="660" y="203" fill="#1c1a17" font-size="13" text-anchor="middle">answer 5</text>
+<rect x="524.5" y="106" width="96" height="32" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.2" />
+<text x="572.5" y="127" fill="#1c1a17" font-size="13" text-anchor="middle">cell 4?</text>
+<text x="510.75" y="156" fill="#6b665c" font-size="12" text-anchor="middle">yes</text>
+<text x="632.25" y="156" fill="#6b665c" font-size="12" text-anchor="middle">no</text>
+<rect x="344.5" y="30" width="96" height="32" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.2" />
+<text x="392.5" y="51" fill="#1c1a17" font-size="13" text-anchor="middle">cell 2?</text>
+<text x="276.5" y="72" fill="#6b665c" font-size="12" text-anchor="middle">yes</text>
+<text x="506.5" y="72" fill="#6b665c" font-size="12" text-anchor="middle">no</text>
+</svg>

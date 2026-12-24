@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="230" viewBox="0 0 760 230" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<rect width="760" height="230" fill="#f7f4ec"/>
+<text x="16" y="86" fill="#6b665c" font-size="13" text-anchor="start">heat 1</text>
+<rect x="156" y="62" width="58" height="38" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2" />
+<text x="185" y="86" fill="#1c1a17" font-size="13" text-anchor="middle">612</text>
+<rect x="218" y="62" width="58" height="38" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2" />
+<text x="247" y="86" fill="#1c1a17" font-size="13" text-anchor="middle">640</text>
+<rect x="280" y="62" width="58" height="38" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2" />
+<text x="309" y="86" fill="#1c1a17" font-size="13" text-anchor="middle">655</text>
+<rect x="342" y="62" width="58" height="38" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2" />
+<text x="371" y="86" fill="#1c1a17" font-size="13" text-anchor="middle">671</text>
+<rect x="404" y="62" width="58" height="38" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.2" />
+<text x="433" y="86" fill="#1c1a17" font-size="13" text-anchor="middle">702</text>
+<rect x="466" y="62" width="58" height="38" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.2" />
+<text x="495" y="86" fill="#1c1a17" font-size="13" text-anchor="middle">718</text>
+<rect x="528" y="62" width="58" height="38" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.2" />
+<text x="557" y="86" fill="#1c1a17" font-size="13" text-anchor="middle">745</text>
+<rect x="590" y="62" width="58" height="38" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.2" />
+<text x="619" y="86" fill="#1c1a17" font-size="13" text-anchor="middle">790</text>
+<text x="16" y="156" fill="#6b665c" font-size="13" text-anchor="start">heat 2</text>
+<rect x="94" y="132" width="58" height="38" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2" />
+<text x="123" y="156" fill="#1c1a17" font-size="13" text-anchor="middle">598</text>
+<rect x="156" y="132" width="58" height="38" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2" />
+<text x="185" y="156" fill="#1c1a17" font-size="13" text-anchor="middle">633</text>
+<rect x="218" y="132" width="58" height="38" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2" />
+<text x="247" y="156" fill="#1c1a17" font-size="13" text-anchor="middle">648</text>
+<rect x="280" y="132" width="58" height="38" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2" />
+<text x="309" y="156" fill="#1c1a17" font-size="13" text-anchor="middle">660</text>
+<rect x="342" y="132" width="58" height="38" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2" />
+<text x="371" y="156" fill="#1c1a17" font-size="13" text-anchor="middle">664</text>
+<rect x="404" y="132" width="58" height="38" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.2" />
+<text x="433" y="156" fill="#1c1a17" font-size="13" text-anchor="middle">690</text>
+<rect x="466" y="132" width="58" height="38" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.2" />
+<text x="495" y="156" fill="#1c1a17" font-size="13" text-anchor="middle">699</text>
+<rect x="528" y="132" width="58" height="38" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.2" />
+<text x="557" y="156" fill="#1c1a17" font-size="13" text-anchor="middle">731</text>
+<rect x="590" y="132" width="58" height="38" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.2" />
+<text x="619" y="156" fill="#1c1a17" font-size="13" text-anchor="middle">760</text>
+<line x1="402" y1="34" x2="402" y2="188" stroke="#2a43c4" stroke-width="2"/>
+<text x="390" y="26" fill="#2a43c4" font-size="13" text-anchor="end">the first 9 of 17</text>
+<text x="414" y="26" fill="#6b665c" font-size="13" text-anchor="start">the other 8</text>
+<text x="380" y="214" fill="#6b665c" font-size="12" text-anchor="middle">last on the left: 671 and 664; first on the right: 702 and 690</text>
+</svg>

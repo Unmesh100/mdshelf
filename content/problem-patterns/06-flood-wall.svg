@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" viewBox="0 0 760 330" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<rect width="760" height="330" fill="#f7f4ec"/>
+<rect x="96" y="106" width="58" height="156" fill="#eae6da" stroke="#8a8478" stroke-width="1.2" />
+<text x="125" y="254" fill="#1c1a17" font-size="13" text-anchor="middle">12</text>
+<rect x="166" y="171" width="58" height="91" fill="#eae6da" stroke="#8a8478" stroke-width="1.2" />
+<rect x="166" y="145" width="58" height="26" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2" />
+<text x="195" y="254" fill="#1c1a17" font-size="13" text-anchor="middle">7</text>
+<text x="195" y="163" fill="#2a43c4" font-size="13" text-anchor="middle">+2</text>
+<rect x="236" y="145" width="58" height="117" fill="#eae6da" stroke="#8a8478" stroke-width="1.2" />
+<rect x="236" y="119" width="58" height="26" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2" />
+<text x="265" y="254" fill="#1c1a17" font-size="13" text-anchor="middle">9</text>
+<text x="265" y="137" fill="#2a43c4" font-size="13" text-anchor="middle">+2</text>
+<rect x="306" y="197" width="58" height="65" fill="#eae6da" stroke="#8a8478" stroke-width="1.2" />
+<rect x="306" y="145" width="58" height="52" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2" />
+<text x="335" y="254" fill="#1c1a17" font-size="13" text-anchor="middle">5</text>
+<text x="335" y="176" fill="#2a43c4" font-size="13" text-anchor="middle">+4</text>
+<rect x="376" y="80" width="58" height="182" fill="#eae6da" stroke="#8a8478" stroke-width="1.2" />
+<rect x="376" y="54" width="58" height="26" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2" />
+<text x="405" y="254" fill="#1c1a17" font-size="13" text-anchor="middle">14</text>
+<text x="405" y="72" fill="#2a43c4" font-size="13" text-anchor="middle">+2</text>
+<rect x="446" y="184" width="58" height="78" fill="#eae6da" stroke="#8a8478" stroke-width="1.2" />
+<rect x="446" y="80" width="58" height="104" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2" />
+<text x="475" y="254" fill="#1c1a17" font-size="13" text-anchor="middle">6</text>
+<text x="475" y="137" fill="#2a43c4" font-size="13" text-anchor="middle">+8</text>
+<rect x="516" y="158" width="58" height="104" fill="#eae6da" stroke="#8a8478" stroke-width="1.2" />
+<rect x="516" y="80" width="58" height="78" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2" />
+<text x="545" y="254" fill="#1c1a17" font-size="13" text-anchor="middle">8</text>
+<text x="545" y="124" fill="#2a43c4" font-size="13" text-anchor="middle">+6</text>
+<rect x="586" y="223" width="58" height="39" fill="#eae6da" stroke="#8a8478" stroke-width="1.2" />
+<rect x="586" y="145" width="58" height="78" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2" />
+<text x="615" y="254" fill="#1c1a17" font-size="13" text-anchor="middle">3</text>
+<text x="615" y="189" fill="#2a43c4" font-size="13" text-anchor="middle">+6</text>
+<line x1="70" y1="145" x2="660" y2="145" stroke="#2a43c4" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="18" y="149" fill="#2a43c4" font-size="12" text-anchor="start">level 9</text>
+<line x1="70" y1="262" x2="660" y2="262" stroke="#8a8478" stroke-width="1.2"/>
+<text x="125" y="280" fill="#6b665c" font-size="12" text-anchor="middle">0</text>
+<text x="195" y="280" fill="#6b665c" font-size="12" text-anchor="middle">1</text>
+<text x="265" y="280" fill="#6b665c" font-size="12" text-anchor="middle">2</text>
+<text x="335" y="280" fill="#6b665c" font-size="12" text-anchor="middle">3</text>
+<text x="405" y="280" fill="#6b665c" font-size="12" text-anchor="middle">4</text>
+<text x="475" y="280" fill="#6b665c" font-size="12" text-anchor="middle">5</text>
+<text x="545" y="280" fill="#6b665c" font-size="12" text-anchor="middle">6</text>
+<text x="615" y="280" fill="#6b665c" font-size="12" text-anchor="middle">7</text>
+<line x1="168" y1="296" x2="362" y2="296" stroke="#2a43c4" stroke-width="1.6"/>
+<line x1="168" y1="292" x2="168" y2="300" stroke="#2a43c4" stroke-width="1.6"/>
+<line x1="362" y1="292" x2="362" y2="300" stroke="#2a43c4" stroke-width="1.6"/>
+<text x="158" y="300" fill="#2a43c4" font-size="12" text-anchor="end">2 pallets</text>
+<line x1="308" y1="312" x2="502" y2="312" stroke="#2a43c4" stroke-width="1.6"/>
+<line x1="308" y1="308" x2="308" y2="316" stroke="#2a43c4" stroke-width="1.6"/>
+<line x1="502" y1="308" x2="502" y2="316" stroke="#2a43c4" stroke-width="1.6"/>
+<text x="298" y="316" fill="#2a43c4" font-size="12" text-anchor="end">2 pallets</text>
+<line x1="448" y1="296" x2="642" y2="296" stroke="#2a43c4" stroke-width="1.6"/>
+<line x1="448" y1="292" x2="448" y2="300" stroke="#2a43c4" stroke-width="1.6"/>
+<line x1="642" y1="292" x2="642" y2="300" stroke="#2a43c4" stroke-width="1.6"/>
+<text x="648" y="300" fill="#2a43c4" font-size="12" text-anchor="start">6 pallets</text>
+</svg>

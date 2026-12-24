@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="320" viewBox="0 0 740 320" font-family="ui-monospace, Menlo, monospace">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#7a2340" stroke-width="1.6"/></marker></defs>
+  <rect width="740" height="320" fill="#f7f4ec"/>
+  <rect x="375.5" y="100.1" width="15.8" height="159.9" rx="0" fill="#7a2340" stroke="none" stroke-width="1.5"/>
+  <rect x="392.2" y="96.9" width="15.8" height="163.1" rx="0" fill="#7a2340" stroke="none" stroke-width="1.5"/>
+  <rect x="308.5" y="106.7" width="15.8" height="153.3" rx="0" fill="#f1e1e6" stroke="none" stroke-width="1.5"/>
+  <rect x="174.5" y="213.7" width="15.8" height="46.3" rx="0" fill="#f1e1e6" stroke="none" stroke-width="1.5"/>
+  <rect x="141.0" y="231.4" width="15.8" height="28.6" rx="0" fill="#f1e1e6" stroke="none" stroke-width="1.5"/>
+  <rect x="492.8" y="175.5" width="15.8" height="84.5" rx="0" fill="#7a2340" stroke="none" stroke-width="1.5"/>
+  <rect x="543.0" y="213.7" width="15.8" height="46.3" rx="0" fill="#7a2340" stroke="none" stroke-width="1.5"/>
+  <rect x="576.5" y="235.2" width="15.8" height="24.8" rx="0" fill="#7a2340" stroke="none" stroke-width="1.5"/>
+  <rect x="291.8" y="121.4" width="15.8" height="138.6" rx="0" fill="#f1e1e6" stroke="none" stroke-width="1.5"/>
+  <rect x="358.8" y="85.0" width="15.8" height="175.0" rx="0" fill="#f1e1e6" stroke="none" stroke-width="1.5"/>
+  <rect x="224.8" y="172.9" width="15.8" height="87.1" rx="0" fill="#f1e1e6" stroke="none" stroke-width="1.5"/>
+  <rect x="325.2" y="99.0" width="15.8" height="161.0" rx="0" fill="#f1e1e6" stroke="none" stroke-width="1.5"/>
+  <rect x="208.0" y="187.5" width="15.8" height="72.5" rx="0" fill="#f1e1e6" stroke="none" stroke-width="1.5"/>
+  <rect x="275.0" y="132.6" width="15.8" height="127.4" rx="0" fill="#f1e1e6" stroke="none" stroke-width="1.5"/>
+  <rect x="157.8" y="223.7" width="15.8" height="36.3" rx="0" fill="#f1e1e6" stroke="none" stroke-width="1.5"/>
+  <rect x="425.7" y="121.8" width="15.8" height="138.2" rx="0" fill="#7a2340" stroke="none" stroke-width="1.5"/>
+  <rect x="442.5" y="126.9" width="15.8" height="133.1" rx="0" fill="#7a2340" stroke="none" stroke-width="1.5"/>
+  <rect x="476.0" y="152.5" width="15.8" height="107.5" rx="0" fill="#7a2340" stroke="none" stroke-width="1.5"/>
+  <rect x="191.2" y="194.2" width="15.8" height="65.8" rx="0" fill="#f1e1e6" stroke="none" stroke-width="1.5"/>
+  <rect x="258.2" y="150.3" width="15.8" height="109.7" rx="0" fill="#f1e1e6" stroke="none" stroke-width="1.5"/>
+  <rect x="459.2" y="147.6" width="15.8" height="112.4" rx="0" fill="#7a2340" stroke="none" stroke-width="1.5"/>
+  <rect x="241.5" y="164.7" width="15.8" height="95.3" rx="0" fill="#f1e1e6" stroke="none" stroke-width="1.5"/>
+  <rect x="409.0" y="100.4" width="15.8" height="159.6" rx="0" fill="#7a2340" stroke="none" stroke-width="1.5"/>
+  <rect x="509.5" y="184.7" width="15.8" height="75.3" rx="0" fill="#7a2340" stroke="none" stroke-width="1.5"/>
+  <rect x="342.0" y="100.0" width="15.8" height="160.0" rx="0" fill="#f1e1e6" stroke="none" stroke-width="1.5"/>
+  <rect x="610.0" y="246.8" width="15.8" height="13.2" rx="0" fill="#7a2340" stroke="none" stroke-width="1.5"/>
+  <rect x="526.2" y="199.8" width="15.8" height="60.2" rx="0" fill="#7a2340" stroke="none" stroke-width="1.5"/>
+  <rect x="593.2" y="243.9" width="15.8" height="16.1" rx="0" fill="#7a2340" stroke="none" stroke-width="1.5"/>
+  <rect x="40.5" y="257.6" width="15.8" height="2.4" rx="0" fill="#f1e1e6" stroke="none" stroke-width="1.5"/>
+  <rect x="90.8" y="247.8" width="15.8" height="12.2" rx="0" fill="#f1e1e6" stroke="none" stroke-width="1.5"/>
+  <rect x="107.5" y="244.0" width="15.8" height="16.0" rx="0" fill="#f1e1e6" stroke="none" stroke-width="1.5"/>
+  <rect x="660.2" y="257.0" width="15.8" height="3.0" rx="0" fill="#7a2340" stroke="none" stroke-width="1.5"/>
+  <rect x="124.2" y="239.7" width="15.8" height="20.3" rx="0" fill="#f1e1e6" stroke="none" stroke-width="1.5"/>
+  <rect x="626.8" y="252.4" width="15.8" height="7.6" rx="0" fill="#7a2340" stroke="none" stroke-width="1.5"/>
+  <rect x="559.8" y="222.4" width="15.8" height="37.6" rx="0" fill="#7a2340" stroke="none" stroke-width="1.5"/>
+  <rect x="643.5" y="252.9" width="15.8" height="7.1" rx="0" fill="#7a2340" stroke="none" stroke-width="1.5"/>
+  <rect x="57.2" y="255.7" width="15.8" height="4.3" rx="0" fill="#f1e1e6" stroke="none" stroke-width="1.5"/>
+  <rect x="693.8" y="259.0" width="15.8" height="1.0" rx="0" fill="#7a2340" stroke="none" stroke-width="1.5"/>
+  <rect x="677.0" y="258.3" width="15.8" height="1.7" rx="0" fill="#7a2340" stroke="none" stroke-width="1.5"/>
+  <rect x="74.0" y="251.1" width="15.8" height="8.9" rx="0" fill="#f1e1e6" stroke="none" stroke-width="1.5"/>
+  <path d="M40.0 260.0 L710.0 260.0" fill="none" stroke="#8a8478" stroke-width="1" stroke-linejoin="round"/>
+  <text x="107.0" y="280.0" fill="#6b665c" font-size="12" text-anchor="middle">−40,000</text>
+  <path d="M107.0 260.0 L107.0 265.0" fill="none" stroke="#8a8478" stroke-width="1" stroke-linejoin="round"/>
+  <text x="241.0" y="280.0" fill="#6b665c" font-size="12" text-anchor="middle">−20,000</text>
+  <path d="M241.0 260.0 L241.0 265.0" fill="none" stroke="#8a8478" stroke-width="1" stroke-linejoin="round"/>
+  <text x="375.0" y="280.0" fill="#6b665c" font-size="12" text-anchor="middle">0</text>
+  <path d="M375.0 260.0 L375.0 265.0" fill="none" stroke="#8a8478" stroke-width="1" stroke-linejoin="round"/>
+  <text x="509.0" y="280.0" fill="#6b665c" font-size="12" text-anchor="middle">20,000</text>
+  <path d="M509.0 260.0 L509.0 265.0" fill="none" stroke="#8a8478" stroke-width="1" stroke-linejoin="round"/>
+  <text x="643.0" y="280.0" fill="#6b665c" font-size="12" text-anchor="middle">40,000</text>
+  <path d="M643.0 260.0 L643.0 265.0" fill="none" stroke="#8a8478" stroke-width="1" stroke-linejoin="round"/>
+  <text x="375.0" y="305.0" fill="#6b665c" font-size="12" text-anchor="middle">yearly net for 400 shops</text>
+  <path d="M365.6 44.0 L365.6 260.0" fill="none" stroke="#1c1a17" stroke-width="2" stroke-linejoin="round"/>
+  <text x="359.6" y="40.0" fill="#1c1a17" font-size="13" text-anchor="end">average of the worlds: −1,400</text>
+  <path d="M557.9 44.0 L557.9 260.0" fill="none" stroke="#1c1a17" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 4"/>
+  <text x="561.9" y="40.0" fill="#1c1a17" font-size="13" text-anchor="middle">likeliest: 27,300</text>
+  <text x="60.0" y="120.0" fill="#7a2340" font-size="13" text-anchor="start">53% lose money</text>
+  <text x="620.0" y="150.0" fill="#7a2340" font-size="13" text-anchor="start">47% pay</text>
+</svg>

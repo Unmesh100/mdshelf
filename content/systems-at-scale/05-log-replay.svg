@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="330" viewBox="0 0 720 330" font-family="ui-monospace, Menlo, monospace" font-size="14">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#0f5c73" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker><marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#1c1a17" stroke-width="1.6"/></marker></defs>
+<rect width="720" height="330" fill="#f7f4ec"/>
+<text x="24.0" y="88.0" fill="#1c1a17" font-size="12" text-anchor="start">partition 3</text>
+<text x="24.0" y="128.0" fill="#1c1a17" font-size="12" text-anchor="start">partition 4</text>
+<rect x="120.0" y="70.0" width="38.0" height="28.0" rx="0" fill="#f7f4ec" stroke="#0f5c73" stroke-width="1.1"/>
+<rect x="158.0" y="70.0" width="38.0" height="28.0" rx="0" fill="#f7f4ec" stroke="#0f5c73" stroke-width="1.1"/>
+<rect x="196.0" y="70.0" width="38.0" height="28.0" rx="0" fill="#f7f4ec" stroke="#0f5c73" stroke-width="1.1"/>
+<rect x="234.0" y="70.0" width="38.0" height="28.0" rx="0" fill="#f7f4ec" stroke="#0f5c73" stroke-width="1.1"/>
+<rect x="272.0" y="70.0" width="38.0" height="28.0" rx="0" fill="#f7f4ec" stroke="#0f5c73" stroke-width="1.1"/>
+<rect x="310.0" y="70.0" width="38.0" height="28.0" rx="0" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.1"/>
+<rect x="348.0" y="70.0" width="38.0" height="28.0" rx="0" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.1"/>
+<rect x="386.0" y="70.0" width="38.0" height="28.0" rx="0" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.1"/>
+<rect x="424.0" y="70.0" width="38.0" height="28.0" rx="0" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.1"/>
+<rect x="462.0" y="70.0" width="38.0" height="28.0" rx="0" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.1"/>
+<rect x="500.0" y="70.0" width="38.0" height="28.0" rx="0" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.1"/>
+<rect x="538.0" y="70.0" width="38.0" height="28.0" rx="0" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.1"/>
+<rect x="576.0" y="70.0" width="38.0" height="28.0" rx="0" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.1"/>
+<rect x="614.0" y="70.0" width="38.0" height="28.0" rx="0" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.1"/>
+<rect x="120.0" y="110.0" width="38.0" height="28.0" rx="0" fill="#f7f4ec" stroke="#0f5c73" stroke-width="1.1"/>
+<rect x="158.0" y="110.0" width="38.0" height="28.0" rx="0" fill="#f7f4ec" stroke="#0f5c73" stroke-width="1.1"/>
+<rect x="196.0" y="110.0" width="38.0" height="28.0" rx="0" fill="#f7f4ec" stroke="#0f5c73" stroke-width="1.1"/>
+<rect x="234.0" y="110.0" width="38.0" height="28.0" rx="0" fill="#f7f4ec" stroke="#0f5c73" stroke-width="1.1"/>
+<rect x="272.0" y="110.0" width="38.0" height="28.0" rx="0" fill="#f7f4ec" stroke="#0f5c73" stroke-width="1.1"/>
+<rect x="310.0" y="110.0" width="38.0" height="28.0" rx="0" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.1"/>
+<rect x="348.0" y="110.0" width="38.0" height="28.0" rx="0" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.1"/>
+<rect x="386.0" y="110.0" width="38.0" height="28.0" rx="0" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.1"/>
+<rect x="424.0" y="110.0" width="38.0" height="28.0" rx="0" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.1"/>
+<rect x="462.0" y="110.0" width="38.0" height="28.0" rx="0" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.1"/>
+<rect x="500.0" y="110.0" width="38.0" height="28.0" rx="0" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.1"/>
+<rect x="538.0" y="110.0" width="38.0" height="28.0" rx="0" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.1"/>
+<rect x="576.0" y="110.0" width="38.0" height="28.0" rx="0" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.1"/>
+<rect x="614.0" y="110.0" width="38.0" height="28.0" rx="0" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.1"/>
+<text x="124.0" y="58.0" fill="#6b665c" font-size="12" text-anchor="start">26 Feb</text>
+<text x="310.0" y="58.0" fill="#1c1a17" font-size="12" text-anchor="start">3 March: wrong rule</text>
+<text x="652.0" y="58.0" fill="#6b665c" font-size="12" text-anchor="end">12 March</text>
+<path d="M648.0 176.0L648.0 142.0" fill="none" stroke="#1c1a17" stroke-width="1.5" marker-end="url(#k)"/>
+<text x="652.0" y="192.0" fill="#1c1a17" font-size="12" text-anchor="end">live fare engine</text>
+<text x="652.0" y="208.0" fill="#6b665c" font-size="12" text-anchor="end">stays at the end</text>
+<path d="M314.0 176.0L314.0 142.0" fill="none" stroke="#0f5c73" stroke-width="1.8" marker-end="url(#a)"/>
+<path d="M324.0 160.0L462.0 160.0" fill="none" stroke="#0f5c73" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#a)"/>
+<text x="314.0" y="192.0" fill="#0f5c73" font-size="12" text-anchor="middle">replay group starts here</text>
+<rect x="150.0" y="236.0" width="170.0" height="40.0" rx="0" fill="#f7f4ec" stroke="#0f5c73" stroke-width="1.5"/>
+<text x="235.0" y="260.0" fill="#1c1a17" font-size="12" text-anchor="middle">fares, new rule</text>
+<path d="M290.0 200.0L250.0 232.0" fill="none" stroke="#0f5c73" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="470.0" y="236.0" width="170.0" height="40.0" rx="0" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="555.0" y="260.0" fill="#1c1a17" font-size="12" text-anchor="middle">fares as charged</text>
+<path d="M580.0 214.0L562.0 232.0" fill="none" stroke="#1c1a17" stroke-width="1.5" marker-end="url(#k)"/>
+<path d="M322.0 256.0L466.0 256.0" fill="none" stroke="#8a8478" stroke-width="1.2" stroke-dasharray="4 4"/>
+<text x="394.0" y="248.0" fill="#6b665c" font-size="12" text-anchor="middle">compare</text>
+<text x="394.0" y="304.0" fill="#1c1a17" font-size="12" text-anchor="middle">differences become refunds: new jobs, one for each card</text>
+</svg>

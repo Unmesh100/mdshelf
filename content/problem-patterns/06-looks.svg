@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="350" viewBox="0 0 760 350" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<rect width="760" height="350" fill="#f7f4ec"/>
+<line x1="90" y1="300" x2="570" y2="300" stroke="#e4ddcb" stroke-width="1"/>
+<text x="80" y="304" fill="#6b665c" font-size="12" text-anchor="end">1</text>
+<line x1="90" y1="254" x2="570" y2="254" stroke="#e4ddcb" stroke-width="1"/>
+<text x="80" y="258" fill="#6b665c" font-size="12" text-anchor="end">10</text>
+<line x1="90" y1="208" x2="570" y2="208" stroke="#e4ddcb" stroke-width="1"/>
+<text x="80" y="212" fill="#6b665c" font-size="12" text-anchor="end">100</text>
+<line x1="90" y1="162" x2="570" y2="162" stroke="#e4ddcb" stroke-width="1"/>
+<text x="80" y="166" fill="#6b665c" font-size="12" text-anchor="end">1,000</text>
+<line x1="90" y1="116" x2="570" y2="116" stroke="#e4ddcb" stroke-width="1"/>
+<text x="80" y="120" fill="#6b665c" font-size="12" text-anchor="end">10,000</text>
+<line x1="90" y1="70" x2="570" y2="70" stroke="#e4ddcb" stroke-width="1"/>
+<text x="80" y="74" fill="#6b665c" font-size="12" text-anchor="end">100,000</text>
+<line x1="90" y1="24" x2="570" y2="24" stroke="#e4ddcb" stroke-width="1"/>
+<text x="80" y="28" fill="#6b665c" font-size="12" text-anchor="end">1,000,000</text>
+<path d="M90 221.8L210 175.8L330 129.8L450 83.8L570 37.8" fill="none" stroke="#1c1a17" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="90" cy="221.847" r="3.2" fill="#1c1a17" stroke="#1c1a17" stroke-width="1.4"/>
+<circle cx="210" cy="175.847" r="3.2" fill="#1c1a17" stroke="#1c1a17" stroke-width="1.4"/>
+<circle cx="330" cy="129.847" r="3.2" fill="#1c1a17" stroke="#1c1a17" stroke-width="1.4"/>
+<circle cx="450" cy="83.8474" r="3.2" fill="#1c1a17" stroke="#1c1a17" stroke-width="1.4"/>
+<circle cx="570" cy="37.8474" r="3.2" fill="#1c1a17" stroke="#1c1a17" stroke-width="1.4"/>
+<path d="M90 264.9L210 256.1L330 250.2L450 245.9L570 241.8" fill="none" stroke="#2a43c4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="90" cy="264.882" r="3.2" fill="#2a43c4" stroke="#2a43c4" stroke-width="1.4"/>
+<circle cx="210" cy="256.105" r="3.2" fill="#2a43c4" stroke="#2a43c4" stroke-width="1.4"/>
+<circle cx="330" cy="250.192" r="3.2" fill="#2a43c4" stroke="#2a43c4" stroke-width="1.4"/>
+<circle cx="450" cy="245.9" r="3.2" fill="#2a43c4" stroke="#2a43c4" stroke-width="1.4"/>
+<circle cx="570" cy="241.818" r="3.2" fill="#2a43c4" stroke="#2a43c4" stroke-width="1.4"/>
+<path d="M90 283.4L210 279.4L330 276.8L450 275.0L570 275.0" fill="none" stroke="#8a8478" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="90" cy="283.361" r="3.2" fill="#8a8478" stroke="#8a8478" stroke-width="1.4"/>
+<circle cx="210" cy="279.431" r="3.2" fill="#8a8478" stroke="#8a8478" stroke-width="1.4"/>
+<circle cx="330" cy="276.763" r="3.2" fill="#8a8478" stroke="#8a8478" stroke-width="1.4"/>
+<circle cx="450" cy="274.973" r="3.2" fill="#8a8478" stroke="#8a8478" stroke-width="1.4"/>
+<circle cx="570" cy="274.973" r="3.2" fill="#8a8478" stroke="#8a8478" stroke-width="1.4"/>
+<text x="582" y="41.8474" fill="#1c1a17" font-size="13" text-anchor="start">scan</text>
+<text x="582" y="243.818" fill="#2a43c4" font-size="13" text-anchor="start">halving</text>
+<text x="582" y="280.973" fill="#6b665c" font-size="13" text-anchor="start">guessing</text>
+<path d="M90 221.8L210 175.8L330 129.8L450 83.8" fill="none" stroke="#8a8478" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 5"/>
+<text x="432" y="67.8474" fill="#6b665c" font-size="12" text-anchor="end">guessing with one bad reading,</text>
+<text x="432" y="83.8474" fill="#6b665c" font-size="12" text-anchor="end">the same as a scan</text>
+<text x="90" y="320" fill="#6b665c" font-size="12" text-anchor="middle">100</text>
+<text x="210" y="320" fill="#6b665c" font-size="12" text-anchor="middle">1,000</text>
+<text x="330" y="320" fill="#6b665c" font-size="12" text-anchor="middle">10,000</text>
+<text x="450" y="320" fill="#6b665c" font-size="12" text-anchor="middle">100,000</text>
+<text x="570" y="320" fill="#6b665c" font-size="12" text-anchor="middle">1,000,000</text>
+<text x="330" y="340" fill="#6b665c" font-size="12" text-anchor="middle">readings in the log</text>
+</svg>

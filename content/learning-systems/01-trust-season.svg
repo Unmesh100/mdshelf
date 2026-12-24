@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="390" viewBox="0 0 740 390" font-family="ui-monospace, Menlo, monospace">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#7a2340" stroke-width="1.6"/></marker></defs>
+  <rect width="740" height="390" fill="#f7f4ec"/>
+  <rect x="20.0" y="300.0" width="228.0" height="45.0" rx="0" fill="#f1e1e6" stroke="#7a2340" stroke-width="1.5"/>
+  <text x="32.0" y="324.0" fill="#7a2340" font-size="13.5" text-anchor="start">INFORM</text>
+  <text x="134.0" y="366.0" fill="#6b665c" font-size="12.5" text-anchor="middle">weeks 1 to 3</text>
+  <rect x="256.0" y="215.0" width="228.0" height="130.0" rx="0" fill="#f1e1e6" stroke="#7a2340" stroke-width="1.5"/>
+  <text x="268.0" y="239.0" fill="#7a2340" font-size="13.5" text-anchor="start">SUGGEST</text>
+  <text x="268.0" y="261.0" fill="#1c1a17" font-size="12.5" text-anchor="start">a lamp over doubtful</text>
+  <text x="268.0" y="278.0" fill="#1c1a17" font-size="12.5" text-anchor="start">apples; the sorter</text>
+  <text x="268.0" y="295.0" fill="#1c1a17" font-size="12.5" text-anchor="start">decides</text>
+  <text x="370.0" y="366.0" fill="#6b665c" font-size="12.5" text-anchor="middle">weeks 4 to 6</text>
+  <rect x="492.0" y="130.0" width="228.0" height="215.0" rx="0" fill="#f1e1e6" stroke="#7a2340" stroke-width="1.5"/>
+  <text x="504.0" y="154.0" fill="#7a2340" font-size="13.5" text-anchor="start">DECIDE WITH REVIEW</text>
+  <text x="504.0" y="176.0" fill="#1c1a17" font-size="12.5" text-anchor="start">gates move the sure</text>
+  <text x="504.0" y="193.0" fill="#1c1a17" font-size="12.5" text-anchor="start">ones, 38% go to a</text>
+  <text x="504.0" y="210.0" fill="#1c1a17" font-size="12.5" text-anchor="start">sorter, 1 in 50 is</text>
+  <text x="504.0" y="227.0" fill="#1c1a17" font-size="12.5" text-anchor="start">checked by hand</text>
+  <text x="606.0" y="366.0" fill="#6b665c" font-size="12.5" text-anchor="middle">weeks 7 to 9</text>
+  <text x="20.0" y="238.0" fill="#1c1a17" font-size="12.5" text-anchor="start">the camera scores every</text>
+  <text x="20.0" y="255.0" fill="#1c1a17" font-size="12.5" text-anchor="start">apple; nobody acts on it</text>
+  <text x="20.0" y="120.0" fill="#6b665c" font-size="12" text-anchor="start">Condition to climb: agrees with</text>
+  <text x="20.0" y="137.0" fill="#6b665c" font-size="12" text-anchor="start">the sorters on 9 in 10, for</text>
+  <text x="20.0" y="154.0" fill="#6b665c" font-size="12" text-anchor="start">every grower (russets failed)</text>
+  <path d="M150.0 162.0 L252.0 208.0" fill="none" stroke="#7a2340" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a)"/>
+  <text x="256.0" y="30.0" fill="#6b665c" font-size="12" text-anchor="start">Condition to climb: under 2%</text>
+  <text x="256.0" y="47.0" fill="#6b665c" font-size="12" text-anchor="start">bruised in hand-checked</text>
+  <text x="256.0" y="64.0" fill="#6b665c" font-size="12" text-anchor="start">pallets, two weeks running</text>
+  <path d="M400.0 72.0 L488.0 124.0" fill="none" stroke="#7a2340" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a)"/>
+</svg>

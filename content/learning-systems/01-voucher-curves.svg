@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="360" viewBox="0 0 740 360" font-family="ui-monospace, Menlo, monospace">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#7a2340" stroke-width="1.6"/></marker></defs>
+  <rect width="740" height="360" fill="#f7f4ec"/>
+  <path d="M80.0 30.0 L80.0 300.0 L560.0 300.0" fill="none" stroke="#8a8478" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M80.0 300.0 L80.0 305.0" fill="none" stroke="#8a8478" stroke-width="1" stroke-linejoin="round"/>
+  <text x="80.0" y="320.0" fill="#6b665c" font-size="12" text-anchor="middle">0</text>
+  <path d="M176.0 300.0 L176.0 305.0" fill="none" stroke="#8a8478" stroke-width="1" stroke-linejoin="round"/>
+  <text x="176.0" y="320.0" fill="#6b665c" font-size="12" text-anchor="middle">200</text>
+  <path d="M272.0 300.0 L272.0 305.0" fill="none" stroke="#8a8478" stroke-width="1" stroke-linejoin="round"/>
+  <text x="272.0" y="320.0" fill="#6b665c" font-size="12" text-anchor="middle">400</text>
+  <path d="M368.0 300.0 L368.0 305.0" fill="none" stroke="#8a8478" stroke-width="1" stroke-linejoin="round"/>
+  <text x="368.0" y="320.0" fill="#6b665c" font-size="12" text-anchor="middle">600</text>
+  <path d="M464.0 300.0 L464.0 305.0" fill="none" stroke="#8a8478" stroke-width="1" stroke-linejoin="round"/>
+  <text x="464.0" y="320.0" fill="#6b665c" font-size="12" text-anchor="middle">800</text>
+  <path d="M560.0 300.0 L560.0 305.0" fill="none" stroke="#8a8478" stroke-width="1" stroke-linejoin="round"/>
+  <text x="560.0" y="320.0" fill="#6b665c" font-size="12" text-anchor="middle">1000</text>
+  <path d="M75.0 284.1 L80.0 284.1" fill="none" stroke="#8a8478" stroke-width="1" stroke-linejoin="round"/>
+  <text x="71.0" y="288.1" fill="#6b665c" font-size="12" text-anchor="end">−12,000</text>
+  <path d="M75.0 220.6 L80.0 220.6" fill="none" stroke="#8a8478" stroke-width="1" stroke-linejoin="round"/>
+  <text x="71.0" y="224.6" fill="#6b665c" font-size="12" text-anchor="end">−8,000</text>
+  <path d="M75.0 157.1 L80.0 157.1" fill="none" stroke="#8a8478" stroke-width="1" stroke-linejoin="round"/>
+  <text x="71.0" y="161.1" fill="#6b665c" font-size="12" text-anchor="end">−4,000</text>
+  <path d="M75.0 93.5 L80.0 93.5" fill="none" stroke="#8a8478" stroke-width="1" stroke-linejoin="round"/>
+  <text x="71.0" y="97.5" fill="#6b665c" font-size="12" text-anchor="end">0</text>
+  <path d="M75.0 30.0 L80.0 30.0" fill="none" stroke="#8a8478" stroke-width="1" stroke-linejoin="round"/>
+  <text x="71.0" y="34.0" fill="#6b665c" font-size="12" text-anchor="end">4,000</text>
+  <text x="80.0" y="18.0" fill="#6b665c" font-size="12" text-anchor="start">expected gain from the campaign</text>
+  <text x="320.0" y="342.0" fill="#6b665c" font-size="12" text-anchor="middle">vouchers sent to 1,000 subscribers</text>
+  <path d="M80.0 93.5 L560.0 93.5" fill="none" stroke="#8a8478" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M224.0 300.0 L224.0 30.0" fill="none" stroke="#8a8478" stroke-width="1" stroke-linejoin="round" stroke-dasharray="4 4"/>
+  <text x="230.0" y="288.9" fill="#6b665c" font-size="12" text-anchor="start">budget: 300</text>
+  <path d="M80.0 93.5 L104.0 103.6 L128.0 113.7 L152.0 124.2 L176.0 134.4 L200.0 144.4 L224.0 154.3 L248.0 164.8 L272.0 175.0 L296.0 185.0 L320.0 194.9 L344.0 205.2 L368.0 215.4 L392.0 225.3 L416.0 235.1 L440.0 245.1 L464.0 255.0 L488.0 264.5 L512.0 274.9 L536.0 284.6 L560.0 294.1" fill="none" stroke="#8a8478" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M80.0 93.5 L104.0 91.6 L128.0 89.9 L152.0 89.5 L176.0 104.9 L200.0 118.2 L224.0 109.3 L248.0 97.2 L272.0 85.3 L296.0 75.9 L320.0 91.0 L344.0 109.9 L368.0 128.9 L392.0 147.3 L416.0 164.2 L440.0 180.7 L464.0 197.9 L488.0 221.5 L512.0 245.8 L536.0 270.0 L560.0 294.1" fill="none" stroke="#1c1a17" stroke-width="2" stroke-linejoin="round" stroke-dasharray="7 4"/>
+  <path d="M80.0 93.5 L104.0 81.3 L128.0 69.2 L152.0 57.0 L176.0 45.8 L200.0 42.7 L224.0 40.8 L248.0 40.9 L272.0 55.4 L296.0 72.1 L320.0 88.8 L344.0 105.3 L368.0 122.0 L392.0 140.8 L416.0 159.5 L440.0 178.5 L464.0 197.7 L488.0 221.5 L512.0 245.8 L536.0 270.0 L560.0 294.1" fill="none" stroke="#7a2340" stroke-width="2.5" stroke-linejoin="round"/>
+  <text x="572.0" y="47.5" fill="#7a2340" font-size="13" text-anchor="start">by effect</text>
+  <text x="572.0" y="64.5" fill="#6b665c" font-size="12" text-anchor="start">3,300 at 300</text>
+  <path d="M566.0 44.5 L272.0 53.8" fill="none" stroke="#7a2340" stroke-width="1" stroke-linejoin="round"/>
+  <text x="572.0" y="114.2" fill="#1c1a17" font-size="13" text-anchor="start">by risk</text>
+  <text x="572.0" y="131.2" fill="#6b665c" font-size="12" text-anchor="start">−1,000 at 300</text>
+  <path d="M566.0 110.2 L348.8 112.6" fill="none" stroke="#1c1a17" stroke-width="1" stroke-linejoin="round"/>
+  <text x="572.0" y="193.6" fill="#6b665c" font-size="13" text-anchor="start">at random</text>
+  <path d="M566.0 189.6 L324.8 195.2" fill="none" stroke="#8a8478" stroke-width="1" stroke-linejoin="round"/>
+</svg>

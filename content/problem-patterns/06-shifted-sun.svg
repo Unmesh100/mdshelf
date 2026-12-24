@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="352" viewBox="0 0 760 352" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<rect width="760" height="352" fill="#f7f4ec"/>
+<line x1="70" y1="50" x2="650" y2="50" stroke="#e4ddcb" stroke-width="1"/>
+<text x="60" y="54" fill="#6b665c" font-size="12" text-anchor="end">0</text>
+<line x1="70" y1="120" x2="650" y2="120" stroke="#e4ddcb" stroke-width="1"/>
+<text x="60" y="124" fill="#6b665c" font-size="12" text-anchor="end">-5</text>
+<line x1="70" y1="190" x2="650" y2="190" stroke="#e4ddcb" stroke-width="1"/>
+<text x="60" y="194" fill="#6b665c" font-size="12" text-anchor="end">-10</text>
+<line x1="70" y1="260" x2="650" y2="260" stroke="#e4ddcb" stroke-width="1"/>
+<text x="60" y="264" fill="#6b665c" font-size="12" text-anchor="end">-15</text>
+<path d="M70 50L128 92L186 64L244 120L302 78L360 64L418 134L476 92L534 64L592 120L650 148" fill="none" stroke="#2a43c4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="70" cy="50" r="3.2" fill="#2a43c4" stroke="#2a43c4" stroke-width="1.4"/>
+<circle cx="128" cy="92" r="3.2" fill="#2a43c4" stroke="#2a43c4" stroke-width="1.4"/>
+<circle cx="186" cy="64" r="3.2" fill="#2a43c4" stroke="#2a43c4" stroke-width="1.4"/>
+<circle cx="244" cy="120" r="3.2" fill="#2a43c4" stroke="#2a43c4" stroke-width="1.4"/>
+<circle cx="302" cy="78" r="3.2" fill="#2a43c4" stroke="#2a43c4" stroke-width="1.4"/>
+<circle cx="360" cy="64" r="3.2" fill="#2a43c4" stroke="#2a43c4" stroke-width="1.4"/>
+<circle cx="418" cy="134" r="3.2" fill="#2a43c4" stroke="#2a43c4" stroke-width="1.4"/>
+<circle cx="476" cy="92" r="3.2" fill="#2a43c4" stroke="#2a43c4" stroke-width="1.4"/>
+<circle cx="534" cy="64" r="3.2" fill="#2a43c4" stroke="#2a43c4" stroke-width="1.4"/>
+<circle cx="592" cy="120" r="3.2" fill="#2a43c4" stroke="#2a43c4" stroke-width="1.4"/>
+<circle cx="650" cy="148" r="3.2" fill="#2a43c4" stroke="#2a43c4" stroke-width="1.4"/>
+<path d="M70 50L128 106L186 92L244 162L302 134L360 134L418 218L476 190L534 176L592 246L650 288" fill="none" stroke="#8a8478" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="70" cy="50" r="3.2" fill="#8a8478" stroke="#8a8478" stroke-width="1.4"/>
+<circle cx="128" cy="106" r="3.2" fill="#8a8478" stroke="#8a8478" stroke-width="1.4"/>
+<circle cx="186" cy="92" r="3.2" fill="#8a8478" stroke="#8a8478" stroke-width="1.4"/>
+<circle cx="244" cy="162" r="3.2" fill="#8a8478" stroke="#8a8478" stroke-width="1.4"/>
+<circle cx="302" cy="134" r="3.2" fill="#8a8478" stroke="#8a8478" stroke-width="1.4"/>
+<circle cx="360" cy="134" r="3.2" fill="#8a8478" stroke="#8a8478" stroke-width="1.4"/>
+<circle cx="418" cy="218" r="3.2" fill="#8a8478" stroke="#8a8478" stroke-width="1.4"/>
+<circle cx="476" cy="190" r="3.2" fill="#8a8478" stroke="#8a8478" stroke-width="1.4"/>
+<circle cx="534" cy="176" r="3.2" fill="#8a8478" stroke="#8a8478" stroke-width="1.4"/>
+<circle cx="592" cy="246" r="3.2" fill="#8a8478" stroke="#8a8478" stroke-width="1.4"/>
+<circle cx="650" cy="288" r="3.2" fill="#8a8478" stroke="#8a8478" stroke-width="1.4"/>
+<circle cx="244" cy="120" r="8" fill="none" stroke="#2a43c4" stroke-width="1.4"/>
+<circle cx="534" cy="64" r="8" fill="none" stroke="#2a43c4" stroke-width="1.4"/>
+<circle cx="244" cy="162" r="8" fill="none" stroke="#8a8478" stroke-width="1.4"/>
+<circle cx="534" cy="176" r="8" fill="none" stroke="#8a8478" stroke-width="1.4"/>
+<text x="662" y="152" fill="#2a43c4" font-size="13" text-anchor="start">guess 6</text>
+<text x="662" y="292" fill="#6b665c" font-size="13" text-anchor="start">guess 7</text>
+<text x="534" y="50" fill="#2a43c4" font-size="12" text-anchor="middle">-1</text>
+<text x="242" y="107" fill="#2a43c4" font-size="12" text-anchor="middle">-5</text>
+<text x="228" y="176" fill="#6b665c" font-size="12" text-anchor="middle">-8</text>
+<text x="550" y="167" fill="#6b665c" font-size="12" text-anchor="middle">-9</text>
+<text x="70" y="322" fill="#6b665c" font-size="12" text-anchor="middle">0</text>
+<text x="128" y="322" fill="#6b665c" font-size="12" text-anchor="middle">1</text>
+<text x="186" y="322" fill="#6b665c" font-size="12" text-anchor="middle">2</text>
+<text x="244" y="322" fill="#6b665c" font-size="12" text-anchor="middle">3</text>
+<text x="302" y="322" fill="#6b665c" font-size="12" text-anchor="middle">4</text>
+<text x="360" y="322" fill="#6b665c" font-size="12" text-anchor="middle">5</text>
+<text x="418" y="322" fill="#6b665c" font-size="12" text-anchor="middle">6</text>
+<text x="476" y="322" fill="#6b665c" font-size="12" text-anchor="middle">7</text>
+<text x="534" y="322" fill="#6b665c" font-size="12" text-anchor="middle">8</text>
+<text x="592" y="322" fill="#6b665c" font-size="12" text-anchor="middle">9</text>
+<text x="650" y="322" fill="#6b665c" font-size="12" text-anchor="middle">10</text>
+<text x="360" y="342" fill="#6b665c" font-size="12" text-anchor="middle">days counted so far</text>
+</svg>
