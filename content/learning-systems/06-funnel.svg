@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="430" viewBox="0 0 740 430" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="middle">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8a8478"/></marker></defs>
+  <rect width="740" height="430" fill="#f7f4ec"/>
+  <text x="370" y="26" fill="#6b665c" font-size="13">2.4 million items in the catalogue</text>
+  <rect x="24" y="44" width="132" height="70" rx="4" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="90" y="66" fill="#1c1a17" font-size="13">borrowed</text>
+  <text x="90" y="84" fill="#1c1a17" font-size="13">together</text>
+  <text x="90" y="103" fill="#6b665c" font-size="12">100 to 200</text>
+  <path d="M90.0 116L146 140" fill="none" stroke="#8a8478" stroke-width="1.2" marker-end="url(#a)"/>
+  <rect x="164" y="44" width="132" height="70" rx="4" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="230" y="66" fill="#1c1a17" font-size="13">same author</text>
+  <text x="230" y="84" fill="#1c1a17" font-size="13">or series</text>
+  <text x="230" y="103" fill="#6b665c" font-size="12">100 to 200</text>
+  <path d="M230.0 116L258 140" fill="none" stroke="#8a8478" stroke-width="1.2" marker-end="url(#a)"/>
+  <rect x="304" y="44" width="132" height="70" rx="4" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="370" y="66" fill="#1c1a17" font-size="13">neighbours</text>
+  <text x="370" y="84" fill="#1c1a17" font-size="13">(embeddings)</text>
+  <text x="370" y="103" fill="#6b665c" font-size="12">100 to 200</text>
+  <path d="M370.0 116L370 140" fill="none" stroke="#8a8478" stroke-width="1.2" marker-end="url(#a)"/>
+  <rect x="444" y="44" width="132" height="70" rx="4" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="510" y="66" fill="#1c1a17" font-size="13">new at</text>
+  <text x="510" y="84" fill="#1c1a17" font-size="13">your branch</text>
+  <text x="510" y="103" fill="#6b665c" font-size="12">100 to 200</text>
+  <path d="M510.0 116L482 140" fill="none" stroke="#8a8478" stroke-width="1.2" marker-end="url(#a)"/>
+  <rect x="584" y="44" width="132" height="70" rx="4" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="650" y="66" fill="#1c1a17" font-size="13">popular at</text>
+  <text x="650" y="84" fill="#1c1a17" font-size="13">your branch</text>
+  <text x="650" y="103" fill="#6b665c" font-size="12">100 to 200</text>
+  <path d="M650.0 116L594 140" fill="none" stroke="#8a8478" stroke-width="1.2" marker-end="url(#a)"/>
+  <path d="M70.0 146H670.0L590.0 206H150.0z" fill="#f1e1e6" stroke="#7a2340" stroke-width="1.5"/>
+  <text x="370" y="172" fill="#7a2340" font-size="14">find: about 600 candidates</text>
+  <text x="370" y="191" fill="#6b665c" font-size="12">duplicates removed</text>
+  <path d="M150.0 216H590.0L510.0 276H230.0z" fill="#f1e1e6" stroke="#7a2340" stroke-width="1.5"/>
+  <text x="370" y="242" fill="#7a2340" font-size="14">rank: 600 in order</text>
+  <text x="370" y="261" fill="#6b665c" font-size="12">boosted trees, 35 ms</text>
+  <path d="M230.0 286H510.0L450.0 346H290.0z" fill="#f1e1e6" stroke="#7a2340" stroke-width="1.5"/>
+  <text x="370" y="312" fill="#7a2340" font-size="14">adjust</text>
+  <text x="370" y="331" fill="#6b665c" font-size="12">exact rules</text>
+  <text x="530" y="304" fill="#6b665c" font-size="12" text-anchor="start">not already borrowed</text>
+  <text x="530" y="322" fill="#6b665c" font-size="12" text-anchor="start">on the shelf now</text>
+  <text x="530" y="340" fill="#6b665c" font-size="12" text-anchor="start">at most 2 per author</text>
+  <path d="M370 348V362" fill="none" stroke="#8a8478" stroke-width="1.2" marker-end="url(#a)"/>
+  <rect x="290" y="366" width="160" height="40" rx="4" fill="#7a2340"/>
+  <text x="370" y="391" fill="#f7f4ec" font-size="14">12 on the shelf</text>
+</svg>

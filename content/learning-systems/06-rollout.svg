@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="290" viewBox="0 0 740 290" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="middle">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8a8478"/></marker></defs>
+  <rect width="740" height="290" fill="#f7f4ec"/>
+  <rect x="22" y="30" width="158" height="170" rx="4" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="101" y="56" fill="#7a2340" font-size="14">1. shadow</text>
+  <text x="101" y="82" fill="#1c1a17" font-size="13">Does it run?</text>
+  <rect x="36" y="102" width="130" height="18" fill="none" stroke="#7a2340" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="101" y="146" fill="#1c1a17" font-size="13">0% see it</text>
+  <text x="101" y="168" fill="#6b665c" font-size="12">all answers logged</text>
+  <path d="M183 111H199" fill="none" stroke="#8a8478" stroke-width="1.2" marker-end="url(#a)"/>
+  <rect x="202" y="30" width="158" height="170" rx="4" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="281" y="56" fill="#7a2340" font-size="14">2. small share</text>
+  <text x="281" y="82" fill="#1c1a17" font-size="13">Does it hurt?</text>
+  <rect x="216" y="102" width="130" height="18" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <rect x="216" y="102" width="3.0" height="18" fill="#7a2340"/>
+  <text x="281" y="146" fill="#1c1a17" font-size="13">1% see it</text>
+  <text x="281" y="168" fill="#6b665c" font-size="12">stable by hashing</text>
+  <path d="M363 111H379" fill="none" stroke="#8a8478" stroke-width="1.2" marker-end="url(#a)"/>
+  <rect x="382" y="30" width="158" height="170" rx="4" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="461" y="56" fill="#7a2340" font-size="14">3. experiment</text>
+  <text x="461" y="82" fill="#1c1a17" font-size="13">Is it better?</text>
+  <rect x="396" y="102" width="130" height="18" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <rect x="396" y="102" width="65.0" height="18" fill="#7a2340"/>
+  <text x="461" y="146" fill="#1c1a17" font-size="13">50% see it</text>
+  <text x="461" y="168" fill="#6b665c" font-size="12">planned end</text>
+  <path d="M543 111H559" fill="none" stroke="#8a8478" stroke-width="1.2" marker-end="url(#a)"/>
+  <rect x="562" y="30" width="158" height="170" rx="4" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="641" y="56" fill="#7a2340" font-size="14">4. everyone</text>
+  <text x="641" y="82" fill="#1c1a17" font-size="13">Does it last?</text>
+  <rect x="576" y="102" width="130" height="18" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <rect x="576" y="102" width="130.0" height="18" fill="#7a2340"/>
+  <text x="641" y="146" fill="#1c1a17" font-size="13">100% see it</text>
+  <text x="641" y="168" fill="#6b665c" font-size="12">old model kept</text>
+  <path d="M641.0 202V244H101.0V206" fill="none" stroke="#7a2340" stroke-width="1.2" stroke-dasharray="5 4" marker-end="url(#a)"/>
+  <text x="370" y="266" fill="#7a2340" font-size="13">at any step: set the percentage to 0 to switch back</text>
+</svg>

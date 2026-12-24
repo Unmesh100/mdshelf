@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="300" viewBox="0 0 740 300" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="middle">
+  <rect width="740" height="300" fill="#f7f4ec"/>
+  <path d="M60 230H700" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="60" y="250" fill="#6b665c" font-size="12">0</text>
+  <text x="380" y="250" fill="#6b665c" font-size="12">0.5</text>
+  <text x="700" y="250" fill="#6b665c" font-size="12">1</text>
+  <text x="380.0" y="270" fill="#6b665c" font-size="12">model score</text>
+  <path d="M60 230C66 40 98 40 124 150S220 226 348 228L700 229" fill="#f1e1e6" stroke="#1c1a17" stroke-width="1.5"/>
+  <text x="143" y="112" fill="#1c1a17" font-size="13" text-anchor="start">fine posts</text>
+  <text x="143" y="129" fill="#6b665c" font-size="12" text-anchor="start">(shrunk)</text>
+  <path d="M220 230C380 220 476 150 604 140C668 135 700 170 700 230" fill="none" stroke="#7a2340" stroke-width="2.2"/>
+  <text x="457" y="122" fill="#7a2340" font-size="13">harmful posts</text>
+  <path d="M252 30V230" fill="none" stroke="#7a2340" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="246" y="26" fill="#7a2340" font-size="12" text-anchor="end">review from here</text>
+  <path d="M636 30V230" fill="none" stroke="#7a2340" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="630" y="26" fill="#7a2340" font-size="12" text-anchor="end">hide from here</text>
+  <text x="188" y="292" fill="#1c1a17" font-size="12">published</text>
+  <text x="444" y="292" fill="#1c1a17" font-size="12">queue for moderators</text>
+  <text x="668" y="292" fill="#1c1a17" font-size="12">hidden</text>
+</svg>

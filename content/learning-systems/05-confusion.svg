@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="330" viewBox="0 0 740 330" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="middle">
+  <rect width="740" height="330" fill="#f7f4ec"/>
+  <text x="295.0" y="40" fill="#1c1a17">truly harmful</text><text x="295.0" y="58" fill="#6b665c" font-size="12">302 posts</text>
+  <text x="505.0" y="40" fill="#1c1a17">truly fine</text><text x="505.0" y="58" fill="#6b665c" font-size="12">19,698 posts</text>
+  <text x="174" y="115.0" fill="#1c1a17" text-anchor="end">flagged</text><text x="174" y="133.0" fill="#6b665c" font-size="12" text-anchor="end">254 posts</text>
+  <text x="174" y="205.0" fill="#1c1a17" text-anchor="end">not flagged</text><text x="174" y="223.0" fill="#6b665c" font-size="12" text-anchor="end">19,746 posts</text>
+  <rect x="190" y="70" width="210" height="90" fill="#7a2340" stroke="#7a2340" stroke-width="1.5"/>
+  <text x="295.0" y="110" fill="#f7f4ec" font-size="22">169</text>
+  <text x="295.0" y="134" fill="#f7f4ec" font-size="13">caught</text>
+  <rect x="400" y="70" width="210" height="90" fill="#f1e1e6" stroke="#7a2340" stroke-width="1.5"/>
+  <text x="505.0" y="110" fill="#1c1a17" font-size="22">85</text>
+  <text x="505.0" y="134" fill="#1c1a17" font-size="13">false alarms</text>
+  <rect x="190" y="160" width="210" height="90" fill="#f1e1e6" stroke="#7a2340" stroke-width="1.5"/>
+  <text x="295.0" y="200" fill="#1c1a17" font-size="22">133</text>
+  <text x="295.0" y="224" fill="#1c1a17" font-size="13">missed</text>
+  <rect x="400" y="160" width="210" height="90" fill="none" stroke="#7a2340" stroke-width="1.5"/>
+  <text x="505.0" y="200" fill="#1c1a17" font-size="22">19,613</text>
+  <text x="505.0" y="224" fill="#1c1a17" font-size="13">left alone</text>
+  <text x="624" y="111.0" fill="#7a2340" font-size="13" text-anchor="start">precision</text>
+  <text x="624" y="129.0" fill="#7a2340" font-size="13" text-anchor="start">169 / 254</text>
+  <text x="624" y="147.0" fill="#7a2340" font-size="13" text-anchor="start">= 0.665</text>
+  <text x="295.0" y="276" fill="#7a2340" font-size="13">recall</text>
+  <text x="295.0" y="294" fill="#7a2340" font-size="13">169 / 302 = 0.56</text>
+  <text x="505.0" y="276" fill="#7a2340" font-size="13">false alarm rate</text>
+  <text x="505.0" y="294" fill="#7a2340" font-size="13">85 / 19,698 = 0.43%</text>
+</svg>

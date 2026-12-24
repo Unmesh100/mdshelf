@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="400" viewBox="0 0 740 400" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="middle">
+  <rect width="740" height="400" fill="#f7f4ec"/>
+  <path d="M90 30V350H410" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <path d="M90 350L410 30" fill="none" stroke="#8a8478" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <text x="90" y="370" fill="#6b665c" font-size="12">0</text>
+  <text x="80" y="354" fill="#6b665c" font-size="12" text-anchor="end">0</text>
+  <text x="250" y="370" fill="#6b665c" font-size="12">0.5</text>
+  <text x="80" y="194" fill="#6b665c" font-size="12" text-anchor="end">0.5</text>
+  <text x="410" y="370" fill="#6b665c" font-size="12">1</text>
+  <text x="80" y="34" fill="#6b665c" font-size="12" text-anchor="end">1</text>
+  <text x="250.0" y="390" fill="#6b665c" font-size="12">predicted probability (band average)</text>
+  <text x="40" y="190.0" fill="#6b665c" font-size="12" transform="rotate(-90 40 190.0)">share harmful</text>
+  <path d="M91.1 348.3 L134.8 333.0 L166.9 294.3 L204.4 300.0 L236.2 247.6 L264.0 214.6 L297.6 226.9 L329.7 238.7 L362.9 161.8 L400.6 85.2" fill="none" stroke="#1c1a17" stroke-width="1.2"/>
+  <circle cx="91.1" cy="348.3" r="4.5" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.5"/>
+  <circle cx="134.8" cy="333.0" r="4.5" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.5"/>
+  <circle cx="166.9" cy="294.3" r="4.5" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.5"/>
+  <circle cx="204.4" cy="300.0" r="4.5" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.5"/>
+  <circle cx="236.2" cy="247.6" r="4.5" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.5"/>
+  <circle cx="264.0" cy="214.6" r="4.5" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.5"/>
+  <circle cx="297.6" cy="226.9" r="4.5" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.5"/>
+  <circle cx="329.7" cy="238.7" r="4.5" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.5"/>
+  <circle cx="362.9" cy="161.8" r="4.5" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.5"/>
+  <circle cx="400.6" cy="85.2" r="4.5" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.5"/>
+  <path d="M92.1 348.1 L168.3 277.0 L190.5 228.3 L256.4 205.5 L307.7 130.5 L348.1 78.5 L410.0 50.0" fill="none" stroke="#7a2340" stroke-width="1.5"/>
+  <circle cx="92.1" cy="348.1" r="4.5" fill="#7a2340"/>
+  <circle cx="168.3" cy="277.0" r="4.5" fill="#7a2340"/>
+  <circle cx="190.5" cy="228.3" r="4.5" fill="#7a2340"/>
+  <circle cx="256.4" cy="205.5" r="4.5" fill="#7a2340"/>
+  <circle cx="307.7" cy="130.5" r="4.5" fill="#7a2340"/>
+  <circle cx="348.1" cy="78.5" r="4.5" fill="#7a2340"/>
+  <circle cx="410.0" cy="50.0" r="4.5" fill="#7a2340"/>
+  <circle cx="460" cy="80" r="4.5" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.5"/><text x="474" y="85" fill="#1c1a17" font-size="13" text-anchor="start">raw scores</text>
+  <circle cx="460" cy="108" r="4.5" fill="#7a2340"/><text x="474" y="113" fill="#7a2340" font-size="13" text-anchor="start">after the isotonic map</text>
+  <path d="M452 136H466" stroke="#8a8478" stroke-width="1.2" stroke-dasharray="5 4"/><text x="474" y="141" fill="#6b665c" font-size="13" text-anchor="start">perfect calibration</text>
+  <text x="452" y="200" fill="#1c1a17" font-size="12" text-anchor="start">raw band 0.7-0.8: said 0.75,</text>
+  <text x="452" y="218" fill="#1c1a17" font-size="12" text-anchor="start">harmful only 0.35 of the time</text>
+  <text x="452" y="250" fill="#6b665c" font-size="12" text-anchor="start">test posts; map fitted</text>
+  <text x="452" y="268" fill="#6b665c" font-size="12" text-anchor="start">on validation posts</text>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="300" viewBox="0 0 740 300" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="middle">
+  <rect width="740" height="300" fill="#f7f4ec"/>
+  <text x="190.0" y="30" fill="#1c1a17" font-size="14">q = 0.5</text>
+  <text x="190.0" y="50" fill="#6b665c" font-size="12">both misses cost the same</text>
+  <path d="M40 220H340M190.0 220V74" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <path d="M40.0 142.2L190.0 220.0L340.0 142.2" fill="none" stroke="#7a2340" stroke-width="2.2"/>
+  <text x="44.0" y="134.2" fill="#7a2340" font-size="12" text-anchor="start">5</text>
+  <text x="336.0" y="134.2" fill="#7a2340" font-size="12" text-anchor="end">5</text>
+  <text x="40" y="240" fill="#6b665c" font-size="12" text-anchor="start">-10</text>
+  <text x="340" y="240" fill="#6b665c" font-size="12" text-anchor="end">+10</text>
+  <text x="190.0" y="240" fill="#6b665c" font-size="12">0</text>
+  <text x="40" y="260" fill="#6b665c" font-size="12" text-anchor="start">too high</text>
+  <text x="340" y="260" fill="#6b665c" font-size="12" text-anchor="end">too low</text>
+  <text x="560.0" y="30" fill="#1c1a17" font-size="14">q = 0.9</text>
+  <text x="560.0" y="50" fill="#6b665c" font-size="12">a miss too low costs 9 times as much</text>
+  <path d="M410 220H710M560.0 220V74" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <path d="M410.0 204.4L560.0 220.0L710.0 80.0" fill="none" stroke="#7a2340" stroke-width="2.2"/>
+  <text x="414.0" y="196.4" fill="#7a2340" font-size="12" text-anchor="start">1</text>
+  <text x="706.0" y="72.0" fill="#7a2340" font-size="12" text-anchor="end">9</text>
+  <text x="410" y="240" fill="#6b665c" font-size="12" text-anchor="start">-10</text>
+  <text x="710" y="240" fill="#6b665c" font-size="12" text-anchor="end">+10</text>
+  <text x="560.0" y="240" fill="#6b665c" font-size="12">0</text>
+  <text x="410" y="260" fill="#6b665c" font-size="12" text-anchor="start">too high</text>
+  <text x="710" y="260" fill="#6b665c" font-size="12" text-anchor="end">too low</text>
+  <text x="370" y="286" fill="#6b665c" font-size="12">miss = actual minus predicted, in passengers; height = loss</text>
+</svg>
