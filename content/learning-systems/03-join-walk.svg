@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="250" viewBox="0 0 740 250" font-family="ui-monospace, Menlo, monospace">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#6b665c" stroke-width="1.6"/></marker></defs>
+  <rect width="740" height="250" fill="#f7f4ec"/>
+  <path d="M120.0 90.0 L700.0 90.0" fill="none" stroke="#8a8478" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M120.0 180.0 L700.0 180.0" fill="none" stroke="#8a8478" stroke-width="1" stroke-linejoin="round"/>
+  <text x="20.0" y="94.0" fill="#1c1a17" font-size="13" text-anchor="start">requests</text>
+  <text x="20.0" y="184.0" fill="#1c1a17" font-size="13" text-anchor="start">changes</text>
+  <rect x="172.0" y="174.0" width="12.0" height="12.0" fill="#6b665c" stroke="none" stroke-width="1.2"/>
+  <text x="178.0" y="208.0" fill="#1c1a17" font-size="13" text-anchor="middle">bronze</text>
+  <text x="178.0" y="226.0" fill="#6b665c" font-size="12" text-anchor="middle">day 10</text>
+  <rect x="433.0" y="174.0" width="12.0" height="12.0" fill="#6b665c" stroke="none" stroke-width="1.2"/>
+  <text x="439.0" y="208.0" fill="#1c1a17" font-size="13" text-anchor="middle">gold</text>
+  <text x="439.0" y="226.0" fill="#6b665c" font-size="12" text-anchor="middle">day 55</text>
+  <rect x="636.0" y="174.0" width="12.0" height="12.0" fill="#6b665c" stroke="none" stroke-width="1.2"/>
+  <text x="642.0" y="208.0" fill="#1c1a17" font-size="13" text-anchor="middle">closed</text>
+  <text x="642.0" y="226.0" fill="#6b665c" font-size="12" text-anchor="middle">day 90</text>
+  <circle cx="149.0" cy="90.0" r="6" fill="#7a2340" stroke="none" stroke-width="1.5"/>
+  <text x="149.0" y="74.0" fill="#6b665c" font-size="12" text-anchor="middle">day 5</text>
+  <circle cx="352.0" cy="90.0" r="6" fill="#7a2340" stroke="none" stroke-width="1.5"/>
+  <text x="352.0" y="74.0" fill="#6b665c" font-size="12" text-anchor="middle">day 40</text>
+  <path d="M349.0 97.0 L185.0 170.0" fill="none" stroke="#6b665c" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#a)"/>
+  <circle cx="526.0" cy="90.0" r="6" fill="#7a2340" stroke="none" stroke-width="1.5"/>
+  <text x="526.0" y="74.0" fill="#6b665c" font-size="12" text-anchor="middle">day 70</text>
+  <path d="M523.0 97.0 L446.0 170.0" fill="none" stroke="#6b665c" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#a)"/>
+  <text x="149.0" y="54.0" fill="#7a2340" font-size="12" text-anchor="middle">nothing yet</text>
+  <text x="352.0" y="54.0" fill="#7a2340" font-size="12" text-anchor="middle">bronze</text>
+  <text x="526.0" y="54.0" fill="#7a2340" font-size="12" text-anchor="middle">gold</text>
+  <text x="410.0" y="28.0" fill="#1c1a17" font-size="13" text-anchor="middle">one buyer: each request takes the last change before it</text>
+</svg>

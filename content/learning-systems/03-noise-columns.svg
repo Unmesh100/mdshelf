@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="230" viewBox="0 0 740 230" font-family="ui-monospace, Menlo, monospace">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#6b665c" stroke-width="1.6"/></marker></defs>
+  <rect width="740" height="230" fill="#f7f4ec"/>
+  <path d="M170.0 40.0 L170.0 170.0" fill="none" stroke="#ddd8ca" stroke-width="1" stroke-linejoin="round"/>
+  <text x="170.0" y="190.0" fill="#6b665c" font-size="12" text-anchor="middle">0.3</text>
+  <path d="M247.1 40.0 L247.1 170.0" fill="none" stroke="#ddd8ca" stroke-width="1" stroke-linejoin="round"/>
+  <text x="247.1" y="190.0" fill="#6b665c" font-size="12" text-anchor="middle">0.4</text>
+  <path d="M324.3 40.0 L324.3 170.0" fill="none" stroke="#8a8478" stroke-width="1.6" stroke-linejoin="round"/>
+  <text x="324.3" y="190.0" fill="#6b665c" font-size="12" text-anchor="middle">0.5</text>
+  <path d="M401.4 40.0 L401.4 170.0" fill="none" stroke="#ddd8ca" stroke-width="1" stroke-linejoin="round"/>
+  <text x="401.4" y="190.0" fill="#6b665c" font-size="12" text-anchor="middle">0.6</text>
+  <path d="M478.6 40.0 L478.6 170.0" fill="none" stroke="#ddd8ca" stroke-width="1" stroke-linejoin="round"/>
+  <text x="478.6" y="190.0" fill="#6b665c" font-size="12" text-anchor="middle">0.7</text>
+  <path d="M555.7 40.0 L555.7 170.0" fill="none" stroke="#ddd8ca" stroke-width="1" stroke-linejoin="round"/>
+  <text x="555.7" y="190.0" fill="#6b665c" font-size="12" text-anchor="middle">0.8</text>
+  <path d="M632.9 40.0 L632.9 170.0" fill="none" stroke="#ddd8ca" stroke-width="1" stroke-linejoin="round"/>
+  <text x="632.9" y="190.0" fill="#6b665c" font-size="12" text-anchor="middle">0.9</text>
+  <path d="M710.0 40.0 L710.0 170.0" fill="none" stroke="#ddd8ca" stroke-width="1" stroke-linejoin="round"/>
+  <text x="710.0" y="190.0" fill="#6b665c" font-size="12" text-anchor="middle">1.0</text>
+  <text x="20.0" y="73.0" fill="#1c1a17" font-size="13" text-anchor="start">chosen once</text>
+  <text x="20.0" y="90.0" fill="#6b665c" font-size="12" text-anchor="start">from all rows</text>
+  <circle cx="630.5" cy="75.0" r="5" fill="#7a2340" stroke="none" stroke-width="1.5"/>
+  <circle cx="638.6" cy="75.0" r="5" fill="#7a2340" stroke="none" stroke-width="1.5"/>
+  <circle cx="634.4" cy="75.0" r="5" fill="#7a2340" stroke="none" stroke-width="1.5"/>
+  <circle cx="614.4" cy="75.0" r="5" fill="#7a2340" stroke="none" stroke-width="1.5"/>
+  <circle cx="614.6" cy="75.0" r="5" fill="#7a2340" stroke="none" stroke-width="1.5"/>
+  <circle cx="628.1" cy="75.0" r="5" fill="#7a2340" stroke="none" stroke-width="1.5"/>
+  <circle cx="625.6" cy="75.0" r="5" fill="#7a2340" stroke="none" stroke-width="1.5"/>
+  <circle cx="629.2" cy="75.0" r="5" fill="#7a2340" stroke="none" stroke-width="1.5"/>
+  <circle cx="625.1" cy="75.0" r="5" fill="#7a2340" stroke="none" stroke-width="1.5"/>
+  <circle cx="619.4" cy="75.0" r="5" fill="#7a2340" stroke="none" stroke-width="1.5"/>
+  <circle cx="647.0" cy="75.0" r="5" fill="#7a2340" stroke="none" stroke-width="1.5"/>
+  <circle cx="617.6" cy="75.0" r="5" fill="#7a2340" stroke="none" stroke-width="1.5"/>
+  <circle cx="644.4" cy="75.0" r="5" fill="#7a2340" stroke="none" stroke-width="1.5"/>
+  <circle cx="627.5" cy="75.0" r="5" fill="#7a2340" stroke="none" stroke-width="1.5"/>
+  <circle cx="649.6" cy="75.0" r="5" fill="#7a2340" stroke="none" stroke-width="1.5"/>
+  <circle cx="630.1" cy="75.0" r="5" fill="#7a2340" stroke="none" stroke-width="1.5"/>
+  <circle cx="613.4" cy="75.0" r="5" fill="#7a2340" stroke="none" stroke-width="1.5"/>
+  <circle cx="618.9" cy="75.0" r="5" fill="#7a2340" stroke="none" stroke-width="1.5"/>
+  <circle cx="640.4" cy="75.0" r="5" fill="#7a2340" stroke="none" stroke-width="1.5"/>
+  <circle cx="611.2" cy="75.0" r="5" fill="#7a2340" stroke="none" stroke-width="1.5"/>
+  <text x="20.0" y="133.0" fill="#1c1a17" font-size="13" text-anchor="start">chosen again</text>
+  <text x="20.0" y="150.0" fill="#6b665c" font-size="12" text-anchor="start">in each round</text>
+  <circle cx="244.4" cy="135.0" r="5" fill="#6b665c" stroke="none" stroke-width="1.5"/>
+  <circle cx="323.2" cy="135.0" r="5" fill="#6b665c" stroke="none" stroke-width="1.5"/>
+  <circle cx="283.6" cy="135.0" r="5" fill="#6b665c" stroke="none" stroke-width="1.5"/>
+  <circle cx="377.2" cy="135.0" r="5" fill="#6b665c" stroke="none" stroke-width="1.5"/>
+  <circle cx="379.1" cy="135.0" r="5" fill="#6b665c" stroke="none" stroke-width="1.5"/>
+  <circle cx="377.9" cy="135.0" r="5" fill="#6b665c" stroke="none" stroke-width="1.5"/>
+  <circle cx="344.6" cy="135.0" r="5" fill="#6b665c" stroke="none" stroke-width="1.5"/>
+  <circle cx="410.0" cy="135.0" r="5" fill="#6b665c" stroke="none" stroke-width="1.5"/>
+  <circle cx="310.6" cy="135.0" r="5" fill="#6b665c" stroke="none" stroke-width="1.5"/>
+  <circle cx="330.3" cy="135.0" r="5" fill="#6b665c" stroke="none" stroke-width="1.5"/>
+  <circle cx="332.2" cy="135.0" r="5" fill="#6b665c" stroke="none" stroke-width="1.5"/>
+  <circle cx="416.6" cy="135.0" r="5" fill="#6b665c" stroke="none" stroke-width="1.5"/>
+  <circle cx="305.2" cy="135.0" r="5" fill="#6b665c" stroke="none" stroke-width="1.5"/>
+  <circle cx="338.2" cy="135.0" r="5" fill="#6b665c" stroke="none" stroke-width="1.5"/>
+  <circle cx="320.0" cy="135.0" r="5" fill="#6b665c" stroke="none" stroke-width="1.5"/>
+  <circle cx="362.0" cy="135.0" r="5" fill="#6b665c" stroke="none" stroke-width="1.5"/>
+  <circle cx="233.4" cy="135.0" r="5" fill="#6b665c" stroke="none" stroke-width="1.5"/>
+  <circle cx="352.4" cy="135.0" r="5" fill="#6b665c" stroke="none" stroke-width="1.5"/>
+  <circle cx="412.6" cy="135.0" r="5" fill="#6b665c" stroke="none" stroke-width="1.5"/>
+  <circle cx="246.3" cy="135.0" r="5" fill="#6b665c" stroke="none" stroke-width="1.5"/>
+  <text x="440.0" y="214.0" fill="#6b665c" font-size="12" text-anchor="middle">cross-validated AUC on columns of pure noise</text>
+</svg>

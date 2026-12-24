@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="310" viewBox="0 0 740 310" font-family="ui-monospace, Menlo, monospace">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#6b665c" stroke-width="1.6"/></marker></defs>
+  <rect width="740" height="310" fill="#f7f4ec"/>
+  <path d="M80.0 250.0 L700.0 250.0" fill="none" stroke="#ddd8ca" stroke-width="1" stroke-linejoin="round"/>
+  <text x="72.0" y="254.0" fill="#6b665c" font-size="12" text-anchor="end">0.71</text>
+  <path d="M80.0 197.5 L700.0 197.5" fill="none" stroke="#ddd8ca" stroke-width="1" stroke-linejoin="round"/>
+  <text x="72.0" y="201.5" fill="#6b665c" font-size="12" text-anchor="end">0.72</text>
+  <path d="M80.0 145.0 L700.0 145.0" fill="none" stroke="#ddd8ca" stroke-width="1" stroke-linejoin="round"/>
+  <text x="72.0" y="149.0" fill="#6b665c" font-size="12" text-anchor="end">0.73</text>
+  <path d="M80.0 92.5 L700.0 92.5" fill="none" stroke="#ddd8ca" stroke-width="1" stroke-linejoin="round"/>
+  <text x="72.0" y="96.5" fill="#6b665c" font-size="12" text-anchor="end">0.74</text>
+  <path d="M80.0 40.0 L700.0 40.0" fill="none" stroke="#ddd8ca" stroke-width="1" stroke-linejoin="round"/>
+  <text x="72.0" y="44.0" fill="#6b665c" font-size="12" text-anchor="end">0.75</text>
+  <text x="80.0" y="270.0" fill="#6b665c" font-size="12" text-anchor="middle">0</text>
+  <text x="131.7" y="270.0" fill="#6b665c" font-size="12" text-anchor="middle">2</text>
+  <text x="183.3" y="270.0" fill="#6b665c" font-size="12" text-anchor="middle">4</text>
+  <text x="235.0" y="270.0" fill="#6b665c" font-size="12" text-anchor="middle">6</text>
+  <text x="390.0" y="270.0" fill="#6b665c" font-size="12" text-anchor="middle">12</text>
+  <text x="545.0" y="270.0" fill="#6b665c" font-size="12" text-anchor="middle">18</text>
+  <text x="700.0" y="270.0" fill="#6b665c" font-size="12" text-anchor="middle">24</text>
+  <path d="M80.0 213.2 L700.0 213.2" fill="none" stroke="#1c1a17" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="5 4"/>
+  <text x="690.0" y="231.2" fill="#1c1a17" font-size="12" text-anchor="end">without the feature</text>
+  <path d="M80.0 81.0 L105.8 102.0 L131.7 137.1 L157.5 153.9 L183.3 171.2 L235.0 191.7 L312.5 214.3 L390.0 213.8 L545.0 213.2 L700.0 213.2" fill="none" stroke="#7a2340" stroke-width="2.4" stroke-linejoin="round"/>
+  <circle cx="80.0" cy="81.0" r="4" fill="#7a2340" stroke="none" stroke-width="1.5"/>
+  <circle cx="105.8" cy="102.0" r="4" fill="#7a2340" stroke="none" stroke-width="1.5"/>
+  <circle cx="131.7" cy="137.1" r="4" fill="#7a2340" stroke="none" stroke-width="1.5"/>
+  <circle cx="157.5" cy="153.9" r="4" fill="#7a2340" stroke="none" stroke-width="1.5"/>
+  <circle cx="183.3" cy="171.2" r="4" fill="#7a2340" stroke="none" stroke-width="1.5"/>
+  <circle cx="235.0" cy="191.7" r="4" fill="#7a2340" stroke="none" stroke-width="1.5"/>
+  <circle cx="312.5" cy="214.3" r="4" fill="#7a2340" stroke="none" stroke-width="1.5"/>
+  <circle cx="390.0" cy="213.8" r="4" fill="#7a2340" stroke="none" stroke-width="1.5"/>
+  <circle cx="545.0" cy="213.2" r="4" fill="#7a2340" stroke="none" stroke-width="1.5"/>
+  <circle cx="700.0" cy="213.2" r="4" fill="#7a2340" stroke="none" stroke-width="1.5"/>
+  <text x="390.0" y="294.0" fill="#6b665c" font-size="12" text-anchor="middle">age of the count when it is used, hours</text>
+  <text x="80.0" y="24.0" fill="#6b665c" font-size="12" text-anchor="start">AUC on the last 90 days</text>
+</svg>

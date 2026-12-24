@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="330" viewBox="0 0 740 330" font-family="ui-monospace, Menlo, monospace">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#6b665c" stroke-width="1.6"/></marker></defs>
+  <rect width="740" height="330" fill="#f7f4ec"/>
+  <text x="440.0" y="24.0" fill="#1c1a17" font-size="13" text-anchor="middle">as believed on the morning of</text>
+  <text x="215.0" y="56.0" fill="#6b665c" font-size="13" text-anchor="middle">Tue</text>
+  <text x="305.0" y="56.0" fill="#6b665c" font-size="13" text-anchor="middle">Wed</text>
+  <text x="395.0" y="56.0" fill="#6b665c" font-size="13" text-anchor="middle">Thu</text>
+  <text x="485.0" y="56.0" fill="#6b665c" font-size="13" text-anchor="middle">Fri</text>
+  <text x="575.0" y="56.0" fill="#6b665c" font-size="13" text-anchor="middle">Sat</text>
+  <text x="665.0" y="56.0" fill="#6b665c" font-size="13" text-anchor="middle">Sun</text>
+  <rect x="440.0" y="64.0" width="90.0" height="196.0" fill="#f1e1e6" stroke="#7a2340" stroke-width="1.4"/>
+  <text x="150.0" y="99.0" fill="#1c1a17" font-size="13" text-anchor="end">Monday</text>
+  <text x="215.0" y="99.0" fill="#7a2340" font-size="15" text-anchor="middle">40</text>
+  <path d="M200.0 105.0 L230.0 105.0" fill="none" stroke="#7a2340" stroke-width="1.6" stroke-linejoin="round"/>
+  <text x="305.0" y="99.0" fill="#6b665c" font-size="13" text-anchor="middle">40</text>
+  <text x="395.0" y="99.0" fill="#6b665c" font-size="13" text-anchor="middle">40</text>
+  <text x="485.0" y="99.0" fill="#7a2340" font-size="15" text-anchor="middle">46</text>
+  <path d="M470.0 105.0 L500.0 105.0" fill="none" stroke="#7a2340" stroke-width="1.6" stroke-linejoin="round"/>
+  <text x="575.0" y="99.0" fill="#6b665c" font-size="13" text-anchor="middle">46</text>
+  <text x="665.0" y="99.0" fill="#6b665c" font-size="13" text-anchor="middle">46</text>
+  <path d="M170.0 116.0 L710.0 116.0" fill="none" stroke="#ddd8ca" stroke-width="1" stroke-linejoin="round"/>
+  <text x="150.0" y="145.0" fill="#1c1a17" font-size="13" text-anchor="end">Tuesday</text>
+  <text x="215.0" y="145.0" fill="#8a8478" font-size="14" text-anchor="middle">.</text>
+  <text x="305.0" y="145.0" fill="#7a2340" font-size="15" text-anchor="middle">55</text>
+  <path d="M290.0 151.0 L320.0 151.0" fill="none" stroke="#7a2340" stroke-width="1.6" stroke-linejoin="round"/>
+  <text x="395.0" y="145.0" fill="#6b665c" font-size="13" text-anchor="middle">55</text>
+  <text x="485.0" y="145.0" fill="#6b665c" font-size="13" text-anchor="middle">55</text>
+  <text x="575.0" y="145.0" fill="#7a2340" font-size="15" text-anchor="middle">52</text>
+  <path d="M560.0 151.0 L590.0 151.0" fill="none" stroke="#7a2340" stroke-width="1.6" stroke-linejoin="round"/>
+  <text x="665.0" y="145.0" fill="#6b665c" font-size="13" text-anchor="middle">52</text>
+  <path d="M170.0 162.0 L710.0 162.0" fill="none" stroke="#ddd8ca" stroke-width="1" stroke-linejoin="round"/>
+  <text x="150.0" y="191.0" fill="#1c1a17" font-size="13" text-anchor="end">Wednesday</text>
+  <text x="215.0" y="191.0" fill="#8a8478" font-size="14" text-anchor="middle">.</text>
+  <text x="305.0" y="191.0" fill="#8a8478" font-size="14" text-anchor="middle">.</text>
+  <text x="395.0" y="191.0" fill="#7a2340" font-size="15" text-anchor="middle">31</text>
+  <path d="M380.0 197.0 L410.0 197.0" fill="none" stroke="#7a2340" stroke-width="1.6" stroke-linejoin="round"/>
+  <text x="485.0" y="191.0" fill="#6b665c" font-size="13" text-anchor="middle">31</text>
+  <text x="575.0" y="191.0" fill="#6b665c" font-size="13" text-anchor="middle">31</text>
+  <text x="665.0" y="191.0" fill="#6b665c" font-size="13" text-anchor="middle">31</text>
+  <path d="M170.0 208.0 L710.0 208.0" fill="none" stroke="#ddd8ca" stroke-width="1" stroke-linejoin="round"/>
+  <text x="150.0" y="237.0" fill="#1c1a17" font-size="13" text-anchor="end">Thursday</text>
+  <text x="215.0" y="237.0" fill="#8a8478" font-size="14" text-anchor="middle">.</text>
+  <text x="305.0" y="237.0" fill="#8a8478" font-size="14" text-anchor="middle">.</text>
+  <text x="395.0" y="237.0" fill="#8a8478" font-size="14" text-anchor="middle">.</text>
+  <text x="485.0" y="237.0" fill="#7a2340" font-size="15" text-anchor="middle">38</text>
+  <path d="M470.0 243.0 L500.0 243.0" fill="none" stroke="#7a2340" stroke-width="1.6" stroke-linejoin="round"/>
+  <text x="575.0" y="237.0" fill="#6b665c" font-size="13" text-anchor="middle">38</text>
+  <text x="665.0" y="237.0" fill="#6b665c" font-size="13" text-anchor="middle">38</text>
+  <path d="M170.0 254.0 L710.0 254.0" fill="none" stroke="#ddd8ca" stroke-width="1" stroke-linejoin="round"/>
+  <text x="150.0" y="46.0" fill="#1c1a17" font-size="13" text-anchor="end">sales on</text>
+  <text x="170.0" y="290.0" fill="#6b665c" font-size="12" text-anchor="start">underlined: a figure arriving or being corrected</text>
+  <text x="170.0" y="310.0" fill="#7a2340" font-size="12" text-anchor="start">shaded: what a prediction on Friday morning may use</text>
+</svg>

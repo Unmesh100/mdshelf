@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="300" viewBox="0 0 740 300" font-family="ui-monospace, Menlo, monospace">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#6b665c" stroke-width="1.6"/></marker></defs>
+  <rect width="740" height="300" fill="#f7f4ec"/>
+  <path d="M337.3 40.0 L337.3 245.0" fill="none" stroke="#ddd8ca" stroke-width="1" stroke-linejoin="round"/>
+  <text x="337.3" y="264.0" fill="#6b665c" font-size="12" text-anchor="middle">0.68</text>
+  <path d="M411.8 40.0 L411.8 245.0" fill="none" stroke="#ddd8ca" stroke-width="1" stroke-linejoin="round"/>
+  <text x="411.8" y="264.0" fill="#6b665c" font-size="12" text-anchor="middle">0.72</text>
+  <path d="M486.4 40.0 L486.4 245.0" fill="none" stroke="#ddd8ca" stroke-width="1" stroke-linejoin="round"/>
+  <text x="486.4" y="264.0" fill="#6b665c" font-size="12" text-anchor="middle">0.76</text>
+  <path d="M560.9 40.0 L560.9 245.0" fill="none" stroke="#ddd8ca" stroke-width="1" stroke-linejoin="round"/>
+  <text x="560.9" y="264.0" fill="#6b665c" font-size="12" text-anchor="middle">0.80</text>
+  <path d="M635.5 40.0 L635.5 245.0" fill="none" stroke="#ddd8ca" stroke-width="1" stroke-linejoin="round"/>
+  <text x="635.5" y="264.0" fill="#6b665c" font-size="12" text-anchor="middle">0.84</text>
+  <text x="505.0" y="286.0" fill="#6b665c" font-size="12" text-anchor="middle">AUC of the model on the last 90 days</text>
+  <text x="20.0" y="66.0" fill="#1c1a17" font-size="13" text-anchor="start">Today's totals</text>
+  <path d="M365.6 62.0 L643.4 62.0" fill="none" stroke="#7a2340" stroke-width="1.6" stroke-linejoin="round"/>
+  <circle cx="650.4" cy="62.0" r="6" fill="#f7f4ec" stroke="#7a2340" stroke-width="1.5"/>
+  <circle cx="359.6" cy="62.0" r="6" fill="#7a2340" stroke="none" stroke-width="1.5"/>
+  <text x="20.0" y="107.0" fill="#1c1a17" font-size="13" text-anchor="start">Today's totals, less this order</text>
+  <path d="M402.9 103.0 L432.8 103.0" fill="none" stroke="#7a2340" stroke-width="1.6" stroke-linejoin="round"/>
+  <circle cx="439.8" cy="103.0" r="6" fill="#f7f4ec" stroke="#7a2340" stroke-width="1.5"/>
+  <circle cx="396.9" cy="103.0" r="6" fill="#7a2340" stroke="none" stroke-width="1.5"/>
+  <text x="20.0" y="148.0" fill="#1c1a17" font-size="13" text-anchor="start">Earlier orders, how they ended</text>
+  <path d="M406.6 144.0 L416.0 144.0" fill="none" stroke="#7a2340" stroke-width="1.6" stroke-linejoin="round"/>
+  <circle cx="423.0" cy="144.0" r="6" fill="#f7f4ec" stroke="#7a2340" stroke-width="1.5"/>
+  <circle cx="400.6" cy="144.0" r="6" fill="#7a2340" stroke="none" stroke-width="1.5"/>
+  <text x="20.0" y="189.0" fill="#1c1a17" font-size="13" text-anchor="start">Earlier orders, returns so far</text>
+  <circle cx="400.6" cy="185.0" r="6" fill="#7a2340" stroke="none" stroke-width="1.5"/>
+  <text x="20.0" y="230.0" fill="#1c1a17" font-size="13" text-anchor="start">Settled orders only</text>
+  <circle cx="404.4" cy="226.0" r="6" fill="#7a2340" stroke="none" stroke-width="1.5"/>
+  <text x="650.4" y="42.0" fill="#7a2340" font-size="12" text-anchor="middle">in testing</text>
+  <text x="349.6" y="42.0" fill="#7a2340" font-size="12" text-anchor="end">live</text>
+</svg>

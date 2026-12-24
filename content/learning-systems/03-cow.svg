@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="390" viewBox="0 0 740 390" font-family="ui-monospace, Menlo, monospace">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#6b665c" stroke-width="1.6"/></marker></defs>
+  <rect width="740" height="390" fill="#f7f4ec"/>
+  <path d="M70.0 185.0 L700.0 185.0" fill="none" stroke="#ddd8ca" stroke-width="1" stroke-linejoin="round"/>
+  <text x="62.0" y="189.0" fill="#6b665c" font-size="12" text-anchor="end">4</text>
+  <path d="M70.0 133.1 L700.0 133.1" fill="none" stroke="#ddd8ca" stroke-width="1" stroke-linejoin="round"/>
+  <text x="62.0" y="137.1" fill="#6b665c" font-size="12" text-anchor="end">5</text>
+  <path d="M70.0 81.2 L700.0 81.2" fill="none" stroke="#ddd8ca" stroke-width="1" stroke-linejoin="round"/>
+  <text x="62.0" y="85.2" fill="#6b665c" font-size="12" text-anchor="end">6</text>
+  <text x="70.0" y="20.0" fill="#1c1a17" font-size="13" text-anchor="start">conductivity as read, mS/cm</text>
+  <rect x="460.9" y="50.0" width="30.6" height="135.0" fill="#f1e1e6" stroke="none" stroke-width="1.2"/>
+  <path d="M70.0 175.2 L86.6 164.2 L103.2 161.0 L119.7 185.3 L136.3 155.7 L152.9 158.9 L169.5 193.5 L186.1 169.3 L202.6 180.2 L219.2 162.7 L235.8 152.9 L252.4 147.7 L268.9 160.8 L285.5 145.3 L302.1 138.7 L318.7 135.4 L335.3 131.3 L351.8 137.5 L368.4 137.9 L385.0 140.3 L401.6 139.2 L418.2 133.2 L434.7 158.9 L451.3 134.2 L467.9 113.9 L484.5 102.9 L501.1 89.3 L517.6 89.1 L534.2 95.6 L550.8 105.5 L567.4 137.5 L583.9 137.5 L600.5 112.3 L617.1 116.4 L633.7 121.5 L650.3 130.7 L666.8 162.0 L683.4 172.8 L700.0 199.1" fill="none" stroke="#7a2340" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M70.0 143.8 L86.6 139.3 L103.2 142.6 L119.7 166.8 L136.3 141.7 L152.9 144.6 L169.5 147.1 L186.1 135.5 L202.6 141.7 L219.2 153.5 L235.8 143.5 L252.4 135.7 L268.9 145.2 L285.5 132.5 L302.1 126.9 L318.7 140.7 L335.3 119.3 L351.8 121.0 L368.4 136.6 L385.0 132.6 L401.6 130.8 L418.2 120.4 L434.7 140.7 L451.3 126.1 L467.9 119.7 L484.5 116.8 L501.1 114.6 L517.6 106.1 L534.2 108.5 L550.8 114.9 L567.4 128.6 L583.9 117.9 L600.5 112.8 L617.1 115.9 L633.7 122.1 L650.3 115.2 L666.8 147.1 L683.4 141.7 L700.0 165.0" fill="none" stroke="#6b665c" stroke-width="1.4" stroke-linejoin="round" stroke-dasharray="5 4"/>
+  <path d="M501.1 46.0 L501.1 185.0" fill="none" stroke="#1c1a17" stroke-width="1.4" stroke-linejoin="round"/>
+  <path d="M70.0 350.0 L700.0 350.0" fill="none" stroke="#ddd8ca" stroke-width="1" stroke-linejoin="round"/>
+  <text x="62.0" y="354.0" fill="#6b665c" font-size="12" text-anchor="end">-1</text>
+  <path d="M70.0 305.8 L700.0 305.8" fill="none" stroke="#ddd8ca" stroke-width="1" stroke-linejoin="round"/>
+  <text x="62.0" y="309.8" fill="#6b665c" font-size="12" text-anchor="end">0</text>
+  <path d="M70.0 261.5 L700.0 261.5" fill="none" stroke="#ddd8ca" stroke-width="1" stroke-linejoin="round"/>
+  <text x="62.0" y="265.5" fill="#6b665c" font-size="12" text-anchor="end">1</text>
+  <text x="70.0" y="221.0" fill="#1c1a17" font-size="13" text-anchor="start">against her own past 10 days, less the herd</text>
+  <rect x="460.9" y="235.0" width="30.6" height="115.0" fill="#f1e1e6" stroke="none" stroke-width="1.2"/>
+  <path d="M70.0 316.8 L86.6 309.4 L103.2 301.9 L119.7 303.9 L136.3 301.2 L152.9 302.2 L169.5 329.6 L186.1 317.7 L202.6 320.1 L219.2 295.2 L235.8 295.3 L252.4 300.3 L268.9 305.1 L285.5 304.0 L302.1 303.8 L318.7 289.7 L335.3 305.4 L351.8 309.6 L368.4 296.6 L385.0 302.2 L401.6 302.8 L418.2 306.5 L434.7 311.2 L451.3 302.5 L467.9 292.2 L484.5 286.8 L501.1 277.2 L517.6 284.6 L534.2 291.0 L550.8 297.0 L567.4 319.8 L583.9 328.9 L600.5 311.8 L617.1 312.7 L633.7 311.7 L650.3 323.3 L666.8 318.9 L683.4 332.3 L700.0 330.8" fill="none" stroke="#7a2340" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M501.1 231.0 L501.1 350.0" fill="none" stroke="#1c1a17" stroke-width="1.4" stroke-linejoin="round"/>
+  <text x="507.1" y="48.0" fill="#1c1a17" font-size="12" text-anchor="start">treated</text>
+  <text x="700.0" y="20.0" fill="#6b665c" font-size="12" text-anchor="end">dashed: middle cow of the herd</text>
+  <text x="385.0" y="376.0" fill="#6b665c" font-size="12" text-anchor="middle">days; the shaded two are when an alarm would help</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="330" viewBox="0 0 740 330" font-family="ui-monospace, Menlo, monospace">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#6b665c" stroke-width="1.6"/></marker></defs>
+  <rect width="740" height="330" fill="#f7f4ec"/>
+  <path d="M80.0 247.1 L700.0 247.1" fill="none" stroke="#ddd8ca" stroke-width="1" stroke-linejoin="round"/>
+  <text x="72.0" y="251.1" fill="#6b665c" font-size="12" text-anchor="end">0.37</text>
+  <path d="M80.0 181.4 L700.0 181.4" fill="none" stroke="#ddd8ca" stroke-width="1" stroke-linejoin="round"/>
+  <text x="72.0" y="185.4" fill="#6b665c" font-size="12" text-anchor="end">0.38</text>
+  <path d="M80.0 115.7 L700.0 115.7" fill="none" stroke="#ddd8ca" stroke-width="1" stroke-linejoin="round"/>
+  <text x="72.0" y="119.7" fill="#6b665c" font-size="12" text-anchor="end">0.39</text>
+  <path d="M80.0 50.0 L700.0 50.0" fill="none" stroke="#ddd8ca" stroke-width="1" stroke-linejoin="round"/>
+  <text x="72.0" y="54.0" fill="#6b665c" font-size="12" text-anchor="end">0.40</text>
+  <text x="136.5" y="298.0" fill="#6b665c" font-size="12" text-anchor="middle">1</text>
+  <text x="226.2" y="298.0" fill="#6b665c" font-size="12" text-anchor="middle">3</text>
+  <text x="324.4" y="298.0" fill="#6b665c" font-size="12" text-anchor="middle">10</text>
+  <text x="414.0" y="298.0" fill="#6b665c" font-size="12" text-anchor="middle">30</text>
+  <text x="512.2" y="298.0" fill="#6b665c" font-size="12" text-anchor="middle">100</text>
+  <text x="601.8" y="298.0" fill="#6b665c" font-size="12" text-anchor="middle">300</text>
+  <text x="700.0" y="298.0" fill="#6b665c" font-size="12" text-anchor="middle">1000</text>
+  <path d="M80.0 126.2 L136.5 156.5 L193.1 183.4 L226.2 197.9 L267.8 212.3 L295.3 220.2 L324.4 226.1 L351.8 230.1 L380.9 232.0 L414.0 231.4 L455.6 225.5 L512.2 212.3 L568.7 193.9 L643.5 168.9 L700.0 152.5" fill="none" stroke="#7a2340" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M389.4 226.0 L389.4 248.0" fill="none" stroke="#7a2340" stroke-width="1.4" stroke-linejoin="round" stroke-dasharray="3 3"/>
+  <text x="389.4" y="262.0" fill="#7a2340" font-size="12" text-anchor="middle">shops: 22 suggested</text>
+  <path d="M193.1 39.5 L226.2 96.0 L267.8 146.6 L295.3 167.6 L324.4 180.1 L351.8 184.7 L380.9 183.4 L414.0 177.5 L455.6 165.7 L512.2 149.2 L568.7 137.4 L643.5 127.5 L700.0 124.3" fill="none" stroke="#6b665c" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M348.2 146.7 L348.2 186.7" fill="none" stroke="#6b665c" stroke-width="1.4" stroke-linejoin="round" stroke-dasharray="3 3"/>
+  <text x="348.2" y="140.7" fill="#6b665c" font-size="12" text-anchor="middle">buyers: 13 suggested</text>
+  <path d="M80.0 119.7 L700.0 119.7" fill="none" stroke="#1c1a17" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="5 4"/>
+  <text x="420.0" y="112.7" fill="#1c1a17" font-size="12" text-anchor="middle">everyone gets the overall rate</text>
+  <text x="390.0" y="320.0" fill="#6b665c" font-size="12" text-anchor="middle">steadying weight (logarithmic scale)</text>
+  <text x="80.0" y="28.0" fill="#6b665c" font-size="12" text-anchor="start">log loss on later orders</text>
+</svg>

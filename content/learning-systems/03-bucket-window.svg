@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="300" viewBox="0 0 740 300" font-family="ui-monospace, Menlo, monospace">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#6b665c" stroke-width="1.6"/></marker></defs>
+  <rect width="740" height="300" fill="#f7f4ec"/>
+  <text x="350.0" y="26.0" fill="#1c1a17" font-size="13" text-anchor="middle">which days count towards "the past 7 days"</text>
+  <path d="M110.0 44.0 L110.0 262.0" fill="none" stroke="#ddd8ca" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M170.0 44.0 L170.0 262.0" fill="none" stroke="#ddd8ca" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M230.0 44.0 L230.0 262.0" fill="none" stroke="#ddd8ca" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M290.0 44.0 L290.0 262.0" fill="none" stroke="#ddd8ca" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M350.0 44.0 L350.0 262.0" fill="none" stroke="#ddd8ca" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M410.0 44.0 L410.0 262.0" fill="none" stroke="#ddd8ca" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M470.0 44.0 L470.0 262.0" fill="none" stroke="#ddd8ca" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M530.0 44.0 L530.0 262.0" fill="none" stroke="#ddd8ca" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M590.0 44.0 L590.0 262.0" fill="none" stroke="#ddd8ca" stroke-width="1" stroke-linejoin="round"/>
+  <text x="140.0" y="282.0" fill="#6b665c" font-size="12" text-anchor="middle">Mon</text>
+  <text x="200.0" y="282.0" fill="#6b665c" font-size="12" text-anchor="middle">Tue</text>
+  <text x="260.0" y="282.0" fill="#6b665c" font-size="12" text-anchor="middle">Wed</text>
+  <text x="320.0" y="282.0" fill="#6b665c" font-size="12" text-anchor="middle">Thu</text>
+  <text x="380.0" y="282.0" fill="#6b665c" font-size="12" text-anchor="middle">Fri</text>
+  <text x="440.0" y="282.0" fill="#6b665c" font-size="12" text-anchor="middle">Sat</text>
+  <text x="500.0" y="282.0" fill="#6b665c" font-size="12" text-anchor="middle">Sun</text>
+  <text x="560.0" y="282.0" fill="#6b665c" font-size="12" text-anchor="middle">Mon</text>
+  <text x="20.0" y="88.0" fill="#1c1a17" font-size="13" text-anchor="start">00:05</text>
+  <rect x="110.2" y="66.0" width="420.0" height="16.0" fill="#7a2340" stroke="none" stroke-width="1.2" fill-opacity="0.85"/>
+  <rect x="110.0" y="86.0" width="420.2" height="16.0" fill="#f1e1e6" stroke="#7a2340" stroke-width="1.2"/>
+  <path d="M530.2 60.0 L530.2 108.0" fill="none" stroke="#1c1a17" stroke-width="1.6" stroke-linejoin="round"/>
+  <text x="20.0" y="154.0" fill="#1c1a17" font-size="13" text-anchor="start">12:00</text>
+  <rect x="140.0" y="132.0" width="420.0" height="16.0" fill="#7a2340" stroke="none" stroke-width="1.2" fill-opacity="0.85"/>
+  <rect x="110.0" y="152.0" width="450.0" height="16.0" fill="#f1e1e6" stroke="#7a2340" stroke-width="1.2"/>
+  <path d="M560.0 126.0 L560.0 174.0" fill="none" stroke="#1c1a17" stroke-width="1.6" stroke-linejoin="round"/>
+  <text x="20.0" y="220.0" fill="#1c1a17" font-size="13" text-anchor="start">22:00</text>
+  <rect x="165.0" y="198.0" width="420.0" height="16.0" fill="#7a2340" stroke="none" stroke-width="1.2" fill-opacity="0.85"/>
+  <rect x="110.0" y="218.0" width="475.0" height="16.0" fill="#f1e1e6" stroke="#7a2340" stroke-width="1.2"/>
+  <path d="M585.0 192.0 L585.0 240.0" fill="none" stroke="#1c1a17" stroke-width="1.6" stroke-linejoin="round"/>
+  <text x="606.0" y="78.0" fill="#7a2340" font-size="12" text-anchor="start">by the minute</text>
+  <text x="606.0" y="98.0" fill="#7a2340" font-size="12" text-anchor="start">by day bucket</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="300" viewBox="0 0 740 300" font-family="ui-monospace, Menlo, monospace">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#6b665c" stroke-width="1.6"/></marker></defs>
+  <rect width="740" height="300" fill="#f7f4ec"/>
+  <path d="M70.0 240.0 L710.0 240.0" fill="none" stroke="#ddd8ca" stroke-width="1" stroke-linejoin="round"/>
+  <text x="62.0" y="244.0" fill="#6b665c" font-size="12" text-anchor="end">0%</text>
+  <path d="M70.0 192.5 L710.0 192.5" fill="none" stroke="#ddd8ca" stroke-width="1" stroke-linejoin="round"/>
+  <text x="62.0" y="196.5" fill="#6b665c" font-size="12" text-anchor="end">25%</text>
+  <path d="M70.0 145.0 L710.0 145.0" fill="none" stroke="#ddd8ca" stroke-width="1" stroke-linejoin="round"/>
+  <text x="62.0" y="149.0" fill="#6b665c" font-size="12" text-anchor="end">50%</text>
+  <path d="M70.0 97.5 L710.0 97.5" fill="none" stroke="#ddd8ca" stroke-width="1" stroke-linejoin="round"/>
+  <text x="62.0" y="101.5" fill="#6b665c" font-size="12" text-anchor="end">75%</text>
+  <path d="M70.0 50.0 L710.0 50.0" fill="none" stroke="#ddd8ca" stroke-width="1" stroke-linejoin="round"/>
+  <text x="62.0" y="54.0" fill="#6b665c" font-size="12" text-anchor="end">100%</text>
+  <path d="M70.0 118.6 L105.6 118.6 L105.6 172.4 L141.1 172.4 L141.1 199.0 L176.7 199.0 L176.7 208.5 L212.2 208.5 L212.2 217.4 L247.8 217.4 L247.8 224.0 L283.3 224.0 L283.3 225.9 L318.9 225.9 L318.9 226.5 L354.4 226.5 L354.4 231.4 L390.0 231.4 L390.0 232.4 L425.6 232.4 L425.6 233.0 L461.1 233.0 L461.1 233.3 L496.7 233.3 L496.7 234.7 L532.2 234.7 L532.2 235.2 L567.8 235.2 L567.8 235.8 L603.3 235.8 L603.3 235.8 L638.9 235.8 L638.9 235.8 L674.4 235.8 L674.4 236.6 L710.0 236.6" fill="none" stroke="#6b665c" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="6 4"/>
+  <path d="M70.0 50.0 L105.6 50.0 L105.6 50.0 L141.1 50.0 L141.1 50.0 L176.7 50.0 L176.7 50.0 L212.2 50.0 L212.2 50.0 L247.8 50.0 L247.8 50.0 L283.3 50.0 L283.3 50.0 L318.9 50.0 L318.9 50.0 L354.4 50.0 L354.4 50.0 L390.0 50.0 L390.0 50.0 L425.6 50.0 L425.6 50.0 L461.1 50.0 L461.1 233.3 L496.7 233.3 L496.7 234.7 L532.2 234.7 L532.2 235.2 L567.8 235.2 L567.8 235.8 L603.3 235.8 L603.3 235.8 L638.9 235.8 L638.9 235.8 L674.4 235.8 L674.4 236.6 L710.0 236.6" fill="none" stroke="#7a2340" stroke-width="2.4" stroke-linejoin="round"/>
+  <text x="87.8" y="260.0" fill="#6b665c" font-size="12" text-anchor="middle">1</text>
+  <text x="265.6" y="260.0" fill="#6b665c" font-size="12" text-anchor="middle">6</text>
+  <text x="478.9" y="260.0" fill="#6b665c" font-size="12" text-anchor="middle">12</text>
+  <text x="692.2" y="260.0" fill="#6b665c" font-size="12" text-anchor="middle">18</text>
+  <text x="390.0" y="284.0" fill="#6b665c" font-size="12" text-anchor="middle">month of the order</text>
+  <text x="70.0" y="28.0" fill="#6b665c" font-size="12" text-anchor="start">orders whose buyer seems to have no earlier order</text>
+  <text x="116.2" y="70.0" fill="#7a2340" font-size="12" text-anchor="start">after the move, by recorded time</text>
+  <text x="190.9" y="179.2" fill="#6b665c" font-size="12" text-anchor="start">what was known at the time</text>
+</svg>
