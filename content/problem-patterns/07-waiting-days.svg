@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="376" viewBox="0 0 760 376" font-family="ui-monospace, Menlo, monospace" font-size="15" text-anchor="middle">
+  <rect width="760" height="376" fill="#f7f4ec"/>
+  <text x="30" y="222" fill="#6b665c" font-size="13" text-anchor="start">day</text>
+  <text x="30" y="242" fill="#6b665c" font-size="13" text-anchor="start">wait</text>
+  <path d="M80 196H730" stroke="#8a8478" stroke-width="1.2"/>
+  <rect x="88" y="76" width="44" height="120" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="110" y="68" fill="#1c1a17" font-size="14">12</text>
+  <text x="110" y="222" fill="#6b665c" font-size="13">0</text>
+  <text x="110" y="242" fill="#2a43c4" font-size="13">4</text>
+  <rect x="168" y="46" width="44" height="150" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="190" y="38" fill="#1c1a17" font-size="14">15</text>
+  <text x="190" y="222" fill="#6b665c" font-size="13">1</text>
+  <text x="190" y="242" fill="#2a43c4" font-size="13">1</text>
+  <rect x="248" y="56" width="44" height="140" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="270" y="48" fill="#1c1a17" font-size="14">14</text>
+  <text x="270" y="222" fill="#6b665c" font-size="13">2</text>
+  <text x="270" y="242" fill="#2a43c4" font-size="13">2</text>
+  <rect x="328" y="56" width="44" height="140" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="350" y="48" fill="#1c1a17" font-size="14">14</text>
+  <text x="350" y="222" fill="#6b665c" font-size="13">3</text>
+  <text x="350" y="242" fill="#2a43c4" font-size="13">1</text>
+  <rect x="408" y="96" width="44" height="100" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="430" y="88" fill="#1c1a17" font-size="14">10</text>
+  <text x="430" y="222" fill="#6b665c" font-size="13">4</text>
+  <text x="430" y="242" fill="#2a43c4" font-size="13">2</text>
+  <rect x="488" y="66" width="44" height="130" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="510" y="58" fill="#1c1a17" font-size="14">13</text>
+  <text x="510" y="222" fill="#6b665c" font-size="13">5</text>
+  <text x="510" y="242" fill="#2a43c4" font-size="13">1</text>
+  <rect x="568" y="106" width="44" height="90" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="590" y="98" fill="#1c1a17" font-size="14">9</text>
+  <text x="590" y="222" fill="#6b665c" font-size="13">6</text>
+  <text x="590" y="242" fill="#8a8478" font-size="13">never</text>
+  <rect x="648" y="86" width="44" height="110" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="670" y="78" fill="#1c1a17" font-size="14">11</text>
+  <text x="670" y="222" fill="#6b665c" font-size="13">7</text>
+  <text x="670" y="242" fill="#8a8478" font-size="13">never</text>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#2a43c4" stroke-width="1.6"/></marker></defs>
+  <path d="M117 256Q270.0 448 423 256" fill="none" stroke="#2a43c4" stroke-width="1.6" marker-end="url(#a)"/>
+  <path d="M197 256Q230.0 328 263 256" fill="none" stroke="#2a43c4" stroke-width="1.6" marker-end="url(#a)"/>
+  <path d="M277 256Q350.0 368 423 256" fill="none" stroke="#2a43c4" stroke-width="1.6" marker-end="url(#a)"/>
+  <path d="M357 256Q390.0 328 423 256" fill="none" stroke="#2a43c4" stroke-width="1.6" marker-end="url(#a)"/>
+  <path d="M437 256Q510.0 368 583 256" fill="none" stroke="#2a43c4" stroke-width="1.6" marker-end="url(#a)"/>
+  <path d="M517 256Q550.0 328 583 256" fill="none" stroke="#2a43c4" stroke-width="1.6" marker-end="url(#a)"/>
+  <text x="630" y="296" fill="#6b665c" font-size="13" text-anchor="start">arcs nest;</text>
+  <text x="630" y="314" fill="#6b665c" font-size="13" text-anchor="start">they never cross</text>
+</svg>

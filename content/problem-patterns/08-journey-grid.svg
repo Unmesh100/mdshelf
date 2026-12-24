@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="270" viewBox="0 0 760 270" font-family="ui-monospace, Menlo, monospace" font-size="15" text-anchor="middle">
+  <rect width="760" height="270" fill="#f7f4ec"/>
+  <text x="385.0" y="30" fill="#6b665c" font-size="13">return fare</text>
+  <text x="110" y="165.0" fill="#6b665c" font-size="13">outbound</text>
+  <text x="275" y="58" fill="#1c1a17" font-size="14">1800</text>
+  <text x="385" y="58" fill="#1c1a17" font-size="14">1950</text>
+  <text x="495" y="58" fill="#1c1a17" font-size="14">2600</text>
+  <text x="204" y="105" fill="#1c1a17" font-size="14" text-anchor="end">2150</text>
+  <rect x="220" y="70" width="110" height="60" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="232" y="88" fill="#2a43c4" font-size="12" text-anchor="start">1</text>
+  <text x="275" y="108" fill="#1c1a17" font-size="16">3950</text>
+  <rect x="330" y="70" width="110" height="60" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="342" y="88" fill="#2a43c4" font-size="12" text-anchor="start">2</text>
+  <text x="385" y="108" fill="#1c1a17" font-size="16">4100</text>
+  <rect x="440" y="70" width="110" height="60" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="495" y="108" fill="#8a8478" font-size="16">4750</text>
+  <text x="204" y="165" fill="#1c1a17" font-size="14" text-anchor="end">2400</text>
+  <rect x="220" y="130" width="110" height="60" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="232" y="148" fill="#2a43c4" font-size="12" text-anchor="start">3</text>
+  <text x="275" y="168" fill="#1c1a17" font-size="16">4200</text>
+  <rect x="330" y="130" width="110" height="60" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="342" y="148" fill="#2a43c4" font-size="12" text-anchor="start">4</text>
+  <text x="385" y="168" fill="#1c1a17" font-size="16">4350</text>
+  <rect x="440" y="130" width="110" height="60" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="495" y="168" fill="#8a8478" font-size="16">5000</text>
+  <text x="204" y="225" fill="#1c1a17" font-size="14" text-anchor="end">2900</text>
+  <rect x="220" y="190" width="110" height="60" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="232" y="208" fill="#2a43c4" font-size="12" text-anchor="start">5</text>
+  <text x="275" y="228" fill="#1c1a17" font-size="16">4700</text>
+  <rect x="330" y="190" width="110" height="60" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="385" y="228" fill="#8a8478" font-size="16">4850</text>
+  <rect x="440" y="190" width="110" height="60" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="495" y="228" fill="#8a8478" font-size="16">5500</text>
+  <rect x="445" y="75" width="100" height="50" fill="none" stroke="#2a43c4" stroke-width="2" stroke-dasharray="5 4"/>
+  <rect x="445" y="135" width="100" height="50" fill="none" stroke="#2a43c4" stroke-width="2" stroke-dasharray="5 4"/>
+  <rect x="335" y="195" width="100" height="50" fill="none" stroke="#2a43c4" stroke-width="2" stroke-dasharray="5 4"/>
+  <rect x="590" y="84" width="26" height="20" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="628" y="99" fill="#1c1a17" font-size="13" text-anchor="start">taken, in order</text>
+  <rect x="590" y="124" width="26" height="20" fill="none" stroke="#2a43c4" stroke-width="2" stroke-dasharray="5 4"/>
+  <text x="628" y="139" fill="#1c1a17" font-size="13" text-anchor="start">in the heap</text>
+  <rect x="590" y="164" width="26" height="20" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="628" y="179" fill="#1c1a17" font-size="13" text-anchor="start">never looked at</text>
+</svg>

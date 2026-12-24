@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="284" viewBox="0 0 760 284" font-family="ui-monospace, Menlo, monospace" font-size="15" text-anchor="middle">
+  <rect width="760" height="284" fill="#f7f4ec"/>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#2a43c4" stroke-width="1.6"/></marker></defs>
+  <path d="M184.2 108.1L145.8 151.9" stroke="#8a8478" stroke-width="1.2"/>
+  <path d="M215.8 108.1L254.2 151.9" stroke="#8a8478" stroke-width="1.2"/>
+  <circle cx="200" cy="90" r="24" fill="#dfe3f7" stroke="#2a43c4" stroke-width="2"/>
+  <text x="200" y="94.5" fill="#1c1a17" font-size="13">1802</text>
+  <circle cx="130" cy="170" r="24" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="130" y="174.6" fill="#1c1a17" font-size="13">1655</text>
+  <circle cx="270" cy="170" r="24" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="270" y="174.6" fill="#1c1a17" font-size="13">1700</text>
+  <path d="M544.2 108.1L505.8 151.9" stroke="#8a8478" stroke-width="1.2"/>
+  <path d="M575.8 108.1L614.2 151.9" stroke="#8a8478" stroke-width="1.2"/>
+  <circle cx="560" cy="90" r="24" fill="#dfe3f7" stroke="#2a43c4" stroke-width="2"/>
+  <text x="560" y="94.5" fill="#1c1a17" font-size="13">1930</text>
+  <circle cx="490" cy="170" r="24" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="490" y="174.6" fill="#1c1a17" font-size="13">2045</text>
+  <circle cx="630" cy="170" r="24" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="630" y="174.6" fill="#1c1a17" font-size="13">2210</text>
+  <text x="200" y="34" fill="#1c1a17" font-size="14">low: the faster half</text>
+  <text x="200" y="54" fill="#6b665c" font-size="13">largest on top</text>
+  <text x="560" y="34" fill="#1c1a17" font-size="14">high: the slower half</text>
+  <text x="560" y="54" fill="#6b665c" font-size="13">smallest on top</text>
+  <path d="M380 70V236" stroke="#8a8478" stroke-width="1.2" stroke-dasharray="4 4"/>
+  <text x="380" y="60" fill="#6b665c" font-size="13">boundary</text>
+  <path d="M230 90H350" stroke="#2a43c4" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M530 90H410" stroke="#2a43c4" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="380" y="262" fill="#2a43c4" font-size="14">median = (1802 + 1930) / 2 = 1866</text>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="270" viewBox="0 0 760 270" font-family="ui-monospace, Menlo, monospace" font-size="15" text-anchor="middle">
+  <rect width="760" height="270" fill="#f7f4ec"/>
+  <text x="60" y="160" fill="#1c1a17" font-size="17">40</text>
+  <text x="100" y="160" fill="#1c1a17" font-size="17">−</text>
+  <text x="140" y="160" fill="#2a43c4" font-size="17">(</text>
+  <text x="180" y="160" fill="#1c1a17" font-size="17">12</text>
+  <text x="220" y="160" fill="#1c1a17" font-size="17">+</text>
+  <text x="260" y="160" fill="#1c1a17" font-size="17">5</text>
+  <text x="300" y="160" fill="#2a43c4" font-size="17">)</text>
+  <text x="340" y="160" fill="#1c1a17" font-size="17">+</text>
+  <text x="380" y="160" fill="#2a43c4" font-size="17">(</text>
+  <text x="420" y="160" fill="#1c1a17" font-size="17">30</text>
+  <text x="460" y="160" fill="#1c1a17" font-size="17">−</text>
+  <text x="500" y="160" fill="#2a43c4" font-size="17">(</text>
+  <text x="540" y="160" fill="#1c1a17" font-size="17">8</text>
+  <text x="580" y="160" fill="#1c1a17" font-size="17">−</text>
+  <text x="620" y="160" fill="#1c1a17" font-size="17">3</text>
+  <text x="660" y="160" fill="#2a43c4" font-size="17">)</text>
+  <text x="700" y="160" fill="#2a43c4" font-size="17">)</text>
+  <path d="M140 134V126H300V134" fill="none" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="220.0" y="116" fill="#2a43c4" font-size="14">saved (40, −)</text>
+  <path d="M500 134V126H660V134" fill="none" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="580.0" y="116" fill="#2a43c4" font-size="14">saved (30, −)</text>
+  <path d="M380 90V82H700V90" fill="none" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="540.0" y="72" fill="#2a43c4" font-size="14">saved (23, +)</text>
+  <text x="40" y="30" fill="#6b665c" font-size="13" text-anchor="start">at each ( push (total so far, sign before it); at each ) pop and fold in</text>
+  <path d="M300 170V196" stroke="#8a8478" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <text x="300" y="212" fill="#1c1a17" font-size="14" text-anchor="middle">40 − 17 = 23</text>
+  <path d="M660 170V196" stroke="#8a8478" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <text x="672" y="212" fill="#1c1a17" font-size="14" text-anchor="end">30 − 5 = 25</text>
+  <path d="M700 170V228" stroke="#8a8478" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <text x="712" y="244" fill="#1c1a17" font-size="14" text-anchor="end">23 + 25 = 48</text>
+</svg>

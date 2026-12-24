@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="340" viewBox="0 0 760 340" font-family="ui-monospace, Menlo, monospace" font-size="15" text-anchor="middle">
+  <rect width="760" height="340" fill="#f7f4ec"/>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#2a43c4" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker><marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#1c1a17" stroke-width="1.6"/></marker></defs>
+  <text x="30" y="62" fill="#6b665c" font-size="14" text-anchor="start">array</text>
+  <rect x="150" y="36" width="70" height="42" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="185.0" y="63" fill="#1c1a17" font-size="15">4</text>
+  <text x="185.0" y="98" fill="#6b665c" font-size="13">0</text>
+  <rect x="220" y="36" width="70" height="42" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="255.0" y="63" fill="#1c1a17" font-size="15">9</text>
+  <text x="255.0" y="98" fill="#6b665c" font-size="13">1</text>
+  <rect x="290" y="36" width="70" height="42" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="325.0" y="63" fill="#1c1a17" font-size="15">2</text>
+  <text x="325.0" y="98" fill="#6b665c" font-size="13">2</text>
+  <rect x="360" y="36" width="70" height="42" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="395.0" y="63" fill="#1c1a17" font-size="15">7</text>
+  <text x="395.0" y="98" fill="#6b665c" font-size="13">3</text>
+  <text x="450" y="52" fill="#6b665c" font-size="13" text-anchor="start">item i is at</text>
+  <text x="450" y="72" fill="#6b665c" font-size="13" text-anchor="start">start + i × item size</text>
+  <rect x="130" y="128" width="610" height="196" rx="8" fill="none" stroke="#8a8478" stroke-width="1" stroke-dasharray="5 4"/>
+  <text x="30" y="230" fill="#6b665c" font-size="14" text-anchor="start">linked</text>
+  <text x="30" y="250" fill="#6b665c" font-size="14" text-anchor="start">list</text>
+  <text x="735" y="146" fill="#8a8478" font-size="12" text-anchor="end">memory</text>
+  <rect x="160" y="170" width="44" height="34" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.5"/>
+  <rect x="204" y="170" width="30" height="34" fill="none" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="182.0" y="193" fill="#1c1a17" font-size="15">4</text>
+  <rect x="330" y="262" width="44" height="34" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.5"/>
+  <rect x="374" y="262" width="30" height="34" fill="none" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="352.0" y="285" fill="#1c1a17" font-size="15">9</text>
+  <rect x="470" y="172" width="44" height="34" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.5"/>
+  <rect x="514" y="172" width="30" height="34" fill="none" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="492.0" y="195" fill="#1c1a17" font-size="15">2</text>
+  <rect x="610" y="262" width="44" height="34" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.5"/>
+  <rect x="654" y="262" width="30" height="34" fill="none" stroke="#2a43c4" stroke-width="1.5"/>
+  <text x="632.0" y="285" fill="#1c1a17" font-size="15">7</text>
+  <circle cx="219.0" cy="187.0" r="3" fill="#2a43c4"/>
+  <path d="M219.0 187.0L328.0 279.0" stroke="#2a43c4" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+  <circle cx="389.0" cy="279.0" r="3" fill="#2a43c4"/>
+  <path d="M389.0 279.0L468.0 189.0" stroke="#2a43c4" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+  <circle cx="529.0" cy="189.0" r="3" fill="#2a43c4"/>
+  <path d="M529.0 189.0L608.0 279.0" stroke="#2a43c4" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+  <path d="M658 292L680 266" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="669.0" y="314" fill="#6b665c" font-size="12">None</text>
+  <text x="182" y="150" fill="#6b665c" font-size="13">head</text>
+  <path d="M182.0 155.0L182.0 168.0" stroke="#8a8478" stroke-width="1.2" fill="none" marker-end="url(#m)"/>
+  <text x="270" y="312" fill="#8a8478" font-size="12">value | next</text>
+</svg>
