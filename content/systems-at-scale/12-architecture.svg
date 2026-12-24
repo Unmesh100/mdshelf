@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="430" viewBox="0 0 720 430" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="middle">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#0f5c73" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+  <rect width="720" height="430" fill="#f7f4ec"/>
+  <rect x="20" y="60" width="150" height="64" rx="4" fill="none" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="95.0" y="89.0" fill="#1c1a17">phone</text>
+  <text x="95.0" y="107.0" fill="#6b665c" font-size="12">backup agent</text>
+  <rect x="270" y="60" width="180" height="64" rx="4" fill="none" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="360.0" y="89.0" fill="#1c1a17">API servers</text>
+  <text x="360.0" y="107.0" fill="#6b665c" font-size="12">small requests</text>
+  <rect x="520" y="60" width="180" height="64" rx="4" fill="none" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="610.0" y="89.0" fill="#1c1a17">photo table</text>
+  <text x="610.0" y="107.0" fill="#6b665c" font-size="12">split by user id</text>
+  <rect x="270" y="210" width="180" height="72" rx="4" fill="none" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="360.0" y="243.0" fill="#1c1a17">object storage</text>
+  <text x="360.0" y="261.0" fill="#6b665c" font-size="12">originals, 2 regions</text>
+  <rect x="520" y="160" width="180" height="40" rx="4" fill="none" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="610.0" y="185.0" fill="#1c1a17">queue</text>
+  <rect x="520" y="232" width="180" height="50" rx="4" fill="none" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="610.0" y="262.0" fill="#1c1a17">thumbnail makers</text>
+  <rect x="270" y="350" width="180" height="56" rx="4" fill="none" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="360.0" y="383.0" fill="#1c1a17">delivery network</text>
+  <rect x="20" y="350" width="150" height="56" rx="4" fill="none" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="95.0" y="375.0" fill="#1c1a17">people</text>
+  <text x="95.0" y="393.0" fill="#6b665c" font-size="12">browsing</text>
+  <rect x="520" y="320" width="180" height="92" rx="4" fill="none" stroke="#8a8478" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="610" y="344" fill="#1c1a17" font-size="14">background jobs</text>
+  <text x="610" y="366" fill="#6b665c" font-size="12">check, cool, purge,</text>
+  <text x="610" y="384" fill="#6b665c" font-size="12">reconcile</text>
+  <path d="M170 82H266" fill="none" stroke="#0f5c73" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="218" y="74" fill="#6b665c" font-size="12">ask</text>
+  <path d="M270 108H174" fill="none" stroke="#8a8478" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#m)"/>
+  <text x="222" y="126" fill="#6b665c" font-size="12">links,</text>
+  <text x="222" y="141" fill="#6b665c" font-size="12">backed up</text>
+  <path d="M120 124L266 236" fill="none" stroke="#0f5c73" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="150" y="264" fill="#6b665c" font-size="12" text-anchor="start">pieces, by</text>
+  <text x="150" y="280" fill="#6b665c" font-size="12" text-anchor="start">signed links</text>
+  <path d="M450 92H516" fill="none" stroke="#0f5c73" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="483" y="84" fill="#6b665c" font-size="12">row</text>
+  <path d="M360 124V206" fill="none" stroke="#0f5c73" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="368" y="160" fill="#6b665c" font-size="12" text-anchor="start">check,</text>
+  <text x="368" y="176" fill="#6b665c" font-size="12" text-anchor="start">join</text>
+  <path d="M450 116L560 156" fill="none" stroke="#0f5c73" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="470" y="148" fill="#6b665c" font-size="12" text-anchor="start">new</text>
+  <path d="M610 200V228" fill="none" stroke="#0f5c73" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M520 257H454" fill="none" stroke="#0f5c73" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="487" y="249" fill="#6b665c" font-size="12">small</text>
+  <text x="487" y="274" fill="#6b665c" font-size="12">copies</text>
+  <path d="M360 282V346" fill="none" stroke="#0f5c73" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="368" y="318" fill="#6b665c" font-size="12" text-anchor="start">thumbnails</text>
+  <path d="M270 378H174" fill="none" stroke="#0f5c73" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M520 350L454 276" fill="none" stroke="#8a8478" stroke-width="1.5" stroke-dasharray="5 4"/>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="330" viewBox="0 0 720 330" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="middle">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#0f5c73" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+  <rect width="720" height="330" fill="#f7f4ec"/>
+  <text x="200" y="40" fill="#1c1a17" font-size="14">phone A</text>
+  <text x="200" y="58" fill="#6b665c" font-size="12">has 1 to 5</text>
+  <text x="380" y="40" fill="#1c1a17" font-size="14">server</text>
+  <text x="380" y="58" fill="#6b665c" font-size="12">log 1 to 9, floor 3</text>
+  <text x="560" y="40" fill="#1c1a17" font-size="14">phone B</text>
+  <text x="560" y="58" fill="#6b665c" font-size="12">has 1 to 2</text>
+  <path d="M200 70V310" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <path d="M380 70V310" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <path d="M560 70V310" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <path d="M380 100H206" fill="none" stroke="#0f5c73" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="290.0" y="93" fill="#1c1a17" font-size="12">push 6</text>
+  <text x="188" y="104" fill="#6b665c" font-size="12" text-anchor="end">applied</text>
+  <path d="M380 140H290" fill="none" stroke="#8a8478" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="280" y="144" fill="#8a8478" font-size="14">x</text>
+  <text x="320.0" y="133" fill="#6b665c" font-size="12">push 7, lost</text>
+  <path d="M380 180H206" fill="none" stroke="#0f5c73" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="290.0" y="173" fill="#1c1a17" font-size="12">push 8</text>
+  <text x="188" y="184" fill="#0f5c73" font-size="12" text-anchor="end">gap: wanted 7</text>
+  <path d="M200 220H374" fill="none" stroke="#0f5c73" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="290.0" y="213" fill="#1c1a17" font-size="12">after 6?</text>
+  <path d="M380 260H206" fill="none" stroke="#0f5c73" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="290.0" y="253" fill="#1c1a17" font-size="12">7, 8, 9</text>
+  <text x="188" y="264" fill="#6b665c" font-size="12" text-anchor="end">has 1 to 9</text>
+  <path d="M560 100H386" fill="none" stroke="#0f5c73" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="470.0" y="93" fill="#1c1a17" font-size="12">after 2?</text>
+  <path d="M380 140H554" fill="none" stroke="#0f5c73" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="470.0" y="133" fill="#1c1a17" font-size="12">too far behind</text>
+  <path d="M560 180H386" fill="none" stroke="#0f5c73" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="470.0" y="173" fill="#1c1a17" font-size="12">snapshot?</text>
+  <path d="M380 220H554" fill="none" stroke="#0f5c73" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="470.0" y="213" fill="#1c1a17" font-size="12">state up to 9</text>
+  <text x="572" y="252" fill="#6b665c" font-size="12" text-anchor="start">then re-apply</text>
+  <text x="572" y="268" fill="#6b665c" font-size="12" text-anchor="start">its own unsent</text>
+  <text x="572" y="284" fill="#6b665c" font-size="12" text-anchor="start">changes</text>
+</svg>
