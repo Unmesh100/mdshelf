@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="450" viewBox="0 0 740 450" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="middle">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#bf4f1f" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+  <rect width="740" height="450" fill="#f7f4ec"/>
+  <rect x="150" y="16" width="310" height="182" rx="6" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+  <rect x="150" y="16" width="310" height="28" rx="6" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="305.0" y="35" fill="#1c1a17" font-size="14" font-weight="bold">LaundryRoom</text>
+  <text x="160" y="62" fill="#1c1a17" font-size="12" text-anchor="start">DAILY_LIMIT = 2, LONGEST = 3</text>
+  <text x="160" y="80" fill="#1c1a17" font-size="12" text-anchor="start">opens, closes, machines</text>
+  <text x="160" y="98" fill="#1c1a17" font-size="12" text-anchor="start">book(flat, day, start, end)</text>
+  <text x="160" y="116" fill="#1c1a17" font-size="12" text-anchor="start">bookings_for(flat, day)</text>
+  <text x="160" y="134" fill="#1c1a17" font-size="12" text-anchor="start">cancel(flat, ref)</text>
+  <text x="160" y="152" fill="#1c1a17" font-size="12" text-anchor="start">free_machines(...), free_hours(day)</text>
+  <text x="160" y="170" fill="#1c1a17" font-size="12" text-anchor="start">report_broken(name)</text>
+  <text x="160" y="188" fill="#1c1a17" font-size="12" text-anchor="start">report_fixed(name)</text>
+  <rect x="486" y="24" width="240" height="112" rx="6" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="606" y="46" fill="#8a8478" font-size="12">the room keeps</text>
+  <text x="498" y="70" fill="#1c1a17" font-size="12" text-anchor="start">at most 2 a flat a day</text>
+  <text x="498" y="90" fill="#1c1a17" font-size="12" text-anchor="start">refs unique, kept for life</text>
+  <text x="498" y="110" fill="#1c1a17" font-size="12" text-anchor="start">slots: 1 to 3 hours, open</text>
+  <text x="498" y="128" fill="#1c1a17" font-size="12" text-anchor="start">no booking vanishes</text>
+  <rect x="150" y="250" width="310" height="146" rx="6" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+  <rect x="150" y="250" width="310" height="28" rx="6" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="305.0" y="269" fill="#1c1a17" font-size="14" font-weight="bold">Machine</text>
+  <text x="160" y="296" fill="#1c1a17" font-size="12" text-anchor="start">name, working</text>
+  <text x="160" y="314" fill="#1c1a17" font-size="12" text-anchor="start">bookings (a copy)</text>
+  <text x="160" y="332" fill="#1c1a17" font-size="12" text-anchor="start">is_free(day, start, end)</text>
+  <text x="160" y="350" fill="#1c1a17" font-size="12" text-anchor="start">take(booking)</text>
+  <text x="160" y="368" fill="#1c1a17" font-size="12" text-anchor="start">release(ref)</text>
+  <text x="160" y="386" fill="#1c1a17" font-size="12" text-anchor="start">break_down(), repair()</text>
+  <path d="M305 198l7 10-7 10-7-10z" fill="#bf4f1f"/>
+  <path d="M305 218L305 248" fill="none" stroke="#bf4f1f" stroke-width="1.3"/>
+  <text x="315" y="236" fill="#8a8478" font-size="12" text-anchor="start">1..*</text>
+  <rect x="520" y="270" width="205" height="92" rx="6" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+  <rect x="520" y="270" width="205" height="28" rx="6" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="622.5" y="289" fill="#1c1a17" font-size="14" font-weight="bold">Booking</text>
+  <text x="530" y="316" fill="#1c1a17" font-size="12" text-anchor="start">day, start, end</text>
+  <text x="530" y="334" fill="#1c1a17" font-size="12" text-anchor="start">flat, ref</text>
+  <text x="530" y="352" fill="#1c1a17" font-size="12" text-anchor="start">overlaps(day, start, end)</text>
+  <path d="M460 315l10-7 10 7-10 7z" fill="#bf4f1f"/>
+  <path d="M480 315L518 315" fill="none" stroke="#bf4f1f" stroke-width="1.3"/>
+  <text x="499" y="306" fill="#8a8478" font-size="12">0..*</text>
+  <path d="M460 168C560 180 600 215 610 266" fill="none" stroke="#bf4f1f" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#a)"/>
+  <text x="600" y="206" fill="#8a8478" font-size="12" text-anchor="start">book() makes</text>
+  <text x="305" y="418" fill="#bf4f1f" font-size="12">each machine keeps: no clash on me;</text>
+  <text x="305" y="436" fill="#bf4f1f" font-size="12">a broken machine holds nothing</text>
+  <text x="622" y="384" fill="#bf4f1f" font-size="12">unchangeable record;</text>
+  <text x="622" y="402" fill="#bf4f1f" font-size="12">the ref is its identity</text>
+</svg>

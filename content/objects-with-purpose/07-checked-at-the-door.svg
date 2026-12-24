@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="380" viewBox="0 0 740 380" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="middle">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#bf4f1f" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+  <rect width="740" height="380" fill="#f7f4ec"/>
+  <text x="130" y="34" fill="#8a8478" font-size="13">text from forms and imports</text>
+  <text x="370" y="34" fill="#8a8478" font-size="13">the door</text>
+  <text x="615" y="34" fill="#8a8478" font-size="13">the result</text>
+  <rect x="40" y="52" width="180" height="30" rx="6" fill="none" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="130" y="72" fill="#1c1a17" font-size="13">"09:30-11:00"</text>
+  <path d="M222 67L286 80" fill="none" stroke="#8a8478" stroke-width="1.5" marker-end="url(#m)"/>
+  <rect x="40" y="94" width="180" height="30" rx="6" fill="none" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="130" y="114" fill="#1c1a17" font-size="13">"9:30-11:00"</text>
+  <path d="M222 109L286 114" fill="none" stroke="#8a8478" stroke-width="1.5" marker-end="url(#m)"/>
+  <rect x="40" y="136" width="180" height="30" rx="6" fill="none" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="130" y="156" fill="#1c1a17" font-size="13">"23:00-24:00"</text>
+  <path d="M222 151L286 148" fill="none" stroke="#8a8478" stroke-width="1.5" marker-end="url(#m)"/>
+  <rect x="40" y="178" width="180" height="30" rx="6" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="130" y="198" fill="#1c1a17" font-size="13">"11:00-09:30"</text>
+  <path d="M222 193L286 182" fill="none" stroke="#8a8478" stroke-width="1.5" marker-end="url(#m)"/>
+  <rect x="40" y="220" width="180" height="30" rx="6" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="130" y="240" fill="#1c1a17" font-size="13">"09:75-10:00"</text>
+  <path d="M222 235L286 216" fill="none" stroke="#8a8478" stroke-width="1.5" marker-end="url(#m)"/>
+  <rect x="40" y="262" width="180" height="30" rx="6" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="130" y="282" fill="#1c1a17" font-size="13">"20:00-25:00"</text>
+  <path d="M222 277L286 250" fill="none" stroke="#8a8478" stroke-width="1.5" marker-end="url(#m)"/>
+  <rect x="40" y="304" width="180" height="30" rx="6" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="130" y="324" fill="#1c1a17" font-size="13">"09:00"</text>
+  <path d="M222 319L286 284" fill="none" stroke="#8a8478" stroke-width="1.5" marker-end="url(#m)"/>
+  <rect x="290" y="50" width="160" height="290" rx="6" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+  <rect x="290" y="50" width="160" height="28" rx="6" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="370.0" y="69" fill="#1c1a17" font-size="14" font-weight="bold">parse</text>
+  <text x="370" y="104" fill="#1c1a17" font-size="13">pattern</text>
+  <text x="370" y="126" fill="#1c1a17" font-size="13">H:MM-H:MM</text>
+  <text x="370" y="170" fill="#1c1a17" font-size="13">whole minutes</text>
+  <text x="370" y="214" fill="#1c1a17" font-size="13">0 &lt;= start</text>
+  <text x="370" y="236" fill="#1c1a17" font-size="13">&lt; end</text>
+  <text x="370" y="258" fill="#1c1a17" font-size="13">&lt;= 1440</text>
+  <text x="370" y="302" fill="#bf4f1f" font-size="13">checked once</text>
+  <rect x="500" y="50" width="225" height="128" rx="6" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+  <rect x="500" y="50" width="225" height="28" rx="6" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="612.5" y="69" fill="#1c1a17" font-size="14" font-weight="bold">TimeSlot</text>
+  <text x="612" y="98" fill="#1c1a17" font-size="13">570 to 660</text>
+  <text x="612" y="120" fill="#1c1a17" font-size="13">570 to 660</text>
+  <text x="612" y="142" fill="#1c1a17" font-size="13">1380 to 1440</text>
+  <text x="612" y="164" fill="#bf4f1f" font-size="13">trusted everywhere</text>
+  <path d="M452 112L496 112" fill="none" stroke="#bf4f1f" stroke-width="1.5" marker-end="url(#a)"/>
+  <rect x="500" y="200" width="225" height="140" rx="6" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="612" y="222" fill="#8a8478" font-size="13">refused, with a reason</text>
+  <text x="512" y="248" fill="#1c1a17" font-size="13" text-anchor="start">ends before it starts</text>
+  <text x="512" y="270" fill="#1c1a17" font-size="13" text-anchor="start">no minute 75</text>
+  <text x="512" y="292" fill="#1c1a17" font-size="13" text-anchor="start">past midnight</text>
+  <text x="512" y="314" fill="#1c1a17" font-size="13" text-anchor="start">no end time</text>
+  <path d="M452 270L496 270" fill="none" stroke="#8a8478" stroke-width="1.5" marker-end="url(#m)"/>
+  <text x="370" y="368" fill="#bf4f1f" font-size="13">after the door, no function checks a slot again</text>
+</svg>

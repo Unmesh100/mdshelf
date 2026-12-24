@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="380" viewBox="0 0 740 380" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="middle">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#bf4f1f" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+  <rect width="740" height="380" fill="#f7f4ec"/>
+  <text x="160" y="30" fill="#8a8478" font-size="13">calls to add(), in order</text>
+  <text x="430" y="30" fill="#8a8478" font-size="13">TimetableBuilder</text>
+  <text x="640" y="30" fill="#8a8478" font-size="13">build()</text>
+  <rect x="20" y="48" width="280" height="32" rx="6" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="30" y="69" fill="#1c1a17" font-size="12" text-anchor="start">1 Yoga, small hall, 18:00</text>
+  <text x="290" y="69" fill="#bf4f1f" font-size="12" text-anchor="end">kept</text>
+  <path d="M302 64L346 80" fill="none" stroke="#bf4f1f" stroke-width="1.5" marker-end="url(#a)"/>
+  <rect x="20" y="92" width="280" height="32" rx="6" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="30" y="113" fill="#1c1a17" font-size="12" text-anchor="start">2 Choir, main hall, 18:00</text>
+  <text x="290" y="113" fill="#bf4f1f" font-size="12" text-anchor="end">kept</text>
+  <path d="M302 108L346 106" fill="none" stroke="#bf4f1f" stroke-width="1.5" marker-end="url(#a)"/>
+  <rect x="20" y="136" width="280" height="32" rx="6" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="30" y="157" fill="#1c1a17" font-size="12" text-anchor="start">3 Pottery, small hall, 18:30</text>
+  <text x="290" y="157" fill="#8a8478" font-size="12" text-anchor="end">clash</text>
+  <rect x="20" y="180" width="280" height="32" rx="6" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="30" y="201" fill="#1c1a17" font-size="12" text-anchor="start">4 Pottery, small hall, 19:00</text>
+  <text x="290" y="201" fill="#bf4f1f" font-size="12" text-anchor="end">kept</text>
+  <path d="M302 196L346 132" fill="none" stroke="#bf4f1f" stroke-width="1.5" marker-end="url(#a)"/>
+  <rect x="20" y="224" width="280" height="32" rx="6" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="30" y="245" fill="#1c1a17" font-size="12" text-anchor="start">5 Life drawing, tue, Bram</text>
+  <text x="290" y="245" fill="#8a8478" font-size="12" text-anchor="end">clash</text>
+  <rect x="20" y="268" width="280" height="32" rx="6" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="30" y="289" fill="#1c1a17" font-size="12" text-anchor="start">6 Life drawing, wed, Bram</text>
+  <text x="290" y="289" fill="#bf4f1f" font-size="12" text-anchor="end">kept</text>
+  <path d="M302 284L346 158" fill="none" stroke="#bf4f1f" stroke-width="1.5" marker-end="url(#a)"/>
+  <rect x="350" y="48" width="160" height="160" rx="6" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+  <rect x="350" y="48" width="160" height="28" rx="6" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="430.0" y="67" fill="#1c1a17" font-size="14" font-weight="bold">draft</text>
+  <text x="430" y="98" fill="#1c1a17" font-size="13">Yoga</text>
+  <text x="430" y="124" fill="#1c1a17" font-size="13">Choir</text>
+  <text x="430" y="150" fill="#1c1a17" font-size="13">Pottery</text>
+  <text x="430" y="176" fill="#1c1a17" font-size="13">Life drawing</text>
+  <text x="430" y="232" fill="#1c1a17" font-size="12">changeable list;</text>
+  <text x="430" y="250" fill="#1c1a17" font-size="12">each add is checked</text>
+  <text x="430" y="268" fill="#1c1a17" font-size="12">against the draft</text>
+  <path d="M512 128L556 128" fill="none" stroke="#bf4f1f" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="534" y="116" fill="#8a8478" font-size="12">copy</text>
+  <rect x="560" y="48" width="165" height="160" rx="6" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+  <rect x="560" y="48" width="165" height="28" rx="6" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="642.5" y="67" fill="#1c1a17" font-size="14" font-weight="bold">Timetable</text>
+  <text x="572" y="98" fill="#1c1a17" font-size="13" text-anchor="start">tue  Yoga</text>
+  <text x="572" y="124" fill="#1c1a17" font-size="13" text-anchor="start">tue  Choir</text>
+  <text x="572" y="150" fill="#1c1a17" font-size="13" text-anchor="start">tue  Pottery</text>
+  <text x="572" y="176" fill="#1c1a17" font-size="13" text-anchor="start">wed  Life drawing</text>
+  <text x="642" y="232" fill="#1c1a17" font-size="12">checked as a whole;</text>
+  <text x="642" y="250" fill="#1c1a17" font-size="12">frozen tuple</text>
+  <text x="642" y="268" fill="#bf4f1f" font-size="12">never changes</text>
+  <rect x="350" y="300" width="160" height="34" rx="6" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="430" y="322" fill="#1c1a17" font-size="12">add(Pilates) later</text>
+  <path d="M430 300L430 280" fill="none" stroke="#8a8478" stroke-width="1.5" marker-end="url(#m)"/>
+  <text x="522" y="314" fill="#8a8478" font-size="12" text-anchor="start">changes only the draft,</text>
+  <text x="522" y="330" fill="#8a8478" font-size="12" text-anchor="start">not the built timetable</text>
+  <text x="370" y="366" fill="#bf4f1f" font-size="13">refused lines leave the draft untouched</text>
+</svg>

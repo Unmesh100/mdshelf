@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="320" viewBox="0 0 740 320" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="middle">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#bf4f1f" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+  <rect width="740" height="320" fill="#f7f4ec"/>
+  <text x="185" y="30" fill="#8a8478" font-size="13">changeable: one object, shared</text>
+  <text x="555" y="30" fill="#8a8478" font-size="13">frozen: shared safely</text>
+  <path d="M370 16V304" stroke="#8a8478" stroke-width="1" stroke-dasharray="4 4"/>
+  <rect x="30" y="50" width="140" height="44" rx="6" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="100" y="70" fill="#1c1a17" font-size="13" font-weight="bold">yoga hire</text>
+  <text x="100" y="87" fill="#1c1a17" font-size="12">Mondays</text>
+  <rect x="200" y="50" width="140" height="44" rx="6" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="270" y="70" fill="#1c1a17" font-size="13" font-weight="bold">choir hire</text>
+  <text x="270" y="87" fill="#1c1a17" font-size="12">Thursdays</text>
+  <path d="M100 94L170 156" fill="none" stroke="#bf4f1f" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M270 94L200 156" fill="none" stroke="#bf4f1f" stroke-width="1.5" marker-end="url(#a)"/>
+  <rect x="95" y="158" width="180" height="58" rx="6" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="185" y="180" fill="#1c1a17" font-size="13" font-weight="bold">slot</text>
+  <text x="185" y="202" fill="#1c1a17" font-size="13">18:00-19:30</text>
+  <text x="185" y="240" fill="#bf4f1f" font-size="13">slot.end = 1200</text>
+  <text x="185" y="264" fill="#1c1a17" font-size="12">both hires now end at 20:00:</text>
+  <text x="185" y="282" fill="#bf4f1f" font-size="12">the yoga class moved too</text>
+  <rect x="400" y="50" width="140" height="44" rx="6" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="470" y="70" fill="#1c1a17" font-size="13" font-weight="bold">yoga hire</text>
+  <text x="470" y="87" fill="#1c1a17" font-size="12">Mondays</text>
+  <rect x="570" y="50" width="140" height="44" rx="6" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="640" y="70" fill="#1c1a17" font-size="13" font-weight="bold">choir hire</text>
+  <text x="640" y="87" fill="#1c1a17" font-size="12">Thursdays</text>
+  <path d="M470 94L470 156" fill="none" stroke="#bf4f1f" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M640 94L520 154" fill="none" stroke="#8a8478" stroke-width="1.3" stroke-dasharray="4 4"/>
+  <text x="600" y="136" fill="#8a8478" font-size="12">before</text>
+  <path d="M660 94L660 156" fill="none" stroke="#bf4f1f" stroke-width="1.5" marker-end="url(#a)"/>
+  <rect x="400" y="158" width="140" height="58" rx="6" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="470" y="180" fill="#1c1a17" font-size="13" font-weight="bold">frozen slot</text>
+  <text x="470" y="202" fill="#1c1a17" font-size="13">18:00-19:30</text>
+  <rect x="580" y="158" width="140" height="58" rx="6" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="650" y="180" fill="#1c1a17" font-size="13" font-weight="bold">new slot</text>
+  <text x="650" y="202" fill="#1c1a17" font-size="13">18:00-20:00</text>
+  <path d="M542 187L576 187" fill="none" stroke="#8a8478" stroke-width="1.5" marker-end="url(#m)"/>
+  <text x="560" y="240" fill="#bf4f1f" font-size="13">slot.moved(30) makes a new value</text>
+  <text x="560" y="264" fill="#1c1a17" font-size="12">the choir holds the new slot;</text>
+  <text x="560" y="282" fill="#1c1a17" font-size="12">yoga keeps 18:00-19:30</text>
+</svg>
