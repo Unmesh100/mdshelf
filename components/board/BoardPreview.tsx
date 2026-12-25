@@ -15,7 +15,7 @@ export function BoardPreview({ puzzle }: { puzzle: Puzzle }) {
   return (
     <svg
       viewBox={`-40 -40 ${right + 80} ${bottom + 80}`}
-      className="block w-full rounded-lg border border-line-strong bg-surface"
+      className="block w-full rounded-lg bg-surface"
       role="img"
       aria-label={`The answer to ${puzzle.title}, drawn as boxes and arrows`}
     >
@@ -52,8 +52,7 @@ export function BoardPreview({ puzzle }: { puzzle: Puzzle }) {
         return (
           <g key={n.id}>
             <rect x={x} y={y} width={WIDTH} height={HEIGHT} rx="8" fill="var(--bg)" stroke="var(--line-strong)" />
-            <circle cx={x + 18} cy={y + HEIGHT / 2} r="4" fill="var(--accent)" />
-            <text x={x + 34} y={y + HEIGHT / 2 + 5} fill="var(--fg)" fontSize="14">
+            <text x={x + 16} y={y + HEIGHT / 2 + 5} fill="var(--fg)" fontSize="14.5" fontWeight="600">
               {n.label ?? getPart(n.part)!.name}
             </text>
           </g>

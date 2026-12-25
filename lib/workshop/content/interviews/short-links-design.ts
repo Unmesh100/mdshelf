@@ -6,12 +6,12 @@ export const interview: Interview = {
   kind: "design",
   level: "Senior",
   minutes: 50,
-  summary: "Design a link shortener in five beats, from rough numbers to failure, and sketch it on the Board.",
+  summary: "Design a link shortener in five parts, from rough numbers to failure, and sketch it on the Board.",
   brief: `A newsletter company sends two million emails each morning, and every link in them goes through its own short-link service so it can count clicks. You are asked to design that service.
 
-You will go through five beats. Write each answer the way you would say it at the whiteboard: the decision first, then the reason. You can sketch the design on the Board in another tab as you go.
+You will go through five parts. Write each answer the way you would say it at the whiteboard: the decision first, then the reason. You can sketch the design on the Board in another tab as you go.
 
-The debrief shows a model answer for each beat and a rubric to score yourself.`,
+The debrief shows a model answer for each part and a rubric to score yourself.`,
   chapters: ["systems-at-scale/01-asking-better-questions", "systems-at-scale/02-rough-numbers", "systems-at-scale/03-choosing-where-data-lives", "systems-at-scale/04-caching-with-care"],
   board: "short-links",
   beats: [

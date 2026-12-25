@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { CheckIcon, ChevronDown } from "@/components/icons";
-import { bookStyle, pad } from "@/lib/format";
+import { bookStyle } from "@/lib/format";
 import type { Outline } from "@/lib/lab/catalog";
 import { useProgress } from "@/lib/lab/progress";
 import { cn } from "@/lib/utils";
@@ -25,7 +25,7 @@ export function CourseOutline({ outline, current, onNavigate }: { outline: Outli
   return (
     <nav aria-label="Course">
       <ol className="border-t border-line">
-        {outline.map((module, i) => {
+        {outline.map((module) => {
           const done = module.lessons.filter((l) => progress[l.id]?.done).length;
           const shown = !!open[module.id];
           return (
@@ -36,12 +36,11 @@ export function CourseOutline({ outline, current, onNavigate }: { outline: Outli
                 aria-expanded={shown}
                 className="group flex w-full items-center gap-3 py-3 text-left"
               >
-                <span className="label w-6 text-book">{pad(i + 1)}</span>
-                <span className="min-w-0 flex-1 truncate font-serif text-[1.2rem] leading-tight">{module.title}</span>
+                <span className="min-w-0 flex-1 truncate head text-[1.0625rem]">{module.title}</span>
                 <span className="label text-fg-subtle">
-                  {done}/{module.lessons.length}
+                  {done} of {module.lessons.length}
                 </span>
-                <ChevronDown width={14} height={14} className={cn("text-fg-subtle transition-transform duration-500 [transition-timing-function:var(--ease)]", shown && "rotate-180")} />
+                <ChevronDown width={14} height={14} className={cn("text-fg-subtle transition-transform duration-200 ease-[var(--ease)]", shown && "rotate-180")} />
               </button>
               {shown && (
                 <ol className="pb-3">
@@ -55,10 +54,10 @@ export function CourseOutline({ outline, current, onNavigate }: { outline: Outli
                           href={`/lab/learn/${lesson.id}/${p && !p.done && p.at > 1 ? `#step-${p.at}` : ""}`}
                           onClick={onNavigate}
                           aria-current={on ? "page" : undefined}
-                          className={cn("flex items-center gap-3 rounded-md py-1.5 pr-2 text-[0.88rem] leading-snug transition-colors", on ? "text-fg" : "text-fg-muted hover:text-fg")}
+                          className={cn("flex items-center gap-3 rounded-md py-1.5 pr-2 text-[0.9375rem] leading-snug transition-colors", on ? "text-fg" : "text-fg-muted hover:text-fg")}
                         >
                           <LessonDot state={p?.done ? "done" : p ? "started" : "new"} share={p ? p.max / lesson.steps : 0} current={on} />
-                          <span className={cn("min-w-0 flex-1", on && "font-medium")}>{lesson.title}</span>
+                          <span className={cn("min-w-0 flex-1", on && "font-semibold")}>{lesson.title}</span>
                         </Link>
                       </li>
                     );
@@ -78,7 +77,7 @@ export function LessonDot({ state, share, current }: { state: "new" | "started" 
   if (state === "done") {
     return (
       <span className="grid size-6 shrink-0 place-items-center">
-        <span className="grid size-4 place-items-center rounded-full bg-book text-white">
+        <span className="grid size-4 place-items-center rounded-full bg-book text-on-book">
           <CheckIcon width={10} height={10} strokeWidth={3} />
         </span>
         <span className="sr-only">Read</span>

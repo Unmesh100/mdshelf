@@ -8,9 +8,12 @@ export type Book = {
   title: string;
   short: string;
   description: string;
+  /** The colour of its cloth; lib/cloth.ts holds the tones that go with it. */
   accent: string;
-  /** Cover art: network, arrays, classes, contours, burst or devices (default). */
-  motif?: string;
+  /** The title as it is set on the spine, in two lines. */
+  lines: string[];
+  /** Cover art: patterns, scale, objects, learning, generative or pocket. */
+  motif: string;
 };
 
 export type ChapterMeta = {
@@ -109,24 +112,22 @@ export function getImageDir(bookSlug: string): string {
   return path.join(CONTENT_ROOT, getBook(bookSlug)!.folder);
 }
 
-export type NavBook = Pick<Book, "slug" | "title" | "short" | "accent"> & {
-  volume: string;
+export type NavBook = Pick<Book, "slug" | "title" | "lines" | "accent"> & {
+  minutes: number;
   chapters: Pick<ChapterMeta, "slug" | "number" | "title">[];
 };
 
-/** "01", "02", ... — books are presented as numbered volumes. */
-export function volumeOf(slug: string): string {
-  return String(books.findIndex((b) => b.slug === slug) + 1).padStart(2, "0");
-}
-
 /** Lightweight navigation tree passed to client components. */
 export function getNavigation(): NavBook[] {
-  return books.map((b) => ({
-    slug: b.slug,
-    title: b.title,
-    short: b.short,
-    accent: b.accent,
-    volume: volumeOf(b.slug),
-    chapters: getChapters(b.slug).map(({ slug, number, title }) => ({ slug, number, title })),
-  }));
+  return books.map((b) => {
+    const chapters = getChapters(b.slug);
+    return {
+      slug: b.slug,
+      title: b.title,
+      lines: b.lines,
+      accent: b.accent,
+      minutes: chapters.reduce((n, c) => n + c.readingMinutes, 0),
+      chapters: chapters.map(({ slug, number, title }) => ({ slug, number, title })),
+    };
+  });
 }

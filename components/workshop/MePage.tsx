@@ -5,6 +5,9 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { loadSettings, MODELS, saveSettings, type ModelId } from "@/lib/workshop/ai";
 import type { Path } from "@/lib/workshop/paths";
 import { exportAll, importAll, streak, today, useWorkshop, type WorkshopProgress } from "@/lib/workshop/progress";
+import { CheckIcon } from "@/components/icons";
+import { SplitSection, SplitSections } from "@/components/SplitSection";
+import { count } from "@/lib/format";
 import { cn } from "@/lib/utils";
 import { KeyForm } from "./AskAI";
 import { pathProgress } from "./PathView";
@@ -136,194 +139,173 @@ export function MePage({ totals, paths }: { totals: MeTotals; paths: Path[] }) {
   };
 
   return (
-    <div className="space-y-20">
-      <section aria-labelledby="who" className="grid gap-10 lg:grid-cols-[minmax(0,1fr)_24rem]">
-        <div>
-          <h2 id="who" className="label text-fg-subtle">
-            So far
-          </h2>
-          <dl className="mt-4 grid grid-cols-2 gap-px overflow-hidden rounded-2xl border border-line bg-line sm:grid-cols-3">
-            {rows.map(([k, n, of]) => (
-              <div key={k} className="bg-bg p-5">
-                <dt className="text-[0.88rem] text-fg-muted">{k}</dt>
-                <dd className="display mt-2 text-[2.2rem] tabular-nums">
-                  {n}
-                  <span className="text-[1.1rem] text-fg-subtle"> / {of}</span>
-                </dd>
-              </div>
-            ))}
-          </dl>
+    <SplitSections>
+      <SplitSection
+        id="so-far"
+        title="So far"
+        about={
+          <>
+            {streak(p.days) > 0 ? `${count(streak(p.days), "day")} in a row, ${best} at best. ` : best > 0 ? `Your best run is ${count(best, "day")}. ` : ""}A day counts when you solve, check, watch, read or take a quiz.
+          </>
+        }
+      >
+        <dl className="divide-y divide-line border-y border-line text-lg tabular-nums">
+          {rows.map(([k, n, of]) => (
+            <div key={k} className="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-x-6 gap-y-2 py-3.5 sm:px-2 sm:grid-cols-[14rem_minmax(0,1fr)_6rem]">
+              <dt>{k}</dt>
+              <dd className="h-2.5 rounded-[2px] bg-sunken max-sm:order-last max-sm:col-span-2" aria-hidden>
+                <span className="block h-full rounded-[2px] bg-good" style={{ width: `${(100 * n) / Math.max(1, of)}%` }} />
+              </dd>
+              <dd className="text-right">
+                {n} <span className="text-fg-subtle">of {of}</span>
+              </dd>
+            </div>
+          ))}
+        </dl>
+        <div className="mt-8 flex gap-[2px] sm:gap-1" role="img" aria-label={`Activity over the last 26 weeks: ${count(p.days.length, "active day")}`}>
+          {grid.map((week, w) => (
+            <div key={w} className="flex min-w-0 flex-1 flex-col gap-[2px] sm:gap-1">
+              {week.map((d, k) => (
+                <span key={k} title={d ?? ""} className={cn("aspect-[2/1] min-h-[11px] rounded-[2px]", !d ? "bg-transparent" : days.has(d) ? "bg-good" : "bg-sunken")} />
+              ))}
+            </div>
+          ))}
         </div>
-        <div className="rounded-2xl border border-line-strong p-6">
-          <p className="label text-fg-subtle">Streak</p>
-          <p className="display mt-2 text-[3rem] tabular-nums">
-            {streak(p.days)} <span className="text-[1.2rem] text-fg-subtle">days</span>
-          </p>
-          <p className="text-[0.9rem] text-fg-muted">Longest: {best} days. A day counts when you solve, check, watch, read or take a quiz.</p>
-          <div className="mt-5 flex gap-[3px] overflow-x-auto" role="img" aria-label={`Activity over the last 26 weeks: ${p.days.length} active days`}>
-            {grid.map((week, w) => (
-              <div key={w} className="flex flex-col gap-[3px]">
-                {week.map((d, k) => (
-                  <span key={k} title={d ?? ""} className={cn("size-[9px] rounded-[2px]", !d ? "bg-transparent" : days.has(d) ? "bg-accent" : "bg-sunken")} />
-                ))}
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+        <p className="mt-3 text-[0.9375rem] text-fg-subtle">The last 26 weeks, a column for each.</p>
+      </SplitSection>
 
-      <section aria-labelledby="badges">
-        <h2 id="badges" className="label text-fg-subtle">
-          Badges
-        </h2>
-        <ul className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+      <SplitSection id="badges" title="Badges" about={`${BADGES.filter((b) => b.got(p, totals, best)).length} of ${BADGES.length} earned.`}>
+        <ul className="grid gap-x-10 border-t border-line sm:grid-cols-2">
           {BADGES.map((b) => {
             const got = b.got(p, totals, best);
             return (
-              <li key={b.id} className={cn("rounded-xl border p-4", got ? "border-fg" : "border-line opacity-60")}>
-                <p className="font-medium">
-                  {got ? "★ " : "☆ "}
-                  {b.name}
-                </p>
-                <p className="mt-1 text-[0.88rem] text-fg-muted">{b.how}</p>
+              <li key={b.id} className="flex items-start gap-3 border-b border-line py-3.5 sm:px-2">
+                <span className={cn("mt-0.5 grid size-5 shrink-0 place-items-center rounded-full", got ? "bg-good text-bg" : "shadow-[inset_0_0_0_1.5px_var(--line-strong)]")}>
+                  {got && <CheckIcon width={12} height={12} strokeWidth={3} />}
+                  <span className="sr-only">{got ? "Earned" : "Not earned yet"}</span>
+                </span>
+                <span>
+                  <span className="block font-semibold">{b.name}</span>
+                  <span className="block text-fg-muted">{b.how}</span>
+                </span>
               </li>
             );
           })}
         </ul>
-      </section>
+      </SplitSection>
 
-      <section aria-labelledby="paths">
-        <h2 id="paths" className="label text-fg-subtle">
-          Paths
-        </h2>
-        <ul className="mt-4 divide-y divide-line border-y border-line">
+      <SplitSection id="paths" title="Paths" about="Finish every step of a path and it gives you a certificate.">
+        <ul className="border-t border-line">
           {paths.map((path) => {
             const { done, total } = pathProgress(path, p);
-            const following = p.paths.includes(path.id);
+            const finished = done === total && total > 0;
             return (
-              <li key={path.id} className="flex flex-wrap items-center gap-4 py-4">
-                <Link href={`/workshop/paths/${path.id}/`} className="min-w-0 flex-1 hover:underline">
+              <li key={path.id} className="flex items-baseline gap-4 border-b border-line py-4 sm:px-2">
+                <Link href={`/workshop/paths/${path.id}/`} className="link head min-w-0 flex-1 text-lg">
                   {path.title}
-                  {following && <span className="label ml-3 text-accent">Following</span>}
                 </Link>
-                <span className="label tabular-nums text-fg-subtle">
-                  {done} / {total}
-                </span>
-                {done === total && total > 0 ? (
-                  <Link href={`/me/certificate/#${path.id}`} className="text-[0.9rem] underline">
+                {finished && (
+                  <Link href={`/me/certificate/#${path.id}`} className="link">
                     Certificate
                   </Link>
-                ) : (
-                  <span className="text-[0.85rem] text-fg-subtle">Certificate when every step is done</span>
                 )}
+                <span className="tabular-nums text-fg-subtle">
+                  {p.paths.includes(path.id) && "Following, "}
+                  {done} of {total}
+                </span>
               </li>
             );
           })}
         </ul>
-      </section>
+      </SplitSection>
 
-      <section aria-labelledby="notes">
-        <h2 id="notes" className="label text-fg-subtle">
-          Your chapter notes
-        </h2>
+      <SplitSection id="notes" title="Your chapter notes" about="Notes you write at the end of a chapter collect here.">
         {notes.length === 0 ? (
-          <p className="mt-4 text-fg-muted">Notes you write at the end of a chapter collect here.</p>
+          <p className="border-y border-line py-4 sm:px-2 text-lg text-fg-muted">No notes yet.</p>
         ) : (
-          <ul className="mt-4 grid gap-4 md:grid-cols-2">
+          <ul className="border-t border-line">
             {notes.map((n) => {
               const c = totals.chapterTitles[n.ref];
               return (
-                <li key={n.ref} className="rounded-xl border border-line p-5">
-                  <Link href={c?.href ?? "#"} className="font-medium hover:underline">
+                <li key={n.ref} className="border-b border-line py-5 sm:px-2">
+                  <Link href={c?.href ?? "#"} className="link head text-lg">
                     {c?.title ?? n.ref}
                   </Link>
-                  <p className="mt-2 line-clamp-6 whitespace-pre-wrap text-[0.93rem] text-fg-muted">{n.text}</p>
+                  <p className="mt-2 line-clamp-6 max-w-[44rem] whitespace-pre-wrap text-fg-muted">{n.text}</p>
                 </li>
               );
             })}
           </ul>
         )}
-      </section>
+      </SplitSection>
 
-      <section aria-labelledby="ai" id="ai" className="grid gap-10 lg:grid-cols-2">
-        <div>
-          <h2 className="label text-fg-subtle">The AI helper</h2>
-          <p className="mt-4 max-w-lg text-fg-muted">
-            Off until you add your own key. Then an &ldquo;Ask AI&rdquo; panel appears beside problems, lab steps and interview debriefs, with the page, your code and your results as context.
-          </p>
-          <fieldset className="mt-6">
-            <legend className="text-[0.92rem] font-medium">Model</legend>
-            <div className="mt-3 space-y-2">
-              {MODELS.map((m) => (
-                <label key={m.id} className="flex items-center gap-3 text-[0.95rem]">
-                  <input
-                    type="radio"
-                    name="model"
-                    className="size-4 accent-[var(--accent)]"
-                    checked={model === m.id}
-                    onChange={() => {
-                      setModel(m.id);
-                      saveSettings({ model: m.id });
-                    }}
-                  />
-                  {m.name} <span className="text-fg-subtle">· {m.note}</span>
-                </label>
-              ))}
-            </div>
-          </fieldset>
-        </div>
-        <div id="ai-key" aria-labelledby="ai">
+      <SplitSection id="ai" title="The AI helper" about={<>Off until you add your own key. Then an &ldquo;Ask AI&rdquo; panel appears beside problems, lab steps and interview debriefs, with the page, your code and your results as context.</>}>
+        <div id="ai-key">
           <KeyForm />
         </div>
-      </section>
-
-      <section aria-labelledby="data" className="grid gap-10 lg:grid-cols-2">
-        <div>
-          <h2 id="data" className="label text-fg-subtle">
-            Your data
-          </h2>
-          <p className="mt-4 max-w-lg text-fg-muted">Everything lives in this browser only: there are no accounts. Export it to move to another browser or to keep a copy. The AI key is never included.</p>
-          <div className="mt-6 flex flex-wrap gap-3">
-            <Btn tone="ink" onClick={download}>
-              Export progress
-            </Btn>
-            <Btn onClick={() => file.current?.click()}>Import progress</Btn>
-            <input
-              ref={file}
-              type="file"
-              accept="application/json,.json"
-              className="hidden"
-              onChange={(e) => {
-                const f = e.target.files?.[0];
-                if (f) void restore(f);
-                e.target.value = "";
-              }}
-            />
-            <Btn tone="quiet" onClick={wipe}>
-              Delete everything
-            </Btn>
+        <fieldset className="mt-8">
+          <legend className="head text-lg">Model</legend>
+          <div className="mt-2">
+            {MODELS.map((m) => (
+              <label key={m.id} className="flex min-h-11 cursor-pointer items-center gap-3">
+                <input
+                  type="radio"
+                  name="model"
+                  className="size-4 accent-[var(--accent)]"
+                  checked={model === m.id}
+                  onChange={() => {
+                    setModel(m.id);
+                    saveSettings({ model: m.id });
+                  }}
+                />
+                <span>
+                  {m.name} <span className="text-fg-subtle">({m.note})</span>
+                </span>
+              </label>
+            ))}
           </div>
-          {message && (
-            <p className="mt-4 text-[0.92rem]" role="status">
-              {message}
-            </p>
-          )}
+        </fieldset>
+      </SplitSection>
+
+      <SplitSection id="data" title="Your data" about="Everything lives in this browser only: there are no accounts. Export it to move to another browser or to keep a copy. The AI key is never included.">
+        <div className="flex flex-wrap gap-3">
+          <Btn tone="ink" onClick={download}>
+            Export progress
+          </Btn>
+          <Btn onClick={() => file.current?.click()}>Import progress</Btn>
+          <input
+            ref={file}
+            type="file"
+            accept="application/json,.json"
+            className="hidden"
+            onChange={(e) => {
+              const f = e.target.files?.[0];
+              if (f) void restore(f);
+              e.target.value = "";
+            }}
+          />
+          <Btn tone="quiet" onClick={wipe}>
+            Delete everything
+          </Btn>
         </div>
-        <div>
-          <label className="block">
-            <span className="label text-fg-subtle">Name on certificates</span>
-            <input
-              value={name}
-              onChange={(e) => {
-                setName(e.target.value);
-                localStorage.setItem("workshop-name", e.target.value);
-              }}
-              placeholder="Your name"
-              className="mt-3 w-full rounded-lg border border-line-strong bg-bg px-3 py-2 text-lg outline-none focus:border-fg"
-            />
-          </label>
-        </div>
-      </section>
-    </div>
+        {message && (
+          <p className="mt-4" role="status">
+            {message}
+          </p>
+        )}
+        <label className="mt-8 block max-w-md">
+          <span className="font-semibold">Name on certificates</span>
+          <input
+            value={name}
+            onChange={(e) => {
+              setName(e.target.value);
+              localStorage.setItem("workshop-name", e.target.value);
+            }}
+            placeholder="Your name"
+            className="field mt-2 h-12 px-4 text-lg"
+          />
+        </label>
+      </SplitSection>
+    </SplitSections>
   );
 }

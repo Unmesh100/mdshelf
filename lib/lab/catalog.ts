@@ -58,7 +58,7 @@ export function chapterLink(ref: string): ChapterLink {
 export function labForChapter(book: string, chapter: string) {
   const ref = `${book}/${chapter}`;
   return [
-    ...lessons.filter((l) => l.reads?.includes(ref)).map((l) => ({ kind: "Lesson", title: l.title, detail: `${l.steps.length} steps · ${l.minutes} min`, href: lessonHref(l.id) })),
+    ...lessons.filter((l) => l.reads?.includes(ref)).map((l) => ({ kind: "Lesson", title: l.title, detail: `${l.steps.length} steps, ${l.minutes} min`, href: lessonHref(l.id) })),
     ...blueprints.filter((b) => b.reads?.includes(ref)).map((b) => ({ kind: "Blueprint", title: b.title, detail: `${b.stages.length} sizes`, href: `/lab/blueprints/${b.id}/` })),
   ];
 }

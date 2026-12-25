@@ -19,9 +19,9 @@ The studio charges for each piece in each firing. Today's price list:
 
 Members get 20% off; people on a taster course pay the full price. Nobody pays more than 25.00 for one firing, however many pieces they put in. Nothing taller than 35 cm fits the kilns.
 
-You will design the objects for this in five beats. There is no code to run: write your answer as you would say it in the room, short and decided, with the reason for each choice.
+You will design the objects for this in five parts. There is no code to run: write your answer as you would say it in the room, short and decided, with the reason for each choice.
 
-The debrief shows a model answer for each beat and a rubric. Tick only what you actually wrote.`,
+The debrief shows a model answer for each part and a rubric. Tick only what you actually wrote.`,
   chapters: ["objects-with-purpose/01-start-from-behaviour", "objects-with-purpose/04-rules-you-can-swap", "objects-with-purpose/07-making-things-properly"],
   beats: [
     {

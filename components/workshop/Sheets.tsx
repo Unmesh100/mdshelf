@@ -6,24 +6,16 @@ import { deleteSheet, newSheetId, upsertSheet, useMySheets, type MySheet } from 
 import { useWorkshop } from "@/lib/workshop/progress";
 import { decodeSheet, encodeSheet, type ProblemSummary, type SheetSection } from "@/lib/workshop/sheet-codec";
 import { cn } from "@/lib/utils";
-import { Btn } from "./ui";
+import { CheckIcon } from "@/components/icons";
+import { Btn, Meter } from "./ui";
 
-const DOT = { Easy: "bg-[#3f9a5b]", Medium: "bg-[#c8902e]", Hard: "bg-accent" } as const;
+const TONE = { Easy: "text-good", Medium: "text-warn", Hard: "text-bad" } as const;
 
 /** Solved count for a list of problem ids, with a bar. */
 export function SheetProgress({ ids }: { ids: string[] }) {
   const p = useWorkshop().problems;
   const done = ids.filter((id) => p[id]?.solved).length;
-  return (
-    <span className="flex items-center gap-3">
-      <span className="h-1 w-24 overflow-hidden rounded-full bg-sunken" aria-hidden>
-        <span className="block h-full rounded-full bg-accent" style={{ width: `${(100 * done) / Math.max(1, ids.length)}%` }} />
-      </span>
-      <span className="label tabular-nums text-fg-subtle">
-        {done} / {ids.length} solved
-      </span>
-    </span>
-  );
+  return <Meter done={done} total={ids.length} unit="solved" />;
 }
 
 /** The problems of a sheet, section by section, with each one's status. */
@@ -31,33 +23,30 @@ export function SheetList({ sections, summaries }: { sections: SheetSection[]; s
   const p = useWorkshop().problems;
   const byId = useMemo(() => new Map(summaries.map((s) => [s.id, s])), [summaries]);
   return (
-    <div className="space-y-10">
+    <div className="space-y-14">
       {sections.map((sec) => {
         const rows = sec.problems.map((id) => byId.get(id)).filter((x): x is ProblemSummary => !!x);
         return (
-          <section key={sec.title}>
-            <div className="flex items-center justify-between gap-4">
-              <h2 className="label text-fg-subtle">{sec.title}</h2>
-              <SheetProgress ids={rows.map((r) => r.id)} />
+          <section key={sec.title} className="grid gap-x-14 gap-y-4 lg:grid-cols-[minmax(0,3fr)_minmax(0,9fr)]">
+            <div className="max-w-[16rem]">
+              <h2 className="head text-2xl">{sec.title}</h2>
+              <div className="mt-2">
+                <SheetProgress ids={rows.map((r) => r.id)} />
+              </div>
             </div>
-            <ol className="mt-3 divide-y divide-line border-y border-line">
+            <ol className="border-t border-line">
               {rows.map((r) => {
                 const state = p[r.id];
                 return (
-                  <li key={r.id}>
-                    <Link href={`/workshop/problems/${r.id}/`} className="group flex items-center gap-4 py-3 hover:bg-surface sm:px-2">
-                      <span
-                        className={cn("grid size-5 shrink-0 place-items-center rounded-full border text-[0.65rem]", state?.solved ? "border-[#3f9a5b] bg-[#3f9a5b] text-white" : state ? "border-accent" : "border-line-strong")}
-                        aria-label={state?.solved ? "Solved" : state ? "Tried" : "Not tried"}
-                      >
-                        {state?.solved ? "✓" : ""}
+                  <li key={r.id} className="border-b border-line">
+                    <Link href={`/workshop/problems/${r.id}/`} className="row-link flex items-center gap-4 px-2 py-3.5">
+                      <span className={cn("grid size-5 shrink-0 place-items-center rounded-[5px]", state?.solved ? "bg-good text-bg" : "shadow-[inset_0_0_0_1.5px_var(--line-strong)]", state && !state.solved && "shadow-[inset_0_0_0_2px_var(--warn)]")}>
+                        {state?.solved && <CheckIcon width={13} height={13} strokeWidth={3} />}
+                        <span className="sr-only">{state?.solved ? "Solved" : state ? "Tried" : "Not tried"}</span>
                       </span>
-                      <span className="min-w-0 flex-1 group-hover:underline">{r.title}</span>
-                      <span className="hidden text-[0.85rem] text-fg-subtle sm:block">{r.patternTitle}</span>
-                      <span className="flex w-20 items-center justify-end gap-2 text-[0.85rem] text-fg-muted">
-                        <span className={cn("size-2 rounded-full", DOT[r.difficulty])} aria-hidden />
-                        {r.difficulty}
-                      </span>
+                      <span className="head min-w-0 flex-1 text-lg">{r.title}</span>
+                      {!sec.title.includes(r.patternTitle) && <span className="hidden text-fg-subtle sm:block">{r.patternTitle}</span>}
+                      <span className={cn("w-16 text-right font-semibold", TONE[r.difficulty])}>{r.difficulty}</span>
                     </Link>
                   </li>
                 );
@@ -133,7 +122,7 @@ function SheetEditor({ sheet, summaries, onDone }: { sheet: MySheet; summaries: 
   return (
     <div className="max-w-3xl">
       <label className="block">
-        <span className="label text-fg-subtle">Name</span>
+        <span className="font-semibold">Name</span>
         <input value={title} onChange={(e) => setTitle(e.target.value)} placeholder="For example: windows and heaps before Friday" className="mt-2 w-full rounded-lg border border-line-strong bg-bg px-3 py-2 text-lg outline-none focus:border-fg" />
       </label>
       <div className="mt-6 flex flex-wrap gap-3">
@@ -145,15 +134,15 @@ function SheetEditor({ sheet, summaries, onDone }: { sheet: MySheet; summaries: 
           <option>Hard</option>
         </select>
       </div>
-      <p className="mt-4 text-[0.9rem] text-fg-subtle">{chosen.length} chosen. They keep the order you pick them in.</p>
+      <p className="mt-4 text-[0.9375rem] text-fg-subtle">{chosen.length} chosen. They keep the order you pick them in.</p>
       <ul className="mt-2 max-h-[26rem] divide-y divide-line overflow-y-auto border-y border-line">
         {shown.map((s) => (
           <li key={s.id}>
             <label className="flex cursor-pointer items-center gap-3 py-2.5 hover:bg-surface sm:px-2">
               <input type="checkbox" className="size-4 accent-[var(--accent)]" checked={chosen.includes(s.id)} onChange={() => toggle(s.id)} />
               <span className="min-w-0 flex-1">{s.title}</span>
-              <span className="hidden text-[0.85rem] text-fg-subtle sm:block">{s.patternTitle}</span>
-              <span className="w-16 text-right text-[0.85rem] text-fg-muted">{s.difficulty}</span>
+              <span className="hidden text-[0.875rem] text-fg-subtle sm:block">{s.patternTitle}</span>
+              <span className="w-16 text-right text-[0.875rem] text-fg-muted">{s.difficulty}</span>
             </label>
           </li>
         ))}
@@ -195,8 +184,8 @@ export function SharedSheet({ summaries }: { summaries: ProblemSummary[] }) {
     <div>
       <div className="flex flex-wrap items-end justify-between gap-6">
         <div>
-          <p className="label text-fg-subtle">A shared sheet</p>
-          <h1 className="display mt-3 text-[clamp(2.2rem,5vw,4rem)]">{sheet.t}</h1>
+          <h1 className="display text-[clamp(2.25rem,4.8vw,4rem)]">{sheet.t}</h1>
+          <p className="mt-3 text-lg text-fg-muted">Someone shared this sheet with you.</p>
         </div>
         <Btn
           tone="ink"
@@ -209,7 +198,7 @@ export function SharedSheet({ summaries }: { summaries: ProblemSummary[] }) {
           {already || saved ? "In your sheets" : "Save to my sheets"}
         </Btn>
       </div>
-      {ids.length < sheet.p.length && <p className="mt-4 text-[0.9rem] text-fg-subtle">{sheet.p.length - ids.length} problems in this link are not on this site, so they are left out.</p>}
+      {ids.length < sheet.p.length && <p className="mt-4 text-[0.9375rem] text-fg-subtle">{sheet.p.length - ids.length} problems in this link are not on this site, so they are left out.</p>}
       <div className="mt-10">
         <SheetList sections={[{ title: `${ids.length} problems`, problems: ids }]} summaries={summaries} />
       </div>

@@ -1,19 +1,19 @@
 "use client";
 
 import { useMemo, useRef, useState } from "react";
-import { ArrowLeft } from "@/components/icons";
 import { saveResult, useProgress } from "@/lib/lab/progress";
 import { shuffled } from "@/lib/lab/shuffle";
 import type { Incident } from "@/lib/lab/types";
 import { cn } from "@/lib/utils";
-import { PILL_BUTTON, PlayerFrame } from "../PlayerFrame";
+import { PlayerFrame } from "../PlayerFrame";
 import { type StageHandle, StageView } from "../StageView";
 import { useFull } from "../use-full";
 import { useKeys } from "../use-keys";
 import { ExerciseHead, type NextExercise, NextLink, Paragraphs, SeeStep, type StepLinks, Takeaway, Verdict } from "./shared";
 
 const LETTERS = "ABCDEF";
-const DOT = { best: "bg-[var(--lab-good)]", ok: "bg-[var(--lab-warn)]", bad: "bg-[var(--lab-bad)]" };
+/** How an option you already tried is marked. */
+const TRIED = { best: { word: "Fixes it", tone: "text-good" }, ok: { word: "Helps", tone: "text-warn" }, bad: { word: "Tried", tone: "text-bad" } };
 
 export function IncidentGame({ exercise, links, next, accent }: { exercise: Incident; links: StepLinks; next: NextExercise; accent: string }) {
   const options = useMemo(() => shuffled(exercise.options, exercise.id), [exercise]);
@@ -60,8 +60,8 @@ export function IncidentGame({ exercise, links, next, accent }: { exercise: Inci
       footer={
         picked === null ? undefined : (
           <>
-            <button type="button" onClick={undo} className={cn(PILL_BUTTON, "h-12")}>
-              <ArrowLeft width={14} height={14} /> {solved ? "Look again" : "Undo"}
+            <button type="button" onClick={undo} className={"btn"}>
+              {solved ? "Look again" : "Undo"}
             </button>
             {solved && <NextLink next={next} />}
           </>
@@ -70,11 +70,8 @@ export function IncidentGame({ exercise, links, next, accent }: { exercise: Inci
     >
       {option ? (
         <>
-          <p className="label flex items-center gap-2.5 text-fg-subtle">
-            <span className="size-1.5 rounded-full bg-book" />
-            {exercise.title}
-          </p>
-          <p className="mt-4 border-y border-line py-3 text-[0.92rem] text-fg-muted">
+          <h1 className="head text-lg">{exercise.title}</h1>
+          <p className="mt-3 border-y border-line py-3 text-fg-muted">
             You chose: <span className="text-fg">{option.text}</span>
           </p>
           <div className="mt-6">
@@ -84,29 +81,29 @@ export function IncidentGame({ exercise, links, next, accent }: { exercise: Inci
             <>
               <Takeaway text={exercise.takeaway} />
               <SeeStep link={links[exercise.see]} className="mt-7" />
-              {tried.length === 1 && saved?.first && <p className="label mt-6 text-book">Solved on the first try</p>}
+              {tried.length === 1 && saved?.first && <p className="mt-6 font-semibold text-good">Solved on the first try</p>}
             </>
           ) : (
-            <p className="mt-6 text-[0.92rem] text-fg-muted">Undo it and try something else. The diagram shows where this choice leads.</p>
+            <p className="mt-6 text-fg-muted">Undo it and try something else. The diagram shows where this choice leads.</p>
           )}
         </>
       ) : (
         <>
           <ExerciseHead exercise={exercise} />
           <Paragraphs text={exercise.brief} className="mt-4" />
-          <p className="mt-6 border-t border-line pt-5 font-medium">{exercise.ask}</p>
+          <p className="mt-6 border-t border-line pt-5 text-lg font-semibold">{exercise.ask}</p>
           <ol className="lab-tones mt-3">
             {options.map((o, i) => (
               <li key={o.text} className="border-t border-line last:border-b">
-                <button type="button" onClick={() => pick(i)} className="group flex w-full items-start gap-3.5 py-3.5 text-left text-[0.95rem] leading-snug transition-colors hover:text-fg">
-                  <span className="label mt-px grid size-6 shrink-0 place-items-center rounded-full border border-line-strong transition-colors duration-300 group-hover:border-fg group-hover:bg-ink group-hover:text-on-ink">{LETTERS[i]}</span>
+                <button type="button" onClick={() => pick(i)} className="row-link flex w-full items-start gap-3.5 px-1 py-3.5 text-left leading-snug">
+                  <span className="grid size-6 shrink-0 place-items-center rounded-[6px] bg-sunken text-[0.875rem] font-semibold">{LETTERS[i]}</span>
                   <span className="flex-1 pt-0.5">{o.text}</span>
-                  {tried.includes(i) && <span className={cn("mt-2 size-2 shrink-0 rounded-full", DOT[o.verdict])} title="Already tried" />}
+                  {tried.includes(i) && <span className={cn("shrink-0 text-[0.9375rem] font-semibold", TRIED[o.verdict].tone)}>{TRIED[o.verdict].word}</span>}
                 </button>
               </li>
             ))}
           </ol>
-          {saved?.solved && tried.length === 0 && <p className="label mt-5 text-fg-subtle">You’ve solved this one before</p>}
+          {saved?.solved && tried.length === 0 && <p className="mt-5 text-fg-subtle">You have solved this one before.</p>}
         </>
       )}
     </PlayerFrame>

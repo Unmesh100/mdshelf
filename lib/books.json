@@ -5,8 +5,9 @@
     "title": "Problem Patterns",
     "short": "Problem Patterns",
     "description": "Fifteen chapters on the ideas behind common coding problems, from two indices to dynamic programming, with tested Python and JavaScript.",
-    "accent": "#2a43c4",
-    "motif": "arrays"
+    "accent": "#2443d6",
+    "motif": "patterns",
+    "lines": ["Problem", "Patterns"]
   },
   {
     "slug": "systems-at-scale",
@@ -14,8 +15,9 @@
     "title": "Systems at Scale",
     "short": "Systems at Scale",
     "description": "Twelve chapters on designing services that stay up: rough numbers, storage, caching, queues, failure, and four worked designs with tested code.",
-    "accent": "#0f5c73",
-    "motif": "network"
+    "accent": "#0f5f6e",
+    "motif": "scale",
+    "lines": ["Systems", "at Scale"]
   },
   {
     "slug": "objects-with-purpose",
@@ -23,8 +25,9 @@
     "title": "Objects With Purpose",
     "short": "Objects With Purpose",
     "description": "Ten chapters on object-oriented design, from finding behaviour and drawing boundaries to a laundry room, a shared bill and an undo button.",
-    "accent": "#bf4f1f",
-    "motif": "classes"
+    "accent": "#e8552b",
+    "motif": "objects",
+    "lines": ["Objects With", "Purpose"]
   },
   {
     "slug": "learning-systems",
@@ -32,8 +35,9 @@
     "title": "Learning Systems",
     "short": "Learning Systems",
     "description": "Ten chapters on putting machine learning to work: framing, labels, leaks, measuring, serving and drift, then three complete designs.",
-    "accent": "#7a2340",
-    "motif": "contours"
+    "accent": "#7d1f3f",
+    "motif": "learning",
+    "lines": ["Learning", "Systems"]
   },
   {
     "slug": "generative-systems",
@@ -41,8 +45,9 @@
     "title": "Generative Systems",
     "short": "Generative Systems",
     "description": "Ten chapters on building with language and image models: prompts, documents, tools, tuning, judging answers, cost and safety.",
-    "accent": "#46337f",
-    "motif": "burst"
+    "accent": "#b8a6f0",
+    "motif": "generative",
+    "lines": ["Generative", "Systems"]
   },
   {
     "slug": "pocket-apps",
@@ -50,7 +55,8 @@
     "title": "Apps in Your Pocket",
     "short": "Pocket Apps",
     "description": "Ten chapters on mobile design: layers, working offline, pictures, battery, notifications and safe releases, with tested Swift.",
-    "accent": "#9c7420",
-    "motif": "devices"
+    "accent": "#f1b52b",
+    "motif": "pocket",
+    "lines": ["Apps in", "Your Pocket"]
   }
 ]

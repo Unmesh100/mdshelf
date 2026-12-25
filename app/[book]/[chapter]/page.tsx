@@ -2,11 +2,10 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArticleEnhancer } from "@/components/ArticleEnhancer";
-import { ArrowLeft, ArrowRight, ArrowUpRight } from "@/components/icons";
 import { ReadingProgress } from "@/components/ReadingProgress";
 import { MobileToc, Toc } from "@/components/Toc";
-import { books, getBook, getChapter, getChapters, getImageDir, volumeOf } from "@/lib/content";
-import { pad } from "@/lib/format";
+import { books, getBook, getChapter, getChapters, getImageDir } from "@/lib/content";
+import { count } from "@/lib/format";
 import { labForChapter } from "@/lib/lab/catalog";
 import { renderMarkdown } from "@/lib/markdown";
 import { ChapterEnd } from "@/components/workshop/ChapterEnd";
@@ -39,7 +38,6 @@ export default async function ChapterPage({ params }: Props) {
 
   const { meta, source, prev, next } = data;
   const total = getChapters(book.slug).length;
-  const volume = volumeOf(book.slug);
   const { html, toc } = await renderMarkdown(source, { book: book.slug, imageDir: getImageDir(book.slug) });
   const sections = toc.filter((t) => t.depth === 2).length;
   const lab = labForChapter(book.slug, meta.slug);
@@ -49,126 +47,75 @@ export default async function ChapterPage({ params }: Props) {
     <>
       <ReadingProgress />
       <div className="flex">
-        <article className="min-w-0 flex-1 px-5 pb-24 pt-10 sm:px-10 sm:pt-16 lg:px-14 xl:px-20">
-          <div className="mx-auto max-w-[44rem]">
-            <header className="mb-14 sm:mb-20">
-              <div className="label fade-up flex items-center justify-between gap-4 text-fg-subtle">
-                <Link href={`/${book.slug}/`} className="flex min-w-0 items-center gap-2.5 transition-colors hover:text-fg">
-                  <span className="size-1.5 shrink-0 rounded-full bg-book" />
-                  <span className="truncate">
-                    Vol. {volume} — {book.title}
-                  </span>
-                </Link>
-                <span className="shrink-0">
-                  Ch. {pad(meta.number)} / {pad(total)}
-                </span>
+        <article className="min-w-0 flex-1 px-5 pb-20 pt-9 sm:px-10 sm:pt-14 lg:px-12">
+          <header className="mx-auto mb-10 max-w-[52rem] sm:mb-14">
+            <h1 className="display text-[clamp(2.5rem,5.6vw,4.5rem)] leading-[0.98]">{meta.title}</h1>
+            <p className="mt-5 max-w-[40rem] text-lg leading-relaxed text-fg-muted">
+              Chapter {meta.number} of {total} in{" "}
+              <Link href={`/${book.slug}/`} className="link text-fg">
+                {book.title}
+              </Link>
+              . {count(meta.readingMinutes, "minute")}, {count(sections, "section")}, {count(meta.figures, "figure")}.
+            </p>
+            {(lab.length > 0 || practice.length > 0) && (
+              <div className="mt-7 grid gap-x-10 gap-y-6 rounded-lg bg-surface p-5 sm:grid-cols-2 sm:p-6 print:hidden">
+                {lab.length > 0 && <Related title="Watch it in the Lab" items={lab} />}
+                {practice.length > 0 && <Related title="Practise it in the Workshop" items={practice} />}
               </div>
+            )}
+          </header>
 
-              <h1 className="display mt-10 border-t border-line pt-8 text-[clamp(2.8rem,7.5vw,5.4rem)] text-balance sm:mt-14 sm:pt-10">
-                <span className="line-mask">
-                  <span>{meta.title}</span>
-                </span>
-              </h1>
+          <MobileToc toc={toc} />
 
-              <dl className="fade-up mt-10 grid grid-cols-3 border-y border-line" style={{ ["--d" as string]: 2 }}>
-                {[
-                  ["Reading", `${meta.readingMinutes} min`],
-                  ["Sections", pad(sections)],
-                  ["Figures", pad(meta.figures)],
-                ].map(([k, v], i) => (
-                  <div key={k} className={`py-4 ${i > 0 ? "border-l border-line pl-4 sm:pl-6" : ""}`}>
-                    <dt className="label text-fg-subtle">{k}</dt>
-                    <dd className="mt-1.5 font-serif text-2xl leading-none sm:text-[1.7rem]">{v}</dd>
-                  </div>
-                ))}
-              </dl>
+          <div id="article" className="prose" dangerouslySetInnerHTML={{ __html: html }} />
+          <ArticleEnhancer containerId="article" />
 
-              {lab.length > 0 && (
-                <div className="fade-up mt-8" style={{ ["--d" as string]: 3 }}>
-                  <p className="label text-fg-subtle">See it move, in the Lab</p>
-                  <ul className="mt-3 border-t border-line">
-                    {lab.map((l) => (
-                      <li key={l.href}>
-                        <Link href={l.href} className="group flex items-baseline gap-4 border-b border-line py-3">
-                          <span className="label w-20 shrink-0 text-book">{l.kind}</span>
-                          <span className="min-w-0 flex-1 font-serif text-[1.3rem] leading-tight">
-                            <span className="link-sweep">{l.title}</span>
-                          </span>
-                          <span className="label hidden text-fg-subtle sm:block">{l.detail}</span>
-                          <ArrowUpRight width={15} height={15} className="self-center text-fg-subtle transition-transform duration-500 group-hover:rotate-45" />
-                        </Link>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              )}
-              {practice.length > 0 && (
-                <div className="fade-up mt-8" style={{ ["--d" as string]: 4 }}>
-                  <p className="label text-fg-subtle">Practise it, in the Workshop</p>
-                  <ul className="mt-3 border-t border-line">
-                    {practice.map((l) => (
-                      <li key={l.href}>
-                        <Link href={l.href} className="group flex items-baseline gap-4 border-b border-line py-3">
-                          <span className="label w-20 shrink-0 text-book">{l.kind}</span>
-                          <span className="min-w-0 flex-1 font-serif text-[1.3rem] leading-tight">
-                            <span className="link-sweep">{l.title}</span>
-                          </span>
-                          <span className="label hidden text-fg-subtle sm:block">{l.detail}</span>
-                          <ArrowUpRight width={15} height={15} className="self-center text-fg-subtle transition-transform duration-500 group-hover:rotate-45" />
-                        </Link>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              )}
-            </header>
-
-            <MobileToc toc={toc} />
-
-            <div id="article" className="prose" dangerouslySetInnerHTML={{ __html: html }} />
-            <ArticleEnhancer containerId="article" />
+          <div className="mx-auto max-w-[40rem]">
             <ChapterEnd book={book.slug} chapter={meta.slug} />
-
-            <nav className="mt-28 grid border-t border-line sm:grid-cols-2" aria-label="Chapter navigation">
-              {prev ? (
-                <Link href={`/${book.slug}/${prev.slug}/`} className="group border-b border-line py-8 sm:border-b-0 sm:border-r sm:pr-8">
-                  <span className="label flex items-center gap-2 text-fg-subtle">
-                    <ArrowLeft width={14} height={14} className="transition-transform duration-500 group-hover:-translate-x-1" />
-                    Previous · {pad(prev.number)}
-                  </span>
-                  <span className="mt-4 block font-serif text-[1.85rem] leading-[1.05] tracking-[-0.01em] transition-colors group-hover:text-book">
-                    {prev.title}
-                  </span>
-                </Link>
-              ) : (
-                <span className="hidden sm:block sm:border-r sm:border-line" />
-              )}
+            <nav className="mt-12 grid gap-3" aria-label="Chapter navigation">
               {next ? (
-                <Link href={`/${book.slug}/${next.slug}/`} className="group py-8 text-right sm:pl-8">
-                  <span className="label flex items-center justify-end gap-2 text-fg-subtle">
-                    Next · {pad(next.number)}
-                    <ArrowRight width={14} height={14} className="transition-transform duration-500 group-hover:translate-x-1" />
-                  </span>
-                  <span className="mt-4 block font-serif text-[1.85rem] leading-[1.05] tracking-[-0.01em] transition-colors group-hover:text-book">
-                    {next.title}
-                  </span>
+                <Link href={`/${book.slug}/${next.slug}/`} className="block rounded-lg bg-book px-6 py-6 text-on-book transition-transform duration-150 active:scale-[0.99]">
+                  <span className="block font-medium">Next, chapter {next.number}</span>
+                  <span className="display mt-1 block text-[1.75rem] sm:text-[2.25rem]">{next.title}</span>
                 </Link>
               ) : (
-                <Link href="/" className="group py-8 text-right sm:pl-8">
-                  <span className="label text-fg-subtle">End of volume {volume}</span>
-                  <span className="mt-4 block font-serif text-[1.85rem] leading-[1.05] transition-colors group-hover:text-book">
-                    Back to the library
-                  </span>
+                <Link href="/" className="block rounded-lg bg-book px-6 py-6 text-on-book transition-transform duration-150 active:scale-[0.99]">
+                  <span className="block font-medium">That was the last chapter of {book.title}</span>
+                  <span className="display mt-1 block text-[1.75rem] sm:text-[2.25rem]">Choose another book</span>
+                </Link>
+              )}
+              {prev && (
+                <Link href={`/${book.slug}/${prev.slug}/`} className="row-link flex min-h-12 items-baseline gap-2 rounded-lg px-6 py-3">
+                  <span className="text-fg-muted">Previous:</span>
+                  <span className="font-medium">{prev.title}</span>
                 </Link>
               )}
             </nav>
           </div>
         </article>
 
-        <aside className="sticky top-[var(--header-h)] hidden h-[calc(100dvh-var(--header-h))] w-[17rem] shrink-0 xl:block">
-          <div className="h-full py-16 pr-8">{toc.length > 0 && <Toc toc={toc} />}</div>
-        </aside>
+        <div className="sticky top-[var(--header-h)] hidden h-[calc(100dvh-var(--header-h))] w-[17rem] shrink-0 xl:block print:hidden">
+          <div className="h-full pb-6 pr-8 pt-14">{toc.length > 0 && <Toc toc={toc} />}</div>
+        </div>
       </div>
     </>
+  );
+}
+
+function Related({ title, items }: { title: string; items: { href: string; kind: string; title: string }[] }) {
+  return (
+    <div>
+      <h2 className="font-semibold">{title}</h2>
+      <ul className="mt-1.5 space-y-0.5">
+        {items.map((item) => (
+          <li key={item.href}>
+            <Link href={item.href} className="group flex items-baseline gap-2 py-1 leading-snug">
+              <span className="link">{item.title}</span>
+              <span className="text-[0.9375rem] text-fg-subtle">{item.kind.toLowerCase()}</span>
+            </Link>
+          </li>
+        ))}
+      </ul>
+    </div>
   );
 }

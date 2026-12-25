@@ -9,9 +9,9 @@ export const interview: Interview = {
   summary: "Design the classes behind book holds: who owns what, the tricky moment when a copy comes back, and a change of rules.",
   brief: `A town library lets members place a **hold** on a book. When a copy comes back, the next member in line is told it is waiting for them, and they have three days to collect it before it goes to the next person.
 
-You will design the objects for this in five beats. There is no code to run: write your answer as you would say it in the room, short and decided, with the reason for each choice.
+You will design the objects for this in five parts. There is no code to run: write your answer as you would say it in the room, short and decided, with the reason for each choice.
 
-The debrief shows a model answer for each beat and a rubric. Tick only what you actually wrote.`,
+The debrief shows a model answer for each part and a rubric. Tick only what you actually wrote.`,
   chapters: ["objects-with-purpose/01-start-from-behaviour", "objects-with-purpose/02-drawing-the-lines", "objects-with-purpose/05-things-that-change-state"],
   beats: [
     {

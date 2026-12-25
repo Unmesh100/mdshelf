@@ -15,7 +15,7 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { id } = await params;
   const p = getProblem(id);
-  return p ? { title: `${p.title} — The Workshop`, description: p.summary } : {};
+  return p ? { title: `${p.title} in the Workshop`, description: p.summary } : {};
 }
 
 export default async function ProblemPage({ params }: Props) {

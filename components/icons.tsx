@@ -8,7 +8,7 @@ const base = (props: IconProps) => ({
   viewBox: "0 0 24 24",
   fill: "none",
   stroke: "currentColor",
-  strokeWidth: 1.5,
+  strokeWidth: 1.75,
   strokeLinecap: "round" as const,
   strokeLinejoin: "round" as const,
   "aria-hidden": true,
@@ -65,4 +65,13 @@ export const CheckIcon = (p: IconProps) => (
 );
 export const PrintIcon = (p: IconProps) => (
   <svg {...base(p)}><path d="M7 9V4h10v5M7 17H4V9h16v8h-3M7 14h10v6H7z" /></svg>
+);
+export const MenuIcon = (p: IconProps) => (
+  <svg {...base(p)}><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+);
+export const MoonIcon = (p: IconProps) => (
+  <svg {...base(p)}><path d="M20 14.200A8.200 8.200 0 0 1 9.800 4a8.200 8.200 0 1 0 10.200 10.200Z" /></svg>
+);
+export const SunIcon = (p: IconProps) => (
+  <svg {...base(p)}><circle cx="12" cy="12" r="4" /><path d="M12 3v1.500M12 19.500V21M3 12h1.500M19.500 12H21M5.600 5.600l1.100 1.100M17.300 17.300l1.100 1.100M18.400 5.600l-1.100 1.100M6.700 17.300l-1.100 1.100" /></svg>
 );

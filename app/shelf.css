@@ -1,0 +1,93 @@
+/* The shelf of books on the home page and in the menu.
+
+   A book is as thick as it is long: --h is its reading time in hours. On a
+   narrow screen the books lie in a pile. On a wide one they stand on a shelf
+   with one turned to show its cover; turning another slides its neighbours. */
+
+@layer components {
+  .shelf { position: relative; }
+  .bk { position: relative; display: block; color: var(--on-book); }
+
+  /* Lying in a pile */
+  .bk { height: max(3.75rem, calc(var(--h) * 0.215rem)); margin-top: 2px; margin-inline: var(--nudge, 0) calc(0.875rem - var(--nudge, 0rem)); }
+  .bk-spine { display: flex; align-items: center; justify-content: space-between; gap: 1rem; height: 100%; padding-inline: 1.125rem; background: var(--book); }
+  .bk-title { font-weight: 740; font-stretch: 104%; letter-spacing: -0.035em; line-height: 1; font-size: clamp(1.35rem, 6.6vw, 2.5rem); }
+  .bk-title > span { display: inline; }
+  .bk-note { font-size: 0.9375rem; font-weight: 600; white-space: nowrap; }
+  .bk-cover { display: none; }
+  .bk:focus-visible { outline-offset: 3px; z-index: 5; }
+
+  /* In the menu on a wide screen the pile grows to fill the height. */
+  @media (min-width: 1024px) {
+    .menu-panel .bk { height: max(3.75rem, calc(var(--h) * clamp(0.215rem, 0.6svh, 0.5rem))); }
+    .menu-panel .bk-title { font-size: clamp(2.25rem, 5.6svh, 3.75rem); }
+    .menu-panel .bk-spine { padding-inline: 1.5rem; }
+  }
+
+  /* Standing on a shelf */
+  @media (min-width: 900px) {
+    .shelf-frame { container-type: inline-size; }
+    .shelf[data-stand] {
+      --gap: 4px;
+      --cover: clamp(15.5rem, 24cqw, 21.5rem);
+      --tall: clamp(21rem, 50svh, 30rem);
+      --unit: calc((100cqw - var(--cover) - 5 * var(--gap)) / var(--spread));
+      --cover-out: calc(var(--cover) + (var(--h-out) - var(--thinnest)) * var(--unit));
+      height: var(--tall);
+      perspective: 2600px;
+      perspective-origin: 50% 40%;
+    }
+    [data-stand] .bk {
+      --t: calc(var(--h) * var(--unit));
+      position: absolute;
+      inset: 0 auto 0 0;
+      width: var(--t);
+      height: auto;
+      margin: 0;
+      transform: translateX(calc(var(--before) * var(--unit) + var(--after-cover) * var(--cover-out) + var(--i) * var(--gap)));
+      transform-style: preserve-3d;
+      transition: transform 480ms var(--ease);
+    }
+    [data-stand] .bk-box { position: absolute; inset: 0; transform-style: preserve-3d; transform-origin: var(--t) 50%; transition: transform 480ms var(--ease); }
+    [data-stand] :is(.bk-spine, .bk-cover) { position: absolute; inset: 0 auto 0 0; backface-visibility: hidden; }
+    [data-stand] .bk-spine { display: block; width: var(--t); padding: 0; }
+    [data-stand] .bk-spine .bk-title {
+      position: absolute;
+      top: 1.25rem;
+      right: 1rem;
+      writing-mode: vertical-rl;
+      line-height: 0.92;
+      font-stretch: 100%;
+      font-size: min(calc((var(--t) - 2.1rem) / 1.84), calc((var(--tall) - 5.75rem) / var(--len)));
+    }
+    [data-stand] .bk-title > span { display: block; }
+    [data-stand] .bk-note { position: absolute; left: 1rem; bottom: 1rem; }
+
+    [data-stand] .bk-cover {
+      display: block;
+      width: calc(var(--cover) + (var(--h) - var(--thinnest)) * var(--unit));
+      overflow: hidden;
+      background: var(--book);
+      transform-origin: 0 50%;
+      transform: translateX(var(--t)) rotateY(90deg);
+      visibility: hidden;
+      transition: visibility 0s 480ms;
+    }
+    .bk-cover .bk-title { position: absolute; left: 1.25rem; top: 1.125rem; font-size: calc(var(--cover) * 0.142); line-height: 0.94; }
+    .bk-cover svg { position: absolute; inset: auto 0 0; width: 100%; height: var(--cover); overflow: visible; }
+
+    [data-stand] .bk[data-out] { width: var(--cover-out); z-index: 2; }
+    [data-stand] .bk[data-out] .bk-box { transform: translateX(calc(var(--t) * -1)) rotateY(-90deg); }
+    [data-stand] .bk[data-out] .bk-cover { visibility: visible; transition-delay: 0s; }
+  }
+
+  /* The menu's pile slides in from the left, book by book. */
+  .bk-in { animation: bk-in 300ms var(--ease) both; animation-delay: calc(var(--i) * 28ms); }
+  @keyframes bk-in { from { opacity: 0; transform: translateX(-2.5rem); } }
+
+  /* Cover art, printed in the tones of its cloth */
+  .art-deep { fill: var(--book-deep); }
+  .art-mid { fill: var(--book-mid); }
+  .art-light { fill: var(--book-light); }
+  .art-line { fill: none; stroke: var(--book-light); }
+}

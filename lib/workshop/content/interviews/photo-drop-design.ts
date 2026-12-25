@@ -9,9 +9,9 @@ export const interview: Interview = {
   summary: "Design a service for sending multi-gigabyte files over poor connections, from rough numbers to scanning and failure, and sketch it on the Board.",
   brief: `A co-operative of event photographers runs a simple service. After a wedding or a party, the photographer uploads the finished set, often one archive of several gigabytes, and the service emails the couple a private link to download it. Photographers often upload from the venue or a hotel, where the connection is poor and drops every few minutes. Files are kept for 30 days.
 
-You are asked to design it in five beats. Write each answer the way you would say it at the whiteboard: the decision first, then the reason. You can sketch the design on the Board in another tab as you go.
+You are asked to design it in five parts. Write each answer the way you would say it at the whiteboard: the decision first, then the reason. You can sketch the design on the Board in another tab as you go.
 
-The debrief shows a model answer for each beat and a rubric to score yourself.`,
+The debrief shows a model answer for each part and a rubric to score yourself.`,
   chapters: ["systems-at-scale/02-rough-numbers", "systems-at-scale/03-choosing-where-data-lives", "systems-at-scale/05-work-that-can-wait", "systems-at-scale/12-backing-up-photos"],
   board: "file-drop",
   beats: [

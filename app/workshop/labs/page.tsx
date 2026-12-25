@@ -2,11 +2,12 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { PageHead } from "@/components/lab/PageHead";
 import { LabProgress } from "@/components/workshop/LabProgress";
-import { LANG_NAMES } from "@/components/workshop/ui";
+import { LANG_NAMES } from "@/lib/workshop/langs";
+import { SplitSection, SplitSections } from "@/components/SplitSection";
 import { labs } from "@/lib/workshop/labs";
 
 export const metadata: Metadata = {
-  title: "Labs — The Workshop",
+  title: "Labs in the Workshop",
   description: "Build things step by step in the browser, hunt down bugs, and take bigger projects home as a zip with their checks.",
 };
 
@@ -19,39 +20,37 @@ const KINDS = [
 export default function LabsPage() {
   return (
     <>
-      <PageHead label="(Labs)" title={<>Build it, <em>step by step.</em></>}>
+      <PageHead title="Labs">
         Several files, a guide beside them, and hidden checks for every task. Python, JavaScript and SQL all run in your browser.
       </PageHead>
-      {KINDS.map(({ kind, title, about }) => {
-        const own = labs.filter((l) => l.kind === kind);
-        if (!own.length) return null;
-        return (
-          <section key={kind} className="border-t border-line" aria-labelledby={kind}>
-            <div className="mx-auto max-w-[100rem] px-5 py-14 sm:px-8">
-              <div className="grid items-end gap-4 lg:grid-cols-12">
-                <h2 id={kind} className="display text-[clamp(2rem,4vw,3.2rem)] lg:col-span-7">
-                  {title}
-                </h2>
-                <p className="max-w-sm text-fg-muted lg:col-span-5 lg:justify-self-end">{about}</p>
-              </div>
-              <div className="mt-10 grid gap-4 md:grid-cols-2 xl:grid-cols-3">
+      <SplitSections>
+        {KINDS.map(({ kind, title, about }) => {
+          const own = labs.filter((l) => l.kind === kind);
+          if (!own.length) return null;
+          return (
+            <SplitSection key={kind} id={kind} title={title} about={about}>
+              <ul className="border-t border-line">
                 {own.map((l) => (
-                  <Link key={l.id} href={`/workshop/labs/${l.id}/`} className="group flex flex-col rounded-2xl border border-line-strong p-6 transition-colors hover:bg-surface">
-                    <p className="label text-fg-subtle">
-                      {LANG_NAMES[l.lang]} · {l.level} · {l.steps.length} steps
-                    </p>
-                    <p className="display mt-3 text-[1.7rem] group-hover:underline">{l.title}</p>
-                    <p className="mt-2 flex-1 text-fg-muted">{l.summary}</p>
-                    <div className="mt-6">
-                      <LabProgress lab={l.id} total={l.steps.reduce((n, s) => n + s.tasks.length, 0)} bar />
-                    </div>
-                  </Link>
+                  <li key={l.id} className="border-b border-line">
+                    <Link href={`/workshop/labs/${l.id}/`} className="row-link grid gap-x-6 gap-y-1 px-2 py-5 sm:grid-cols-[minmax(0,1fr)_10rem] sm:items-baseline">
+                      <span>
+                        <span className="head block text-xl">{l.title}</span>
+                        <span className="mt-1 block text-fg-muted">{l.summary}</span>
+                      </span>
+                      <span className="text-[0.9375rem] text-fg-subtle sm:text-right">
+                        <span className="block">
+                          {LANG_NAMES[l.lang]}, {l.level}
+                        </span>
+                        <LabProgress lab={l.id} total={l.steps.reduce((n, s) => n + s.tasks.length, 0)} />
+                      </span>
+                    </Link>
+                  </li>
                 ))}
-              </div>
-            </div>
-          </section>
-        );
-      })}
+              </ul>
+            </SplitSection>
+          );
+        })}
+      </SplitSections>
     </>
   );
 }

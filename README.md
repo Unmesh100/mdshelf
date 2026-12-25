@@ -165,11 +165,12 @@ Progress, code and notes are saved in your browser and nowhere else. An AI helpe
 
 ## The site
 
-- A cover, colour and chapter navigation for every book
+- A shelf of six cloth-coloured books on the home page, each as thick as it is long to read
+- A cover drawing, colour and chapter list for every book
 - Maths (KaTeX), syntax highlighting (Shiki) and language tabs that remember your choice
 - Zoomable figures, interview-style conversations and an "On this page" outline
 - Search across chapters, lessons, puzzles and the Workshop with ⌘K, with synonyms and typo tolerance
-- Light and dark themes, and support for `prefers-reduced-motion`
+- Light and dark themes, with every figure drawn for both, and support for `prefers-reduced-motion`
 - Works on phones, and exports to plain static files that can be hosted anywhere
 
 ## Run it
@@ -196,7 +197,7 @@ npm start        # serve out/
 | `lib/site.ts` | Site name, home page copy and repository link. |
 | `lib/content.ts`, `lib/markdown.ts` | Read the chapters and turn them into pages. |
 | `app/`, `components/` | Pages and interface. |
-| `scripts/` | Run before `dev` and `build`: copy figures to `public/content/` and list the Workshop's content files. |
+| `scripts/` | Run before `dev` and `build`: recolour the figures for the light and dark pages, copy them to `public/content/`, and list the Workshop's content files. |
 
 <details>
 <summary>Adding a chapter, a book, a puzzle or a problem</summary>
@@ -207,7 +208,7 @@ npm start        # serve out/
 - Lines that start with `**Interviewer:**` and `**Candidate:**` are shown as a conversation.
 - `$O(n^2)$` is maths, and `$100` is not.
 
-**A book** is a folder in `content/` with an entry in `lib/books.json`. The `motif` picks the cover drawing: `network`, `arrays`, `classes`, `contours`, `burst` or `devices`.
+**A book** is a folder in `content/` with an entry in `lib/books.json`. `accent` is the colour of its cloth, `lines` is the title as set on the spine, and `motif` picks the cover drawing: `patterns`, `scale`, `objects`, `learning`, `generative` or `pocket`. Draw new covers in `components/CoverArt.tsx`.
 
 **A puzzle** is an entry in `lib/board/puzzles.ts`. Its answer is a list of components with column and row positions, and the connections between them.
 
@@ -221,4 +222,4 @@ Corrections, new chapters, puzzles and problems are welcome. Text, code and figu
 
 ## License
 
-[MIT](LICENSE), covering the code, the books, the lessons, the puzzles and the Workshop. Adapted third-party code is listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+[MIT](LICENSE), covering the code, the books, the lessons, the puzzles and the Workshop.

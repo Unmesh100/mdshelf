@@ -1,3 +1,4 @@
+import { typeset } from "@/lib/typography";
 import type { PartId } from "./parts";
 
 export type Difficulty = "Easy" | "Medium" | "Hard";
@@ -19,7 +20,7 @@ export type Puzzle = {
 };
 
 /** One for each day of the week, starting on Sunday. */
-export const puzzles: Puzzle[] = [
+const written: Puzzle[] = [
   {
     id: "spread-the-load",
     title: "Spread the Load",
@@ -279,5 +280,7 @@ export const puzzles: Puzzle[] = [
     },
   },
 ];
+
+export const puzzles = typeset(written, ["title", "description", "functional", "nonFunctional", "assumptions", "usage", "notes"]);
 
 export const getPuzzle = (id: string): Puzzle | undefined => puzzles.find((p) => p.id === id);

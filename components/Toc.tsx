@@ -49,7 +49,7 @@ function visibleItems(toc: TocItem[], active: string | null): TocItem[] {
 
 function TocList({ toc, active, onPick }: { toc: TocItem[]; active: string | null; onPick?: () => void }) {
   return (
-    <ul className="space-y-px">
+    <ul>
       {visibleItems(toc, active).map((item) => {
         const on = active === item.id;
         return (
@@ -58,17 +58,11 @@ function TocList({ toc, active, onPick }: { toc: TocItem[]; active: string | nul
               href={`#${item.id}`}
               aria-current={on ? "location" : undefined}
               onClick={onPick}
-              className={`group flex items-start gap-3 py-[0.4rem] text-[0.8125rem] leading-snug transition-colors ${
-                item.depth === 3 ? "pl-4" : ""
-              } ${on ? "text-fg" : "text-fg-subtle hover:text-fg"}`}
+              className={`block py-[0.3125rem] text-[0.875rem] leading-snug transition-colors duration-150 max-xl:py-2 max-xl:text-base ${item.depth === 3 ? "pl-4" : ""} ${
+                on ? "font-semibold text-book" : "text-fg-muted hover:text-fg"
+              }`}
             >
-              <span
-                className={`mt-[0.55rem] h-px shrink-0 transition-all duration-500 [transition-timing-function:var(--ease)] ${
-                  on ? "w-5 bg-book" : "w-2 bg-line-strong group-hover:w-3.5"
-                }`}
-                aria-hidden
-              />
-              <span className={item.depth === 2 ? "font-medium" : ""}>{item.text}</span>
+              {item.text}
             </a>
           </li>
         );
@@ -77,7 +71,7 @@ function TocList({ toc, active, onPick }: { toc: TocItem[]; active: string | nul
   );
 }
 
-/** Desktop: sticky outline with scroll-spy and reading progress. */
+/** Desktop: the chapter's sections, following the reader. */
 export function Toc({ toc }: { toc: TocItem[] }) {
   const { active, progress } = useScrollState(toc);
   const list = useRef<HTMLDivElement>(null);
@@ -92,46 +86,34 @@ export function Toc({ toc }: { toc: TocItem[] }) {
   }, [active]);
 
   return (
-    <div className="flex h-full flex-col">
-      <p className="label mb-4 flex items-center justify-between text-fg-subtle">
-        <span>On this page</span>
-        <span className="tabular-nums text-fg">{Math.round(progress * 100)}%</span>
+    <nav aria-label="On this page" className="flex h-full flex-col">
+      <p className="mb-3 flex items-baseline justify-between text-[0.9375rem]">
+        <span className="font-semibold">On this page</span>
+        <span className="tabular-nums text-fg-subtle">{Math.round(progress * 100)}%</span>
       </p>
-      <div className="mb-5 h-px bg-line">
-        <div className="h-px origin-left bg-book" style={{ transform: `scaleX(${progress})` }} />
-      </div>
-      <div ref={list} className="scroll-thin -mr-4 min-h-0 flex-1 overflow-y-auto pb-8 pr-4 [mask-image:linear-gradient(to_bottom,black_88%,transparent)]">
+      <div ref={list} className="scroll-thin -mr-3 min-h-0 flex-1 overflow-y-auto pr-3" data-lenis-prevent>
         <TocList toc={toc} active={active} />
       </div>
-      <button
-        type="button"
-        onClick={() => scrollToTarget(0)}
-        className="label mt-6 flex items-center gap-2 text-fg-subtle transition-colors hover:text-fg"
-      >
-        <ArrowUp width={13} height={13} /> Back to top
+      <button type="button" onClick={() => scrollToTarget(0)} className="mt-4 flex min-h-10 items-center gap-2 self-start text-[0.9375rem] text-fg-muted transition-colors hover:text-fg">
+        <ArrowUp width={16} height={16} /> Back to top
       </button>
-    </div>
+    </nav>
   );
 }
 
-/** Small screens: collapsible outline above the article. */
+/** Small screens: the same list, folded above the article. */
 export function MobileToc({ toc }: { toc: TocItem[] }) {
   const [open, setOpen] = useState(false);
   const { active } = useScrollState(toc);
   if (!toc.length) return null;
   return (
-    <div className="mb-12 border-y border-line xl:hidden">
-      <button
-        type="button"
-        onClick={() => setOpen((o) => !o)}
-        className="flex w-full items-center justify-between py-4"
-        aria-expanded={open}
-      >
-        <span className="label text-fg-muted">On this page — {toc.filter((t) => t.depth === 2).length} sections</span>
-        <ChevronDown width={16} height={16} className={`text-fg-subtle transition-transform duration-500 ${open ? "rotate-180" : ""}`} />
+    <div className="mx-auto mb-10 max-w-[40rem] rounded-lg bg-surface xl:hidden print:hidden">
+      <button type="button" onClick={() => setOpen((o) => !o)} className="flex min-h-12 w-full items-center justify-between px-4" aria-expanded={open}>
+        <span className="font-medium">On this page: {toc.filter((t) => t.depth === 2).length} sections</span>
+        <ChevronDown className={`text-fg-subtle transition-transform duration-200 ${open ? "rotate-180" : ""}`} />
       </button>
       {open && (
-        <div className="scroll-thin max-h-[55vh] overflow-y-auto pb-4">
+        <div className="scroll-thin max-h-[55vh] overflow-y-auto px-4 pb-4" data-lenis-prevent>
           <TocList toc={toc} active={active} onPick={() => setOpen(false)} />
         </div>
       )}

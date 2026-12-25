@@ -1,8 +1,8 @@
 "use client";
 
 import Link from "next/link";
+import { CheckIcon } from "@/components/icons";
 import { useEffect, useRef, useState } from "react";
-import { ArrowUpRight } from "@/components/icons";
 import { classOf, CLASSES, measure, type Growth, type Point } from "@/lib/workshop/fit";
 import { addSubmission, clearCode, loadCode, loadSubmissions, recordProblem, saveCode, useWorkshop, type Submission } from "@/lib/workshop/progress";
 import { request, stop, warm, type CaseResult } from "@/lib/workshop/runner";
@@ -10,7 +10,8 @@ import type { Case, CodeLang, ProblemView, Verdict } from "@/lib/workshop/types"
 import { cn } from "@/lib/utils";
 import { AskAI } from "./AskAI";
 import { CodeEditor } from "./CodeEditor";
-import { Btn, Kbd, LANG_NAMES, RuntimeBadge, show, sizeOf, Tabs, useModKey } from "./ui";
+import { LANG_NAMES } from "@/lib/workshop/langs";
+import { Btn, Inline, Kbd, RuntimeBadge, show, sizeOf, Tabs, useModKey } from "./ui";
 
 type Failing = { index: number; hidden: boolean; args: unknown[]; expected: unknown; got?: unknown; error?: string; stdout?: string[] };
 type Outcome = { kind: Verdict; passed: number; total: number; ms: number; failing?: Failing; error?: string };
@@ -205,7 +206,7 @@ export function ProblemRoom({
                 ? [{ id: "problem", label: "Problem" }]
                 : [
                     { id: "problem", label: "Problem" },
-                    { id: "hints", label: `Hints ${hints}/${problem.hints.length}` },
+                    { id: "hints", label: hints ? `Hints (${hints} of ${problem.hints.length})` : "Hints" },
                     { id: "solution", label: "Solution" },
                     { id: "history", label: `Submissions${subs.length ? ` (${subs.length})` : ""}` },
                     { id: "ai", label: "Ask AI" },
@@ -216,29 +217,34 @@ export function ProblemRoom({
         <div className="min-h-0 flex-1 overflow-y-auto px-5 py-8 sm:px-8">
           {left === "problem" && (
             <>
-              <div className="label flex flex-wrap items-center gap-x-4 gap-y-2 text-fg-subtle">
-                <span className={cn(problem.difficulty === "Easy" ? "text-[#3f9a5b]" : problem.difficulty === "Medium" ? "text-[#b7791f]" : "text-accent")}>{problem.difficulty}</span>
+              <h1 className="display text-[clamp(1.875rem,2.8vw,2.5rem)]">{problem.title}</h1>
+              <p className="mt-3 flex flex-wrap items-center gap-x-5 gap-y-1">
+                <span className={cn("font-semibold", problem.difficulty === "Easy" ? "text-good" : problem.difficulty === "Medium" ? "text-warn" : "text-bad")}>{problem.difficulty}</span>
                 {chapter && (
-                  <Link href={chapter.href} className="inline-flex items-center gap-1 hover:text-fg">
-                    Pattern: {chapter.title} <ArrowUpRight className="size-3" />
+                  <Link href={chapter.href} className="link">
+                    {chapter.title}
                   </Link>
                 )}
-                {solved && <span className="text-[#3f9a5b]">Solved</span>}
-              </div>
-              <h1 className="display mt-4 text-[clamp(2rem,3.2vw,2.8rem)]">{problem.title}</h1>
+                {solved && (
+                  <span className="inline-flex items-center gap-1.5 font-semibold text-good">
+                    <CheckIcon width={16} height={16} strokeWidth={2.5} /> Solved
+                  </span>
+                )}
+              </p>
               <div className="prose prose-tight mt-6" dangerouslySetInnerHTML={{ __html: problem.statementHtml }} />
-              <h2 className="label mt-10 text-fg-subtle">Examples</h2>
+              <h2 className="head text-xl mt-10">Examples</h2>
               <ol className="mt-4 space-y-3">
                 {problem.examples.map((c, i) => (
-                  <li key={i} className="rounded-lg border border-line bg-surface p-4 font-mono text-[0.82rem] leading-relaxed">
+                  <li key={i} className="rounded-lg bg-surface p-4 font-mono text-[0.875rem] leading-relaxed">
                     <CaseArgs params={problem.params} args={c.args} />
-                    <div className="mt-1 text-fg-muted">
-                      → <span className="text-fg">{show(c.expected)}</span>
+                    <div className="mt-1">
+                      <span className="text-fg-subtle">returns </span>
+                      {show(c.expected)}
                     </div>
                   </li>
                 ))}
               </ol>
-              <p className="mt-6 text-[0.88rem] text-fg-subtle">
+              <p className="mt-6 text-fg-subtle">
                 Submit runs your code on the examples and {problem.testCount} hidden tests, some with very large inputs.
               </p>
             </>
@@ -248,9 +254,9 @@ export function ProblemRoom({
               <p className="text-fg-muted">Take one hint at a time. Each one gives away a little more.</p>
               <ol className="mt-6 space-y-4">
                 {problem.hints.slice(0, hints).map((h, i) => (
-                  <li key={i} className="rounded-lg border border-line bg-surface p-4">
-                    <span className="label text-fg-subtle">Hint {i + 1}</span>
-                    <p className="mt-2">{h}</p>
+                  <li key={i} className="rounded-lg bg-surface p-4">
+                    <span className="font-semibold">Hint {i + 1}</span>
+                    <p className="mt-1"><Inline text={h} /></p>
                   </li>
                 ))}
               </ol>
@@ -264,10 +270,10 @@ export function ProblemRoom({
           {left === "solution" &&
             (reveal || solved ? (
               <div>
-                <p className="label text-fg-subtle">Best known: {problem.best}</p>
+                <p className="font-semibold">Best known: {problem.best}</p>
                 <div className="prose prose-tight mt-4" dangerouslySetInnerHTML={{ __html: problem.explanationHtml }} />
                 <div className="mt-8 flex items-center justify-between gap-4">
-                  <h2 className="label text-fg-subtle">{LANG_NAMES[lang]} solution</h2>
+                  <h2 className="head text-xl ">{LANG_NAMES[lang]} solution</h2>
                   <Btn
                     size="sm"
                     onClick={() => {
@@ -295,9 +301,9 @@ export function ProblemRoom({
                 {subs.map((s, i) => (
                   <li key={s.when + ":" + i} className="flex flex-wrap items-center justify-between gap-3 py-3">
                     <div>
-                      <span className={cn("font-medium", s.verdict === "accepted" ? "text-[#3f9a5b]" : "text-accent")}>{VERDICT_TEXT[s.verdict as Verdict] ?? s.verdict}</span>
-                      <span className="ml-3 text-[0.85rem] text-fg-subtle">
-                        {LANG_NAMES[s.lang as CodeLang] ?? s.lang} · {s.passed}/{s.total} passed · {new Date(s.when).toLocaleString()}
+                      <span className={cn("font-medium", s.verdict === "accepted" ? "text-good" : "text-bad")}>{VERDICT_TEXT[s.verdict as Verdict] ?? s.verdict}</span>
+                      <span className="ml-3 text-[0.875rem] text-fg-subtle">
+                        {LANG_NAMES[s.lang as CodeLang] ?? s.lang}, {s.passed}/{s.total} passed, {new Date(s.when).toLocaleString()}
                       </span>
                     </div>
                     <Btn size="sm" tone="quiet" onClick={() => loadSubmission(s)}>
@@ -328,7 +334,7 @@ export function ProblemRoom({
       {/* Right: the editor and its console. */}
       <section aria-label="Your code" className="flex min-h-0 min-w-0 flex-col border-t border-line lg:border-t-0">
         <div className="flex flex-wrap items-center gap-3 border-b border-line px-4 py-2.5 sm:px-5">
-          <div role="radiogroup" aria-label="Language" className="flex rounded-full border border-line-strong p-0.5">
+          <div role="radiogroup" aria-label="Language" className="flex rounded-[7px] bg-sunken p-1">
             {LANGS.map((l) => (
               <button
                 key={l}
@@ -336,7 +342,7 @@ export function ProblemRoom({
                 role="radio"
                 aria-checked={lang === l}
                 onClick={() => chooseLang(l)}
-                className={cn("rounded-full px-3 py-1 text-[0.82rem] transition-colors", lang === l ? "bg-ink text-on-ink" : "text-fg-muted hover:text-fg")}
+                className={cn("rounded-[5px] px-3 py-1 text-[0.9375rem] font-semibold", lang === l ? "bg-bg text-fg shadow-[0_1px_2px_rgb(0_0_0/0.18)]" : "text-fg-muted hover:text-fg")}
               >
                 {LANG_NAMES[l]}
               </button>
@@ -382,11 +388,11 @@ export function ProblemRoom({
                 ...(problem.growth ? [{ id: "growth" as const, label: "Growth" }] : []),
               ]}
             />
-            <span className="hidden text-[0.78rem] text-fg-subtle sm:block">
-              <Kbd>{mod}</Kbd> <Kbd>Enter</Kbd> run · <Kbd>{mod}</Kbd> <Kbd>Shift</Kbd> <Kbd>Enter</Kbd> submit
+            <span className="hidden text-[0.875rem] text-fg-subtle xl:block">
+              <Kbd>{mod}</Kbd> <Kbd>Enter</Kbd> run, <Kbd>{mod}</Kbd> <Kbd>Shift</Kbd> <Kbd>Enter</Kbd> submit
             </span>
           </div>
-          <div data-console className="min-h-0 flex-1 overflow-y-auto px-4 py-4 sm:px-5" aria-live="polite">
+          <div data-console tabIndex={0} role="group" aria-label="Output" className="min-h-0 flex-1 overflow-y-auto px-4 py-4 sm:px-5" aria-live="polite">
             {bottom === "examples" && <RunPanel problem={problem} run={run} busy={busy === "run"} />}
             {bottom === "result" && <ResultPanel problem={problem} outcome={outcome} busy={busy === "submit"} growth={growth} onShowGrowth={() => setBottom("growth")} />}
             {bottom === "growth" && <GrowthPanel best={problem.best} growth={growth} busy={busy === "growth"} onMeasure={() => onGrowth()} lang={lang} />}
@@ -413,7 +419,7 @@ function CaseArgs({ params, args }: { params: string[]; args: unknown[] }) {
 function Stdout({ lines }: { lines?: string[] }) {
   if (!lines?.length) return null;
   return (
-    <pre className="mt-2 max-h-32 overflow-auto rounded bg-sunken p-2 font-mono text-[0.78rem] leading-snug text-fg-muted">
+    <pre className="mt-2 max-h-32 overflow-auto rounded bg-sunken p-2 font-mono text-[0.8125rem] leading-snug text-fg-muted">
       {lines.slice(0, 50).join("\n")}
       {lines.length > 50 ? `\n… ${lines.length - 50} more lines` : ""}
     </pre>
@@ -423,13 +429,13 @@ function Stdout({ lines }: { lines?: string[] }) {
 function RunPanel({ problem, run, busy }: { problem: ProblemView; run: { results?: CaseResult[]; error?: string } | null; busy: boolean }) {
   if (busy) return <p className="text-fg-muted">Running the examples…</p>;
   if (!run) return <p className="text-fg-muted">Run checks your code against the examples only. Print anything you like; it shows here.</p>;
-  if (run.error) return <pre className="whitespace-pre-wrap font-mono text-[0.85rem] text-accent">{run.error}</pre>;
+  if (run.error) return <pre className="whitespace-pre-wrap font-mono text-[0.875rem] text-bad">{run.error}</pre>;
   const results = run.results ?? [];
   return (
     <ol className="space-y-3">
       {results.map((r, i) => (
-        <li key={i} className="rounded-lg border border-line p-3 font-mono text-[0.8rem] leading-relaxed">
-          <div className={cn("label mb-1.5", r.passed ? "text-[#3f9a5b]" : "text-accent")}>
+        <li key={i} className="rounded-lg bg-surface p-3 font-mono text-[0.8125rem] leading-relaxed">
+          <div className={cn("mb-1.5 font-sans text-[0.9375rem] font-semibold", r.passed ? "text-good" : "text-bad")}>
             Example {i + 1}: {r.passed ? "passed" : r.error ? "error" : "wrong"}
             {r.ms !== undefined && <span className="ml-2 text-fg-subtle">{r.ms.toFixed(1)} ms</span>}
           </div>
@@ -438,7 +444,7 @@ function RunPanel({ problem, run, busy }: { problem: ProblemView; run: { results
             <span className="text-fg-subtle">expected </span>
             {show(problem.examples[i].expected)}
           </div>
-          {r.error ? <div className="mt-1 text-accent">{r.error}</div> : <div><span className="text-fg-subtle">got </span>{show(r.got)}</div>}
+          {r.error ? <div className="mt-1 text-bad">{r.error}</div> : <div><span className="text-fg-subtle">got </span>{show(r.got)}</div>}
           <Stdout lines={r.stdout} />
         </li>
       ))}
@@ -453,18 +459,18 @@ function ResultPanel({ problem, outcome, busy, growth, onShowGrowth }: { problem
   const big = f && JSON.stringify(f.args).length > 600;
   return (
     <div>
-      <p className={cn("display text-[1.6rem]", outcome.kind === "accepted" ? "text-[#3f9a5b]" : "text-accent")}>{VERDICT_TEXT[outcome.kind]}</p>
+      <p className={cn("head text-xl", outcome.kind === "accepted" ? "text-good" : "text-bad")}>{VERDICT_TEXT[outcome.kind]}</p>
       {outcome.total > 0 && (
-        <p className="mt-1 text-[0.9rem] text-fg-muted">
+        <p className="mt-1 text-[0.9375rem] text-fg-muted">
           {outcome.kind === "slow"
             ? `The tests did not finish in time. Your code may be too slow for the largest inputs, or stuck in a loop.`
             : `${outcome.passed} of ${outcome.total} tests passed${outcome.kind === "accepted" ? ` in ${Math.round(outcome.ms)} ms of running time.` : "."}`}
         </p>
       )}
-      {outcome.error && <pre className="mt-3 whitespace-pre-wrap font-mono text-[0.85rem] text-accent">{outcome.error}</pre>}
+      {outcome.error && <pre className="mt-3 whitespace-pre-wrap font-mono text-[0.875rem] text-bad">{outcome.error}</pre>}
       {f && (
-        <div className="mt-4 rounded-lg border border-line p-3 font-mono text-[0.8rem] leading-relaxed">
-          <div className="label mb-1.5 text-fg-subtle">{f.hidden ? `Hidden test ${f.index - problem.examples.length + 1}` : `Example ${f.index + 1}`}</div>
+        <div className="mt-4 rounded-lg bg-surface p-3 font-mono text-[0.8125rem] leading-relaxed">
+          <div className="mb-1.5 font-sans text-[0.9375rem] font-semibold">{f.hidden ? `Hidden test ${f.index - problem.examples.length + 1}` : `Example ${f.index + 1}`}</div>
           {big ? (
             <div className="text-fg-muted">Input: {f.args.map((a, i) => `${problem.params[i] ?? "arg"} = ${sizeOf(a)}`).join(", ")}</div>
           ) : (
@@ -474,12 +480,12 @@ function ResultPanel({ problem, outcome, busy, growth, onShowGrowth }: { problem
             <span className="text-fg-subtle">expected </span>
             {show(f.expected)}
           </div>
-          {f.error ? <div className="mt-1 text-accent">{f.error}</div> : <div><span className="text-fg-subtle">got </span>{show(f.got)}</div>}
+          {f.error ? <div className="mt-1 text-bad">{f.error}</div> : <div><span className="text-fg-subtle">got </span>{show(f.got)}</div>}
           <Stdout lines={f.stdout} />
         </div>
       )}
       {outcome.kind === "accepted" && problem.growth && growth && (
-        <p className="mt-3 text-[0.9rem] text-fg-muted">
+        <p className="mt-3 text-[0.9375rem] text-fg-muted">
           {!growth.done ? (
             "Measuring how your solution grows…"
           ) : growth.result ? (
@@ -490,7 +496,7 @@ function ResultPanel({ problem, outcome, busy, growth, onShowGrowth }: { problem
           ) : (
             "The growth meter could not get a clear reading."
           )}{" "}
-          <button type="button" className="underline underline-offset-2 hover:text-fg" onClick={onShowGrowth}>
+          <button type="button" className="link" onClick={onShowGrowth}>
             Details
           </button>
         </p>
@@ -519,14 +525,14 @@ function GrowthPanel({ best, growth, busy, onMeasure, lang }: { best: string; gr
         {!growth.done && <p className="text-fg-muted">Timing at n = {growth.points.at(-1)?.n.toLocaleString() ?? "256"}…</p>}
         {growth.done && r && (
           <>
-            <p className="display text-[1.5rem]">{r.cls.label}</p>
-            <p className="mt-1 text-[0.92rem] text-fg-muted">
+            <p className="head text-xl">{r.cls.label}</p>
+            <p className="mt-1 text-[0.9375rem] text-fg-muted">
               {r.used.length
                 ? `Each time n doubled, the time grew about ${r.perDoubling.toFixed(1)}×, which fits ${r.cls.detail}.`
                 : `Even the largest input ran in under a millisecond, which fits ${r.cls.detail}.`}
             </p>
             {bestClass >= 0 && (
-              <p className={cn("mt-3 text-[0.92rem]", r.cls.id > bestClass ? "text-accent" : "text-[#3f9a5b]")}>
+              <p className={cn("mt-3 text-[0.9375rem]", r.cls.id > bestClass ? "text-bad" : "text-good")}>
                 {r.cls.id > bestClass
                   ? `The best known solution is ${best} (${CLASSES[bestClass].label}). Yours grows faster, so very large inputs will be slow.`
                   : `The best known solution is ${best}, in the same class as yours.`}
@@ -535,8 +541,8 @@ function GrowthPanel({ best, growth, busy, onMeasure, lang }: { best: string; gr
           </>
         )}
         {growth.done && !r && <p className="text-fg-muted">Not enough timings rose above the noise to say. Try again, or try the other language.</p>}
-        {growth.note && <p className="mt-2 text-[0.88rem] text-fg-subtle">{growth.note}</p>}
-        <p className="mt-3 text-[0.8rem] text-fg-subtle">
+        {growth.note && <p className="mt-2 text-[0.875rem] text-fg-subtle">{growth.note}</p>}
+        <p className="mt-3 text-[0.8125rem] text-fg-subtle">
           Browser timings are rough{lang === "python" ? ", and Python here runs inside WebAssembly" : ""}. The meter can tell linear from quadratic, but not O(n) from O(n log n).
         </p>
       </div>
@@ -563,23 +569,23 @@ function GrowthChart({ points }: { points: Point[] }) {
       <svg viewBox={`0 0 ${W} ${H}`} className="w-full" role="img" aria-label="Running time against input size, both on log scales">
         <line x1={pad} y1={H - pad} x2={W - 8} y2={H - pad} stroke="var(--line-strong)" />
         <line x1={pad} y1={10} x2={pad} y2={H - pad} stroke="var(--line-strong)" />
-        <polyline fill="none" stroke="var(--accent)" strokeWidth={1.6} points={pts.map((p, i) => `${X(lx[i])},${Y(ly[i])}`).join(" ")} />
+        <polyline fill="none" stroke="var(--accent)" strokeWidth={2} strokeLinejoin="round" points={pts.map((p, i) => `${X(lx[i])},${Y(ly[i])}`).join(" ")} />
         {pts.map((p, i) => (
           <circle key={p.n} cx={X(lx[i])} cy={Y(ly[i])} r={2.6} fill="var(--accent)">
             <title>{`n = ${p.n.toLocaleString()}: ${p.ms.toFixed(2)} ms`}</title>
           </circle>
         ))}
-        <text x={W - 8} y={H - 8} textAnchor="end" fontSize={9} fill="var(--fg-subtle)">
+        <text x={W - 8} y={H - 8} textAnchor="end" fontSize={10} fill="var(--fg-subtle)">
           n (log)
         </text>
-        <text x={4} y={12} fontSize={9} fill="var(--fg-subtle)">
+        <text x={4} y={12} fontSize={10} fill="var(--fg-subtle)">
           ms
         </text>
-        <text x={pad} y={H - 8} fontSize={9} fill="var(--fg-subtle)">
+        <text x={pad} y={H - 8} fontSize={10} fill="var(--fg-subtle)">
           {pts[0].n.toLocaleString()}
         </text>
       </svg>
-      <figcaption className="text-[0.75rem] text-fg-subtle">
+      <figcaption className="text-[0.8125rem] text-fg-subtle">
         {pts.length} sizes, {pts[0].n.toLocaleString()} to {pts.at(-1)!.n.toLocaleString()}; slowest {pts.at(-1)!.ms.toFixed(1)} ms
       </figcaption>
     </figure>

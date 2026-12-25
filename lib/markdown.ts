@@ -8,13 +8,14 @@ import remarkRehype from "remark-rehype";
 import rehypeRaw from "rehype-raw";
 import rehypeKatex from "rehype-katex";
 import rehypeShiki from "@shikijs/rehype";
-import type { BundledLanguage } from "shiki";
+import { createCssVariablesTheme, type BundledLanguage } from "shiki";
 import rehypeStringify from "rehype-stringify";
 import GithubSlugger from "github-slugger";
 import { imageSize } from "image-size";
 import { visit, SKIP } from "unist-util-visit";
 import { toString as mdastToString } from "mdast-util-to-string";
 import { toString as hastToString } from "hast-util-to-string";
+import { curly, type Line } from "./typography";
 import type { Root as MdRoot, Heading, Code, RootContent, Parent as MdParent } from "mdast";
 import type { Root as HRoot, Element, ElementContent } from "hast";
 
@@ -268,7 +269,7 @@ const remarkHeadings: Plugin<[{ toc: TocItem[] }], MdRoot> = ({ toc }) => (tree)
     const text = mdastToString(h).trim();
     const id = slugger.slug(text) || "section";
     h.data = { ...h.data, hProperties: { ...(h.data?.hProperties ?? {}), id } };
-    if ((h.depth === 2 || h.depth === 3) && text) toc.push({ id, text, depth: h.depth });
+    if ((h.depth === 2 || h.depth === 3) && text) toc.push({ id, text: curly(text), depth: h.depth });
   });
 };
 
@@ -291,6 +292,26 @@ const LANG_NAMES: Record<string, string> = {
 
 const copyButton = () =>
   el("button", { type: "button", className: ["copy-btn"], ariaLabel: "Copy code" }, [txt("Copy")]);
+
+/** Elements whose text is code or maths, and those that begin a new line of text. */
+const VERBATIM = new Set(["code", "pre", "kbd", "samp", "script", "style", "svg", "math"]);
+const STARTS_LINE = new Set(["p", "li", "td", "th", "h1", "h2", "h3", "h4", "h5", "h6", "blockquote", "figcaption", "summary", "dt", "dd", "div", "br"]);
+
+/** Curly quotes in prose. Runs before the maths and the code are drawn, so neither is touched. */
+const rehypeQuotes: Plugin<[], HRoot> = () => (tree) => {
+  let line: Line = { before: " ", open: false };
+  const walk = (nodes: (ElementContent | HRoot["children"][number])[]) => {
+    for (const node of nodes) {
+      if (node.type === "text") node.value = curly(node.value, line);
+      else if (node.type === "element") {
+        if (STARTS_LINE.has(node.tagName)) line = { before: " ", open: false };
+        if (VERBATIM.has(node.tagName)) line.before = "x";
+        else walk(node.children);
+      }
+    }
+  };
+  walk(tree.children);
+};
 
 /** Wrap code blocks in a header bar with a language label and copy button, and build tab UIs. */
 const rehypeCodeChrome: Plugin<[], HRoot> = () => (tree) => {
@@ -336,7 +357,7 @@ const rehypeCodeChrome: Plugin<[], HRoot> = () => (tree) => {
   });
 };
 
-/** Point images at /content/<book>/, add intrinsic sizes (no layout shift) and lazy loading. */
+/** Point images at /content/<book>/, add intrinsic sizes (no layout shift) and lazy loading, and pair each drawing with its dark version. */
 const rehypeImages: Plugin<[{ book: string; imageDir: string }], HRoot> = ({ book, imageDir }) => (tree) => {
   visit(tree, "element", (node: Element, index, parent) => {
     if (node.tagName !== "img") return;
@@ -367,6 +388,15 @@ const rehypeImages: Plugin<[{ book: string; imageDir: string }], HRoot> = ({ boo
         parent.tagName = "figure";
         parent.properties = { className: ["figure"] };
       }
+    }
+
+    // Only the version for the current theme is displayed, so only that one is fetched.
+    const drawn = String(node.properties.src);
+    if (parent && index !== undefined && /^\/content\/.*\.svg$/.test(drawn)) {
+      const dark = el("img", { ...node.properties, src: drawn.replace(/\.svg$/, ".dark.svg"), className: ["zoomable", "fig-dark"] });
+      node.properties.className = ["zoomable", "fig-light"];
+      parent.children.splice(index + 1, 0, dark);
+      return index + 2;
     }
   });
 };
@@ -420,6 +450,19 @@ const rehypePolish: Plugin<[], HRoot> = () => (tree) => {
 /* Public API                                                          */
 /* ------------------------------------------------------------------ */
 
+/** Token colours come out as `var(--t-…)`; each becomes a short class that globals.css colours for either theme. */
+const TOKEN_THEME = createCssVariablesTheme({ name: "tokens", variablePrefix: "--t-", fontStyle: false });
+const TOKEN_CLASS: Record<string, string> = {
+  "token-keyword": "tk",
+  "token-string": "ts",
+  "token-string-expression": "ts",
+  "token-comment": "tc",
+  "token-constant": "tn",
+  "token-function": "tf",
+  "token-punctuation": "tp",
+  "token-link": "ts",
+};
+
 const SHIKI_LANGS: BundledLanguage[] = ["python", "javascript", "typescript", "java", "cpp", "kotlin", "swift", "sql", "json", "bash", "yaml"];
 
 export async function renderMarkdown(
@@ -435,10 +478,10 @@ export async function renderMarkdown(
     .use(remarkHeadings, { toc })
     .use(remarkRehype, { allowDangerousHtml: true })
     .use(rehypeRaw)
+    .use(rehypeQuotes)
     .use(rehypeKatex, { strict: "ignore" })
     .use(rehypeShiki, {
-      // Code blocks sit on ink in both themes, so one warm dark theme suffices.
-      theme: "vesper",
+      theme: TOKEN_THEME,
       langs: SHIKI_LANGS,
       defaultLanguage: "text",
       fallbackLanguage: "text",
@@ -447,6 +490,13 @@ export async function renderMarkdown(
         {
           pre(node) {
             node.properties.dataLanguage = this.options.lang;
+            delete node.properties.style;
+          },
+          span(node) {
+            const token = String(node.properties.style ?? "").match(/--t-([a-z-]+)/)?.[1];
+            const name = token && TOKEN_CLASS[token];
+            delete node.properties.style;
+            if (name) node.properties.class = name;
           },
         },
       ],

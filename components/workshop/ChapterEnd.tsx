@@ -46,15 +46,15 @@ export function ChapterEnd({ book, chapter }: { book: string; chapter: string })
   };
 
   return (
-    <section aria-labelledby="notes-title" className="mt-20 border-t border-line pt-8">
+    <section aria-labelledby="notes-title" className="mt-16 rounded-xl bg-surface p-5 sm:p-7">
       <div ref={end} />
-      <div className="flex items-baseline justify-between gap-4">
-        <h2 id="notes-title" className="label text-fg-subtle">
+      <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
+        <h2 id="notes-title" className="head text-xl">
           Your notes
         </h2>
-        <span className="label text-fg-subtle" aria-live="polite">
-          {read ? "Read · " : ""}
-          {saved === "saving" ? "Saving…" : saved === "saved" ? "Saved in this browser" : "Kept in this browser"}
+        <span className="text-[0.9375rem] text-fg-subtle" aria-live="polite">
+          {read ? "Chapter read. " : ""}
+          {saved === "saving" ? "Saving…" : saved === "saved" ? "Saved in this browser." : "Kept in this browser."}
         </span>
       </div>
       <textarea
@@ -63,7 +63,7 @@ export function ChapterEnd({ book, chapter }: { book: string; chapter: string })
         rows={text.split("\n").length > 5 ? 12 : 5}
         placeholder="What do you want to remember from this chapter? Questions to come back to?"
         aria-labelledby="notes-title"
-        className="mt-4 w-full rounded-xl border border-line-strong bg-bg p-4 text-[0.97rem] leading-relaxed outline-none focus:border-fg"
+        className="field mt-4 p-4 leading-relaxed"
       />
     </section>
   );

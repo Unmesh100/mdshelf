@@ -5,7 +5,8 @@ import { clearRound } from "@/lib/workshop/progress";
 import { decodeJson, encodeJson } from "@/lib/workshop/share";
 import type { ProblemView } from "@/lib/workshop/types";
 import { ProblemRoom, type RoomResult } from "./ProblemRoom";
-import { Btn, LANG_NAMES } from "./ui";
+import { LANG_NAMES } from "@/lib/workshop/langs";
+import { Btn } from "./ui";
 
 /** One player's result in a duel: name, seconds to the first accepted submission, language, growth. */
 type Score = { n: string; s: number; l: "python" | "javascript"; g?: string };
@@ -99,13 +100,13 @@ export function ProblemPage({ problem, chapter }: { problem: ProblemView; chapte
     <>
       {duel !== null && (
         <div className="border-b border-line bg-surface" role="region" aria-label="Duel">
-          <div className="mx-auto flex max-w-[100rem] flex-wrap items-center gap-x-6 gap-y-3 px-5 py-3 sm:px-8">
-            <span className="label text-accent">Duel</span>
+          <div className="mx-auto flex max-w-[96rem] flex-wrap items-center gap-x-6 gap-y-3 px-5 py-3 sm:px-8">
+            <span className="head text-lg">Duel</span>
             {finished ? (
               <DuelTable duel={finished} />
             ) : started === null ? (
               <>
-                <span className="text-[0.95rem]">
+                <span>
                   {other ? (
                     <>
                       <b>{other.n}</b> solved this in <b>{clock(other.s)}</b> with {LANG_NAMES[other.l]}
@@ -115,21 +116,21 @@ export function ProblemPage({ problem, chapter }: { problem: ProblemView; chapte
                     <>Solve it against the clock, then send the link to a friend.</>
                   )}
                 </span>
-                <label className="flex items-center gap-2 text-[0.9rem]">
+                <label className="flex items-center gap-2">
                   Your name
-                  <input value={name} onChange={(e) => setName(e.target.value)} className="w-36 rounded-md border border-line-strong bg-bg px-2 py-1" />
+                  <input value={name} onChange={(e) => setName(e.target.value)} className="field w-40 px-3 py-1.5" />
                 </label>
                 <Btn size="sm" tone="ink" onClick={start}>
                   Start the clock
                 </Btn>
               </>
             ) : running ? (
-              <span className="label tabular-nums" role="timer">
-                {clock(Math.round((now - started) / 1000))} · solve it and submit
+              <span className="text-lg font-semibold tabular-nums" role="timer">
+                {clock(Math.round((now - started) / 1000))}, solve it and submit
               </span>
             ) : (
               <>
-                <span className="text-[0.95rem]">
+                <span>
                   Solved in <b>{clock(mine!.s)}</b>. {mine!.g ? `Growth: ${mine!.g}.` : measuring ? "Measuring growth…" : ""}
                 </span>
                 <Btn size="sm" tone="ink" disabled={measuring} onClick={() => copy({ a: signed! })}>
@@ -154,14 +155,14 @@ function DuelTable({ duel }: { duel: Required<Duel> }) {
   const { a, b } = duel;
   const winner = a.s === b.s ? null : a.s < b.s ? a.n : b.n;
   return (
-    <span className="flex flex-wrap items-center gap-x-5 gap-y-1 text-[0.95rem]">
+    <span className="flex flex-wrap items-center gap-x-6 gap-y-1">
       {[a, b].map((x, k) => (
         <span key={k}>
-          <b>{x.n}</b> {clock(x.s)} · {LANG_NAMES[x.l]}
-          {x.g ? ` · ${x.g}` : ""}
+          <b>{x.n}</b> {clock(x.s)}, {LANG_NAMES[x.l]}
+          {x.g ? `, ${x.g}` : ""}
         </span>
       ))}
-      <span className="label text-accent">{winner ? `${winner} was faster` : "A dead heat"}</span>
+      <span className="font-semibold">{winner ? `${winner} was faster` : "A dead heat"}</span>
     </span>
   );
 }

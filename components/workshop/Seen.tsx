@@ -7,5 +7,5 @@ import { cn } from "@/lib/utils";
 export function Seen({ kind, id }: { kind: "animation" | "problem" | "quiz"; id: string }) {
   const p = useWorkshop();
   const done = kind === "animation" ? !!p.animations[id]?.seen : kind === "problem" ? !!p.problems[id]?.solved : !!p.quizzes[id];
-  return <span aria-label={done ? "Done" : "Not done yet"} className={cn("inline-block size-2.5 shrink-0 rounded-full border", done ? "border-[#3f9a5b] bg-[#3f9a5b]" : "border-line-strong")} />;
+  return <span aria-label={done ? "Done" : "Not done yet"} className={cn("inline-block size-2.5 shrink-0 rounded-full border", done ? "border-good bg-good" : "border-line-strong")} />;
 }

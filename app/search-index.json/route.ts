@@ -31,7 +31,7 @@ export function GET() {
     href: `/board/${p.id}/`,
     book: "board",
     bookShort: "The Board",
-    accent: "#dc4a1c",
+    accent: "#2443d6",
     chapter: `The Board, ${p.difficulty.toLowerCase()}`,
     number: i + 1,
     words: [...p.functional, p.description].join(" "),

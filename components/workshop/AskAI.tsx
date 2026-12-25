@@ -35,7 +35,7 @@ export function KeyForm({ onSaved }: { onSaved?: () => void }) {
       }}
     >
       <label className="block">
-        <span className="text-[0.92rem] font-medium">{has ? "Replace your Anthropic API key" : "Your Anthropic API key"}</span>
+        <span className="font-semibold">{has ? "Replace your Anthropic API key" : "Your Anthropic API key"}</span>
         <input
           type="password"
           autoComplete="off"
@@ -43,10 +43,10 @@ export function KeyForm({ onSaved }: { onSaved?: () => void }) {
           value={draft}
           onChange={(e) => setDraft(e.target.value)}
           placeholder={has ? "A key is saved in this browser" : "sk-ant-…"}
-          className="mt-2 w-full rounded-lg border border-line-strong bg-bg px-3 py-2 font-mono text-[0.85rem] outline-none focus:border-fg"
+          className="field mt-2 px-3.5 py-2.5 font-mono"
         />
       </label>
-      <p className="text-[0.82rem] leading-relaxed text-fg-subtle">
+      <p className="text-[0.875rem] leading-relaxed text-fg-subtle">
         It stays in this browser, is left out of progress exports, and is sent only to api.anthropic.com. Usage is billed to your own Claude Console account. Anyone using this browser profile can read it, so do not save it on a shared computer.
       </p>
       <div className="flex gap-2">
@@ -145,18 +145,18 @@ export function AskAI({
   }
 
   return (
-    <section aria-label={title} className={cn("rounded-xl border border-line-strong p-4", className)}>
+    <section aria-label={title} className={cn("rounded-xl bg-surface p-4", className)}>
       <div className="flex items-center justify-between gap-3">
-        <p className="label text-fg-subtle">{title}</p>
+        <h2 className="head text-lg">{title}</h2>
         {!startOpen && (
-          <button type="button" className="text-[0.85rem] text-fg-subtle hover:text-fg" onClick={() => (abort.current?.abort(), setOpen(false))}>
+          <button type="button" className="link px-1 py-1" onClick={() => (abort.current?.abort(), setOpen(false))}>
             Close
           </button>
         )}
       </div>
       {has === false && (
         <div className="mt-3">
-          <p className="mb-4 text-[0.92rem] text-fg-muted">The AI helper is off until you add your own Anthropic API key. You can also manage it on <Link href="/me/#ai" className="underline">your page</Link>.</p>
+          <p className="mb-4 text-fg-muted">The AI helper is off until you add your own Anthropic API key. You can also manage it on <Link href="/me/#ai" className="link">your page</Link>.</p>
           <KeyForm />
         </div>
       )}
@@ -165,7 +165,7 @@ export function AskAI({
           {turns.length > 0 && (
             <div className="mt-3 max-h-[28rem] space-y-3 overflow-y-auto pr-1" aria-live="polite">
               {turns.map((t, k) => (
-                <div key={k} className={cn("whitespace-pre-wrap rounded-lg px-3 py-2 text-[0.93rem] leading-relaxed", t.role === "user" ? "ml-8 bg-surface" : "mr-4 border border-line")}>
+                <div key={k} className={cn("whitespace-pre-wrap rounded-lg px-3 py-2 leading-relaxed", t.role === "user" ? "ml-8 bg-sunken" : "mr-4 bg-bg")}>
                   {t.text || (busy && k === turns.length - 1 ? <span className="text-fg-subtle">Thinking…</span> : "")}
                 </div>
               ))}
@@ -173,7 +173,7 @@ export function AskAI({
             </div>
           )}
           {error && (
-            <p className="mt-3 text-[0.9rem] text-accent" role="alert">
+            <p className="mt-3 text-bad" role="alert">
               {error}
             </p>
           )}
@@ -191,7 +191,7 @@ export function AskAI({
               onKeyDown={(e) => e.key === "Enter" && (e.metaKey || e.ctrlKey) && (e.preventDefault(), void send())}
               placeholder="Ask about this page, your code or your result"
               aria-label="Your question"
-              className="w-full rounded-lg border border-line-strong bg-bg p-3 text-[0.93rem] outline-none focus:border-fg"
+              className="field p-3"
             />
             <div className="mt-2 flex items-center gap-2">
               {busy ? (
@@ -208,7 +208,7 @@ export function AskAI({
                   Clear
                 </Btn>
               )}
-              <span className="ml-auto text-[0.78rem] text-fg-subtle">Answers can be wrong. Check them against the tests.</span>
+              <span className="ml-auto text-[0.875rem] text-fg-subtle">Answers can be wrong. Check them against the tests.</span>
             </div>
           </form>
         </>

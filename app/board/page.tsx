@@ -1,10 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { DifficultyBadge } from "@/components/board/Brief";
 import { TodaysPuzzle } from "@/components/board/TodaysPuzzle";
-import { ArrowUpRight } from "@/components/icons";
 import { puzzles } from "@/lib/board/puzzles";
-import { pad } from "@/lib/format";
 
 export const metadata: Metadata = {
   title: "The Board",
@@ -13,46 +10,41 @@ export const metadata: Metadata = {
 
 export default function BoardIndex() {
   return (
-    <main id="main" className="mx-auto max-w-[100rem] px-5 pb-28 pt-10 sm:px-8 sm:pt-16">
-      <div className="grid gap-12 lg:grid-cols-12 lg:gap-10">
-        <div className="lg:col-span-5">
-          <p className="label fade-up text-fg-subtle">(The Board)</p>
-          <h1 className="display fade-up mt-6 text-[clamp(3.2rem,7vw,6.4rem)]" style={{ ["--d" as string]: 1 }}>
-            Draw it <em>yourself.</em>
-          </h1>
-          <p className="fade-up mt-7 max-w-md text-lg leading-relaxed text-fg-muted text-pretty" style={{ ["--d" as string]: 2 }}>
+    <main id="main">
+      <section className="mx-auto grid max-w-[96rem] items-center gap-x-16 gap-y-10 px-5 pb-14 pt-10 sm:px-8 sm:pb-20 sm:pt-16 lg:grid-cols-2">
+        <div>
+          <h1 className="display text-[clamp(2.75rem,6vw,5.25rem)] leading-[0.97]">Draw the system yourself</h1>
+          <p className="mt-6 max-w-[34rem] text-lg leading-relaxed text-fg-muted">
             Read a brief, drag components onto the board and connect them. When you are happy with your design, compare it with a worked answer.
           </p>
         </div>
-        <div className="fade-up lg:col-span-7" style={{ ["--d" as string]: 3 }}>
-          <TodaysPuzzle puzzles={puzzles.map(({ id, title, difficulty, description }) => ({ id, title, difficulty, description }))} />
-        </div>
-      </div>
+        <TodaysPuzzle puzzles={puzzles.map(({ id, title, difficulty, description }) => ({ id, title, difficulty, description }))} />
+      </section>
 
-      <h2 className="label mt-24 text-fg-subtle">All puzzles</h2>
-      <ol className="mt-4 border-t border-line-strong">
-        {puzzles.map((p, i) => (
-          <Row key={p.id} href={`/board/${p.id}/`} mark={pad(i + 1)} title={p.title} text={p.functional[0]}>
-            <DifficultyBadge level={p.difficulty} />
-          </Row>
-        ))}
-        <Row href="/board/blank/" mark="+" title="Blank board" text="Sketch a system of your own" />
-      </ol>
+      <section className="border-t border-line" aria-labelledby="puzzles">
+        <div className="mx-auto max-w-[96rem] px-5 py-14 sm:px-8 sm:py-20">
+          <h2 id="puzzles" className="display text-[clamp(2rem,4.2vw,3.5rem)]">
+            {puzzles.length} puzzles and a blank board
+          </h2>
+          <ul className="mt-8 divide-y divide-line border-y border-line sm:mt-10">
+            {puzzles.map((p) => (
+              <Row key={p.id} href={`/board/${p.id}/`} title={p.title} text={p.functional[0]} level={p.difficulty} />
+            ))}
+            <Row href="/board/blank/" title="Blank board" text="Sketch a system of your own" />
+          </ul>
+        </div>
+      </section>
     </main>
   );
 }
 
-function Row({ href, mark, title, text, children }: { href: string; mark: string; title: string; text: string; children?: React.ReactNode }) {
+function Row({ href, title, text, level }: { href: string; title: string; text: string; level?: string }) {
   return (
     <li>
-      <Link href={href} className="group grid grid-cols-[2rem_1fr_auto] items-center gap-x-4 gap-y-1 border-b border-line py-5 sm:grid-cols-[3rem_1fr_1fr_8rem_1.5rem]">
-        <span className="label text-fg-subtle transition-colors group-hover:text-accent">{mark}</span>
-        <span className="font-serif text-[1.7rem] leading-tight">
-          <span className="link-sweep">{title}</span>
-        </span>
-        <span className="text-[0.92rem] text-fg-muted max-sm:col-start-2 max-sm:row-start-2">{text}</span>
-        <span className="max-sm:col-start-3 max-sm:row-start-1">{children}</span>
-        <ArrowUpRight width={18} height={18} className="text-fg-subtle transition-transform duration-500 group-hover:rotate-45 max-sm:hidden" />
+      <Link href={href} className="row-link grid grid-cols-[minmax(0,1fr)_auto] items-baseline gap-x-6 gap-y-1 px-2 py-5 sm:grid-cols-[minmax(0,5fr)_minmax(0,6fr)_5rem]">
+        <span className="head text-xl">{title}</span>
+        <span className="text-lg text-fg-muted max-sm:col-span-2 max-sm:row-start-2">{text}</span>
+        <span className="text-right text-fg-subtle">{level}</span>
       </Link>
     </li>
   );

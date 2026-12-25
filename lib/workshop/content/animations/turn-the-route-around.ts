@@ -106,7 +106,7 @@ export const animation: Animation<Input> = {
             graph: picture(stops, next, nodeMarks, edgeMarks),
           };
         };
-        yield shot(1, "Each arrow is a node's next reference. Start an empty reversed route: front and back point at nothing yet.", null, null);
+        yield shot(1, "Each arrow is a node’s next reference. Start an empty reversed route: front and back point at nothing yet.", null, null);
         while (head !== null) {
           let prev: number | null = null;
           let last: number = head;
@@ -193,7 +193,7 @@ export const animation: Animation<Input> = {
             graph: picture(stops, next, nodeMarks, edgeMarks),
           };
         };
-        yield shot(1, "Each arrow is a node's next reference. before = none: the finished, reversed part starts empty, and head is on the first stop.");
+        yield shot(1, "Each arrow is a node’s next reference. before = none: the finished, reversed part starts empty, and head is on the first stop.");
         while (head !== null) {
           after = next[head];
           visits++;

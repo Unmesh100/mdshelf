@@ -38,7 +38,7 @@ const WIDE = "(min-width: 1024px)";
 
 function Tool({ label, onClick, children, className }: { label: string; onClick: () => void; children: ReactNode; className?: string }) {
   return (
-    <button type="button" onClick={onClick} aria-label={label} title={label} className={cn("grid size-8 place-items-center rounded-full text-fg-muted transition-colors hover:bg-sunken hover:text-fg", className)}>
+    <button type="button" onClick={onClick} aria-label={label} title={label} className={cn("grid size-10 place-items-center rounded-[7px] text-fg-muted transition-colors hover:bg-sunken hover:text-fg", className)}>
       {children}
     </button>
   );
@@ -100,11 +100,11 @@ export function StageView({ scenes, scene, metrics, values, pickable, selected, 
         )}
       </div>
       {!bare && (
-        <div className="flex h-11 shrink-0 items-center gap-3 border-t border-line pl-3 pr-2 sm:pl-5 print:hidden">
+        <div className="flex h-12 shrink-0 items-center gap-3 border-t border-line pl-3 pr-2 sm:pl-5 print:hidden">
           <div role="group" aria-label="Legend" tabIndex={0} className="no-scrollbar flex min-w-0 flex-1 items-center gap-3 overflow-x-auto rounded sm:gap-4">
             {hint ??
               legendOf(scene).map((kind) => (
-                <span key={kind} className="flex shrink-0 items-center gap-1.5 text-[0.72rem] text-fg-muted">
+                <span key={kind} className="flex shrink-0 items-center gap-1.5 text-[0.8125rem] text-fg-muted">
                   <svg width="13" height="13" viewBox="-7 -7 14 14" aria-hidden>
                     <PacketShape kind={kind} />
                   </svg>

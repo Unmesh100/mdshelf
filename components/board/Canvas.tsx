@@ -79,7 +79,7 @@ function PartCard({ id, data, selected }: NodeProps<PartNode>) {
         ) : (
           <span className="block font-medium leading-tight">{data.label}</span>
         )}
-        {data.label !== part.name && !editing && <span className="mt-0.5 block text-[0.7rem] leading-tight text-fg-subtle">{part.name}</span>}
+        {data.label !== part.name && !editing && <span className="mt-0.5 block text-[0.8125rem] leading-tight text-fg-subtle">{part.name}</span>}
       </span>
       {selected && !readOnly && !editing && (
         <span className="board-node-tools nodrag">

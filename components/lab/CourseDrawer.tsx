@@ -7,7 +7,7 @@ import type { Outline } from "@/lib/lab/catalog";
 import { usePresence } from "@/lib/use-presence";
 import { CourseOutline } from "./CourseOutline";
 
-const EXIT_MS = 420;
+const EXIT_MS = 200;
 
 /** A button that slides the course outline in from the left. */
 export function CourseDrawer({ outline, current, className, children }: { outline: Outline; current: string; className?: string; children?: ReactNode }) {
@@ -35,18 +35,18 @@ export function CourseDrawer({ outline, current, className, children }: { outlin
       {mounted &&
         createPortal(
           <div className="sheet fixed inset-0 z-[95]" data-state={closing ? "closing" : "open"} role="dialog" aria-modal="true" aria-label="Course">
-            <div className="sheet-backdrop absolute inset-0 bg-[rgb(12_11_10/0.4)] backdrop-blur-sm" onClick={() => setOpen(false)} />
-            <div className="sheet-panel absolute inset-y-0 left-0 flex w-[min(23rem,88vw)] flex-col bg-bg shadow-2xl">
+            <div className="sheet-backdrop absolute inset-0 bg-black/50" onClick={() => setOpen(false)} />
+            <div className="sheet-panel absolute inset-y-0 left-0 flex w-[min(23rem,88vw)] flex-col bg-bg">
               <div className="flex h-[var(--header-h)] shrink-0 items-center justify-between border-b border-line px-5">
-                <span className="label text-fg-subtle">The course</span>
+                <span className="head text-lg">The course</span>
                 <button
                   ref={close}
                   type="button"
                   onClick={() => setOpen(false)}
-                  className="group grid size-10 place-items-center rounded-full border border-line-strong text-fg-muted transition-colors duration-500 hover:border-fg-subtle hover:text-fg"
+                  className="icon-btn -mr-2"
                   aria-label="Close course list"
                 >
-                  <CloseIcon width={16} height={16} className="transition-transform duration-500 [transition-timing-function:var(--ease)] group-hover:rotate-90" />
+                  <CloseIcon width={18} height={18} />
                 </button>
               </div>
               <div data-outline-scroll className="scroll-thin flex-1 overflow-y-auto overscroll-contain px-5 py-6">

@@ -3,14 +3,15 @@
 import { strToU8, zipSync } from "fflate";
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
-import { ArrowLeft, ArrowRight } from "@/components/icons";
+import { CheckIcon } from "@/components/icons";
 import { clearCode, loadCode, recordTasks, saveCode, useWorkshop } from "@/lib/workshop/progress";
 import { request, stop, type Table, type TaskResult } from "@/lib/workshop/runner";
 import type { Lab, LabStepView } from "@/lib/workshop/types";
 import { cn } from "@/lib/utils";
 import { AskAI } from "./AskAI";
 import { CodeEditor } from "./CodeEditor";
-import { Btn, Kbd, LANG_NAMES, RuntimeBadge, Tabs, useModKey } from "./ui";
+import { LANG_NAMES } from "@/lib/workshop/langs";
+import { Btn, Inline, Kbd, RuntimeBadge, Tabs, useModKey } from "./ui";
 
 type LabInfo = Pick<Lab, "id" | "title" | "kind" | "lang" | "setup"> & { steps: { id: string; title: string }[] };
 
@@ -117,43 +118,44 @@ export function LabRoom({ lab, step, index }: { lab: LabInfo; step: LabStepView;
       {/* Guide */}
       <section aria-label="Guide" className="flex min-h-0 min-w-0 flex-col border-line lg:border-r">
         <div className="flex items-center justify-between gap-3 border-b border-line px-5 py-3 sm:px-8">
-          <Link href={`/workshop/labs/${lab.id}/`} className="label truncate text-fg-subtle hover:text-fg">
-            {KIND_LABEL[lab.kind]} · {lab.title}
+          <Link href={`/workshop/labs/${lab.id}/`} className="link truncate">
+            {KIND_LABEL[lab.kind]}, {lab.title}
           </Link>
-          <span className="label shrink-0 text-fg-subtle">
+          <span className="shrink-0 text-fg-subtle">
             Step {index + 1} of {lab.steps.length}
           </span>
         </div>
         <div className="min-h-0 flex-1 overflow-y-auto px-5 py-8 sm:px-8">
-          <h1 className="display text-[clamp(1.9rem,3vw,2.6rem)]">{step.title}</h1>
+          <h1 className="display text-[clamp(1.75rem,2.6vw,2.25rem)]">{step.title}</h1>
           <div className="prose prose-tight mt-5" dangerouslySetInnerHTML={{ __html: step.bodyHtml }} />
-          <h2 className="label mt-10 text-fg-subtle">
-            Tasks · {passedCount} of {step.tasks.length} done
+          <h2 className="head text-xl mt-10">
+            Tasks, {passedCount} of {step.tasks.length} done
           </h2>
-          <ol className="mt-4 space-y-4">
+          <ol className="mt-4 divide-y divide-line border-y border-line">
             {step.tasks.map((t, k) => {
               const state = taskState(t.id, t.tests.length);
               const shown = hints[t.id] ?? 0;
               return (
-                <li key={t.id} className={cn("rounded-xl border p-4", state === "pass" ? "border-[#3f9a5b]/60" : state === "fail" ? "border-accent/60" : "border-line")}>
+                <li key={t.id} className="py-5">
                   <div className="flex items-start gap-3">
                     <span
                       aria-label={state === "pass" ? "Done" : state === "fail" ? "Not passing yet" : "Not checked"}
-                      className={cn("mt-1 grid size-5 shrink-0 place-items-center rounded-full border text-[0.7rem]", state === "pass" ? "border-[#3f9a5b] bg-[#3f9a5b] text-white" : state === "fail" ? "border-accent text-accent" : "border-line-strong")}
+                      role="img"
+                      className={cn("grid size-6 shrink-0 place-items-center rounded-[6px] text-[0.875rem] font-semibold tabular-nums", state === "pass" ? "bg-good text-bg" : state === "fail" ? "bg-bad text-bg" : "bg-sunken")}
                     >
-                      {state === "pass" ? "✓" : state === "fail" ? "!" : k + 1}
+                      {state === "pass" ? <CheckIcon width={15} height={15} strokeWidth={3} /> : k + 1}
                     </span>
                     <div className="min-w-0 flex-1">
-                      <p className="font-medium">{t.title}</p>
-                      <div className="prose prose-tight mt-1 text-[0.95rem]" dangerouslySetInnerHTML={{ __html: t.bodyHtml }} />
+                      <p className="head text-lg">{t.title}</p>
+                      <div className="prose prose-tight mt-1 text-[0.9375rem]" dangerouslySetInnerHTML={{ __html: t.bodyHtml }} />
                       {t.hints.slice(0, shown).map((h, i) => (
-                        <p key={i} className="mt-2 rounded-md bg-surface px-3 py-2 text-[0.9rem] text-fg-muted">
-                          Hint {i + 1}: {h}
+                        <p key={i} className="mt-2 rounded-lg bg-surface px-4 py-3 text-fg-muted">
+                          <b className="font-semibold text-fg">Hint {i + 1}.</b> <Inline text={h} />
                         </p>
                       ))}
                       {shown < t.hints.length && (
-                        <button type="button" className="mt-2 text-[0.85rem] text-fg-subtle underline underline-offset-2 hover:text-fg" onClick={() => setHints((h) => ({ ...h, [t.id]: shown + 1 }))}>
-                          {shown ? "Another hint" : "Hint"}
+                        <button type="button" className="link mt-2 py-1" onClick={() => setHints((h) => ({ ...h, [t.id]: shown + 1 }))}>
+                          {shown ? "Show another hint" : "Show a hint"}
                         </button>
                       )}
                     </div>
@@ -180,15 +182,15 @@ export function LabRoom({ lab, step, index }: { lab: LabInfo; step: LabStepView;
           />
           <nav className="mt-10 flex items-center justify-between gap-4 border-t border-line pt-6" aria-label="Steps">
             {prev ? (
-              <Link href={`/workshop/labs/${lab.id}/${prev.id}/`} className="inline-flex items-center gap-2 text-[0.92rem] hover:underline">
-                <ArrowLeft className="size-4" /> {prev.title}
+              <Link href={`/workshop/labs/${lab.id}/${prev.id}/`} className="link">
+                {prev.title}
               </Link>
             ) : (
               <span />
             )}
             {next && (
-              <Link href={`/workshop/labs/${lab.id}/${next.id}/`} className="inline-flex items-center gap-2 text-right text-[0.92rem] hover:underline">
-                {next.title} <ArrowRight className="size-4" />
+              <Link href={`/workshop/labs/${lab.id}/${next.id}/`} className="link text-right">
+                {next.title}
               </Link>
             )}
           </nav>
@@ -218,7 +220,7 @@ export function LabRoom({ lab, step, index }: { lab: LabInfo; step: LabStepView;
           </div>
         </div>
         <div className="flex items-center justify-between gap-3 border-b border-line bg-surface px-2">
-          <div role="tablist" aria-label="Files" className="no-scrollbar flex overflow-x-auto">
+          <div role="tablist" aria-label="Files" className="no-scrollbar flex gap-4 overflow-x-auto px-2 sm:px-3">
             {names.map((n) => (
               <button
                 key={n}
@@ -226,7 +228,7 @@ export function LabRoom({ lab, step, index }: { lab: LabInfo; step: LabStepView;
                 role="tab"
                 aria-selected={open === n}
                 onClick={() => setOpen(n)}
-                className={cn("whitespace-nowrap border-b-2 px-3 py-2 font-mono text-[0.8rem] transition-colors", open === n ? "border-accent text-fg" : "border-transparent text-fg-subtle hover:text-fg")}
+                className="bar-link shrink-0 whitespace-nowrap px-1 py-2.5 font-mono text-[0.875rem]"
               >
                 {n}
                 {step.readOnly?.includes(n) && <span className="ml-1.5 text-fg-subtle">(read only)</span>}
@@ -267,11 +269,11 @@ export function LabRoom({ lab, step, index }: { lab: LabInfo; step: LabStepView;
                 { id: "output", label: lab.lang === "sql" ? "Result" : "Output" },
               ]}
             />
-            <span className="hidden text-[0.78rem] text-fg-subtle sm:block">
-              <Kbd>{mod}</Kbd> <Kbd>Enter</Kbd> run · <Kbd>{mod}</Kbd> <Kbd>Shift</Kbd> <Kbd>Enter</Kbd> check
+            <span className="hidden text-[0.875rem] text-fg-subtle xl:block">
+              <Kbd>{mod}</Kbd> <Kbd>Enter</Kbd> run, <Kbd>{mod}</Kbd> <Kbd>Shift</Kbd> <Kbd>Enter</Kbd> check
             </span>
           </div>
-          <div data-console className="min-h-0 flex-1 overflow-y-auto px-4 py-4 font-mono text-[0.8rem] leading-relaxed sm:px-5" aria-live="polite">
+          <div data-console tabIndex={0} role="group" aria-label="Output" className="min-h-0 flex-1 overflow-y-auto px-4 py-4 font-mono text-[0.8125rem] leading-relaxed sm:px-5" aria-live="polite">
             {panel === "output" && <OutputPanel output={output} busy={busy === "run"} main={step.main} />}
             {panel === "checks" &&
               (busy === "check" ? (
@@ -279,7 +281,7 @@ export function LabRoom({ lab, step, index }: { lab: LabInfo; step: LabStepView;
               ) : !results ? (
                 <p className="font-sans text-fg-muted">Check runs hidden tests for every task in this step. Your files are saved in this browser as you type.</p>
               ) : results.__all ? (
-                <p className="whitespace-pre-wrap text-accent">{results.__all.error}</p>
+                <p className="whitespace-pre-wrap text-bad">{results.__all.error}</p>
               ) : (
                 <ol className="space-y-2">
                   {step.tasks.flatMap((t) =>
@@ -287,9 +289,9 @@ export function LabRoom({ lab, step, index }: { lab: LabInfo; step: LabStepView;
                       const r = results[`${t.id}/${x.id}`];
                       return (
                         <li key={`${t.id}/${x.id}`}>
-                          <span className={r?.passed ? "text-[#3f9a5b]" : "text-accent"}>{r?.passed ? "✓" : "✗"}</span> <span className="text-fg">{x.name}</span>
-                          {r && !r.passed && r.error && <div className="ml-4 whitespace-pre-wrap text-accent">{r.error}</div>}
-                          {r?.stdout && r.stdout.length > 0 && <div className="ml-4 whitespace-pre-wrap text-fg-muted">{r.stdout.slice(0, 20).join("\n")}</div>}
+                          <span className={cn("inline-block w-14 font-sans font-semibold", r?.passed ? "text-good" : "text-bad")}>{r?.passed ? "Passed" : "Failed"}</span> <span className="text-fg">{x.name}</span>
+                          {r && !r.passed && r.error && <div className="ml-14 whitespace-pre-wrap pl-2 text-bad">{r.error}</div>}
+                          {r?.stdout && r.stdout.length > 0 && <div className="ml-14 whitespace-pre-wrap pl-2 text-fg-muted">{r.stdout.slice(0, 20).join("\n")}</div>}
                         </li>
                       );
                     }),
@@ -310,7 +312,7 @@ function OutputPanel({ output, busy, main }: { output: { stdout: string[]; error
     <div>
       {output.stdout.length > 0 && <pre className="whitespace-pre-wrap">{output.stdout.slice(0, 400).join("\n")}</pre>}
       {output.tables?.map((t, k) => <ResultTable key={k} table={t} />)}
-      {output.error && <pre className="mt-2 whitespace-pre-wrap text-accent">{output.error}</pre>}
+      {output.error && <pre className="mt-2 whitespace-pre-wrap text-bad">{output.error}</pre>}
       {!output.error && !output.stdout.length && !output.tables?.length && <p className="font-sans text-fg-subtle">It ran, and printed nothing.</p>}
     </div>
   );
@@ -319,7 +321,7 @@ function OutputPanel({ output, busy, main }: { output: { stdout: string[]; error
 function ResultTable({ table }: { table: Table }) {
   return (
     <div className="mb-4 overflow-x-auto">
-      <table className="border-collapse text-[0.8rem]">
+      <table className="border-collapse text-[0.8125rem]">
         <thead>
           <tr>
             {table.columns.map((c) => (

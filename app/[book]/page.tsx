@@ -1,11 +1,10 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { BookCover } from "@/components/BookCover";
-import { ArrowRight } from "@/components/icons";
-import { Tilt } from "@/components/Tilt";
-import { books, getBook, getChapters, volumeOf } from "@/lib/content";
-import { duration, pad } from "@/lib/format";
+import { CoverArt } from "@/components/CoverArt";
+import { Footer } from "@/components/Footer";
+import { getBook, getChapters } from "@/lib/content";
+import { count, duration } from "@/lib/format";
 
 type Props = { params: Promise<{ book: string }> };
 
@@ -14,96 +13,57 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return book ? { title: book.title, description: book.description } : {};
 }
 
+/** The book's own page: its cover opened flat across the screen, then its contents. */
 export default async function BookPage({ params }: Props) {
   const book = getBook((await params).book);
   if (!book) notFound();
   const chapters = getChapters(book.slug);
-  const volume = volumeOf(book.slug);
   const minutes = chapters.reduce((sum, c) => sum + c.readingMinutes, 0);
   const figures = chapters.reduce((sum, c) => sum + c.figures, 0);
-  const [first, ...rest] = book.title.split(" ");
 
   return (
-    <div className="px-5 pb-28 sm:px-10 lg:px-14 xl:px-20">
-      <section className="grid items-center gap-14 border-b border-line py-12 sm:py-16 xl:grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)] xl:gap-20 xl:py-24">
-        <div className="fade-up mx-auto w-full max-w-[19rem] sm:max-w-[22rem] xl:order-none">
-          <Tilt>
-            <BookCover motif={book.motif} title={book.title} volume={volume} accent={book.accent} chapters={chapters.length} />
-          </Tilt>
-        </div>
-
-        <div>
-          <p className="label fade-up flex items-center gap-3 text-fg-subtle">
-            <span className="size-1.5 rounded-full bg-book" /> Vol. {volume} / {pad(books.length)}
-          </p>
-          <h1 className="display mt-6 text-[clamp(3.2rem,8vw,6.8rem)]">
-            <span className="line-mask">
-              <span style={{ ["--d" as string]: 0 }}>{first}</span>
-            </span>
-            {rest.length > 0 && (
-              <span className="line-mask">
-                <span style={{ ["--d" as string]: 1 }}>
-                  <em>{rest.join(" ")}</em>
-                </span>
+    <>
+      <section className="grid overflow-hidden bg-book text-on-book md:h-[min(38rem,calc(100svh-var(--header-h)-4rem))] md:min-h-[30rem] md:grid-cols-[minmax(0,1fr)_auto]">
+        <div className="flex flex-col justify-between gap-10 px-5 py-8 sm:px-8 sm:py-10">
+          <h1 className="display text-[clamp(3rem,8.4vw,7.5rem)] leading-[0.92]">
+            {book.lines.map((line) => (
+              <span key={line} className="block">
+                {line}{" "}
               </span>
-            )}
-          </h1>
-          <p className="fade-up mt-8 max-w-xl text-lg leading-relaxed text-fg-muted" style={{ ["--d" as string]: 2 }}>
-            {book.description}
-          </p>
-
-          <dl className="fade-up mt-10 grid max-w-xl grid-cols-3 border-y border-line" style={{ ["--d" as string]: 3 }}>
-            {[
-              ["Chapters", pad(chapters.length)],
-              ["Reading", duration(minutes)],
-              ["Figures", figures.toLocaleString("en-US")],
-            ].map(([k, v], i) => (
-              <div key={k} className={`py-5 ${i > 0 ? "border-l border-line pl-5" : ""}`}>
-                <dt className="label text-fg-subtle">{k}</dt>
-                <dd className="mt-2 font-serif text-4xl leading-none">{v}</dd>
-              </div>
             ))}
-          </dl>
-
-          <div className="fade-up mt-10" style={{ ["--d" as string]: 4 }}>
-            <Link href={`/${book.slug}/${chapters[0].slug}/`} className="btn-ink">
-              Begin chapter 01
-              <span className="btn-arrow">
-                <ArrowRight width={16} height={16} />
-              </span>
+          </h1>
+          <div>
+            <p className="max-w-[36rem] text-lg leading-relaxed sm:text-xl sm:leading-relaxed">{book.description}</p>
+            <Link href={`/${book.slug}/${chapters[0].slug}/`} className="mt-6 inline-flex min-h-12 items-center rounded-[7px] bg-on-book px-5 font-semibold text-[color:var(--book)] transition-transform duration-150 active:scale-[0.97]">
+              Read chapter 1
             </Link>
           </div>
         </div>
+        <CoverArt motif={book.motif} className="block aspect-square h-full w-full max-md:max-h-[60vw] max-md:[object-fit:cover] md:w-auto" />
       </section>
 
-      <section className="pt-16 sm:pt-24" aria-labelledby="contents">
-        <div className="mb-10 flex items-end justify-between gap-6">
-          <h2 id="contents" className="display text-[clamp(2.4rem,5vw,3.8rem)]">
+      <section className="mx-auto max-w-[96rem] px-5 py-14 sm:px-8 sm:py-20 lg:grid lg:grid-cols-[minmax(0,4fr)_minmax(0,8fr)] lg:gap-x-14" aria-labelledby="contents">
+        <div className="lg:sticky lg:top-[calc(var(--header-h)+2.5rem)] lg:self-start">
+          <h2 id="contents" className="display text-[clamp(2rem,4.2vw,3.5rem)]">
             Contents
           </h2>
-          <p className="label pb-2 text-fg-subtle">{pad(chapters.length)} chapters</p>
+          <p className="mt-4 max-w-[24rem] text-lg leading-relaxed text-fg-muted">
+            {count(chapters.length, "chapter")} and {figures} figures, about {duration(minutes)} of reading.
+          </p>
         </div>
-
-        <ol className="border-t border-line">
+        <ol className="mt-8 border-t border-line lg:mt-0">
           {chapters.map((ch) => (
-            <li key={ch.slug} className="reveal">
-              <Link
-                href={`/${book.slug}/${ch.slug}/`}
-                className="group flex items-baseline gap-4 border-b border-line py-5 sm:gap-6 sm:py-6"
-              >
-                <span className="label w-8 shrink-0 text-book">{pad(ch.number)}</span>
-                <span className="font-serif text-[1.55rem] leading-[1.1] tracking-[-0.01em] transition-transform duration-700 [transition-timing-function:var(--ease)] group-hover:translate-x-2 sm:text-[2rem]">
-                  {ch.title}
-                </span>
-                <span className="mb-1.5 hidden h-px min-w-8 flex-1 border-b border-dotted border-line-strong sm:block" aria-hidden />
-                <span className="label ml-auto shrink-0 text-fg-subtle transition-colors group-hover:text-fg sm:ml-0">
-                  {ch.readingMinutes} min
-                </span>
+            <li key={ch.slug} className="border-b border-line">
+              <Link href={`/${book.slug}/${ch.slug}/`} className="row-link grid grid-cols-[2.25rem_minmax(0,1fr)_auto] items-baseline gap-x-3 px-2 py-4 tabular-nums sm:grid-cols-[2.75rem_minmax(0,1fr)_5rem] sm:px-3">
+                <span className="text-lg text-fg-subtle">{ch.number}</span>
+                <span className="head text-lg sm:text-xl">{ch.title}</span>
+                <span className="text-right text-fg-muted">{ch.readingMinutes} min</span>
               </Link>
             </li>
           ))}
         </ol>
       </section>
-    </div>
+      <Footer />
+    </>
   );
 }

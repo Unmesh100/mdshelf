@@ -10,15 +10,15 @@ export function DuelPicker({ problems }: { problems: ProblemSummary[] }) {
   return (
     <div className="max-w-xl">
       <label className="block">
-        <span className="label text-fg-subtle">Problem</span>
-        <select value={id} onChange={(e) => setId(e.target.value)} className="mt-3 w-full rounded-lg border border-line-strong bg-bg px-3 py-2.5 text-lg">
+        <span className="font-semibold">Problem</span>
+        <select value={id} onChange={(e) => setId(e.target.value)} className="field mt-2 h-12 px-3.5">
           {["Easy", "Medium", "Hard"].map((d) => (
             <optgroup key={d} label={d}>
               {problems
                 .filter((p) => p.difficulty === d)
                 .map((p) => (
                   <option key={p.id} value={p.id}>
-                    {p.title} · {p.patternTitle}
+                    {p.title}, {p.patternTitle}
                   </option>
                 ))}
             </optgroup>

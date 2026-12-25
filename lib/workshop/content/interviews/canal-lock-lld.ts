@@ -13,9 +13,9 @@ A lock is a chamber between a higher and a lower stretch of canal, with a gate a
 
 Three rules matter most. A gate may only open when the water is level on both sides of it. The two gates are never open at once. And water is precious: every time the chamber is filled and emptied, a lockful of water runs downhill for good.
 
-You will design the objects in five beats. Write your answers as you would say them in the room, short and decided, with the reason for each choice.
+You will design the objects in five parts. Write your answers as you would say them in the room, short and decided, with the reason for each choice.
 
-The debrief shows a model answer for each beat and a rubric. Tick only what you actually wrote.`,
+The debrief shows a model answer for each part and a rubric. Tick only what you actually wrote.`,
   chapters: ["objects-with-purpose/01-start-from-behaviour", "objects-with-purpose/04-rules-you-can-swap", "objects-with-purpose/05-things-that-change-state", "objects-with-purpose/06-letting-others-know"],
   beats: [
     {

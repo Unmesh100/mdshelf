@@ -56,7 +56,5 @@ export function PlayerFrame({
   );
 }
 
-export const ROUND_BUTTON =
-  "grid size-12 shrink-0 place-items-center rounded-full border border-line-strong text-fg-muted transition-colors hover:bg-sunken hover:text-fg disabled:opacity-35 disabled:hover:bg-transparent";
-export const PILL_BUTTON =
-  "label inline-flex h-10 items-center gap-2 rounded-full border border-line-strong px-4 text-fg-muted transition-colors hover:bg-sunken hover:text-fg";
+/** The square button for stepping back, beside the main one. */
+export const STEP_BUTTON = "btn w-12 shrink-0 !px-0 disabled:pointer-events-none disabled:opacity-35";

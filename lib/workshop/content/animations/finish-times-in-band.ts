@@ -132,7 +132,7 @@ export const animation: Animation<Input> = {
             line: s.call,
             note:
               k === 0
-                ? `Where does the band start? Ask "is the time at least ${from}?" The answers run no, no, …, yes, yes, so find the first yes.`
+                ? `Where does the band start? Ask “is the time at least ${from}?” The answers run no, no, …, yes, yes, so find the first yes.`
                 : `Where does the band end? Ask "is the time over ${to}?" Its first yes is the first runner after the band.`,
             vars: { lo, hi, start, after, checked },
             arrays: views(undefined),

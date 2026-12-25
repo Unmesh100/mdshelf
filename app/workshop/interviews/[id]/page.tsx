@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import { DetailHead } from "@/components/workshop/DetailHead";
 import { notFound } from "next/navigation";
 import { InterviewRoom } from "@/components/workshop/InterviewRoom";
 import { getInterview, interviews, KIND_NAMES } from "@/lib/workshop/interviews";
@@ -17,7 +17,7 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { id } = await params;
   const i = getInterview(id);
-  return i ? { title: `${i.title} — The Workshop`, description: i.summary } : {};
+  return i ? { title: `${i.title} in the Workshop`, description: i.summary } : {};
 }
 
 export default async function InterviewPage({ params }: Props) {
@@ -28,15 +28,7 @@ export default async function InterviewPage({ params }: Props) {
   if (i.coding && !p) notFound();
   return (
     <>
-      <div className="mx-auto max-w-[100rem] px-5 pb-8 pt-10 sm:px-8 sm:pt-14">
-        <p className="label text-fg-subtle">
-          <Link href="/workshop/interviews/" className="hover:text-fg">
-            Interviews
-          </Link>{" "}
-          · {KIND_NAMES[i.kind]} · {i.level}
-        </p>
-        <h1 className="display mt-5 max-w-4xl text-[clamp(2.2rem,5vw,4rem)]">{i.title}</h1>
-      </div>
+      <DetailHead title={i.title} facts={`${KIND_NAMES[i.kind]}, ${i.level}`} />
       <InterviewRoom interview={await interviewView(i)} problem={p ? await problemView(p) : undefined} />
     </>
   );

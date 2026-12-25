@@ -19,7 +19,7 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { id } = await params;
   const exercise = exercises.find((e) => e.id === id);
-  return exercise ? { title: `${exercise.title} — The Lab`, description: exercise.blurb } : {};
+  return exercise ? { title: `${exercise.title} in the Lab`, description: exercise.blurb } : {};
 }
 
 function linksFor(exercise: Exercise): StepLinks {

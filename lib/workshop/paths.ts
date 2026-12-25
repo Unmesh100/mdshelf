@@ -3,6 +3,7 @@
  * milestones. Steps are built from rules over the content, so a path grows
  * as content is added and never points at something that is missing.
  */
+import { count } from "@/lib/format";
 import { getBook, getChapters } from "@/lib/content";
 import { getPuzzle } from "@/lib/board/puzzles";
 import { animations } from "./animations";
@@ -24,17 +25,17 @@ export const stepLabel = (k: StepKind) => KIND_LABEL[k];
 function chapterStep(book: string, slug: string): PathStep | null {
   const b = getBook(book);
   const c = getChapters(book).find((x) => x.slug === slug);
-  return b && c ? { kind: "chapter", ref: `${book}/${slug}`, title: c.title, href: `/${book}/${slug}/`, detail: `${b.short} ${c.number} · ${c.readingMinutes} min` } : null;
+  return b && c ? { kind: "chapter", ref: `${book}/${slug}`, title: c.title, href: `/${book}/${slug}/`, detail: `${b.short} ${c.number}, ${c.readingMinutes} min` } : null;
 }
 
 const labStep = (id: string): PathStep | null => {
   const l = labs.find((x) => x.id === id);
-  return l ? { kind: "lab", ref: l.id, title: l.title, href: `/workshop/labs/${l.id}/`, detail: `${l.steps.length} steps`, total: l.steps.reduce((n, s) => n + s.tasks.length, 0) } : null;
+  return l ? { kind: "lab", ref: l.id, title: l.title, href: `/workshop/labs/${l.id}/`, detail: count(l.steps.length, "step"), total: l.steps.reduce((n, s) => n + s.tasks.length, 0) } : null;
 };
 
 const interviewStep = (id: string): PathStep | null => {
   const i = interviews.find((x) => x.id === id);
-  return i ? { kind: "interview", ref: i.id, title: i.title, href: `/workshop/interviews/${i.id}/`, detail: `${KIND_NAMES[i.kind]} · ${i.minutes} min` } : null;
+  return i ? { kind: "interview", ref: i.id, title: i.title, href: `/workshop/interviews/${i.id}/`, detail: `${KIND_NAMES[i.kind]}, ${i.minutes} min` } : null;
 };
 
 const quizStep = (book: string): PathStep | null => {
@@ -44,7 +45,7 @@ const quizStep = (book: string): PathStep | null => {
 
 const boardStep = (id: string): PathStep | null => {
   const p = getPuzzle(id);
-  return p ? { kind: "board", ref: p.id, title: p.title, href: `/board/${p.id}/`, detail: `Board puzzle · ${p.difficulty}` } : null;
+  return p ? { kind: "board", ref: p.id, title: p.title, href: `/board/${p.id}/`, detail: `Board puzzle, ${p.difficulty.toLowerCase()}` } : null;
 };
 
 const keep = (xs: (PathStep | null | undefined)[]) => xs.filter((x): x is PathStep => !!x);
@@ -149,7 +150,7 @@ export function allPaths(): Path[] {
     {
       id: "phone-apps",
       title: "Building for the phone",
-      about: "What changes when the computer is in someone's pocket: flaky networks, a battery, background limits and releases you cannot take back.",
+      about: "What changes when the computer is in someone’s pocket: flaky networks, a battery, background limits and releases you cannot take back.",
       weeks: 3,
       accent: pa?.accent ?? gs?.accent ?? "",
       milestones: bookMilestones("pocket-apps", [

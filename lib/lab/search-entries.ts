@@ -34,7 +34,7 @@ export function labEntries(): SearchEntry[] {
     entries.push({ ...lab, kind: "blueprint", accent: TONE_ACCENT[b.tone], title: b.title, href: `/lab/blueprints/${b.id}/`, chapter: `${b.stages[0].mark} to ${b.stages.at(-1)!.mark} ${b.unit}`, number: i + 1, words: `${b.example} ${b.traits.join(" ")}` }),
   );
   sheets.forEach((s, i) =>
-    entries.push({ ...lab, kind: "sheet", accent: modules.find((m) => m.id === s.module)?.accent ?? "#dc4a1c", title: `${s.title} cheatsheet`, href: `/lab/cheatsheets/${s.id}/`, chapter: "Cheatsheets", number: i + 1, words: s.about }),
+    entries.push({ ...lab, kind: "sheet", accent: modules.find((m) => m.id === s.module)?.accent ?? "#2443d6", title: `${s.title} cheatsheet`, href: `/lab/cheatsheets/${s.id}/`, chapter: "Cheatsheets", number: i + 1, words: s.about }),
   );
   return entries;
 }

@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import type { ReactNode } from "react";
-import { ArrowRight, ArrowUpRight, CheckIcon, CloseIcon } from "@/components/icons";
+import { CheckIcon, CloseIcon } from "@/components/icons";
 import { rich } from "@/lib/lab/text";
 import type { Exercise } from "@/lib/lab/types";
 import { cn } from "@/lib/utils";
@@ -16,18 +16,11 @@ const KIND = { incident: "Fix the incident", spot: "Spot the weak point", drill:
 export function ExerciseHead({ exercise, right }: { exercise: Exercise; right?: ReactNode }) {
   return (
     <>
-      <div className="label flex items-center justify-between gap-3 text-fg-subtle">
-        <Link href="/lab/practice/" className="flex items-center gap-2.5 transition-colors hover:text-fg">
-          <span className="size-1.5 rounded-full bg-book" />
-          {KIND[exercise.kind]}
-        </Link>
-        {right ?? (
-          <span>
-            {exercise.level} · {exercise.minutes} min
-          </span>
-        )}
-      </div>
-      <h1 className="mt-5 font-serif text-[2rem] leading-[1.05] tracking-[-0.015em] text-balance">{exercise.title}</h1>
+      <h1 className="head text-[1.625rem] leading-tight tracking-tight text-balance">{exercise.title}</h1>
+      <p className="mt-1.5 flex justify-between gap-4 text-[0.9375rem] text-fg-subtle">
+        <span className="font-semibold text-book">{KIND[exercise.kind]}</span>
+        {right ?? <span>{exercise.minutes} min</span>}
+      </p>
     </>
   );
 }
@@ -54,14 +47,14 @@ export function Verdict({ kind, title, why, children }: { kind: VerdictKind; tit
   const good = kind === "best" || kind === "right";
   return (
     <div className="lab-tones lab-swap" role="status">
-      <p className="label flex items-center gap-2" style={{ color }}>
-        <span className="grid size-5 place-items-center rounded-full text-bg" style={{ background: color }}>
-          {good ? <CheckIcon width={12} height={12} strokeWidth={3} /> : kind === "ok" || kind === "wrong" ? <span className="text-[0.8rem] leading-none">~</span> : <CloseIcon width={11} height={11} strokeWidth={3} />}
+      <p className="flex items-center gap-2.5 font-semibold" style={{ color }}>
+        <span className="grid size-6 place-items-center rounded-[6px] text-bg" style={{ background: color }}>
+          {good ? <CheckIcon width={14} height={14} strokeWidth={3} /> : kind === "bad" ? <CloseIcon width={13} height={13} strokeWidth={3} /> : <span className="h-[3px] w-2.5 rounded-[1px] bg-current" />}
         </span>
         {word}
       </p>
-      <p className="mt-3 font-serif text-[1.5rem] leading-[1.12] tracking-[-0.01em]">{title}</p>
-      <Paragraphs text={why} className="mt-3 !text-[0.95rem]" />
+      <p className="head mt-3 text-xl">{title}</p>
+      <Paragraphs text={why} className="mt-3" />
       {children}
     </div>
   );
@@ -70,21 +63,18 @@ export function Verdict({ kind, title, why, children }: { kind: VerdictKind; tit
 export function SeeStep({ link, className }: { link: StepLinks[string] | undefined; className?: string }) {
   if (!link) return null;
   return (
-    <Link href={link.href} className={cn("group flex items-center gap-3 border-y border-line py-3 text-[0.9rem] text-fg-muted transition-colors hover:text-fg", className)}>
-      <span className="min-w-0 flex-1">
-        <span className="label block text-fg-subtle">See it in {link.lesson}</span>
-        <span className="mt-1 block font-serif text-[1.12rem] leading-tight text-fg">{link.step}</span>
-      </span>
-      <ArrowUpRight width={16} height={16} className="shrink-0 transition-transform duration-500 group-hover:rotate-45" />
+    <Link href={link.href} className={cn("group block border-y border-line py-3.5", className)}>
+      <span className="block text-[0.9375rem] text-fg-subtle">See it in {link.lesson}</span>
+      <span className="head link-of-group text-lg">{link.step}</span>
     </Link>
   );
 }
 
 export function Takeaway({ text }: { text: string }) {
   return (
-    <div className="mt-6 border-l-2 border-book pl-4">
-      <p className="label text-book">Take away</p>
-      <p className="lab-prose mt-1.5">{rich(text)}</p>
+    <div className="mt-6 rounded-lg bg-surface p-4">
+      <p className="font-semibold">Take away</p>
+      <p className="lab-prose mt-1">{rich(text)}</p>
     </div>
   );
 }
@@ -93,11 +83,8 @@ export function NextLink({ next }: { next: NextExercise }) {
   return (
     <Link href={next ? `/lab/practice/${next.id}/` : "/lab/practice/"} className="btn-ink min-w-0 flex-1 justify-between">
       <span className="min-w-0 truncate">
-        <span className="opacity-60">{next ? "Next: " : "Back to "}</span>
+        <span className="opacity-75">{next ? "Next: " : "Back to "}</span>
         {next ? next.title : "all exercises"}
-      </span>
-      <span className="btn-arrow">
-        <ArrowRight width={16} height={16} />
       </span>
     </Link>
   );

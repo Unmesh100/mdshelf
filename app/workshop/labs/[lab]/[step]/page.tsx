@@ -16,7 +16,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { lab, step } = await params;
   const l = getLab(lab);
   const s = l?.steps.find((x) => x.id === step);
-  return l && s ? { title: `${s.title} — ${l.title}`, description: l.summary } : {};
+  return l && s ? { title: `${s.title}, a step of ${l.title}`, description: l.summary } : {};
 }
 
 export default async function LabStepPage({ params }: Props) {

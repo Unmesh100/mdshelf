@@ -3,11 +3,12 @@
 import { useRouter } from "next/navigation";
 import { Fragment, useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { createPortal } from "react-dom";
-import { bookStyle, pad } from "@/lib/format";
+import { bookStyle } from "@/lib/format";
 import { useProgress } from "@/lib/lab/progress";
 import { isLab, KIND_LABEL, search, type SearchEntry, termsOf } from "@/lib/search";
 import { usePresence } from "@/lib/use-presence";
-import { ArrowRight, SearchIcon } from "./icons";
+import { cn } from "@/lib/utils";
+import { CloseIcon, SearchIcon } from "./icons";
 
 let indexPromise: Promise<SearchEntry[] | null> | null = null;
 /** Fetch the index once; resolves to null on failure so the next open retries. */
@@ -30,7 +31,7 @@ function highlight(text: string, terms: string[]) {
   const re = new RegExp(`(${terms.map((t) => t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|")})`, "ig");
   return text.split(re).map((part, i) =>
     i % 2 === 1 ? (
-      <mark key={i} className="bg-transparent text-accent">
+      <mark key={i} className="bg-transparent text-accent underline decoration-1 underline-offset-2">
         {part}
       </mark>
     ) : (
@@ -100,7 +101,7 @@ export function Search() {
 
   const results = useMemo(() => {
     if (terms.length) return search(index, terms);
-    // Nothing typed yet: unfinished lessons (or the first one), then the volumes.
+    // Nothing typed yet: unfinished lessons (or the first one), then the books.
     const lessons = index.filter((e) => e.kind === "lesson");
     const open = lessons
       .map((e) => ({ e, p: progress[e.href.split("/")[3]] }))
@@ -149,64 +150,77 @@ export function Search() {
 
   return (
     <>
-      <button
-        type="button"
-        onClick={openSearch}
-        className="group flex size-10 items-center justify-center gap-3 rounded-full border border-line-strong text-fg-muted transition-colors hover:bg-sunken hover:text-fg md:w-auto md:justify-start md:pl-4 md:pr-1.5"
-        aria-label="Search the library"
-      >
-        <SearchIcon width={16} height={16} className="md:hidden" />
-        <span className="label hidden md:inline">Search</span>
-        <kbd className="label hidden h-7 items-center rounded-full bg-sunken px-2.5 text-[0.62rem] text-fg-subtle md:flex">
-          ⌘K
-        </kbd>
+      <button type="button" onClick={openSearch} className="flex h-10 items-center gap-2 rounded-[7px] px-2.5 text-[0.9375rem] font-medium text-fg-muted transition-colors hover:bg-sunken hover:text-fg" aria-keyshortcuts="Meta+K Control+K">
+        <SearchIcon />
+        <span className="max-md:sr-only">Search</span>
+        <kbd aria-hidden className="hidden font-sans text-fg-subtle lg:inline">⌘K</kbd>
       </button>
 
       {mounted &&
         createPortal(
           <div
             data-state={closing ? "closing" : "open"}
-            className="search-overlay fixed inset-0 z-[80] flex items-start justify-center bg-[rgb(12_11_10/0.45)] p-3 pt-[9vh] backdrop-blur-md sm:p-6 sm:pt-[13vh]"
+            className="search-overlay fixed inset-0 z-[80] flex items-start justify-center bg-black/50 p-3 pt-[7vh] sm:p-6 sm:pt-[12vh]"
             onMouseDown={(e) => e.target === e.currentTarget && close()}
             role="dialog"
             aria-modal="true"
             aria-label="Search"
           >
-            <div className="search-panel flex max-h-[76vh] w-full max-w-2xl flex-col overflow-hidden rounded-2xl border border-line bg-surface shadow-[0_40px_120px_-30px_rgb(12_11_10/0.6)]">
-              <div className="flex items-center gap-6 border-b border-line px-5 sm:px-6">
-                <SearchIcon width={20} height={20} className="w-5 shrink-0 text-fg-subtle" />
+            <div className="search-panel flex max-h-[76vh] w-full max-w-[44rem] flex-col overflow-hidden rounded-xl bg-bg text-fg">
+              <div className="flex items-center gap-3 border-b border-line pl-5 pr-3">
+                <SearchIcon width={20} height={20} className="shrink-0 text-fg-subtle" />
                 <input
                   ref={inputRef}
                   value={query}
                   onChange={(e) => setQuery(e.target.value)}
                   onKeyDown={onInputKey}
-                  placeholder="Search books, lessons and puzzles…"
-                  className="h-16 w-full bg-transparent font-serif focus-visible:outline-none text-[1.6rem] tracking-[-0.01em] outline-none placeholder:text-fg-subtle sm:h-20 sm:text-[1.9rem]"
+                  placeholder="Search books, lessons and puzzles"
+                  className="h-16 w-full min-w-0 bg-transparent text-lg outline-none placeholder:text-fg-subtle focus-visible:outline-none sm:text-xl"
                   aria-label="Search query"
                   aria-controls="search-results"
                   aria-activedescendant={results[selected] ? `search-result-${selected}` : undefined}
                 />
-                <button
-                  type="button"
-                  onClick={close}
-                  className="label shrink-0 rounded-full border border-line-strong px-2.5 py-1.5 text-fg-subtle transition-colors hover:text-fg"
-                >
-                  Esc
+                <button type="button" onClick={close} className="icon-btn" aria-label="Close search">
+                  <CloseIcon />
                 </button>
               </div>
 
-              <ul ref={listRef} id="search-results" role="listbox" className="scroll-thin flex-1 overflow-y-auto overscroll-contain px-2 py-2 sm:px-3 sm:py-3">
-                {status === "error" && (
-                  <li className="px-3 py-14 text-center">
-                    <p className="font-serif text-2xl">The index didn’t load.</p>
-                    <p className="label mt-2 text-fg-subtle">Check your connection and reopen search</p>
-                  </li>
-                )}
+              {/* What to say when there is nothing to list. */}
+              {status === "error" && (
+                <div className="px-3 py-14 text-center">
+                  <p className="head text-lg">Search could not load</p>
+                  <p className="mt-1 text-fg-muted">Check your connection, then open search again.</p>
+                </div>
+              )}
+              {status === "loading" && <div className="px-3 py-14 text-center text-fg-muted">Loading…</div>}
+              {status === "ready" && query && results.length === 0 && (
+                <div className="px-3 py-14 text-center">
+                  <p className="head text-lg">Nothing found for “{query.trim()}”</p>
+                  <p className="mt-1 text-fg-muted">Try one of these instead.</p>
+                  <p className="mt-5 flex flex-wrap justify-center gap-2">
+                    {SUGGESTIONS.map((s) => (
+                      <button
+                        key={s}
+                        type="button"
+                        onClick={() => {
+                          setQuery(s);
+                          inputRef.current?.focus();
+                        }}
+                        className="btn"
+                      >
+                        {s}
+                      </button>
+                    ))}
+                  </p>
+                </div>
+              )}
+
+              <ul ref={listRef} id="search-results" role="listbox" aria-label="Results" hidden={!results.length} className="scroll-thin flex-1 overflow-y-auto overscroll-contain p-2">
                 {results.map((r, i) => (
                   <Fragment key={`${r.kind}${r.title}${r.href}`}>
                     {(i === 0 || isLab(r) !== isLab(results[i - 1])) && (
-                      <li role="presentation" className="label px-3 pb-2 pt-3 text-fg-subtle first:pt-2">
-                        {query ? (isLab(r) ? "In the Lab, the Board and the Workshop" : "In the library") : isLab(r) ? (r.chapter.startsWith("Step") ? "Continue in the Lab" : "Start the Lab") : "Begin a volume"}
+                      <li role="presentation" className="label px-3 pb-1.5 pt-4 text-fg-subtle first:pt-2">
+                        {query ? (isLab(r) ? "To practise" : "In the books") : isLab(r) ? (r.chapter.startsWith("Step") ? "Carry on in the Lab" : "Start in the Lab") : "Start a book"}
                       </li>
                     )}
                     <li
@@ -217,58 +231,21 @@ export function Search() {
                       onMouseMove={() => setSelected(i)}
                       onClick={() => go(r)}
                       style={bookStyle(r.accent)}
-                      className={`relative flex cursor-pointer items-center gap-4 rounded-xl px-3 py-3 transition-colors ${
-                        i === selected ? "bg-sunken" : ""
-                      }`}
+                      className={cn("flex cursor-pointer items-stretch gap-3.5 rounded-lg px-3 py-2.5", i === selected && "bg-sunken")}
                     >
-                      <span className="label w-7 shrink-0 text-book">{pad(r.number)}</span>
+                      <span className="w-1.5 shrink-0 rounded-[2px] bg-book" aria-hidden />
                       <span className="min-w-0 flex-1">
-                        <span className={`block truncate ${r.kind === "chapter" || r.kind === "lesson" || r.kind === "blueprint" || r.kind === "puzzle" ? "font-serif text-xl leading-tight" : "text-[0.95rem]"}`}>
-                          {highlight(r.title, terms)}
-                        </span>
-                        <span className="label mt-1 block truncate text-fg-subtle">
-                          {r.kind === "chapter" ? r.bookShort : isLab(r) ? `${KIND_LABEL[r.kind]} / ${r.chapter}` : `${r.bookShort} / ${r.chapter}`}
+                        <span className="block truncate font-semibold">{highlight(r.title, terms)}</span>
+                        <span className="block truncate text-[0.9375rem] text-fg-muted">
+                          {r.kind === "chapter" ? `${r.bookShort}, chapter ${r.number}` : `${isLab(r) ? KIND_LABEL[r.kind] : r.bookShort}: ${r.chapter}`}
                         </span>
                       </span>
-                      <ArrowRight
-                        width={16}
-                        height={16}
-                        className={`shrink-0 text-fg-subtle transition-all duration-300 ${i === selected ? "translate-x-0 opacity-100" : "-translate-x-1 opacity-0"}`}
-                      />
                     </li>
                   </Fragment>
                 ))}
-                {status === "loading" && (
-                  <li className="label px-3 py-14 text-center text-fg-subtle">Loading the index…</li>
-                )}
-                {status === "ready" && query && results.length === 0 && (
-                  <li className="px-3 py-14 text-center">
-                    <p className="font-serif text-2xl">Nothing found for “{query.trim()}”.</p>
-                    <p className="label mt-2 text-fg-subtle">Try one of these</p>
-                    <p className="mt-4 flex flex-wrap justify-center gap-2">
-                      {SUGGESTIONS.map((s) => (
-                        <button
-                          key={s}
-                          type="button"
-                          onClick={() => {
-                            setQuery(s);
-                            inputRef.current?.focus();
-                          }}
-                          className="rounded-full border border-line-strong px-3.5 py-1.5 text-[0.86rem] text-fg-muted transition-colors hover:bg-sunken hover:text-fg"
-                        >
-                          {s}
-                        </button>
-                      ))}
-                    </p>
-                  </li>
-                )}
               </ul>
 
-              <div className="label hidden items-center gap-5 border-t border-line px-6 py-3 text-fg-subtle sm:flex">
-                <span>↑↓ Navigate</span>
-                <span>↵ Open</span>
-                <span className="ml-auto">{index.length ? `${index.length.toLocaleString()} entries` : ""}</span>
-              </div>
+              <p className="hidden border-t border-line px-5 py-3 text-[0.9375rem] text-fg-subtle sm:block">Move with the arrow keys, open with Enter.</p>
             </div>
           </div>,
           document.body,

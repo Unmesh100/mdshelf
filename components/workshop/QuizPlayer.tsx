@@ -2,7 +2,6 @@
 
 import Link from "next/link";
 import { useEffect, useMemo, useRef, useState } from "react";
-import { ArrowUpRight } from "@/components/icons";
 import { recordAnswers, recordQuiz } from "@/lib/workshop/progress";
 import type { QuizView } from "@/lib/workshop/types";
 import { cn } from "@/lib/utils";
@@ -124,9 +123,7 @@ export function QuizPlayer({ id, title, questions, startMode = "practice" }: { /
   if (phase === "start") {
     return (
       <div className="max-w-2xl">
-        <p className="text-lg text-fg-muted">
-          {questions.length} questions. Choose how to take it:
-        </p>
+        <h2 className="head text-2xl">{questions.length} questions. How do you want to take them?</h2>
         <div role="radiogroup" aria-label="Mode" className="mt-6 grid gap-3 sm:grid-cols-2">
           {(
             [
@@ -140,15 +137,15 @@ export function QuizPlayer({ id, title, questions, startMode = "practice" }: { /
               role="radio"
               aria-checked={mode === m}
               onClick={() => setMode(m)}
-              className={cn("rounded-xl border p-5 text-left transition-colors", mode === m ? "border-fg bg-surface" : "border-line-strong hover:bg-surface")}
+              className={cn("rounded-xl p-5 text-left", mode === m ? "shadow-[inset_0_0_0_2px_var(--fg)]" : "shadow-[inset_0_0_0_1px_var(--line-strong)] hover:bg-surface")}
             >
-              <span className="font-medium">{name}</span>
-              <span className="mt-1 block text-[0.9rem] text-fg-muted">{about}</span>
+              <span className="head text-lg">{name}</span>
+              <span className="mt-1 block text-fg-muted">{about}</span>
             </button>
           ))}
         </div>
-        <label className="mt-5 flex items-center gap-3 text-[0.95rem]">
-          <input type="checkbox" checked={mixed} onChange={(e) => setMixed(e.target.checked)} className="size-4 accent-[var(--accent)]" />
+        <label className="mt-6 flex items-center gap-3">
+          <input type="checkbox" checked={mixed} onChange={(e) => setMixed(e.target.checked)} className="size-5 accent-[var(--accent)]" />
           Shuffle the questions
         </label>
         <Btn tone="ink" className="mt-8" onClick={() => begin()}>
@@ -170,11 +167,10 @@ export function QuizPlayer({ id, title, questions, startMode = "practice" }: { /
     const pct = Math.round((100 * score) / order.length);
     return (
       <div>
-        <p className="label text-fg-subtle">{mode === "exam" ? "Exam" : "Practice"} result</p>
-        <p className="display mt-3 text-[clamp(3rem,8vw,6rem)]">
-          {score} <span className="text-fg-subtle">/ {order.length}</span>
-        </p>
-        <p className="mt-2 text-lg text-fg-muted">
+        <h2 className="display text-[clamp(2.25rem,5vw,4rem)]">
+          {score} of {order.length} right
+        </h2>
+        <p className="mt-3 max-w-[42rem] text-lg text-fg-muted">
           {pct}% in {clock(took)}.{" "}
           {pct >= 90 ? "Excellent." : pct >= 70 ? "Solid. Read up on the chapters below to close the gaps." : "Worth another pass through the chapters below, then try again."}
         </p>
@@ -186,38 +182,40 @@ export function QuizPlayer({ id, title, questions, startMode = "practice" }: { /
           )}
           <Btn onClick={() => setPhase("start")}>Take it again</Btn>
         </div>
-        <h2 className="label mt-14 text-fg-subtle">By chapter</h2>
-        <ul className="mt-4 divide-y divide-line border-y border-line">
+        <h3 className="head mt-14 text-2xl">By chapter</h3>
+        <ul className="mt-4 max-w-[48rem] divide-y divide-line border-y border-line">
           {[...byChapter.values()].map((r) => (
             <li key={r.href} className="flex items-center justify-between gap-4 py-3">
-              <Link href={r.href} className="hover:underline">
+              <Link href={r.href} className="link">
                 {r.title}
               </Link>
-              <span className={cn("tabular-nums", r.right === r.of ? "text-[#3f9a5b]" : "text-accent")}>
-                {r.right} / {r.of}
+              <span className={cn("shrink-0 font-semibold tabular-nums", r.right === r.of ? "text-good" : "text-bad")}>
+                {r.right} of {r.of}
               </span>
             </li>
           ))}
         </ul>
         {misses.length > 0 && (
           <>
-            <h2 className="label mt-14 text-fg-subtle">What you missed</h2>
-            <ol className="mt-4 space-y-6">
+            <h3 className="head mt-14 text-2xl">What you missed</h3>
+            <ol className="mt-4 max-w-[48rem] divide-y divide-line border-y border-line">
               {misses.map(({ x, k }) => (
-                <li key={k} className="rounded-xl border border-line p-5">
+                <li key={k} className="py-7">
                   <div className="prose prose-tight" dangerouslySetInnerHTML={{ __html: x.q }} />
-                  <p className="mt-3 text-[0.92rem]">
-                    <span className="text-accent">Your answer: </span>
+                  <p className="mt-3">
+                    <span className="font-semibold text-bad">Your answer: </span>
                     <span dangerouslySetInnerHTML={{ __html: picked[k] === undefined ? "none" : x.options[picked[k]] }} />
                   </p>
-                  <p className="mt-1 text-[0.92rem]">
-                    <span className="text-[#3f9a5b]">Right answer: </span>
+                  <p className="mt-1">
+                    <span className="font-semibold text-good">Right answer: </span>
                     <span dangerouslySetInnerHTML={{ __html: x.options[x.answer] }} />
                   </p>
                   <div className="prose prose-tight mt-3 text-fg-muted" dangerouslySetInnerHTML={{ __html: x.explain }} />
-                  <Link href={x.seeHref} className="mt-3 inline-flex items-center gap-1 text-[0.9rem] hover:underline">
-                    {x.seeTitle} <ArrowUpRight className="size-3.5" />
-                  </Link>
+                  <p className="mt-3">
+                    <Link href={x.seeHref} className="link">
+                      {x.seeTitle}
+                    </Link>
+                  </p>
                 </li>
               ))}
             </ol>
@@ -233,19 +231,19 @@ export function QuizPlayer({ id, title, questions, startMode = "practice" }: { /
     <div className="grid gap-10 lg:grid-cols-[minmax(0,1fr)_16rem]">
       <div className="min-w-0">
         <div className="flex items-center justify-between gap-4">
-          <p className="label text-fg-subtle">
-            {title} · Question {at + 1} of {order.length}
+          <p className="font-semibold tabular-nums">
+            <span className="sr-only">{title}, </span>Question {at + 1} of {order.length}
           </p>
           {mode === "exam" && (
-            <p className={cn("label tabular-nums", left < 60 ? "text-accent" : "text-fg-subtle")} role="timer" aria-label="Time left">
+            <p className={cn("font-semibold tabular-nums", left < 60 ? "text-bad" : "text-fg")} role="timer" aria-label="Time left">
               {clock(left)} left
             </p>
           )}
         </div>
-        <div className="mt-3 h-1 overflow-hidden rounded-full bg-sunken" aria-hidden>
-          <div className="h-full bg-accent transition-[width] duration-500" style={{ width: `${(100 * (at + 1)) / order.length}%` }} />
+        <div className="mt-3 h-2 overflow-hidden rounded-[2px] bg-sunken" aria-hidden>
+          <div className="h-full origin-left bg-fg transition-transform duration-200" style={{ transform: `scaleX(${(at + 1) / order.length})` }} />
         </div>
-        <div ref={question} tabIndex={-1} className="prose prose-tight mt-8 text-[1.1rem] outline-none" dangerouslySetInnerHTML={{ __html: q.q }} />
+        <div ref={question} tabIndex={-1} className="prose prose-tight mt-8 text-[1.25rem] outline-none" dangerouslySetInnerHTML={{ __html: q.q }} />
         <div ref={choices} role="radiogroup" aria-label="Answers" className="mt-6 grid gap-3">
           {q.options.map((o, k) => {
             const right = showAnswer && k === q.answer;
@@ -258,23 +256,32 @@ export function QuizPlayer({ id, title, questions, startMode = "practice" }: { /
                 aria-checked={chosen === k}
                 onClick={() => choose(k)}
                 className={cn(
-                  "flex items-start gap-4 rounded-xl border p-4 text-left transition-colors",
-                  right ? "border-[#3f9a5b] bg-[#3f9a5b]/10" : wrong ? "border-accent bg-accent/10" : chosen === k ? "border-fg bg-surface" : "border-line-strong hover:bg-surface",
+                  "flex items-start gap-4 rounded-xl p-4 text-left",
+                  right
+                    ? "bg-good/12 shadow-[inset_0_0_0_2px_var(--good)]"
+                    : wrong
+                      ? "bg-bad/10 shadow-[inset_0_0_0_2px_var(--bad)]"
+                      : chosen === k
+                        ? "shadow-[inset_0_0_0_2px_var(--fg)]"
+                        : "shadow-[inset_0_0_0_1px_var(--line-strong)] hover:bg-surface",
                 )}
               >
-                <span className="label mt-0.5 grid size-6 shrink-0 place-items-center rounded-full border border-line-strong">{k + 1}</span>
+                <span className="grid size-6 shrink-0 place-items-center rounded-[6px] bg-sunken text-[0.875rem] font-semibold tabular-nums">{k + 1}</span>
                 <span className="min-w-0 [&_code]:text-[0.9em]" dangerouslySetInnerHTML={{ __html: o }} />
               </button>
             );
           })}
         </div>
         {showAnswer && (
-          <div className="mt-6 rounded-xl border border-line bg-surface p-5" role="status">
-            <p className={cn("font-medium", chosen === q.answer ? "text-[#3f9a5b]" : "text-accent")}>{chosen === q.answer ? "Right." : "Not quite."}</p>
+          <div className="mt-6 rounded-xl bg-surface p-5 sm:p-6" role="status">
+            <p className={cn("head text-lg", chosen === q.answer ? "text-good" : "text-bad")}>{chosen === q.answer ? "Right." : "Not quite."}</p>
             <div className="prose prose-tight mt-2" dangerouslySetInnerHTML={{ __html: q.explain }} />
-            <Link href={q.seeHref} className="mt-3 inline-flex items-center gap-1 text-[0.9rem] hover:underline">
-              Read more: {q.seeTitle} <ArrowUpRight className="size-3.5" />
-            </Link>
+            <p className="mt-3">
+              Read more:{" "}
+              <Link href={q.seeHref} className="link">
+                {q.seeTitle}
+              </Link>
+            </p>
           </div>
         )}
         <div className="mt-8 flex flex-wrap items-center gap-3">
@@ -291,12 +298,14 @@ export function QuizPlayer({ id, title, questions, startMode = "practice" }: { /
               Hand in
             </Btn>
           )}
-          <span className="text-[0.8rem] text-fg-subtle">Keys: 1–{q.options.length} to answer, Enter for next.</span>
+          <span className="hidden text-[0.9375rem] text-fg-subtle lg:inline">
+            Press 1 to {q.options.length} to answer, Enter for the next question.
+          </span>
         </div>
       </div>
       {mode === "exam" && (
         <aside aria-label="Questions" className="lg:pt-8">
-          <p className="label text-fg-subtle">Jump to</p>
+          <h2 className="head text-lg">Jump to</h2>
           <div className="mt-3 grid grid-cols-6 gap-1.5">
             {order.map((_, k) => (
               <button
@@ -305,7 +314,7 @@ export function QuizPlayer({ id, title, questions, startMode = "practice" }: { /
                 onClick={() => setAt(k)}
                 aria-label={`Question ${k + 1}${picked[k] !== undefined ? ", answered" : ""}`}
                 aria-current={k === at ? "step" : undefined}
-                className={cn("grid h-8 place-items-center rounded-md border font-mono text-[0.75rem]", k === at ? "border-fg" : "border-line", picked[k] !== undefined ? "bg-ink text-on-ink" : "hover:bg-surface")}
+                className={cn("grid h-9 place-items-center rounded-[6px] tabular-nums", picked[k] !== undefined ? "bg-ink text-on-ink" : "bg-sunken hover:bg-line-strong", k === at && "outline-2 outline-offset-2 outline-accent")}
               >
                 {k + 1}
               </button>

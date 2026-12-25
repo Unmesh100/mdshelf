@@ -32,12 +32,10 @@ export default function Me() {
   };
   return (
     <>
-      <PageHead label="(You)" title={<>Your shelf, <em>so far.</em></>}>
+      <PageHead title="Your progress">
         Everything here is saved in this browser and nowhere else. There is no account to make.
       </PageHead>
-      <div className="mx-auto max-w-[100rem] px-5 pb-24 sm:px-8">
-        <MePage totals={totals} paths={allPaths()} />
-      </div>
+      <MePage totals={totals} paths={allPaths()} />
     </>
   );
 }

@@ -9,9 +9,9 @@ export const interview: Interview = {
   summary: "Spread a full cache over many machines: size it, choose who holds which key, survive a lost machine and a very popular key, and keep copies honest.",
   brief: `A marketplace for second-hand books and records has about 200 million listings. Every listing page is built from a cached copy of the listing, about 10 KB each, held in one large cache server in front of the database. That server is full, and the database cannot take the reads on its own.
 
-You are asked to design a cache spread over many machines that behaves like one, keeps working when a machine dies, and does not forget everything when a machine is added. You will go through five beats. Write each answer the way you would say it at the whiteboard: the decision first, then the reason. You can sketch the design on the Board in another tab as you go.
+You are asked to design a cache spread over many machines that behaves like one, keeps working when a machine dies, and does not forget everything when a machine is added. You will go through five parts. Write each answer the way you would say it at the whiteboard: the decision first, then the reason. You can sketch the design on the Board in another tab as you go.
 
-The debrief shows a model answer for each beat and a rubric to score yourself.`,
+The debrief shows a model answer for each part and a rubric to score yourself.`,
   chapters: ["systems-at-scale/02-rough-numbers", "systems-at-scale/04-caching-with-care", "systems-at-scale/06-splitting-and-copying", "systems-at-scale/07-when-things-fail"],
   board: "a-growing-cache",
   beats: [
@@ -32,7 +32,7 @@ The debrief shows a model answer for each beat and a rubric to score yourself.`,
 - **Network**: 25,000 × 10 KB = 250 MB/s, or 2 Gbit/s, per machine: comfortable on a 10 Gbit/s card.
 - **Database**: at 95% hits, 5% of 1,000,000 = 50,000 reads a second still reach it. Ask what it can take; say the database and its read copies manage about 80,000.
 
-So memory decides the machine count. Requests and network have room to spare, until one key becomes very popular (beat 4).`,
+So memory decides the machine count. Requests and network have room to spare, until one key becomes very popular (part 4).`,
     },
     {
       id: "placement",

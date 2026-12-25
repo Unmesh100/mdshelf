@@ -1,11 +1,15 @@
 "use client";
 
 import { useMemo, useState, useSyncExternalStore } from "react";
+import { CheckIcon } from "@/components/icons";
 import { cn } from "@/lib/utils";
 import { QuizPlayer, type PlayQuestion } from "./QuizPlayer";
 import { Btn } from "./ui";
 
 type Q = PlayQuestion & { book: string };
+
+/** A choice that is on: a heavier outline, so the one solid button on the page is the one that starts. */
+const PICKED = "!shadow-[inset_0_0_0_2px_var(--fg)]";
 
 /** Builds a mock exam from chosen books, or a review of past mistakes, then plays it. */
 export function QuizPicker({ questions, books, kind }: { questions: Q[]; books: { slug: string; short: string }[]; kind: "mock" | "review" }) {
@@ -60,7 +64,7 @@ export function QuizPicker({ questions, books, kind }: { questions: Q[]; books: 
   return (
     <div className="max-w-2xl">
       <fieldset>
-        <legend className="label text-fg-subtle">Books</legend>
+        <legend className="head text-xl">Books</legend>
         <div className="mt-3 flex flex-wrap gap-2">
           {books.map((b) => {
             const on = chosen.includes(b.slug);
@@ -70,8 +74,9 @@ export function QuizPicker({ questions, books, kind }: { questions: Q[]; books: 
                 type="button"
                 aria-pressed={on}
                 onClick={() => setChosen((c) => (on ? c.filter((x) => x !== b.slug) : [...c, b.slug]))}
-                className={cn("rounded-full border px-3.5 py-1.5 text-[0.9rem] transition-colors", on ? "border-fg bg-ink text-on-ink" : "border-line-strong hover:bg-surface")}
+                className={cn("btn", on && PICKED)}
               >
+                {on && <CheckIcon width={16} height={16} strokeWidth={2.5} />}
                 {b.short}
               </button>
             );
@@ -79,7 +84,7 @@ export function QuizPicker({ questions, books, kind }: { questions: Q[]; books: 
         </div>
       </fieldset>
       <fieldset className="mt-8">
-        <legend className="label text-fg-subtle">Questions</legend>
+        <legend className="head text-xl">Questions</legend>
         <div className="mt-3 flex gap-2">
           {[10, 20, 30, 40].map((n) => (
             <button
@@ -87,14 +92,14 @@ export function QuizPicker({ questions, books, kind }: { questions: Q[]; books: 
               type="button"
               aria-pressed={count === n}
               onClick={() => setCount(n)}
-              className={cn("rounded-full border px-3.5 py-1.5 text-[0.9rem] tabular-nums transition-colors", count === n ? "border-fg bg-ink text-on-ink" : "border-line-strong hover:bg-surface")}
+              className={cn("btn min-w-14", count === n && PICKED)}
             >
               {n}
             </button>
           ))}
         </div>
       </fieldset>
-      <p className="mt-8 text-fg-muted">
+      <p className="mt-8 text-lg text-fg-muted">
         {Math.min(count, pool.length)} questions drawn from {pool.length}, one minute each, answers at the end.
       </p>
       <Btn tone="ink" className="mt-5" onClick={draw} disabled={!pool.length}>

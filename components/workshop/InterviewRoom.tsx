@@ -1,14 +1,14 @@
 "use client";
 
 import Link from "next/link";
+import { CheckIcon, CloseIcon } from "@/components/icons";
 import { useEffect, useMemo, useRef, useState } from "react";
-import { ArrowUpRight } from "@/components/icons";
 import { clearRound, recordInterview } from "@/lib/workshop/progress";
 import type { InterviewView, ProblemView } from "@/lib/workshop/types";
 import { cn } from "@/lib/utils";
 import { AskAI } from "./AskAI";
 import { ProblemRoom, type RoomResult } from "./ProblemRoom";
-import { Btn } from "./ui";
+import { Btn, Inline } from "./ui";
 
 type Phase = "brief" | "live" | "debrief";
 type Comment = { line: number; severity: "high" | "medium" | "low"; text: string };
@@ -93,13 +93,12 @@ export function InterviewRoom({ interview, problem }: { interview: InterviewView
 
   if (phase === "brief") {
     return (
-      <div className="mx-auto grid max-w-[100rem] gap-12 px-5 pb-24 sm:px-8 lg:grid-cols-[minmax(0,1fr)_22rem]">
+      <div className="mx-auto grid max-w-[96rem] justify-between gap-12 px-5 pb-24 sm:px-8 lg:grid-cols-[minmax(0,40rem)_24rem]">
         <div className="prose" dangerouslySetInnerHTML={{ __html: interview.briefHtml }} />
         <aside className="space-y-8">
-          <div className="rounded-2xl border border-line-strong p-6">
-            <p className="label text-fg-subtle">On the clock</p>
-            <p className="display mt-2 text-[3rem]">{interview.minutes} min</p>
-            <p className="mt-2 text-[0.92rem] text-fg-muted">
+          <div className="rounded-xl bg-surface p-6">
+            <p className="display text-[2.25rem]">{interview.minutes} minutes</p>
+            <p className="mt-3 text-fg-muted">
               The clock starts when you do and runs out on its own. The debrief comes after, with a score where one can be measured and a rubric where it cannot.
             </p>
             <Btn tone="ink" className="mt-6 w-full" onClick={begin}>
@@ -108,12 +107,12 @@ export function InterviewRoom({ interview, problem }: { interview: InterviewView
           </div>
           {interview.chapterLinks.length > 0 && (
             <div>
-              <p className="label text-fg-subtle">Draws on</p>
+              <h2 className="head text-xl">Draws on</h2>
               <ul className="mt-3 space-y-2">
                 {interview.chapterLinks.map((c) => (
                   <li key={c.href}>
-                    <Link href={c.href} className="inline-flex items-center gap-1 text-[0.95rem] hover:underline">
-                      {c.title} <ArrowUpRight className="size-3.5" />
+                    <Link href={c.href} className="link">
+                      {c.title}
                     </Link>
                   </li>
                 ))}
@@ -126,13 +125,13 @@ export function InterviewRoom({ interview, problem }: { interview: InterviewView
   }
 
   const bar = (
-    <div className="sticky top-[var(--header-h)] z-20 lg:top-[calc(var(--header-h)+3rem)] border-b border-line bg-bg/90 backdrop-blur">
-      <div className="mx-auto flex max-w-[100rem] items-center gap-4 px-5 py-3 sm:px-8">
-        <p className="label truncate text-fg-subtle">{interview.title}</p>
+    <div data-round className="sticky top-[var(--header-h)] z-20 lg:top-[calc(var(--header-h)+3rem)] border-b border-line bg-bg">
+      <div className="mx-auto flex max-w-[96rem] items-center gap-4 px-5 py-3 sm:px-8">
+        <h1 className="head truncate text-lg">{interview.title}</h1>
         <div className="ml-auto flex items-center gap-3">
           {phase === "live" && (
             <>
-              <span className={cn("label tabular-nums", left < 120 ? "text-accent" : "text-fg")} role="timer" aria-label="Time left">
+              <span className={cn("whitespace-nowrap font-semibold tabular-nums", left < 120 ? "text-bad" : "text-fg")} role="timer" aria-label="Time left">
                 {clock(left)} left
               </span>
               <Btn size="sm" tone="ink" onClick={() => window.confirm("Finish now and go to the debrief?") && finish()}>
@@ -188,7 +187,7 @@ export function InterviewRoom({ interview, problem }: { interview: InterviewView
               `Coding interview: ${interview.title}\nProblem: ${problem.title}\nBest known complexity: ${problem.best}\n\nClarifying questions asked: ${asked.map((k) => c.clarify[k].q).join(" | ") || "none"}\n\nPlan written:\n${notes.plan ?? ""}\n\nFinal tests: ${best ? `${best.passed}/${best.total}` : "none"}; growth: ${growth?.growth ?? "not measured"}\n\nFollow-up answers:\n${c.followUps.map((f, k) => `Q: ${f}\nA: ${notes[`follow-${k}`] ?? ""}`).join("\n\n")}`
             }
           >
-            <h3 className="label mt-12 text-fg-subtle">What the interviewer was looking for</h3>
+            <h3 className="head text-xl mt-12">What the interviewer was looking for</h3>
             <div className="prose prose-tight mt-4" dangerouslySetInnerHTML={{ __html: problem.explanationHtml }} />
           </Debrief>
         </>
@@ -197,7 +196,7 @@ export function InterviewRoom({ interview, problem }: { interview: InterviewView
     return (
       <>
         {bar}
-        <div className="mx-auto max-w-[100rem] px-5 pt-6 sm:px-8">
+        <div className="mx-auto max-w-[96rem] px-5 pt-6 sm:px-8">
           <ol className="flex flex-wrap gap-2" aria-label="Steps">
             {steps.map((s, k) => (
               <li key={s}>
@@ -205,7 +204,7 @@ export function InterviewRoom({ interview, problem }: { interview: InterviewView
                   type="button"
                   onClick={() => setBeat(k)}
                   aria-current={beat === k ? "step" : undefined}
-                  className={cn("rounded-full border px-4 py-1.5 text-[0.9rem]", beat === k ? "border-fg bg-ink text-on-ink" : "border-line-strong hover:bg-surface")}
+                  className={cn("min-h-11 rounded-[7px] px-4 font-semibold", beat === k ? "bg-ink text-on-ink" : "text-fg-muted hover:bg-sunken hover:text-fg")}
                 >
                   {k + 1}. {s}
                 </button>
@@ -218,15 +217,15 @@ export function InterviewRoom({ interview, problem }: { interview: InterviewView
             <div className="prose prose-tight" dangerouslySetInnerHTML={{ __html: problem.statementHtml }} />
             <ul className="mt-8 space-y-3">
               {c.clarify.map((x, k) => (
-                <li key={k} className="rounded-xl border border-line p-4">
+                <li key={k} className="rounded-lg bg-surface p-4">
                   {asked.includes(k) ? (
                     <>
-                      <p className="font-medium">{x.q}</p>
-                      <p className="mt-1 text-fg-muted">{x.a}</p>
+                      <p className="font-medium"><Inline text={x.q} /></p>
+                      <p className="mt-1 text-fg-muted"><Inline text={x.a} /></p>
                     </>
                   ) : (
                     <button type="button" className="text-left hover:underline" onClick={() => setAsked((a) => [...a, k])}>
-                      Ask: {x.q}
+                      Ask: <Inline text={x.q} />
                     </button>
                   )}
                 </li>
@@ -249,7 +248,7 @@ export function InterviewRoom({ interview, problem }: { interview: InterviewView
         {beat === 2 && (
           <div className="mt-6 border-t border-line">
             <ProblemRoom problem={problem} round="interview" onResult={(r) => setResults((x) => [...x, r])} />
-            <div className="mx-auto max-w-[100rem] px-5 py-6 sm:px-8">
+            <div className="mx-auto max-w-[96rem] px-5 py-6 sm:px-8">
               <Btn tone="ink" onClick={() => setBeat(3)}>
                 Next: follow-ups
               </Btn>
@@ -300,25 +299,25 @@ export function InterviewRoom({ interview, problem }: { interview: InterviewView
           <div className="mt-10 space-y-10">
             {beats.map((b) => (
               <section key={b.id} className="border-t border-line pt-8">
-                <h3 className="display text-[1.6rem]">{b.title}</h3>
+                <h3 className="head text-2xl">{b.title}</h3>
                 <div className="mt-5 grid gap-6 lg:grid-cols-2">
                   <div>
-                    <p className="label text-fg-subtle">Your answer</p>
-                    <pre className="mt-2 whitespace-pre-wrap rounded-xl bg-surface p-4 font-sans text-[0.95rem]">{notes[b.id]?.trim() || "Nothing written."}</pre>
+                    <h4 className="font-semibold">Your answer</h4>
+                    <pre className="mt-2 whitespace-pre-wrap rounded-xl bg-surface p-4 font-sans text-[0.9375rem]">{notes[b.id]?.trim() || "Nothing written."}</pre>
                   </div>
                   <div>
-                    <p className="label text-fg-subtle">One good answer</p>
+                    <h4 className="font-semibold">One good answer</h4>
                     <div className="prose prose-tight mt-2" dangerouslySetInnerHTML={{ __html: b.modelHtml }} />
                   </div>
                 </div>
                 <fieldset className="mt-6">
-                  <legend className="label text-fg-subtle">You covered</legend>
+                  <legend className="head text-xl">You covered</legend>
                   <div className="mt-3 space-y-2">
                     {b.rubric.map((r, k) => {
                       const key = `${b.id}:${k}`;
                       return (
-                        <label key={key} className="flex items-start gap-3 text-[0.95rem]">
-                          <input type="checkbox" className="mt-1 size-4 accent-[var(--accent)]" checked={!!ticks[key]} onChange={(e) => setTicks((t) => ({ ...t, [key]: e.target.checked }))} />
+                        <label key={key} className="flex items-start gap-3 py-1">
+                          <input type="checkbox" className="mt-0.5 size-5 shrink-0 accent-[var(--accent)]" checked={!!ticks[key]} onChange={(e) => setTicks((t) => ({ ...t, [key]: e.target.checked }))} />
                           {r}
                         </label>
                       );
@@ -336,7 +335,7 @@ export function InterviewRoom({ interview, problem }: { interview: InterviewView
   return (
     <>
       {bar}
-      <div className="mx-auto grid max-w-[100rem] gap-10 px-5 pb-24 pt-8 sm:px-8 lg:grid-cols-[14rem_minmax(0,1fr)]">
+      <div className="mx-auto grid max-w-[96rem] gap-10 px-5 pb-24 pt-8 sm:px-8 lg:grid-cols-[14rem_minmax(0,1fr)]">
         <nav aria-label="Beats">
           <ol className="space-y-1">
             {beats.map((x, k) => (
@@ -345,33 +344,40 @@ export function InterviewRoom({ interview, problem }: { interview: InterviewView
                   type="button"
                   onClick={() => setBeat(k)}
                   aria-current={k === beat ? "step" : undefined}
-                  className={cn("flex w-full items-center gap-3 rounded-lg px-3 py-2 text-left text-[0.92rem]", k === beat ? "bg-ink text-on-ink" : "hover:bg-surface")}
+                  className={cn("flex min-h-11 w-full items-center gap-3 rounded-[7px] px-3 py-2 text-left", k === beat ? "bg-ink text-on-ink" : "text-fg-muted hover:bg-sunken hover:text-fg")}
                 >
-                  <span className={cn("size-2 shrink-0 rounded-full", notes[x.id]?.trim() ? "bg-accent" : "border border-current opacity-50")} aria-hidden />
-                  <span className="min-w-0 flex-1">{x.title}</span>
-                  <span className="label opacity-60">{x.minutes}m</span>
+                  <span className="min-w-0 flex-1 font-semibold">{x.title}</span>
+                  {notes[x.id]?.trim() && (
+                    <>
+                      <CheckIcon width={15} height={15} strokeWidth={2.5} />
+                      <span className="sr-only">Answered</span>
+                    </>
+                  )}
+                  <span className="tabular-nums opacity-90">{x.minutes} min</span>
                 </button>
               </li>
             ))}
           </ol>
           {interview.board && (
-            <Link href={`/board/${interview.board}/`} target="_blank" className="mt-6 inline-flex items-center gap-1 px-3 text-[0.9rem] hover:underline">
-              Sketch it on the Board <ArrowUpRight className="size-3.5" />
-            </Link>
+            <p className="mt-6 px-3">
+              <Link href={`/board/${interview.board}/`} target="_blank" className="link">
+                Sketch it on the Board
+              </Link>
+            </p>
           )}
         </nav>
         <div className="min-w-0">
-          <p className="label text-fg-subtle">
-            Beat {beat + 1} of {beats.length} · about {b.minutes} minutes
+          <h2 className="display text-[clamp(1.75rem,3vw,2.5rem)]">{b.title}</h2>
+          <p className="mt-2 text-fg-subtle">
+            Part {beat + 1} of {beats.length}, about {b.minutes} minutes
           </p>
-          <h2 className="display mt-3 text-[clamp(1.8rem,3vw,2.6rem)]">{b.title}</h2>
           <div className="prose prose-tight mt-5" dangerouslySetInnerHTML={{ __html: b.promptHtml }} />
           <NoteBox label="Your answer" hint="Write it as you would say it out loud: short sentences, the decision first, then why." rows={14} {...note(b.id)} />
           <div className="mt-6 flex gap-3">
             {beat > 0 && <Btn onClick={() => setBeat(beat - 1)}>Previous</Btn>}
             {beat < beats.length - 1 ? (
               <Btn tone="ink" onClick={() => setBeat(beat + 1)}>
-                Next beat
+                Next part
               </Btn>
             ) : (
               <Btn tone="ink" onClick={finish}>
@@ -388,7 +394,7 @@ export function InterviewRoom({ interview, problem }: { interview: InterviewView
 function Section({ title, lead, children }: { title: string; lead: string; children: React.ReactNode }) {
   return (
     <section className="mx-auto max-w-4xl px-5 pb-24 pt-10 sm:px-8">
-      <h2 className="display text-[clamp(1.8rem,3vw,2.6rem)]">{title}</h2>
+      <h2 className="display text-[clamp(1.75rem,3vw,2.5rem)]">{title}</h2>
       <p className="mt-3 text-lg text-fg-muted">{lead}</p>
       <div className="mt-8">{children}</div>
     </section>
@@ -398,9 +404,9 @@ function Section({ title, lead, children }: { title: string; lead: string; child
 function NoteBox({ label, hint, rows = 5, value, onChange }: { label: string; hint?: string; rows?: number; value: string; onChange: (e: React.ChangeEvent<HTMLTextAreaElement>) => void }) {
   return (
     <label className="mt-8 block">
-      <span className="font-medium">{label}</span>
-      {hint && <span className="mt-1 block text-[0.88rem] text-fg-subtle">{hint}</span>}
-      <textarea rows={rows} value={value} onChange={onChange} className="mt-3 w-full rounded-xl border border-line-strong bg-bg p-4 text-[0.97rem] leading-relaxed outline-none focus:border-fg" />
+      <span className="font-semibold"><Inline text={label} /></span>
+      {hint && <span className="mt-1 block text-fg-subtle">{hint}</span>}
+      <textarea rows={rows} value={value} onChange={onChange} className="mt-3 field p-4 text-base leading-relaxed" />
     </label>
   );
 }
@@ -434,11 +440,10 @@ function Debrief({
     recordInterview(id, score, of);
   }, [id, score, of]);
   return (
-    <div className="mx-auto max-w-[100rem] px-5 pb-24 pt-10 sm:px-8">
-      <p className="label text-fg-subtle">Debrief</p>
-      <p className="display mt-3 text-[clamp(3rem,8vw,6rem)]">
-        {score} <span className="text-fg-subtle">/ {of}</span>
-      </p>
+    <div className="mx-auto max-w-[96rem] px-5 pb-24 pt-10 sm:px-8">
+      <h2 className="display text-[clamp(2.25rem,5vw,4rem)]">
+        {score} of {of} points
+      </h2>
       <p className="mt-2 text-lg text-fg-muted">
         {clock(took)} used. {lead ?? "The measured part is scored for you; tick the rubric honestly to finish the score."}
       </p>
@@ -452,11 +457,11 @@ function Debrief({
       </dl>
       {rubric && ticks && onTick && (
         <fieldset className="mt-10 max-w-3xl">
-          <legend className="label text-fg-subtle">Self-review</legend>
+          <legend className="head text-xl">Self-review</legend>
           <div className="mt-3 space-y-2">
             {rubric.map((r, k) => (
-              <label key={k} className="flex items-start gap-3 text-[0.95rem]">
-                <input type="checkbox" className="mt-1 size-4 accent-[var(--accent)]" checked={!!ticks[k]} onChange={(e) => onTick((t) => ({ ...t, [k]: e.target.checked }))} />
+              <label key={k} className="flex items-start gap-3 py-1">
+                <input type="checkbox" className="mt-0.5 size-5 shrink-0 accent-[var(--accent)]" checked={!!ticks[k]} onChange={(e) => onTick((t) => ({ ...t, [k]: e.target.checked }))} />
                 {r}
               </label>
             ))}
@@ -532,66 +537,69 @@ function ReviewRound({
           {r.issues.map((i) => {
             const hit = found.includes(i);
             return (
-              <div key={i.id} className={cn("rounded-xl border p-5", hit ? "border-[#3f9a5b]/60" : "border-accent/60")}>
-                <p className="label text-fg-subtle">
-                  {hit ? "Found" : "Missed"} · {i.severity} · line {i.lines.join(", ")}
+              <div key={i.id} className="rounded-xl bg-surface p-5">
+                <p className="head text-lg">{i.title}</p>
+                <p className="mt-1">
+                  <span className={cn("font-semibold", hit ? "text-good" : "text-bad")}>{hit ? "Found" : "Missed"}</span>
+                  <span className="text-fg-subtle">
+                    , {i.severity}, line {i.lines.join(", ")}
+                  </span>
                 </p>
-                <p className="mt-2 font-medium">{i.title}</p>
                 <p className="mt-1 text-fg-muted">{i.explain}</p>
               </div>
             );
           })}
           {r.herrings.map((h, k) => (
-            <div key={k} className="rounded-xl border border-line p-5">
-              <p className="label text-fg-subtle">
-                {fooled.includes(h) ? "You flagged this, but it is fine" : "Looks wrong, is fine"} · line {h.lines.join(", ")}
+            <div key={k} className="rounded-xl bg-surface p-5">
+              <p className="font-semibold">
+                {fooled.includes(h) ? "You flagged this, but it is fine" : "Looks wrong, is fine"}, line {h.lines.join(", ")}
               </p>
               <p className="mt-2 text-fg-muted">{h.explain}</p>
             </div>
           ))}
-          {missed.length === 0 && fooled.length === 0 && <p className="text-[#3f9a5b]">A clean review: every issue found, no false alarms.</p>}
+          {missed.length === 0 && fooled.length === 0 && <p className="text-good">A clean review: every issue found, no false alarms.</p>}
         </div>
       </Debrief>
     );
   }
 
   return (
-    <div className="mx-auto grid max-w-[100rem] gap-10 px-5 pb-24 pt-8 sm:px-8 xl:grid-cols-[minmax(0,1fr)_24rem]">
+    <div className="mx-auto grid max-w-[96rem] gap-10 px-5 pb-24 pt-8 sm:px-8 xl:grid-cols-[minmax(0,1fr)_24rem]">
       <div className="min-w-0">
-        <div className="rounded-xl border border-line p-5">
-          <p className="label text-fg-subtle">Pull request</p>
+        <div className="rounded-lg bg-surface p-5">
+          <h2 className="head text-xl">Pull request</h2>
           <div className="prose prose-tight mt-2" dangerouslySetInnerHTML={{ __html: r.descriptionHtml }} />
         </div>
-        <p className="mt-6 text-[0.9rem] text-fg-muted">Click a line number to comment on it. Mark how serious it is.</p>
-        <div className="mt-3 overflow-x-auto rounded-xl border border-line bg-[var(--code-bg)] py-3 font-mono text-[0.82rem] leading-6 text-[#e8e2d6]">
-          <p className="px-4 pb-2 text-[0.75rem] text-[#a39d91]">{r.file}</p>
+        <p className="mt-6 text-fg-muted">Click a line number to comment on it. Mark how serious it is.</p>
+        <div className="mt-3 overflow-x-auto rounded-xl bg-[var(--code-bg)] py-3 font-mono text-[0.875rem] leading-6">
+          <p className="px-4 pb-2 text-[0.8125rem] text-fg-subtle">{r.file}</p>
           {lines.map((text, k) => {
             const n = k + 1;
             const mine = byLine(n);
             return (
               <div key={n}>
-                <div className={cn("group flex", mine.length ? "bg-accent/20" : "hover:bg-white/5")}>
+                <div className={cn("group flex", mine.length ? "bg-accent/15" : "hover:bg-sunken")}>
                   <button
                     type="button"
                     onClick={() => setOpen(open === n ? null : n)}
                     aria-label={`Comment on line ${n}`}
-                    className="w-12 shrink-0 select-none pr-3 text-right text-[#7d776c] hover:text-white"
+                    className="w-12 shrink-0 select-none pr-3 text-right text-fg-subtle hover:font-semibold hover:text-fg"
                   >
                     {n}
                   </button>
                   <pre className="whitespace-pre pr-4">{text || " "}</pre>
                 </div>
                 {mine.map((c, j) => (
-                  <div key={j} className="ml-12 mr-4 my-1 flex items-start gap-3 rounded-md bg-black/30 px-3 py-2 font-sans text-[0.85rem]">
-                    <span className="label text-accent">{c.severity}</span>
+                  <div key={j} className="ml-12 mr-4 my-1 flex items-start gap-3 rounded-lg bg-bg px-3 py-2 font-sans text-[0.9375rem]">
+                    <span className="font-semibold">{c.severity}</span>
                     <span className="min-w-0 flex-1 whitespace-pre-wrap">{c.text}</span>
-                    <button type="button" className="text-[#a39d91] hover:text-white" onClick={() => setComments((all) => all.filter((x) => x !== c))} aria-label="Delete comment">
-                      ×
+                    <button type="button" className="icon-btn -my-1 -mr-1 !size-8" onClick={() => setComments((all) => all.filter((x) => x !== c))} aria-label="Delete comment">
+                      <CloseIcon width={15} height={15} />
                     </button>
                   </div>
                 ))}
                 {open === n && (
-                  <div className="ml-12 mr-4 my-2 rounded-md bg-black/30 p-3 font-sans">
+                  <div className="ml-12 mr-4 my-2 max-w-xl rounded-lg bg-bg p-4 font-sans">
                     <div className="flex gap-2" role="radiogroup" aria-label="Severity">
                       {(["high", "medium", "low"] as const).map((s) => (
                         <button
@@ -600,7 +608,7 @@ function ReviewRound({
                           role="radio"
                           aria-checked={draft.severity === s}
                           onClick={() => setDraft((d) => ({ ...d, severity: s }))}
-                          className={cn("rounded-full border px-3 py-0.5 text-[0.8rem]", draft.severity === s ? "border-white bg-white text-black" : "border-white/30")}
+                          className={cn("min-h-9 rounded-[7px] px-3 text-[0.9375rem] font-semibold", draft.severity === s ? "bg-ink text-on-ink" : "text-fg-muted hover:bg-sunken hover:text-fg")}
                         >
                           {s}
                         </button>
@@ -613,15 +621,15 @@ function ReviewRound({
                       onChange={(e) => setDraft((d) => ({ ...d, text: e.target.value }))}
                       onKeyDown={(e) => e.key === "Enter" && (e.metaKey || e.ctrlKey) && save()}
                       placeholder="What is wrong, and what would you ask for instead?"
-                      className="mt-2 w-full rounded-md border border-white/20 bg-transparent p-2 text-[0.9rem] outline-none focus:border-white"
+                      className="field mt-3 p-3"
                     />
                     <div className="mt-2 flex gap-2">
-                      <button type="button" onClick={save} className="rounded-md bg-white px-3 py-1 text-[0.85rem] text-black">
+                      <Btn size="sm" tone="ink" onClick={save}>
                         Comment
-                      </button>
-                      <button type="button" onClick={() => setOpen(null)} className="px-3 py-1 text-[0.85rem]">
+                      </Btn>
+                      <Btn size="sm" tone="quiet" onClick={() => setOpen(null)}>
                         Cancel
-                      </button>
+                      </Btn>
                     </div>
                   </div>
                 )}
@@ -631,14 +639,16 @@ function ReviewRound({
         </div>
       </div>
       <aside className="xl:sticky xl:top-[calc(var(--header-h)+8rem)] xl:self-start">
-        <p className="label text-fg-subtle">Your review · {comments.length} comments</p>
-        <ol className="mt-3 space-y-2 text-[0.92rem]">
+        <h2 className="head text-xl">
+          Your review, {comments.length} {comments.length === 1 ? "comment" : "comments"}
+        </h2>
+        <ol className="mt-3 divide-y divide-line border-y border-line empty:hidden">
           {[...comments]
             .sort((a, b) => a.line - b.line)
             .map((c, k) => (
-              <li key={k} className="rounded-lg border border-line px-3 py-2">
-                <span className="label text-fg-subtle">
-                  Line {c.line} · {c.severity}
+              <li key={k} className="py-3">
+                <span className="font-semibold">
+                  Line {c.line}, {c.severity}
                 </span>
                 <p className="mt-1">{c.text}</p>
               </li>

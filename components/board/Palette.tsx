@@ -23,18 +23,18 @@ export function Palette({ onAdd, disabled }: { onAdd: (part: PartId) => void; di
           onChange={(e) => setQuery(e.target.value)}
           placeholder="Search components"
           aria-label="Search components"
-          className="h-10 w-full rounded-full border border-line-strong bg-transparent px-4 text-[0.9rem] placeholder:text-fg-subtle"
+          className="field h-11 px-3.5"
         />
       </div>
-      <div className="scroll-thin min-h-0 flex-1 overflow-y-auto p-4" data-lenis-prevent>
+      <div className="scroll-thin min-h-0 flex-1 overflow-y-auto p-4" tabIndex={0} role="group" aria-label="Component list" data-lenis-prevent>
         {groups.map((group) => (
           <section key={group.name} className="mb-6 last:mb-0" aria-label={group.name}>
-            <h3 className="label text-fg-subtle">{group.name}</h3>
-            <ul className="mt-2 border-t border-line">
+            <h3 className="head text-base">{group.name}</h3>
+            <ul className="mt-1 divide-y divide-line">
               {group.parts.map((part) => {
                 const Icon = PART_ICONS[part.id];
                 return (
-                  <li key={part.id} className="border-b border-line">
+                  <li key={part.id}>
                     <div
                       draggable={!disabled}
                       onDragStart={(e) => {
@@ -44,19 +44,19 @@ export function Palette({ onAdd, disabled }: { onAdd: (part: PartId) => void; di
                       className="flex items-center gap-3 py-2.5 aria-disabled:opacity-50 lg:cursor-grab lg:active:cursor-grabbing"
                       aria-disabled={disabled}
                     >
-                      <Icon size={17} strokeWidth={1.5} className="shrink-0 text-accent" aria-hidden />
+                      <Icon size={17} strokeWidth={1.5} className="shrink-0 text-fg-muted" aria-hidden />
                       <span className="min-w-0 flex-1">
-                        <span className="block text-[0.9rem] leading-tight">{part.name}</span>
-                        <span className="mt-0.5 block text-[0.76rem] leading-snug text-fg-subtle">{part.hint}</span>
+                        <span className="block font-medium leading-tight">{part.name}</span>
+                        <span className="mt-0.5 block text-[0.875rem] leading-snug text-fg-subtle">{part.hint}</span>
                       </span>
                       <button
                         type="button"
                         disabled={disabled}
                         onClick={() => onAdd(part.id)}
                         aria-label={`Add ${part.name}`}
-                        className="grid size-8 shrink-0 place-items-center rounded-full border border-line-strong text-fg-muted transition-colors hover:bg-ink hover:text-on-ink disabled:pointer-events-none"
+                        className="icon-btn disabled:pointer-events-none"
                       >
-                        <Plus size={14} strokeWidth={1.75} />
+                        <Plus size={18} strokeWidth={1.75} />
                       </button>
                     </div>
                   </li>
@@ -65,7 +65,7 @@ export function Palette({ onAdd, disabled }: { onAdd: (part: PartId) => void; di
             </ul>
           </section>
         ))}
-        {!groups.length && <p className="text-[0.9rem] text-fg-muted">No component matches “{query}”.</p>}
+        {!groups.length && <p className="text-[0.9375rem] text-fg-muted">No component matches “{query}”.</p>}
       </div>
     </div>
   );

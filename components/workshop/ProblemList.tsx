@@ -8,7 +8,7 @@ import { cn } from "@/lib/utils";
 
 export type ProblemCard = { id: string; title: string; summary: string; difficulty: Difficulty; pattern: string; patternTitle: string; patternNumber: number; tags: string[] };
 
-const DIFF_TONE: Record<Difficulty, string> = { Easy: "text-[#3f9a5b]", Medium: "text-[#b7791f]", Hard: "text-accent" };
+const DIFF_TONE: Record<Difficulty, string> = { Easy: "text-good", Medium: "text-warn", Hard: "text-bad" };
 
 export function ProblemList({ cards }: { cards: ProblemCard[] }) {
   const progress = useWorkshop();
@@ -29,7 +29,7 @@ export function ProblemList({ cards }: { cards: ProblemCard[] }) {
     );
   });
 
-  const select = "rounded-full border border-line-strong bg-bg px-3 py-1.5 text-[0.86rem] text-fg";
+  const select = "field !w-auto h-11 px-3 max-sm:flex-1";
   return (
     <div>
       <div className="flex flex-wrap items-center gap-3">
@@ -39,7 +39,7 @@ export function ProblemList({ cards }: { cards: ProblemCard[] }) {
           onChange={(e) => setQ(e.target.value)}
           placeholder="Search problems"
           aria-label="Search problems"
-          className="min-w-[12rem] flex-1 rounded-full border border-line-strong bg-bg px-4 py-1.5 text-[0.9rem] placeholder:text-fg-subtle"
+          className="field h-11 min-w-[14rem] flex-1 px-4 max-sm:basis-full"
         />
         <select aria-label="Pattern" value={pattern} onChange={(e) => setPattern(e.target.value)} className={select}>
           <option value="all">All patterns</option>
@@ -61,31 +61,45 @@ export function ProblemList({ cards }: { cards: ProblemCard[] }) {
           <option value="solved">Solved</option>
         </select>
       </div>
-      <p className="label mt-6 text-fg-subtle" role="status">
+      <p className="mt-6 text-fg-muted" role="status">
         {shown.length} of {cards.length} problems
       </p>
-      <ol className="mt-3 divide-y divide-line border-y border-line">
+      <ol className="mt-3 border-t border-line">
         {shown.map((c) => {
           const solved = !!progress.problems[c.id]?.solved;
           const tried = !!progress.problems[c.id];
           return (
-            <li key={c.id}>
-              <Link href={`/workshop/problems/${c.id}/`} className="group grid gap-x-6 gap-y-1 py-4 transition-colors hover:bg-surface sm:grid-cols-[1.5rem_minmax(0,1fr)_10rem_5rem] sm:items-center sm:px-2">
-                <span
-                  aria-label={solved ? "Solved" : tried ? "Tried" : "Not tried"}
-                  className={cn("hidden size-3 rounded-full border sm:block", solved ? "border-[#3f9a5b] bg-[#3f9a5b]" : tried ? "border-[#b7791f]" : "border-line-strong")}
-                />
-                <span className="min-w-0">
-                  <span className="font-medium group-hover:underline">{c.title}</span>
-                  <span className="mt-0.5 block truncate text-[0.88rem] text-fg-muted">{c.summary}</span>
+            <li key={c.id} className="border-b border-line">
+              <Link href={`/workshop/problems/${c.id}/`} className="row-link grid grid-cols-[1.25rem_minmax(0,1fr)_auto] items-baseline gap-x-3 gap-y-1 px-2 py-4 lg:grid-cols-[1.25rem_minmax(0,4fr)_minmax(0,6fr)_minmax(0,2.5fr)_5rem] lg:gap-x-6">
+                <span className={cn("size-2.5 rounded-full", solved ? "bg-good" : "shadow-[inset_0_0_0_1.5px_var(--line-strong)]", tried && !solved && "shadow-[inset_0_0_0_2px_var(--warn)]")}>
+                  <span className="sr-only">{solved ? "Solved" : tried ? "Tried" : "Not tried"}</span>
                 </span>
-                <span className="text-[0.85rem] text-fg-subtle">{c.patternTitle}</span>
-                <span className={cn("label", DIFF_TONE[c.difficulty])}>{c.difficulty}</span>
+                <span className="head text-lg">{c.title}</span>
+                <span className="text-fg-muted max-lg:col-span-2 max-lg:col-start-2 max-lg:row-start-2">{c.summary}</span>
+                <span className="text-fg-subtle max-lg:hidden">{c.patternTitle}</span>
+                <span className={cn("text-right font-semibold max-lg:col-start-3 max-lg:row-start-1", DIFF_TONE[c.difficulty])}>{c.difficulty}</span>
               </Link>
             </li>
           );
         })}
       </ol>
+      {!shown.length && (
+        <p className="py-14 text-center text-lg text-fg-muted">
+          No problem matches.{" "}
+          <button
+            type="button"
+            className="link"
+            onClick={() => {
+              setQ("");
+              setPattern("all");
+              setDiff("all");
+              setState("all");
+            }}
+          >
+            Clear the filters
+          </button>
+        </p>
+      )}
     </div>
   );
 }

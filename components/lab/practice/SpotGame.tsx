@@ -1,11 +1,10 @@
 "use client";
 
 import { useMemo, useRef, useState } from "react";
-import { ArrowLeft, CheckIcon } from "@/components/icons";
+import { CheckIcon } from "@/components/icons";
 import { saveResult } from "@/lib/lab/progress";
 import type { Spot } from "@/lib/lab/types";
-import { cn } from "@/lib/utils";
-import { PILL_BUTTON, PlayerFrame } from "../PlayerFrame";
+import { PlayerFrame } from "../PlayerFrame";
 import { type StageHandle, StageView } from "../StageView";
 import { useFull } from "../use-full";
 import { useKeys } from "../use-keys";
@@ -45,7 +44,7 @@ export function SpotGame({ exercise, links, next, accent }: { exercise: Spot; li
   const score = (
     <span>
       Found {found} of {total}
-      {misses > 0 && ` · ${misses} ${misses === 1 ? "miss" : "misses"}`}
+      {misses > 0 && `, ${misses} ${misses === 1 ? "miss" : "misses"}`}
     </span>
   );
 
@@ -68,14 +67,14 @@ export function SpotGame({ exercise, links, next, accent }: { exercise: Spot; li
           onPick={pick}
           full={full}
           onFull={toggleFull}
-          hint={picked ? undefined : <span className="text-[0.8rem] text-fg-muted">Click a part of the diagram</span>}
+          hint={picked ? undefined : <span className="text-[0.9375rem] text-fg-muted">Click a part of the diagram</span>}
         />
       }
       footer={
         picked ? (
           <>
-            <button type="button" onClick={back} className={cn(PILL_BUTTON, "h-12")}>
-              <ArrowLeft width={14} height={14} /> {done ? "Look again" : "Keep looking"}
+            <button type="button" onClick={back} className={"btn"}>
+              {done ? "Look again" : "Keep looking"}
             </button>
             {done && <NextLink next={next} />}
           </>
@@ -85,7 +84,7 @@ export function SpotGame({ exercise, links, next, accent }: { exercise: Spot; li
       <ExerciseHead exercise={exercise} right={score} />
       {target && picked ? (
         <div className="mt-6 border-t border-line pt-6">
-          <p className="mb-4 text-[0.92rem] text-fg-muted">
+          <p className="mb-4 text-fg-muted">
             You picked: <span className="text-fg">{target.name}</span>
           </p>
           <Verdict key={picked} kind={target.right ? "right" : "wrong"} title={target.title} why={target.why} />
@@ -95,15 +94,15 @@ export function SpotGame({ exercise, links, next, accent }: { exercise: Spot; li
       ) : (
         <>
           <Paragraphs text={exercise.brief} className="mt-4" />
-          <p className="mt-6 border-t border-line pt-5 font-medium">{exercise.ask}</p>
+          <p className="mt-6 border-t border-line pt-5 text-lg font-semibold">{exercise.ask}</p>
           <ul className="lab-tones mt-4 flex flex-wrap gap-2">
             {ids.map((id) => {
               const seen = tried.includes(id);
               return (
                 <li key={id}>
-                  <button type="button" onClick={() => pick(id)} className="flex items-center gap-2 rounded-full border border-line-strong px-3.5 py-2 text-[0.86rem] text-fg-muted transition-colors hover:bg-sunken hover:text-fg">
+                  <button type="button" onClick={() => pick(id)} className="btn px-3.5">
                     {exercise.targets[id].name}
-                    {seen && (exercise.targets[id].right ? <CheckIcon width={13} height={13} strokeWidth={2.500} className="text-[var(--lab-good)]" /> : <span className="size-1.5 rounded-full bg-[var(--lab-warn)]" />)}
+                    {seen && (exercise.targets[id].right ? <CheckIcon width={13} height={13} strokeWidth={2.500} className="text-[var(--lab-good)]" /> : <span className="text-[0.875rem] font-normal text-warn">holds</span>)}
                   </button>
                 </li>
               );

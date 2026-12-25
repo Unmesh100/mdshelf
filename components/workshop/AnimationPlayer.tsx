@@ -1,13 +1,13 @@
 "use client";
 
 import { useCallback, useEffect, useMemo, useState } from "react";
-import { PauseIcon, PlayIcon, ReplayIcon } from "@/components/icons";
+import { ChevronDown, PauseIcon, PlayIcon, ReplayIcon } from "@/components/icons";
 import { collect, type ArrayView, type Cell, type Frame, type GraphView, type GridView, type ListView, type Mark } from "@/lib/workshop/anim";
 import { getAnimation } from "@/lib/workshop/animations";
 import { recordAnimation } from "@/lib/workshop/progress";
 import { seeded } from "@/lib/workshop/rng";
 import { cn } from "@/lib/utils";
-import { Btn, Tabs } from "./ui";
+import { Btn, Kbd, Tabs } from "./ui";
 
 const SPEEDS = [
   { label: "Slow", ms: 1500 },
@@ -17,20 +17,20 @@ const SPEEDS = [
 ];
 
 const MARK_CELL: Record<Mark, string> = {
-  active: "border-accent bg-accent text-white",
-  compare: "border-[#b7791f] bg-[#b7791f]/15 text-fg",
-  window: "border-accent/50 bg-accent/10",
-  found: "border-[#3f9a5b] bg-[#3f9a5b] text-white",
-  done: "border-[#3f9a5b]/50 bg-[#3f9a5b]/10 text-fg-muted",
+  active: "border-accent bg-accent font-semibold text-bg",
+  compare: "border-warn bg-warn/15 text-fg",
+  window: "border-accent/60 bg-accent/12",
+  found: "border-good bg-good font-semibold text-bg",
+  done: "border-good/60 bg-good/12",
   dim: "border-line text-fg-subtle opacity-40",
 };
 
 const MARK_STROKE: Record<Mark, string> = {
   active: "var(--accent)",
-  compare: "#b7791f",
+  compare: "var(--warn)",
   window: "var(--accent)",
-  found: "#3f9a5b",
-  done: "#3f9a5b",
+  found: "var(--good)",
+  done: "var(--good)",
   dim: "var(--line-strong)",
 };
 
@@ -116,9 +116,9 @@ export function AnimationPlayer({ id }: { id: string }) {
       <div className="flex min-w-0 flex-col bg-bg">
         <div className="flex flex-wrap items-center gap-x-6 gap-y-3 border-b border-line px-5 py-3 sm:px-8">
           {anim.approaches.length > 1 && (
-            <Tabs label="Approach" value={approach} onChange={setApproach} tabs={anim.approaches.map((a, k) => ({ id: String(k), label: `${a.label} · ${runs[k].frames.length} steps` }))} />
+            <Tabs label="Approach" value={approach} onChange={setApproach} tabs={anim.approaches.map((a, k) => ({ id: String(k), label: `${a.label}, ${runs[k].frames.length} steps` }))} />
           )}
-          <label className="ml-auto flex items-center gap-2 text-[0.86rem] text-fg-muted">
+          <label className="ml-auto flex items-center gap-2 text-fg-muted">
             Input
             <select
               value={useCustom ? "custom" : String(preset)}
@@ -130,7 +130,7 @@ export function AnimationPlayer({ id }: { id: string }) {
                   setCustom({ text: anim.format(anim.presets[Number(e.target.value)].input) });
                 }
               }}
-              className="rounded-full border border-line-strong bg-bg px-3 py-1 text-fg"
+              className="field !w-auto py-1.5 pl-3 pr-2 text-fg"
             >
               {anim.presets.map((p, k) => (
                 <option key={k} value={k}>
@@ -154,7 +154,7 @@ export function AnimationPlayer({ id }: { id: string }) {
             aria-label={`Your own input: ${anim.inputHint}`}
             placeholder={anim.inputHint}
             spellCheck={false}
-            className="min-w-0 flex-1 rounded-md border border-line bg-surface px-3 py-1.5 font-mono text-[0.82rem]"
+            className="field min-w-0 flex-1 px-3 py-1.5 font-mono"
           />
           <Btn size="sm" type="submit">
             Use this input
@@ -170,9 +170,9 @@ export function AnimationPlayer({ id }: { id: string }) {
           >
             Random
           </Btn>
-          {custom.error && <p className="w-full text-[0.85rem] text-accent">{custom.error}</p>}
+          {custom.error && <p className="w-full text-[0.875rem] text-bad">{custom.error}</p>}
         </form>
-        <div className="flex min-h-[20rem] flex-1 flex-col justify-center gap-8 overflow-x-auto px-5 py-10 sm:px-8" aria-live="polite">
+        <div className="flex min-h-[20rem] flex-1 flex-col justify-center gap-8 overflow-x-auto px-5 py-10 sm:px-8" tabIndex={0} role="group" aria-label="This step, drawn" aria-live="polite">
           {frame.arrays?.map((a) => <ArrayRow key={a.name} view={a} />)}
           {frame.grid && <GridTable view={frame.grid} />}
           {frame.graph && <GraphPicture view={frame.graph} />}
@@ -185,9 +185,9 @@ export function AnimationPlayer({ id }: { id: string }) {
           )}
         </div>
         <div className="border-t border-line px-5 py-4 sm:px-8">
-          <p className="min-h-[3rem] text-[1.02rem] leading-snug">{frame.note}</p>
-          {frame.result && <p className="mt-1 font-medium text-[#3f9a5b]">Answer: {frame.result}</p>}
-          {capped && <p className="mt-1 text-[0.85rem] text-accent">This input makes too many steps to show them all; try a smaller one.</p>}
+          <p className="min-h-[3.5rem] max-w-[60rem] text-lg leading-snug">{frame.note}</p>
+          {frame.result && <p className="mt-1 text-lg font-semibold text-good">Answer: {frame.result}</p>}
+          {capped && <p className="mt-1 text-[0.875rem] text-bad">This input makes too many steps to show them all; try a smaller one.</p>}
         </div>
         {/* Transport */}
         <div className="flex flex-wrap items-center gap-3 border-t border-line px-5 py-3 sm:px-8">
@@ -195,14 +195,14 @@ export function AnimationPlayer({ id }: { id: string }) {
             <ReplayIcon className="size-4" />
           </Btn>
           <Btn size="sm" onClick={() => step(-1)} disabled={i === 0} aria-label="Step back">
-            ←
+            <ChevronDown className="size-4 rotate-90" />
           </Btn>
           <Btn size="sm" tone="ink" onClick={() => (last ? (setI(0), setPlaying(true)) : setPlaying((p) => !p))} aria-label={playing ? "Pause" : "Play"} className="min-w-[5.5rem]">
             {playing ? <PauseIcon className="size-4" /> : <PlayIcon className="size-4" />}
             {playing ? "Pause" : last ? "Replay" : "Play"}
           </Btn>
           <Btn size="sm" onClick={() => step(1)} disabled={last} aria-label="Step forward">
-            →
+            <ChevronDown className="size-4 -rotate-90" />
           </Btn>
           <input
             type="range"
@@ -213,10 +213,10 @@ export function AnimationPlayer({ id }: { id: string }) {
             aria-label="Step"
             className="min-w-[8rem] flex-1 accent-[var(--accent)]"
           />
-          <span className="label tabular-nums text-fg-subtle">
-            Step {Math.min(i, frames.length - 1) + 1} / {frames.length}
+          <span className="tabular-nums text-fg-subtle">
+            Step {Math.min(i, frames.length - 1) + 1} of {frames.length}
           </span>
-          <select value={speed} onChange={(e) => setSpeed(Number(e.target.value))} aria-label="Speed" className="rounded-full border border-line-strong bg-bg px-2 py-1 text-[0.82rem]">
+          <select value={speed} onChange={(e) => setSpeed(Number(e.target.value))} aria-label="Speed" className="field !w-auto py-1.5 pl-2.5 pr-2">
             {SPEEDS.map((s, k) => (
               <option key={s.label} value={k}>
                 {s.label}
@@ -229,24 +229,24 @@ export function AnimationPlayer({ id }: { id: string }) {
       {/* Code and variables */}
       <aside className="flex flex-col bg-bg">
         <div className="border-b border-line px-5 py-3">
-          <p className="label text-fg-subtle">{current.label}</p>
-          <p className="mt-0.5 text-[0.88rem] text-fg-muted">{current.cost}</p>
+          <h2 className="head text-lg">{current.label}</h2>
+          <p className="mt-0.5 text-fg-muted">{current.cost}</p>
         </div>
-        <ol className="m-0 list-none bg-[var(--code-bg)] py-3 font-mono text-[0.8rem] leading-[1.7] text-[#d9d3c7]" aria-label="Pseudocode">
+        <ol className="m-0 list-none bg-[var(--code-bg)] py-3 font-mono text-[0.8125rem] leading-[1.7]" aria-label="Pseudocode">
           {current.code.map((line, k) => (
             <li
               key={k}
               aria-current={frame.line === k + 1 ? "step" : undefined}
-              className={cn("flex gap-3 border-l-2 px-4 transition-colors", frame.line === k + 1 ? "border-accent bg-accent/35 text-white" : "border-transparent")}
+              className={cn("flex gap-3 px-4", frame.line === k + 1 && "bg-accent text-bg")}
             >
-              <span className="w-4 shrink-0 select-none text-right text-[#6c675e]">{k + 1}</span>
+              <span className={cn("w-4 shrink-0 select-none text-right", frame.line !== k + 1 && "text-fg-subtle")}>{k + 1}</span>
               <span className="whitespace-pre">{line}</span>
             </li>
           ))}
         </ol>
         <div className="flex-1 px-5 py-4">
-          <p className="label text-fg-subtle">Variables</p>
-          <dl className="mt-3 grid grid-cols-[auto_1fr] gap-x-4 gap-y-1.5 font-mono text-[0.85rem]">
+          <h2 className="head text-lg">Variables</h2>
+          <dl className="mt-3 grid grid-cols-[auto_1fr] gap-x-4 gap-y-1.5 font-mono text-[0.875rem]">
             {Object.entries(frame.vars ?? {}).map(([k, v]) => (
               <div key={k} className="contents">
                 <dt className="text-fg-subtle">{k}</dt>
@@ -255,11 +255,13 @@ export function AnimationPlayer({ id }: { id: string }) {
             ))}
           </dl>
           {anim.approaches.length > 1 && (
-            <p className="mt-6 border-t border-line pt-4 text-[0.88rem] text-fg-muted">
+            <p className="mt-6 border-t border-line pt-4 text-fg-muted">
               On this input: {anim.approaches.map((a, k) => `${a.label.toLowerCase()} takes ${runs[k].frames.length} steps`).join(", ")}. Try a bigger input to see the gap widen.
             </p>
           )}
-          <p className="mt-4 text-[0.8rem] text-fg-subtle">Keys: Space plays or pauses, ← and → step.</p>
+          <p className="mt-4 hidden text-[0.9375rem] text-fg-subtle lg:block">
+            <Kbd>Space</Kbd> plays or pauses. <Kbd>←</Kbd> and <Kbd>→</Kbd> step.
+          </p>
         </div>
       </aside>
     </div>
@@ -274,30 +276,30 @@ function ArrayRow({ view }: { view: ArrayView }) {
   const [from, to] = view.range ?? [-1, -2];
   return (
     <div>
-      <p className="label mb-2 text-fg-subtle">{view.name}</p>
+      <p className="mb-2 font-semibold">{view.name}</p>
       <div className="flex gap-1.5">
         {view.values.map((v, k) => {
           const mark = view.marks?.[k];
           const inRange = k >= from && k <= to;
           return (
             <div key={k} className="flex w-12 shrink-0 flex-col items-center">
-              <div className="flex h-9 flex-col items-center justify-end text-[0.7rem] leading-tight text-accent">
+              <div className="flex h-9 flex-col items-center justify-end text-[0.8125rem] leading-tight text-accent">
                 {(byIndex.get(k) ?? []).map((n) => (
                   <span key={n} className="font-mono font-medium">
                     {n}
                   </span>
                 ))}
-                {byIndex.has(k) && <span aria-hidden>↓</span>}
+                {byIndex.has(k) && <svg viewBox="0 0 10 6" className="mt-0.5 h-1.5 w-2.5" aria-hidden><path d="M0 0h10L5 6z" fill="currentColor" /></svg>}
               </div>
               <div
                 className={cn(
-                  "grid h-12 w-12 place-items-center rounded-md border font-mono text-[0.95rem] transition-colors duration-300",
+                  "grid h-12 w-12 place-items-center rounded-md border font-mono text-[0.95rem] transition-colors duration-200",
                   mark ? MARK_CELL[mark] : inRange ? MARK_CELL.window : "border-line-strong bg-surface",
                 )}
               >
                 {text(v)}
               </div>
-              <span className="mt-1 font-mono text-[0.68rem] text-fg-subtle">{k}</span>
+              <span className="mt-1 font-mono text-[0.8125rem] text-fg-subtle">{k}</span>
             </div>
           );
         })}
@@ -309,14 +311,14 @@ function ArrayRow({ view }: { view: ArrayView }) {
 function GridTable({ view }: { view: GridView }) {
   return (
     <div>
-      <p className="label mb-2 text-fg-subtle">{view.name}</p>
-      <table className="border-separate border-spacing-1 font-mono text-[0.85rem]">
+      <p className="mb-2 font-semibold">{view.name}</p>
+      <table className="border-separate border-spacing-1 font-mono text-[0.875rem]">
         {view.colLabels && (
           <thead>
             <tr>
               {view.rowLabels && <th />}
               {view.colLabels.map((c, k) => (
-                <th key={k} className="px-1 text-[0.72rem] font-normal text-fg-subtle">
+                <th key={k} className="px-1 text-[0.8125rem] font-normal text-fg-subtle">
                   {c}
                 </th>
               ))}
@@ -326,11 +328,11 @@ function GridTable({ view }: { view: GridView }) {
         <tbody>
           {view.values.map((row, r) => (
             <tr key={r}>
-              {view.rowLabels && <th className="pr-2 text-right text-[0.72rem] font-normal text-fg-subtle">{view.rowLabels[r]}</th>}
+              {view.rowLabels && <th className="pr-2 text-right text-[0.8125rem] font-normal text-fg-subtle">{view.rowLabels[r]}</th>}
               {row.map((v, c) => {
                 const mark = view.marks?.[`${r},${c}`];
                 return (
-                  <td key={c} className={cn("h-10 min-w-10 rounded border px-1.5 text-center transition-colors duration-300", mark ? MARK_CELL[mark] : "border-line bg-surface")}>
+                  <td key={c} className={cn("h-10 min-w-10 rounded border px-1.5 text-center transition-colors duration-200", mark ? MARK_CELL[mark] : "border-line bg-surface")}>
                     {text(v)}
                   </td>
                 );
@@ -384,8 +386,8 @@ function GraphPicture({ view }: { view: GraphView }) {
       })}
       {view.nodes.map((n) => {
         const mark = view.nodeMarks?.[n.id];
-        const fill = mark === "active" ? "var(--accent)" : mark === "found" ? "#3f9a5b" : mark === "done" ? "color-mix(in oklab, #3f9a5b 18%, var(--surface))" : mark === "compare" ? "color-mix(in oklab, #b7791f 22%, var(--surface))" : "var(--surface)";
-        const ink = mark === "active" || mark === "found" ? "#fff" : "var(--fg)";
+        const fill = mark === "active" ? "var(--accent)" : mark === "found" ? "var(--good)" : mark === "done" ? "color-mix(in oklab, var(--good) 18%, var(--surface))" : mark === "compare" ? "color-mix(in oklab, var(--warn) 24%, var(--surface))" : "var(--surface)";
+        const ink = mark === "active" || mark === "found" ? "var(--bg)" : "var(--fg)";
         return (
           <g key={n.id} opacity={mark === "dim" ? 0.4 : 1}>
             <circle cx={n.x} cy={n.y} r={4.4} fill={fill} stroke={mark ? MARK_STROKE[mark] : "var(--line-strong)"} strokeWidth={0.5} />
@@ -403,22 +405,22 @@ function ListRow({ view }: { view: ListView }) {
   const ends = view.kind === "stack" ? ["bottom", "top"] : view.kind === "queue" ? ["front", "back"] : view.kind === "heap" ? ["smallest first", ""] : ["", ""];
   return (
     <div>
-      <p className="label mb-2 text-fg-subtle">
-        {view.name} <span className="normal-case tracking-normal">({view.kind})</span>
+      <p className="mb-2 font-semibold">
+        {view.name} <span className="font-normal text-fg-subtle">({view.kind})</span>
       </p>
       <div className="flex min-h-12 items-center gap-1.5">
-        {view.items.length === 0 && <span className="text-[0.85rem] text-fg-subtle">empty</span>}
+        {view.items.length === 0 && <span className="text-[0.875rem] text-fg-subtle">empty</span>}
         {view.items.map((v, k) => {
           const mark = view.marks?.[k];
           return (
-            <span key={k} className={cn("grid h-10 min-w-10 place-items-center rounded-md border px-2 font-mono text-[0.88rem] transition-colors duration-300", mark ? MARK_CELL[mark] : "border-line-strong bg-surface")}>
+            <span key={k} className={cn("grid h-10 min-w-10 place-items-center rounded-md border px-2 font-mono text-[0.875rem] transition-colors duration-200", mark ? MARK_CELL[mark] : "border-line-strong bg-surface")}>
               {text(v)}
             </span>
           );
         })}
       </div>
       {view.items.length > 1 && (ends[0] || ends[1]) && (
-        <div className="mt-1 flex justify-between font-mono text-[0.68rem] text-fg-subtle">
+        <div className="mt-1 flex justify-between font-mono text-[0.8125rem] text-fg-subtle">
           <span>{ends[0]}</span>
           <span>{ends[1]}</span>
         </div>

@@ -16,8 +16,7 @@ import "./board.css";
 
 type Panel = "brief" | "parts" | null;
 
-const BUTTON =
-  "label inline-flex h-9 items-center gap-2 rounded-full border border-line-strong bg-surface px-3.5 text-fg-muted transition-colors hover:text-fg disabled:pointer-events-none disabled:opacity-45 max-sm:px-3";
+const BUTTON = "inline-flex h-10 items-center gap-2 rounded-[7px] bg-bg px-3.5 text-[0.9375rem] font-semibold shadow-[inset_0_0_0_1px_var(--line-strong)] transition-colors hover:bg-sunken disabled:pointer-events-none disabled:opacity-45 max-sm:px-3";
 
 export function Board(props: { id: string; puzzle?: Puzzle }) {
   return (
@@ -89,8 +88,8 @@ function Workspace({ id, puzzle }: { id: string; puzzle?: Puzzle }) {
     <div className="board grid lg:grid-cols-[21rem_minmax(0,1fr)_17rem]" data-lenis-prevent>
       <Drawer open={panel === "brief"} onClose={() => setPanel(null)} title="Brief" side="left">
         <div className="scroll-thin min-h-0 flex-1 overflow-y-auto px-5 py-6 sm:px-8 lg:pr-6">
-          <Link href="/board/" className="label mb-6 inline-block text-fg-subtle transition-colors hover:text-fg">
-            ← All puzzles
+          <Link href="/board/" className="link mb-6 inline-block text-fg-muted">
+            All puzzles
           </Link>
           <Brief puzzle={puzzle} revealed={revealed} />
         </div>
@@ -112,8 +111,8 @@ function Workspace({ id, puzzle }: { id: string; puzzle?: Puzzle }) {
 
         {ready && !revealed && !nodes.length && (
           <div className="pointer-events-none absolute inset-0 grid place-items-center p-8 text-center">
-            <p className="max-w-xs font-serif text-2xl leading-snug text-fg-subtle">
-              Start with the client. <em>Then follow the request.</em>
+            <p className="max-w-xs text-lg text-fg-muted">
+              Start with the client, then follow the request.
             </p>
           </div>
         )}
@@ -129,8 +128,10 @@ function Workspace({ id, puzzle }: { id: string; puzzle?: Puzzle }) {
             {puzzle && (
               <button type="button" className={BUTTON} onClick={() => setRevealed((r) => !r)} aria-pressed={revealed}>
                 {revealed ? <EyeOff size={14} strokeWidth={1.75} /> : <Eye size={14} strokeWidth={1.75} />}
-                {revealed ? "Hide" : "Reveal"}
-                <span className="max-sm:sr-only">answer</span>
+                <span>
+                  {revealed ? "Hide" : "Reveal"}
+                  <span className="max-sm:sr-only"> answer</span>
+                </span>
               </button>
             )}
             <button type="button" className={BUTTON} onClick={clear} disabled={revealed || !nodes.length} aria-label="Clear the board">
@@ -155,11 +156,11 @@ function Workspace({ id, puzzle }: { id: string; puzzle?: Puzzle }) {
 function Drawer({ open, onClose, title, side, children }: { open: boolean; onClose: () => void; title: string; side: "left" | "right"; children: ReactNode }) {
   return (
     <>
-      {open && <button type="button" className="fixed inset-0 z-[55] bg-black/35 lg:hidden" onClick={onClose} aria-label={`Close ${title.toLowerCase()}`} />}
+      {open && <button type="button" className="fixed inset-0 z-[55] bg-black/50 lg:hidden" onClick={onClose} aria-label={`Close ${title.toLowerCase()}`} />}
       <aside className={cn("board-drawer", side === "left" ? "lg:border-r" : "lg:border-l")} data-open={open || undefined} aria-label={title}>
         <div className="flex items-center justify-between border-b border-line py-2 pl-5 pr-3 lg:hidden">
-          <p className="label text-fg-subtle">{title}</p>
-          <button type="button" onClick={onClose} aria-label={`Close ${title.toLowerCase()}`} className="grid size-10 place-items-center text-fg-muted">
+          <p className="head text-lg">{title}</p>
+          <button type="button" onClick={onClose} aria-label={`Close ${title.toLowerCase()}`} className="icon-btn">
             <X size={18} strokeWidth={1.5} />
           </button>
         </div>

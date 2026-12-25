@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { count } from "@/lib/format";
 import { streak, useWorkshop } from "@/lib/workshop/progress";
 
 type Named = Record<string, { title: string; href: string }>;
@@ -19,27 +20,41 @@ export function Continue({ names }: { names: Named }) {
     .sort((a, b) => b.when - a.when)
     .slice(0, 4);
   const solved = Object.values(p.problems).filter((x) => x.solved).length;
+  const days = streak(p.days);
   return (
-    <div className="rounded-2xl border border-line-strong p-6 sm:p-7">
-      <div className="flex items-baseline justify-between gap-4">
-        <p className="label text-fg-subtle">Pick up where you left off</p>
-        <Link href="/me/" className="label text-fg-subtle hover:text-fg">
-          {solved} solved · {streak(p.days)} day streak
-        </Link>
-      </div>
+    <div className="rounded-xl bg-surface p-6 sm:p-8">
+      <h2 className="head text-2xl">{recent.length ? "Pick up where you left off" : "A good first step"}</h2>
       {recent.length ? (
-        <ul className="mt-4 divide-y divide-line">
+        <ul className="mt-4 divide-y divide-line border-y border-line">
           {recent.map((r, k) => (
             <li key={k}>
-              <Link href={names[r.key].href} className="group flex items-baseline gap-3 py-3">
-                <span className="w-36 shrink-0 text-[0.85rem] text-fg-subtle">{r.verb}</span>
-                <span className="min-w-0 flex-1 group-hover:underline">{names[r.key].title}</span>
+              <Link href={names[r.key].href} className="group block py-3">
+                <span className="block text-[0.9375rem] text-fg-subtle">{r.verb}</span>
+                <span className="link-of-group font-semibold">{names[r.key].title}</span>
               </Link>
             </li>
           ))}
         </ul>
       ) : (
-        <p className="mt-4 text-fg-muted">Nothing yet. A good first step: watch an idea move, then solve a problem that uses it. Everything you do is saved in this browser.</p>
+        <>
+          <p className="mt-3 text-lg text-fg-muted">Watch an idea move, then solve a problem that uses it. Everything you do is saved in this browser.</p>
+          <p className="mt-6 flex flex-wrap gap-3">
+            <Link href="/workshop/patterns/" className="btn-ink">
+              Watch an animation
+            </Link>
+            <Link href="/workshop/problems/" className="btn">
+              Pick a problem
+            </Link>
+          </p>
+        </>
+      )}
+      {recent.length > 0 && (
+        <p className="mt-5 text-fg-muted">
+          {count(solved, "problem")} solved, {count(days, "day")} in a row.{" "}
+          <Link href="/me/" className="link">
+            See your progress
+          </Link>
+        </p>
       )}
     </div>
   );

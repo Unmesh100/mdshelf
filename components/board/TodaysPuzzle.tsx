@@ -3,8 +3,6 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import type { Puzzle } from "@/lib/board/puzzles";
-import { ArrowRight } from "../icons";
-import { DifficultyBadge } from "./Brief";
 
 type Teaser = Pick<Puzzle, "id" | "title" | "difficulty" | "description">;
 
@@ -15,18 +13,12 @@ export function TodaysPuzzle({ puzzles }: { puzzles: Teaser[] }) {
   const puzzle = puzzles[(day ?? 0) % puzzles.length];
 
   return (
-    <div className={`border border-line-strong bg-surface p-6 transition-opacity duration-500 sm:p-9 ${day === null ? "opacity-0" : ""}`}>
-      <div className="flex items-center justify-between gap-4">
-        <p className="label text-fg-subtle">Today’s question</p>
-        <DifficultyBadge level={puzzle.difficulty} />
-      </div>
-      <h2 className="display mt-8 text-[clamp(2.4rem,4.6vw,4rem)]">{puzzle.title}</h2>
-      <p className="mt-5 max-w-xl leading-relaxed text-fg-muted">{puzzle.description}</p>
-      <Link href={`/board/${puzzle.id}/`} className="btn-ink mt-8">
+    <div className={`rounded-xl bg-surface p-6 transition-opacity duration-200 sm:p-9 ${day === null ? "opacity-0" : ""}`}>
+      <p className="text-fg-muted">Today’s puzzle, {puzzle.difficulty.toLowerCase()}</p>
+      <h2 className="display mt-2 text-[clamp(1.75rem,3.2vw,2.75rem)]">{puzzle.title}</h2>
+      <p className="mt-4 max-w-xl text-lg leading-relaxed text-fg-muted">{puzzle.description}</p>
+      <Link href={`/board/${puzzle.id}/`} className="btn-ink mt-7">
         Start designing
-        <span className="btn-arrow">
-          <ArrowRight width={16} height={16} />
-        </span>
       </Link>
     </div>
   );

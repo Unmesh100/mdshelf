@@ -25,10 +25,10 @@ export function HeroStage() {
   }, [auto]);
 
   return (
-    <div ref={box} className="border border-line-strong">
+    <div ref={box} className="overflow-hidden rounded-xl bg-bg shadow-[0_0_0_1px_var(--line-strong)]">
       <StageView bare scenes={SCENES} scene={SCENES[at]} className="h-[min(58svh,33rem)] min-h-[20rem]" />
-      <div className="flex items-center justify-between gap-4 border-t border-line-strong bg-bg px-4 py-3 sm:px-5">
-        <p key={at} className="lab-swap font-serif text-[1.15rem] leading-tight">
+      <div className="flex items-center justify-between gap-4 border-t border-line bg-bg px-4 py-3 sm:px-5">
+        <p key={at} className="lab-swap head text-lg">
           {HERO[at].caption}
         </p>
         <div className="flex shrink-0 gap-1">
@@ -44,7 +44,7 @@ export function HeroStage() {
               }}
               className="group grid h-8 w-7 place-items-center"
             >
-              <span className={cn("h-[3px] w-full rounded-full transition-colors duration-500", i === at ? "bg-accent" : "bg-line-strong group-hover:bg-fg-subtle")} />
+              <span className={cn("h-[3px] w-full rounded-[2px] transition-colors duration-200", i === at ? "bg-accent" : "bg-line-strong group-hover:bg-fg-subtle")} />
             </button>
           ))}
         </div>

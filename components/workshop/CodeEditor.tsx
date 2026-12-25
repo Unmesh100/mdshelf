@@ -12,39 +12,36 @@ import { basicSetup } from "codemirror";
 import { useEffect, useRef } from "react";
 import type { Lang } from "@/lib/workshop/runner";
 
-/** Warm colours on the same dark ground as the code blocks in the books. */
+/** The same colours as the code in the books, so the editor follows the light and dark theme. */
 const palette = HighlightStyle.define([
-  { tag: [t.keyword, t.controlKeyword, t.operatorKeyword, t.modifier, t.definitionKeyword], color: "#ffc799" },
-  { tag: [t.string, t.special(t.string), t.regexp], color: "#99ffe4" },
-  { tag: [t.number, t.bool, t.null, t.atom], color: "#ffb38a" },
-  { tag: [t.comment, t.lineComment, t.blockComment], color: "#8a857b", fontStyle: "italic" },
-  { tag: [t.function(t.variableName), t.function(t.propertyName), t.definition(t.function(t.variableName))], color: "#ffffff" },
-  { tag: [t.className, t.typeName, t.definition(t.className)], color: "#ffd9b8" },
-  { tag: [t.propertyName, t.attributeName], color: "#d9d3c7" },
-  { tag: [t.operator, t.punctuation, t.bracket], color: "#a8a296" },
-  { tag: t.invalid, color: "#ff7a5c" },
+  { tag: [t.keyword, t.controlKeyword, t.operatorKeyword, t.modifier, t.definitionKeyword], color: "var(--tok-keyword)" },
+  { tag: [t.string, t.special(t.string), t.regexp], color: "var(--tok-string)" },
+  { tag: [t.number, t.bool, t.null, t.atom], color: "var(--tok-constant)" },
+  { tag: [t.comment, t.lineComment, t.blockComment], color: "var(--tok-comment)" },
+  { tag: [t.function(t.variableName), t.function(t.propertyName), t.definition(t.function(t.variableName)), t.className, t.typeName, t.definition(t.className)], color: "var(--tok-function)" },
+  { tag: [t.operator, t.punctuation, t.bracket], color: "var(--tok-punctuation)" },
+  { tag: t.invalid, color: "var(--bad)" },
 ]);
 
-const theme = EditorView.theme(
-  {
-    "&": { backgroundColor: "var(--code-bg)", color: "#e8e3d8", fontSize: "13.5px", height: "100%" },
-    ".cm-scroller": { fontFamily: "var(--font-mono)", lineHeight: "1.65" },
-    ".cm-content": { caretColor: "#ffc799", padding: "12px 0" },
-    ".cm-cursor, .cm-dropCursor": { borderLeftColor: "#ffc799", borderLeftWidth: "2px" },
-    "&.cm-focused": { outline: "none" },
-    "&.cm-focused .cm-selectionBackground, .cm-selectionBackground, ::selection": { backgroundColor: "rgb(255 199 153 / 0.22)" },
-    ".cm-gutters": { backgroundColor: "var(--code-bg)", color: "#6c675e", border: "none" },
-    ".cm-activeLineGutter": { backgroundColor: "transparent", color: "#cfc9bd" },
-    ".cm-activeLine": { backgroundColor: "rgb(255 255 255 / 0.035)" },
-    ".cm-matchingBracket": { backgroundColor: "rgb(255 199 153 / 0.18)", outline: "none" },
-    ".cm-tooltip": { backgroundColor: "#1d1b18", border: "1px solid rgb(255 255 255 / 0.12)", color: "#e8e3d8" },
-    ".cm-tooltip-autocomplete > ul > li[aria-selected]": { backgroundColor: "rgb(255 199 153 / 0.2)", color: "#fff" },
-    ".cm-panels": { backgroundColor: "#1d1b18", color: "#e8e3d8" },
-    ".cm-searchMatch": { backgroundColor: "rgb(153 255 228 / 0.18)" },
-    ".cm-foldPlaceholder": { backgroundColor: "transparent", border: "none", color: "#8a857b" },
-  },
-  { dark: true },
-);
+const tint = (share: number) => `color-mix(in oklab, var(--accent) ${share}%, transparent)`;
+
+const theme = EditorView.theme({
+  "&": { backgroundColor: "var(--code-bg)", color: "var(--fg)", fontSize: "0.875rem", height: "100%" },
+  ".cm-scroller": { fontFamily: "var(--font-mono)", lineHeight: "1.65" },
+  ".cm-content": { caretColor: "var(--fg)", padding: "12px 0" },
+  ".cm-cursor, .cm-dropCursor": { borderLeftColor: "var(--fg)", borderLeftWidth: "2px" },
+  "&.cm-focused": { outline: "none" },
+  "&.cm-focused > .cm-scroller > .cm-selectionLayer .cm-selectionBackground, .cm-selectionBackground, ::selection": { backgroundColor: tint(24) },
+  ".cm-gutters": { backgroundColor: "var(--code-bg)", color: "var(--fg-subtle)", border: "none" },
+  ".cm-activeLineGutter": { backgroundColor: "transparent", color: "var(--fg)" },
+  ".cm-activeLine": { backgroundColor: tint(6) },
+  ".cm-matchingBracket, &.cm-focused .cm-matchingBracket": { backgroundColor: tint(22), outline: "none" },
+  ".cm-tooltip": { backgroundColor: "var(--bg)", border: "1px solid var(--line-strong)", color: "var(--fg)", borderRadius: "6px", overflow: "hidden" },
+  ".cm-tooltip-autocomplete > ul > li[aria-selected]": { backgroundColor: "var(--ink)", color: "var(--on-ink)" },
+  ".cm-panels": { backgroundColor: "var(--surface)", color: "var(--fg)" },
+  ".cm-searchMatch": { backgroundColor: tint(20) },
+  ".cm-foldPlaceholder": { backgroundColor: "transparent", border: "none", color: "var(--fg-subtle)" },
+});
 
 function language(lang: Lang): Extension {
   if (lang === "python") return [python(), indentUnit.of("    ")];
@@ -94,7 +91,7 @@ export function CodeEditor({ value, onChange, lang, readOnly = false, onRun, onS
           syntaxHighlighting(palette),
           langSlot.current.of(language(lang)),
           readSlot.current.of([EditorState.readOnly.of(readOnly), EditorView.editable.of(!readOnly)]),
-          EditorView.contentAttributes.of({ "aria-label": label }),
+          EditorView.contentAttributes.of({ "aria-label": label, tabindex: "0" }),
           EditorView.updateListener.of((u) => {
             if (u.docChanged) handlers.current.onChange?.(u.state.doc.toString());
           }),

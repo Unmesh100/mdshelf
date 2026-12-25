@@ -111,6 +111,9 @@ export function ArticleEnhancer({ containerId }: { containerId: string }) {
     const scrollers = [...root.querySelectorAll<HTMLElement>(".katex-display, .table-wrap")];
     const mark = (el: HTMLElement) => {
       const max = el.scrollWidth - el.clientWidth;
+      // What scrolls must be reachable from the keyboard.
+      if (max > 1) el.tabIndex = 0;
+      else el.removeAttribute("tabindex");
       if (max <= 1) delete el.dataset.overflow;
       else el.dataset.overflow = el.scrollLeft <= 1 ? "start" : el.scrollLeft >= max - 1 ? "end" : "middle";
     };
@@ -144,7 +147,7 @@ export function ArticleEnhancer({ containerId }: { containerId: string }) {
       onClick={() => setZoomed(null)}
       role="dialog"
       aria-modal="true"
-      aria-label="Enlarged image — click or press Escape to close"
+      aria-label="Enlarged image. Click or press Escape to close."
     >
       <img src={image.src} alt={image.alt} />
     </div>
