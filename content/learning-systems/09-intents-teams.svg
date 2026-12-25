@@ -1,44 +1,70 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="740" height="430" viewBox="0 0 740 430" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="middle">
-  <defs>
-    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#7a2340" stroke-width="1.6"/></marker>
-    <marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#6b665c" stroke-width="1.6"/></marker>
-  </defs>
-  <rect width="740" height="430" fill="#f7f4ec"/>
-  <text x="30" y="34" fill="#6b665c" font-size="13" text-anchor="start">intents, predicted by the model</text>
-  <text x="470" y="34" fill="#6b665c" font-size="13" text-anchor="start">teams, from a table</text>
-  <rect x="30" y="54" width="250" height="28" rx="4" fill="none" stroke="#7a2340" stroke-width="1.5"/>
-  <text x="155" y="72.5" fill="#1c1a17" font-size="13">password trouble</text>
-  <rect x="30" y="94" width="250" height="28" rx="4" fill="none" stroke="#7a2340" stroke-width="1.5"/>
-  <text x="155" y="112.5" fill="#1c1a17" font-size="13">change of details</text>
-  <rect x="30" y="134" width="250" height="28" rx="4" fill="none" stroke="#7a2340" stroke-width="1.5"/>
-  <text x="155" y="152.6" fill="#1c1a17" font-size="13">double charge</text>
-  <rect x="30" y="174" width="250" height="28" rx="4" fill="none" stroke="#7a2340" stroke-width="1.5"/>
-  <text x="155" y="192.6" fill="#1c1a17" font-size="13">refund status</text>
-  <rect x="30" y="214" width="250" height="28" rx="4" fill="none" stroke="#7a2340" stroke-width="1.5"/>
-  <text x="155" y="232.6" fill="#1c1a17" font-size="13">late delivery</text>
-  <rect x="30" y="254" width="250" height="28" rx="4" fill="none" stroke="#7a2340" stroke-width="1.5"/>
-  <text x="155" y="272.6" fill="#1c1a17" font-size="13">thermostat offline</text>
-  <rect x="30" y="294" width="250" height="28" rx="4" fill="none" stroke="#7a2340" stroke-width="1.5"/>
-  <text x="155" y="312.6" fill="#1c1a17" font-size="13">lock will not open</text>
-  <rect x="30" y="334" width="250" height="28" rx="4" fill="none" stroke="#7a2340" stroke-width="1.5"/>
-  <text x="155" y="352.6" fill="#1c1a17" font-size="13">pendant not responding</text>
-  <rect x="470" y="72.0" width="180" height="32" rx="4" fill="none" stroke="#7a2340" stroke-width="1.5"/>
-  <text x="560" y="92.5" fill="#1c1a17" font-size="13">Accounts</text>
-  <path d="M280 68L466 88.0" fill="none" stroke="#7a2340" stroke-width="1.5" marker-end="url(#a)"/>
-  <path d="M280 108L466 88.0" fill="none" stroke="#7a2340" stroke-width="1.5" marker-end="url(#a)"/>
-  <rect x="470" y="152.0" width="180" height="32" rx="4" fill="none" stroke="#7a2340" stroke-width="1.5"/>
-  <text x="560" y="172.6" fill="#1c1a17" font-size="13">Billing</text>
-  <path d="M280 148L466 168.0" fill="none" stroke="#7a2340" stroke-width="1.5" marker-end="url(#a)"/>
-  <path d="M280 188L466 168.0" fill="none" stroke="#7a2340" stroke-width="1.5" marker-end="url(#a)"/>
-  <rect x="470" y="212.0" width="180" height="32" rx="4" fill="none" stroke="#7a2340" stroke-width="1.5"/>
-  <text x="560" y="232.6" fill="#1c1a17" font-size="13">Orders</text>
-  <path d="M280 228L466 228.0" fill="none" stroke="#7a2340" stroke-width="1.5" marker-end="url(#a)"/>
-  <rect x="470" y="272.0" width="180" height="32" rx="4" fill="none" stroke="#7a2340" stroke-width="1.5"/>
-  <text x="560" y="292.6" fill="#1c1a17" font-size="13">Devices</text>
-  <path d="M280 268L466 288.0" fill="none" stroke="#7a2340" stroke-width="1.5" marker-end="url(#a)"/>
-  <path d="M280 308L466 288.0" fill="none" stroke="#7a2340" stroke-width="1.5" marker-end="url(#a)"/>
-  <rect x="470" y="332.0" width="180" height="32" rx="4" fill="#f1e1e6" stroke="#7a2340" stroke-width="1.5"/>
-  <text x="560" y="352.6" fill="#1c1a17" font-size="13">Care</text>
-  <path d="M280 348L466 348.0" fill="none" stroke="#7a2340" stroke-width="1.5" marker-end="url(#a)"/>
-  <text x="370" y="408" fill="#6b665c" font-size="13" text-anchor="middle">a reorganisation edits the table; the model is not retrained</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="390" viewBox="0 0 740 390" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#7a2340" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#6b665c" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="390" fill="#f7f4ec"/>
+<text x="24.0" y="28.0" fill="#6b665c" font-size="13" text-anchor="start">what the model predicts</text>
+<text x="300.0" y="28.0" fill="#6b665c" font-size="13" text-anchor="start">a table people edit</text>
+<text x="585.0" y="28.0" fill="#6b665c" font-size="13" text-anchor="start">who answers</text>
+<text x="300.0" y="56.0" fill="#6b665c" font-size="12" text-anchor="start">until day 44</text>
+<text x="430.0" y="56.0" fill="#7a2340" font-size="12" text-anchor="start">from day 45</text>
+<rect x="24.0" y="68.0" width="200.0" height="27.0" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1" rx="3"/>
+<text x="34.0" y="86.0" fill="#1c1a17" font-size="13" text-anchor="start">late delivery</text>
+<polyline points="228.0,81.0 290.0,81.0" fill="none" stroke="#8a8478" stroke-width="1.1" marker-end="url(#m)"/>
+<text x="300.0" y="86.0" fill="#1c1a17" font-size="13" text-anchor="start">Orders</text>
+<text x="430.0" y="86.0" fill="#1c1a17" font-size="13" text-anchor="start">Orders</text>
+<rect x="24.0" y="104.0" width="200.0" height="27.0" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1" rx="3"/>
+<text x="34.0" y="122.0" fill="#1c1a17" font-size="13" text-anchor="start">missing part</text>
+<polyline points="228.0,117.0 290.0,117.0" fill="none" stroke="#8a8478" stroke-width="1.1" marker-end="url(#m)"/>
+<text x="300.0" y="122.0" fill="#1c1a17" font-size="13" text-anchor="start">Orders</text>
+<text x="430.0" y="122.0" fill="#1c1a17" font-size="13" text-anchor="start">Orders</text>
+<rect x="24.0" y="140.0" width="200.0" height="27.0" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1" rx="3"/>
+<text x="34.0" y="158.0" fill="#1c1a17" font-size="13" text-anchor="start">double charge</text>
+<polyline points="228.0,153.0 290.0,153.0" fill="none" stroke="#8a8478" stroke-width="1.1" marker-end="url(#m)"/>
+<text x="300.0" y="158.0" fill="#6b665c" font-size="13" text-anchor="start">Billing</text>
+<text x="430.0" y="158.0" fill="#7a2340" font-size="13" text-anchor="start">Payments</text>
+<rect x="24.0" y="176.0" width="200.0" height="27.0" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1" rx="3"/>
+<text x="34.0" y="194.0" fill="#1c1a17" font-size="13" text-anchor="start">cancel subscription</text>
+<polyline points="228.0,189.0 290.0,189.0" fill="none" stroke="#8a8478" stroke-width="1.1" marker-end="url(#m)"/>
+<text x="300.0" y="194.0" fill="#6b665c" font-size="13" text-anchor="start">Billing</text>
+<text x="430.0" y="194.0" fill="#7a2340" font-size="13" text-anchor="start">Payments</text>
+<rect x="24.0" y="212.0" width="200.0" height="27.0" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1" rx="3"/>
+<text x="34.0" y="230.0" fill="#1c1a17" font-size="13" text-anchor="start">refund status</text>
+<polyline points="228.0,225.0 290.0,225.0" fill="none" stroke="#8a8478" stroke-width="1.1" marker-end="url(#m)"/>
+<text x="300.0" y="230.0" fill="#6b665c" font-size="13" text-anchor="start">Billing</text>
+<text x="430.0" y="230.0" fill="#7a2340" font-size="13" text-anchor="start">Refunds</text>
+<rect x="24.0" y="248.0" width="200.0" height="27.0" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1" rx="3"/>
+<text x="34.0" y="266.0" fill="#1c1a17" font-size="13" text-anchor="start">password trouble</text>
+<polyline points="228.0,261.0 290.0,261.0" fill="none" stroke="#8a8478" stroke-width="1.1" marker-end="url(#m)"/>
+<text x="300.0" y="266.0" fill="#1c1a17" font-size="13" text-anchor="start">Accounts</text>
+<text x="430.0" y="266.0" fill="#1c1a17" font-size="13" text-anchor="start">Accounts</text>
+<rect x="24.0" y="284.0" width="200.0" height="27.0" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1" rx="3"/>
+<text x="34.0" y="302.0" fill="#1c1a17" font-size="13" text-anchor="start">thermostat offline</text>
+<polyline points="228.0,297.0 290.0,297.0" fill="none" stroke="#8a8478" stroke-width="1.1" marker-end="url(#m)"/>
+<text x="300.0" y="302.0" fill="#1c1a17" font-size="13" text-anchor="start">Devices</text>
+<text x="430.0" y="302.0" fill="#1c1a17" font-size="13" text-anchor="start">Devices</text>
+<rect x="24.0" y="320.0" width="200.0" height="27.0" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1" rx="3"/>
+<text x="34.0" y="338.0" fill="#1c1a17" font-size="13" text-anchor="start">pendant silent</text>
+<polyline points="228.0,333.0 290.0,333.0" fill="none" stroke="#8a8478" stroke-width="1.1" marker-end="url(#m)"/>
+<text x="300.0" y="338.0" fill="#1c1a17" font-size="13" text-anchor="start">Care</text>
+<text x="430.0" y="338.0" fill="#1c1a17" font-size="13" text-anchor="start">Care</text>
+<rect x="585.0" y="70.0" width="125.0" height="34.0" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.2" rx="4"/>
+<text x="647.5" y="91.5" fill="#1c1a17" font-size="13" text-anchor="middle">Orders</text>
+<rect x="585.0" y="128.0" width="125.0" height="34.0" fill="#f1e1e6" stroke="#7a2340" stroke-width="1.2" rx="4"/>
+<text x="647.5" y="149.5" fill="#1c1a17" font-size="13" text-anchor="middle">Payments</text>
+<rect x="585.0" y="186.0" width="125.0" height="34.0" fill="#f1e1e6" stroke="#7a2340" stroke-width="1.2" rx="4"/>
+<text x="647.5" y="207.5" fill="#1c1a17" font-size="13" text-anchor="middle">Refunds</text>
+<rect x="585.0" y="235.0" width="125.0" height="34.0" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.2" rx="4"/>
+<text x="647.5" y="256.5" fill="#1c1a17" font-size="13" text-anchor="middle">Accounts</text>
+<rect x="585.0" y="284.0" width="125.0" height="34.0" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.2" rx="4"/>
+<text x="647.5" y="305.5" fill="#1c1a17" font-size="13" text-anchor="middle">Devices</text>
+<rect x="585.0" y="325.0" width="125.0" height="34.0" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.2" rx="4"/>
+<text x="647.5" y="346.5" fill="#1c1a17" font-size="13" text-anchor="middle">Care</text>
+<polyline points="485.4,81.0 581.0,87.0" fill="none" stroke="#8a8478" stroke-width="1.1" marker-end="url(#m)"/>
+<polyline points="485.4,117.0 581.0,87.0" fill="none" stroke="#8a8478" stroke-width="1.1" marker-end="url(#m)"/>
+<polyline points="501.2,153.0 581.0,145.0" fill="none" stroke="#7a2340" stroke-width="1.1" marker-end="url(#a)"/>
+<polyline points="501.2,189.0 581.0,145.0" fill="none" stroke="#7a2340" stroke-width="1.1" marker-end="url(#a)"/>
+<polyline points="493.3,225.0 581.0,203.0" fill="none" stroke="#7a2340" stroke-width="1.1" marker-end="url(#a)"/>
+<polyline points="501.2,261.0 581.0,252.0" fill="none" stroke="#8a8478" stroke-width="1.1" marker-end="url(#m)"/>
+<polyline points="493.3,297.0 581.0,301.0" fill="none" stroke="#8a8478" stroke-width="1.1" marker-end="url(#m)"/>
+<polyline points="469.6,333.0 581.0,342.0" fill="none" stroke="#8a8478" stroke-width="1.1" marker-end="url(#m)"/>
+<text x="24.0" y="376.0" fill="#6b665c" font-size="12" text-anchor="start">eight of the twelve intents; nothing on the left changes on day 45</text>
 </svg>

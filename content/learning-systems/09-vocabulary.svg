@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="300" viewBox="0 0 740 300" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#7a2340" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#6b665c" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="300" fill="#f7f4ec"/>
+<text x="24.0" y="28.0" fill="#6b665c" font-size="13" text-anchor="start">words in the first model, by how many messages they occur in</text>
+<text x="150.0" y="76.0" fill="#1c1a17" font-size="13" text-anchor="end">in 1 message</text>
+<rect x="164.0" y="56.0" width="376.8" height="30.0" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.2" rx="0"/>
+<rect x="164.0" y="56.0" width="159.6" height="30.0" fill="#7a2340" stroke="#7a2340" stroke-width="1" rx="0"/>
+<text x="550.8" y="76.0" fill="#6b665c" font-size="12" text-anchor="start">942, of which 399 private</text>
+<text x="150.0" y="126.0" fill="#1c1a17" font-size="13" text-anchor="end">in 2 messages</text>
+<rect x="164.0" y="106.0" width="157.2" height="30.0" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.2" rx="0"/>
+<rect x="164.0" y="106.0" width="94.8" height="30.0" fill="#7a2340" stroke="#7a2340" stroke-width="1" rx="0"/>
+<text x="331.2" y="126.0" fill="#6b665c" font-size="12" text-anchor="start">393, of which 237 private</text>
+<text x="150.0" y="176.0" fill="#1c1a17" font-size="13" text-anchor="end">in 3 or 4</text>
+<rect x="164.0" y="156.0" width="124.4" height="30.0" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.2" rx="0"/>
+<rect x="164.0" y="156.0" width="64.8" height="30.0" fill="#7a2340" stroke="#7a2340" stroke-width="1" rx="0"/>
+<text x="298.4" y="176.0" fill="#6b665c" font-size="12" text-anchor="start">311, of which 162 private</text>
+<text x="150.0" y="226.0" fill="#1c1a17" font-size="13" text-anchor="end">in 5 or more</text>
+<rect x="164.0" y="206.0" width="193.6" height="30.0" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.2" rx="0"/>
+<rect x="164.0" y="206.0" width="4.0" height="30.0" fill="#7a2340" stroke="#7a2340" stroke-width="1" rx="0"/>
+<text x="367.6" y="226.0" fill="#6b665c" font-size="12" text-anchor="start">484, of which 10 private</text>
+<rect x="164.0" y="264.0" width="14.0" height="14.0" fill="#7a2340" stroke="#7a2340" stroke-width="1" rx="0"/>
+<text x="186.0" y="276.0" fill="#7a2340" font-size="12" text-anchor="start">surnames and door codes</text>
+<rect x="400.0" y="264.0" width="14.0" height="14.0" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1" rx="0"/>
+<text x="422.0" y="276.0" fill="#1c1a17" font-size="12" text-anchor="start">other words and typing errors</text>
+</svg>

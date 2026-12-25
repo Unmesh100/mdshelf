@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="350" viewBox="0 0 740 350" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#7a2340" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#6b665c" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="350" fill="#f7f4ec"/>
+<text x="24.0" y="28.0" fill="#6b665c" font-size="13" text-anchor="start">average minutes until an urgent message is opened</text>
+<polyline points="90.0,290.0 650.0,290.0" fill="none" stroke="#8a8478" stroke-width="0.6" stroke-dasharray="2 4"/>
+<text x="80.0" y="294.0" fill="#6b665c" font-size="12" text-anchor="end">0</text>
+<polyline points="90.0,232.5 650.0,232.5" fill="none" stroke="#8a8478" stroke-width="0.6" stroke-dasharray="2 4"/>
+<text x="80.0" y="236.5" fill="#6b665c" font-size="12" text-anchor="end">15</text>
+<polyline points="90.0,175.0 650.0,175.0" fill="none" stroke="#8a8478" stroke-width="0.6" stroke-dasharray="2 4"/>
+<text x="80.0" y="179.0" fill="#6b665c" font-size="12" text-anchor="end">30</text>
+<polyline points="90.0,117.5 650.0,117.5" fill="none" stroke="#8a8478" stroke-width="0.6" stroke-dasharray="2 4"/>
+<text x="80.0" y="121.5" fill="#6b665c" font-size="12" text-anchor="end">45</text>
+<polyline points="90.0,60.0 650.0,60.0" fill="none" stroke="#8a8478" stroke-width="0.6" stroke-dasharray="2 4"/>
+<text x="80.0" y="64.0" fill="#6b665c" font-size="12" text-anchor="end">60</text>
+<text x="90.0" y="310.0" fill="#6b665c" font-size="12" text-anchor="middle">40</text>
+<text x="230.0" y="310.0" fill="#6b665c" font-size="12" text-anchor="middle">60</text>
+<text x="370.0" y="310.0" fill="#6b665c" font-size="12" text-anchor="middle">80</text>
+<text x="510.0" y="310.0" fill="#6b665c" font-size="12" text-anchor="middle">100</text>
+<text x="650.0" y="310.0" fill="#6b665c" font-size="12" text-anchor="middle">120</text>
+<polyline points="90.0,60.0 90.0,290.0 650.0,290.0" fill="none" stroke="#1c1a17" stroke-width="1"/>
+<text x="370.0" y="334.0" fill="#6b665c" font-size="12" text-anchor="middle">messages flagged an hour</text>
+<polyline points="440.0,60.0 440.0,290.0" fill="none" stroke="#1c1a17" stroke-width="1" stroke-dasharray="2 3"/>
+<text x="432.0" y="90.7" fill="#6b665c" font-size="12" text-anchor="end">all three people busy</text>
+<polyline points="90.0,289.4 160.0,288.9 230.0,287.9 300.0,286.3 370.0,281.5 440.0,262.4 510.0,209.6 580.0,136.5 650.0,63.9" fill="none" stroke="#1c1a17" stroke-width="2" stroke-dasharray="7 3"/>
+<polyline points="90.0,289.6 160.0,289.3 230.0,289.0 300.0,288.6 370.0,288.0 440.0,287.5 510.0,286.9 580.0,284.7 650.0,282.8" fill="none" stroke="#7a2340" stroke-width="2.2"/>
+<text x="567.0" y="98.3" fill="#1c1a17" font-size="13" text-anchor="end">oldest first</text>
+<text x="643.0" y="270.8" fill="#7a2340" font-size="13" text-anchor="end">highest score first</text>
+</svg>

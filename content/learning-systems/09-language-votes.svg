@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="330" viewBox="0 0 740 330" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#7a2340" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#6b665c" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="330" fill="#f7f4ec"/>
+<text x="30.0" y="30.0" fill="#1c1a17" font-size="13" text-anchor="start" font-weight="600">one table for all languages</text>
+<rect x="30.0" y="120.0" width="96.0" height="70.0" fill="#f1e1e6" stroke="#7a2340" stroke-width="1.2" rx="4"/>
+<text x="78.0" y="150.5" fill="#1c1a17" font-size="13" text-anchor="middle">93 Care</text>
+<text x="78.0" y="168.5" fill="#6b665c" font-size="12" text-anchor="middle">messages</text>
+<text x="78.0" y="212.0" fill="#6b665c" font-size="12" text-anchor="middle">in Polish</text>
+<text x="78.0" y="228.0" fill="#6b665c" font-size="12" text-anchor="middle">or Romanian</text>
+<polyline points="128.0,155.0 210.0,109.4" fill="none" stroke="#8a8478" stroke-width="7.428571428571429"/>
+<rect x="212.0" y="60.0" width="18.0" height="98.8" fill="#8a8478" stroke="#8a8478" stroke-width="1" rx="0"/>
+<text x="238.0" y="114.4" fill="#1c1a17" font-size="13" text-anchor="start">Orders 52</text>
+<polyline points="128.0,155.0 210.0,221.8" fill="none" stroke="#7a2340" stroke-width="5.857142857142857"/>
+<rect x="212.0" y="182.8" width="18.0" height="77.9" fill="#7a2340" stroke="#7a2340" stroke-width="1" rx="0"/>
+<text x="238.0" y="226.8" fill="#7a2340" font-size="13" text-anchor="start">Care 41</text>
+<text x="395.0" y="30.0" fill="#7a2340" font-size="13" text-anchor="start" font-weight="600">a table for each language</text>
+<rect x="395.0" y="120.0" width="96.0" height="70.0" fill="#f1e1e6" stroke="#7a2340" stroke-width="1.2" rx="4"/>
+<text x="443.0" y="150.5" fill="#1c1a17" font-size="13" text-anchor="middle">93 Care</text>
+<text x="443.0" y="168.5" fill="#6b665c" font-size="12" text-anchor="middle">messages</text>
+<text x="443.0" y="212.0" fill="#6b665c" font-size="12" text-anchor="middle">in Polish</text>
+<text x="443.0" y="228.0" fill="#6b665c" font-size="12" text-anchor="middle">or Romanian</text>
+<polyline points="493.0,155.0 575.0,116.0" fill="none" stroke="#7a2340" stroke-width="8.428571428571429"/>
+<rect x="577.0" y="60.0" width="18.0" height="112.1" fill="#7a2340" stroke="#7a2340" stroke-width="1" rx="0"/>
+<text x="603.0" y="121.0" fill="#7a2340" font-size="13" text-anchor="start">Care 59</text>
+<polyline points="493.0,155.0 575.0,201.5" fill="none" stroke="#8a8478" stroke-width="1.7142857142857142"/>
+<rect x="577.0" y="190.1" width="18.0" height="22.8" fill="#8a8478" stroke="#8a8478" stroke-width="1" rx="0"/>
+<text x="603.0" y="206.5" fill="#1c1a17" font-size="13" text-anchor="start">Billing 12</text>
+<polyline points="493.0,155.0 575.0,241.3" fill="none" stroke="#8a8478" stroke-width="1.5714285714285714"/>
+<rect x="577.0" y="230.9" width="18.0" height="20.9" fill="#8a8478" stroke="#8a8478" stroke-width="1" rx="0"/>
+<text x="603.0" y="246.3" fill="#1c1a17" font-size="13" text-anchor="start">Orders 11</text>
+<polyline points="493.0,155.0 575.0,277.4" fill="none" stroke="#8a8478" stroke-width="1.1428571428571428"/>
+<rect x="577.0" y="269.8" width="18.0" height="15.2" fill="#8a8478" stroke="#8a8478" stroke-width="1" rx="0"/>
+<text x="603.0" y="282.4" fill="#1c1a17" font-size="13" text-anchor="start">Accounts 8</text>
+<polyline points="493.0,155.0 575.0,307.0" fill="none" stroke="#8a8478" stroke-width="1"/>
+<rect x="577.0" y="303.0" width="18.0" height="8.0" fill="#8a8478" stroke="#8a8478" stroke-width="1" rx="0"/>
+<text x="603.0" y="312.0" fill="#1c1a17" font-size="13" text-anchor="start">Devices 3</text>
+</svg>

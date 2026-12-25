@@ -1,33 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="740" height="390" viewBox="0 0 740 390" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="middle">
-  <defs>
-    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#7a2340" stroke-width="1.6"/></marker>
-    <marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#6b665c" stroke-width="1.6"/></marker>
-  </defs>
-  <rect width="740" height="390" fill="#f7f4ec"/>
-  <rect x="290" y="24" width="160" height="44" rx="4" fill="#f1e1e6" stroke="#7a2340" stroke-width="1.5"/>
-  <text x="370" y="50.9" fill="#1c1a17" font-size="14">router</text>
-  <rect x="40" y="120" width="200" height="44" rx="4" fill="none" stroke="#7a2340" stroke-width="1.5"/>
-  <text x="140" y="146.6" fill="#1c1a17" font-size="13">triage: unsure</text>
-  <rect x="480" y="120" width="200" height="44" rx="4" fill="none" stroke="#7a2340" stroke-width="1.5"/>
-  <text x="580" y="146.6" fill="#1c1a17" font-size="13">teams: confident</text>
-  <path d="M300 68L190 116" fill="none" stroke="#7a2340" stroke-width="1.5" marker-end="url(#a)"/>
-  <path d="M440 68L550 116" fill="none" stroke="#7a2340" stroke-width="1.5" marker-end="url(#a)"/>
-  <rect x="270" y="220" width="200" height="44" rx="4" fill="#f1e1e6" stroke="#7a2340" stroke-width="1.5"/>
-  <text x="370" y="246.6" fill="#1c1a17" font-size="13">experts label</text>
-  <rect x="480" y="220" width="200" height="44" rx="4" fill="none" stroke="#7a2340" stroke-width="1.5"/>
-  <text x="580" y="246.6" fill="#1c1a17" font-size="13">closures, moves</text>
-  <path d="M580 164V216" fill="none" stroke="#7a2340" stroke-width="1.5" marker-end="url(#a)"/>
-  <path d="M170 164L300 216" fill="none" stroke="#7a2340" stroke-width="1.5" marker-end="url(#a)"/>
-  <text x="150" y="200" fill="#6b665c" font-size="12" text-anchor="middle">least confident</text>
-  <path d="M500 164L440 216" fill="none" stroke="#6b665c" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#m)"/>
-  <text x="460" y="194" fill="#6b665c" font-size="12" text-anchor="end">random audit</text>
-  <rect x="40" y="320" width="230" height="44" rx="4" fill="none" stroke="#7a2340" stroke-width="1.5"/>
-  <text x="155" y="346.6" fill="#1c1a17" font-size="13">check the promise</text>
-  <rect x="480" y="320" width="200" height="44" rx="4" fill="none" stroke="#7a2340" stroke-width="1.5"/>
-  <text x="580" y="346.6" fill="#1c1a17" font-size="13">training labels</text>
-  <path d="M330 264L200 316" fill="none" stroke="#7a2340" stroke-width="1.5" marker-end="url(#a)"/>
-  <path d="M410 264L520 316" fill="none" stroke="#7a2340" stroke-width="1.5" marker-end="url(#a)"/>
-  <path d="M580 264V316" fill="none" stroke="#7a2340" stroke-width="1.5" marker-end="url(#a)"/>
-  <path d="M680 342H715V46H454" fill="none" stroke="#7a2340" stroke-width="1.5" marker-end="url(#a)"/>
-  <text x="706" y="200" fill="#6b665c" font-size="12" text-anchor="end">retrain</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="350" viewBox="0 0 740 350" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#7a2340" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#6b665c" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="350" fill="#f7f4ec"/>
+<rect x="30.0" y="60.0" width="150.0" height="60.0" fill="#f1e1e6" stroke="#7a2340" stroke-width="1.2" rx="4"/>
+<text x="105.0" y="85.5" fill="#1c1a17" font-size="13" text-anchor="middle">router</text>
+<text x="105.0" y="103.5" fill="#6b665c" font-size="12" text-anchor="middle">sends or holds</text>
+<rect x="290.0" y="60.0" width="160.0" height="60.0" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.2" rx="4"/>
+<text x="370.0" y="85.5" fill="#1c1a17" font-size="13" text-anchor="middle">team answers</text>
+<text x="370.0" y="103.5" fill="#6b665c" font-size="12" text-anchor="middle">or passes it on</text>
+<rect x="560.0" y="60.0" width="150.0" height="60.0" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.2" rx="4"/>
+<text x="635.0" y="85.5" fill="#1c1a17" font-size="13" text-anchor="middle">closing team</text>
+<text x="635.0" y="103.5" fill="#6b665c" font-size="12" text-anchor="middle">becomes the label</text>
+<rect x="290.0" y="230.0" width="160.0" height="60.0" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.2" rx="4"/>
+<text x="370.0" y="264.5" fill="#1c1a17" font-size="13" text-anchor="middle">weekly training</text>
+<rect x="560.0" y="230.0" width="150.0" height="60.0" fill="#f1e1e6" stroke="#7a2340" stroke-width="1.2" rx="4"/>
+<text x="635.0" y="255.5" fill="#7a2340" font-size="13" text-anchor="middle">experts</text>
+<text x="635.0" y="273.5" fill="#6b665c" font-size="12" text-anchor="middle">a random tenth</text>
+<polyline points="182.0,90.0 286.0,90.0" fill="none" stroke="#6b665c" stroke-width="1.4" marker-end="url(#m)"/>
+<polyline points="452.0,90.0 556.0,90.0" fill="none" stroke="#6b665c" stroke-width="1.4" marker-end="url(#m)"/>
+<polyline points="600.0,122.0 600.0,170.0 400.0,170.0 400.0,226.0" fill="none" stroke="#6b665c" stroke-width="1.4" marker-end="url(#m)"/>
+<text x="430.0" y="162.0" fill="#6b665c" font-size="12" text-anchor="start">held messages</text>
+<polyline points="288.0,260.0 105.0,260.0 105.0,124.0" fill="none" stroke="#6b665c" stroke-width="1.4" marker-end="url(#m)"/>
+<text x="118.0" y="252.0" fill="#6b665c" font-size="12" text-anchor="start">next model</text>
+<polyline points="140.0,58.0 140.0,34.0 725.0,34.0 725.0,260.0 714.0,260.0" fill="none" stroke="#7a2340" stroke-width="1.4" stroke-dasharray="6 4" marker-end="url(#a)"/>
+<text x="380.0" y="26.0" fill="#7a2340" font-size="12" text-anchor="middle">sent alone: drawn at random, whatever happened to it</text>
+<polyline points="558.0,260.0 454.0,260.0" fill="none" stroke="#7a2340" stroke-width="1.4" marker-end="url(#a)"/>
+<text x="506.0" y="250.0" fill="#7a2340" font-size="12" text-anchor="middle">weight 10</text>
+<text x="30.0" y="330.0" fill="#6b665c" font-size="12" text-anchor="start">A wrong team that answers anyway leaves no trace except in the dashed path.</text>
 </svg>

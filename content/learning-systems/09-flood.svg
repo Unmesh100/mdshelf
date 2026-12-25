@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="370" viewBox="0 0 740 370" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#7a2340" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#6b665c" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="370" fill="#f7f4ec"/>
+<text x="24.0" y="28.0" fill="#6b665c" font-size="13" text-anchor="start">texts from trapped people opened, of 101</text>
+<polyline points="90.0,300.0 650.0,300.0" fill="none" stroke="#8a8478" stroke-width="0.6" stroke-dasharray="2 4"/>
+<text x="80.0" y="304.0" fill="#6b665c" font-size="12" text-anchor="end">0</text>
+<polyline points="90.0,243.1 650.0,243.1" fill="none" stroke="#8a8478" stroke-width="0.6" stroke-dasharray="2 4"/>
+<text x="80.0" y="247.1" fill="#6b665c" font-size="12" text-anchor="end">25</text>
+<polyline points="90.0,186.1 650.0,186.1" fill="none" stroke="#8a8478" stroke-width="0.6" stroke-dasharray="2 4"/>
+<text x="80.0" y="190.1" fill="#6b665c" font-size="12" text-anchor="end">50</text>
+<polyline points="90.0,129.2 650.0,129.2" fill="none" stroke="#8a8478" stroke-width="0.6" stroke-dasharray="2 4"/>
+<text x="80.0" y="133.2" fill="#6b665c" font-size="12" text-anchor="end">75</text>
+<polyline points="90.0,70.0 650.0,70.0" fill="none" stroke="#8a8478" stroke-width="0.6" stroke-dasharray="2 4"/>
+<text x="80.0" y="74.0" fill="#6b665c" font-size="12" text-anchor="end">101</text>
+<text x="90.0" y="320.0" fill="#6b665c" font-size="12" text-anchor="middle">0</text>
+<text x="183.3" y="320.0" fill="#6b665c" font-size="12" text-anchor="middle">5</text>
+<text x="276.7" y="320.0" fill="#6b665c" font-size="12" text-anchor="middle">10</text>
+<text x="370.0" y="320.0" fill="#6b665c" font-size="12" text-anchor="middle">15</text>
+<text x="463.3" y="320.0" fill="#6b665c" font-size="12" text-anchor="middle">20</text>
+<text x="556.7" y="320.0" fill="#6b665c" font-size="12" text-anchor="middle">25</text>
+<text x="650.0" y="320.0" fill="#6b665c" font-size="12" text-anchor="middle">30</text>
+<polyline points="90.0,70.0 90.0,300.0 650.0,300.0" fill="none" stroke="#1c1a17" stroke-width="1"/>
+<text x="370.0" y="346.0" fill="#6b665c" font-size="12" text-anchor="middle">rounds of reading, five minutes each</text>
+<polyline points="90.0,300.0 108.7,295.4 127.3,286.3 146.0,279.5 164.7,277.2 183.3,272.7 202.0,265.8 220.7,252.2 239.3,245.3 258.0,240.8 276.7,231.7 295.3,227.1 314.0,222.6 332.7,215.7 351.3,204.4 370.0,197.5 388.7,190.7 407.3,181.6 426.0,172.5 444.7,161.1 463.3,158.8 482.0,154.3 500.7,149.7 519.3,140.6 538.0,133.8 556.7,122.4 575.3,113.3 594.0,99.6 612.7,88.2 631.3,76.8 650.0,70.0" fill="none" stroke="#1c1a17" stroke-width="2" stroke-dasharray="7 3"/>
+<polyline points="90.0,300.0 108.7,284.1 127.3,275.0 146.0,268.1 164.7,240.8 183.3,202.1 202.0,181.6 220.7,174.8 239.3,147.4 258.0,140.6 276.7,138.3 295.3,115.5 314.0,79.1 332.7,70.0 351.3,70.0 370.0,70.0 388.7,70.0 407.3,70.0 426.0,70.0 444.7,70.0 463.3,70.0 482.0,70.0 500.7,70.0 519.3,70.0 538.0,70.0 556.7,70.0 575.3,70.0 594.0,70.0 612.7,70.0 631.3,70.0 650.0,70.0" fill="none" stroke="#1c1a17" stroke-width="2"/>
+<polyline points="90.0,300.0 108.7,295.4 127.3,206.6 146.0,101.9 164.7,70.0 183.3,70.0 202.0,70.0 220.7,70.0 239.3,70.0 258.0,70.0 276.7,70.0 295.3,70.0 314.0,70.0 332.7,70.0 351.3,70.0 370.0,70.0 388.7,70.0 407.3,70.0 426.0,70.0 444.7,70.0 463.3,70.0 482.0,70.0 500.7,70.0 519.3,70.0 538.0,70.0 556.7,70.0 575.3,70.0 594.0,70.0 612.7,70.0 631.3,70.0 650.0,70.0" fill="none" stroke="#7a2340" stroke-width="2" stroke-dasharray="7 3"/>
+<polyline points="90.0,300.0 108.7,284.1 127.3,126.9 146.0,70.0 164.7,70.0 183.3,70.0 202.0,70.0 220.7,70.0 239.3,70.0 258.0,70.0 276.7,70.0 295.3,70.0 314.0,70.0 332.7,70.0 351.3,70.0 370.0,70.0 388.7,70.0 407.3,70.0 426.0,70.0 444.7,70.0 463.3,70.0 482.0,70.0 500.7,70.0 519.3,70.0 538.0,70.0 556.7,70.0 575.3,70.0 594.0,70.0 612.7,70.0 631.3,70.0 650.0,70.0" fill="none" stroke="#7a2340" stroke-width="2.3"/>
+<text x="482.0" y="190.7" fill="#1c1a17" font-size="13" text-anchor="start">oldest first</text>
+<text x="246.8" y="190.7" fill="#1c1a17" font-size="13" text-anchor="start">copies merged</text>
+<text x="175.9" y="101.6" fill="#7a2340" font-size="13" text-anchor="start">learning</text>
+</svg>

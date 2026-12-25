@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="310" viewBox="0 0 740 310" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#7a2340" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#6b665c" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="310" fill="#f7f4ec"/>
+<text x="24.0" y="28.0" fill="#6b665c" font-size="13" text-anchor="start">messages of the made-up day, at a line of 0.873</text>
+<text x="160.0" y="76.0" fill="#1c1a17" font-size="13" text-anchor="end">One clear request</text>
+<text x="160.0" y="93.0" fill="#6b665c" font-size="12" text-anchor="end">16,126</text>
+<rect x="174.0" y="56.0" width="487.6" height="38.0" fill="#f1e1e6" stroke="#7a2340" stroke-width="1.1" rx="0"/>
+<text x="417.8" y="80.0" fill="#1c1a17" font-size="13" text-anchor="middle">92%</text>
+<rect x="661.6" y="56.0" width="0.9" height="38.0" fill="#7a2340" stroke="#7a2340" stroke-width="1.1" rx="0"/>
+<rect x="662.5" y="56.0" width="41.5" height="38.0" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.1" rx="0"/>
+<text x="160.0" y="144.0" fill="#1c1a17" font-size="13" text-anchor="end">Says too little</text>
+<text x="160.0" y="161.0" fill="#6b665c" font-size="12" text-anchor="end">1,965</text>
+<rect x="174.0" y="124.0" width="21.0" height="38.0" fill="#f1e1e6" stroke="#7a2340" stroke-width="1.1" rx="0"/>
+<rect x="195.0" y="124.0" width="23.7" height="38.0" fill="#7a2340" stroke="#7a2340" stroke-width="1.1" rx="0"/>
+<rect x="218.8" y="124.0" width="485.2" height="38.0" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.1" rx="0"/>
+<text x="461.4" y="148.0" fill="#1c1a17" font-size="13" text-anchor="middle">92%</text>
+<text x="160.0" y="212.0" fill="#1c1a17" font-size="13" text-anchor="end">Two teams</text>
+<text x="160.0" y="229.0" fill="#6b665c" font-size="12" text-anchor="end">1,909</text>
+<rect x="174.0" y="192.0" width="183.2" height="38.0" fill="#f1e1e6" stroke="#7a2340" stroke-width="1.1" rx="0"/>
+<text x="265.6" y="216.0" fill="#1c1a17" font-size="13" text-anchor="middle">35%</text>
+<rect x="357.2" y="192.0" width="171.3" height="38.0" fill="#7a2340" stroke="#7a2340" stroke-width="1.1" rx="0"/>
+<text x="442.9" y="216.0" fill="#f7f4ec" font-size="13" text-anchor="middle">32%</text>
+<rect x="528.5" y="192.0" width="175.5" height="38.0" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.1" rx="0"/>
+<text x="616.3" y="216.0" fill="#1c1a17" font-size="13" text-anchor="middle">33%</text>
+<rect x="174.0" y="270.0" width="14.0" height="14.0" fill="#f1e1e6" stroke="#7a2340" stroke-width="1" rx="0"/>
+<text x="196.0" y="282.0" fill="#1c1a17" font-size="12" text-anchor="start">sent to the owner</text>
+<rect x="350.0" y="270.0" width="14.0" height="14.0" fill="#7a2340" stroke="#7a2340" stroke-width="1" rx="0"/>
+<text x="372.0" y="282.0" fill="#1c1a17" font-size="12" text-anchor="start">sent elsewhere</text>
+<rect x="510.0" y="270.0" width="14.0" height="14.0" fill="#f7f4ec" stroke="#8a8478" stroke-width="1" rx="0"/>
+<text x="532.0" y="282.0" fill="#1c1a17" font-size="12" text-anchor="start">held for a person</text>
+</svg>
