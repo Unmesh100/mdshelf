@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="380" viewBox="0 0 760 380" font-family="ui-monospace, Menlo, monospace" font-size="13" text-anchor="middle">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#0f5c73" stroke-width="1.6"/></marker></defs>
+  <rect width="760" height="380" fill="#f7f4ec"/>
+  <rect x="30.0" y="40.0" width="470.0" height="44.0" rx="4" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="265.0" y="67.0" fill="#1c1a17" font-size="13" text-anchor="middle">history: scans up to an hour ago, 90 days</text>
+  <rect x="440.0" y="110.0" width="290.0" height="44.0" rx="4" fill="none" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="585.0" y="137.0" fill="#1c1a17" font-size="13" text-anchor="middle">log: the last 7 days</text>
+  <text x="440.0" y="28.0" fill="#0f5c73" font-size="12" text-anchor="start">overlap</text>
+  <path d="M440 34V160" fill="none" stroke="#0f5c73" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <path d="M500 34V160" fill="none" stroke="#0f5c73" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <text x="30.0" y="190.0" fill="#1c1a17" font-size="13" text-anchor="start">live projector</text>
+  <path d="M585 185H722" fill="none" stroke="#0f5c73" stroke-width="1.5" marker-end="url(#a)"/>
+  <circle cx="585.0" cy="185.0" r="4" fill="#0f5c73" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="576.0" y="190.0" fill="#6b665c" font-size="12" text-anchor="end">goes on as before</text>
+  <text x="30.0" y="230.0" fill="#1c1a17" font-size="13" text-anchor="start">new projector</text>
+  <path d="M150 225H436" fill="none" stroke="#0f5c73" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="293.0" y="218.0" fill="#6b665c" font-size="12" text-anchor="middle">1. reads history</text>
+  <path d="M440 225H722" fill="none" stroke="#0f5c73" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="585.0" y="218.0" fill="#6b665c" font-size="12" text-anchor="middle">2. then the log</text>
+  <rect x="30.0" y="262.0" width="200.0" height="46.0" rx="4" fill="none" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="130.0" y="282.0" fill="#1c1a17" font-size="13" text-anchor="middle">status, old rules</text>
+  <text x="130.0" y="299.0" fill="#6b665c" font-size="12" text-anchor="middle">what people see</text>
+  <rect x="280.0" y="262.0" width="200.0" height="46.0" rx="4" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="380.0" y="282.0" fill="#1c1a17" font-size="13" text-anchor="middle">status, new rules</text>
+  <text x="380.0" y="299.0" fill="#6b665c" font-size="12" text-anchor="middle">nobody sees it yet</text>
+  <path d="M232 285H276" fill="none" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="254.0" y="278.0" fill="#0f5c73" font-size="12" text-anchor="middle">=?</text>
+  <rect x="530.0" y="262.0" width="200.0" height="46.0" rx="4" fill="none" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="630.0" y="282.0" fill="#1c1a17" font-size="13" text-anchor="middle">3. compare, by kind</text>
+  <text x="630.0" y="299.0" fill="#6b665c" font-size="12" text-anchor="middle">4. then move the reads</text>
+  <path d="M482 285H526" fill="none" stroke="#0f5c73" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="30.0" y="345.0" fill="#6b665c" font-size="12" text-anchor="start">The overlap is read twice on purpose. A scan that is already in the set changes nothing,</text>
+  <text x="30.0" y="363.0" fill="#6b665c" font-size="12" text-anchor="start">so the two halves need not meet exactly.</text>
+</svg>

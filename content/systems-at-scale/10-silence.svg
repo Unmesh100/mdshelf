@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="300" viewBox="0 0 760 300" font-family="ui-monospace, Menlo, monospace" font-size="13" text-anchor="middle">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#0f5c73" stroke-width="1.6"/></marker></defs>
+  <rect width="760" height="300" fill="#f7f4ec"/>
+  <path d="M115 215H703" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <path d="M115 215v6" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="115.0" y="238.0" fill="#6b665c" font-size="12" text-anchor="middle">0</text>
+  <path d="M199 215v6" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="199.0" y="238.0" fill="#6b665c" font-size="12" text-anchor="middle">4</text>
+  <path d="M283 215v6" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="283.0" y="238.0" fill="#6b665c" font-size="12" text-anchor="middle">8</text>
+  <path d="M367 215v6" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="367.0" y="238.0" fill="#6b665c" font-size="12" text-anchor="middle">12</text>
+  <path d="M451 215v6" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="451.0" y="238.0" fill="#6b665c" font-size="12" text-anchor="middle">16</text>
+  <path d="M535 215v6" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="535.0" y="238.0" fill="#6b665c" font-size="12" text-anchor="middle">20</text>
+  <path d="M619 215v6" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="619.0" y="238.0" fill="#6b665c" font-size="12" text-anchor="middle">24</text>
+  <path d="M703 215v6" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="703.0" y="238.0" fill="#6b665c" font-size="12" text-anchor="middle">28</text>
+  <text x="409.0" y="262.0" fill="#6b665c" font-size="12" text-anchor="middle">hours since the parcel was sorted</text>
+  <text x="20.0" y="85.0" fill="#1c1a17" font-size="13" text-anchor="start">entry 1</text>
+  <text x="20.0" y="145.0" fill="#1c1a17" font-size="13" text-anchor="start">entry 2</text>
+  <rect x="115.0" y="68.0" width="504.0" height="28.0" rx="4" fill="none" stroke="#8a8478" stroke-width="1.3" stroke-dasharray="5 4"/>
+  <text x="304.0" y="87.0" fill="#6b665c" font-size="12.5" text-anchor="middle">sorted: due at 24</text>
+  <rect x="199.0" y="128.0" width="294.0" height="28.0" rx="4" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="346.0" y="147.0" fill="#1c1a17" font-size="12.5" text-anchor="middle">out for delivery: due at 18</text>
+  <path d="M199 40V215" fill="none" stroke="#8a8478" stroke-width="1" stroke-dasharray="3 3"/>
+  <text x="199.0" y="32.0" fill="#6b665c" font-size="12" text-anchor="start">4: new deadline, old entry stays</text>
+  <circle cx="493.0" cy="142.0" r="6" fill="#0f5c73" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="507.0" y="140.0" fill="#1c1a17" font-size="12" text-anchor="start">matches the parcel's</text>
+  <text x="507.0" y="156.0" fill="#1c1a17" font-size="12" text-anchor="start">deadline: reported</text>
+  <path d="M612 75L626 89M612 89L626 75" fill="none" stroke="#1c1a17" stroke-width="2"/>
+  <text x="631.0" y="79.0" fill="#6b665c" font-size="12" text-anchor="start">matches</text>
+  <text x="631.0" y="95.0" fill="#6b665c" font-size="12" text-anchor="start">nothing: gone</text>
+  <text x="20.0" y="286.0" fill="#6b665c" font-size="12" text-anchor="start">The heap gives up entries in order of their due time, and never has to be searched</text>
+</svg>

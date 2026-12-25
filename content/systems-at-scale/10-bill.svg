@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="270" viewBox="0 0 760 270" font-family="ui-monospace, Menlo, monospace" font-size="13" text-anchor="middle">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#0f5c73" stroke-width="1.6"/></marker></defs>
+  <rect width="760" height="270" fill="#f7f4ec"/>
+  <text x="20.0" y="28.0" fill="#6b665c" font-size="12" text-anchor="start">pounds a month at 5 million parcels a day, one message in ten sent as a text</text>
+  <text x="166.0" y="68.0" fill="#1c1a17" font-size="13" text-anchor="end">photos</text>
+  <rect x="180.0" y="48.0" width="3.9" height="30.0" rx="3" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.2"/>
+  <text x="193.9" y="68.0" fill="#1c1a17" font-size="13" text-anchor="start">£6,570</text>
+  <text x="166.0" y="114.0" fill="#1c1a17" font-size="13" text-anchor="end">machines</text>
+  <rect x="180.0" y="94.0" width="4.2" height="30.0" rx="3" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.2"/>
+  <text x="194.2" y="114.0" fill="#1c1a17" font-size="13" text-anchor="start">£7,200</text>
+  <text x="166.0" y="160.0" fill="#1c1a17" font-size="13" text-anchor="end">push and email</text>
+  <rect x="180.0" y="140.0" width="31.7" height="30.0" rx="3" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.2"/>
+  <text x="221.7" y="160.0" fill="#1c1a17" font-size="13" text-anchor="start">£54,000</text>
+  <text x="166.0" y="206.0" fill="#1c1a17" font-size="13" text-anchor="end">texts</text>
+  <rect x="180.0" y="186.0" width="440.0" height="30.0" rx="3" fill="#0f5c73" stroke="#0f5c73" stroke-width="1.2"/>
+  <text x="630.0" y="206.0" fill="#1c1a17" font-size="13" text-anchor="start">£750,000</text>
+  <text x="20.0" y="252.0" fill="#6b665c" font-size="12" text-anchor="start">invented prices</text>
+</svg>

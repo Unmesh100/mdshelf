@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" viewBox="0 0 760 330" font-family="ui-monospace, Menlo, monospace" font-size="13" text-anchor="middle">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#0f5c73" stroke-width="1.6"/></marker></defs>
+  <rect width="760" height="330" fill="#f7f4ec"/>
+  <path d="M60 270H716" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <path d="M60 270v6" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="60.0" y="292.0" fill="#6b665c" font-size="11.5" text-anchor="middle">06:00</text>
+  <path d="M142 270v6" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="142.0" y="292.0" fill="#6b665c" font-size="11.5" text-anchor="middle">07:00</text>
+  <path d="M224 270v6" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="224.0" y="292.0" fill="#6b665c" font-size="11.5" text-anchor="middle">08:00</text>
+  <path d="M306 270v6" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="306.0" y="292.0" fill="#6b665c" font-size="11.5" text-anchor="middle">09:00</text>
+  <path d="M388 270v6" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="388.0" y="292.0" fill="#6b665c" font-size="11.5" text-anchor="middle">10:00</text>
+  <path d="M470 270v6" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="470.0" y="292.0" fill="#6b665c" font-size="11.5" text-anchor="middle">11:00</text>
+  <path d="M552 270v6" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="552.0" y="292.0" fill="#6b665c" font-size="11.5" text-anchor="middle">12:00</text>
+  <path d="M634 270v6" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="634.0" y="292.0" fill="#6b665c" font-size="11.5" text-anchor="middle">13:00</text>
+  <path d="M716 270v6" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="716.0" y="292.0" fill="#6b665c" font-size="11.5" text-anchor="middle">14:00</text>
+  <text x="388.0" y="314.0" fill="#6b665c" font-size="12" text-anchor="middle">true time</text>
+  <rect x="60.0" y="110.0" width="259.9" height="40.0" rx="4" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="190.0" y="99.0" fill="#1c1a17" font-size="13" text-anchor="middle">boot 1</text>
+  <rect x="322.4" y="110.0" width="393.6" height="40.0" rx="4" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="519.2" y="99.0" fill="#1c1a17" font-size="13" text-anchor="middle">boot 2</text>
+  <path d="M321.17 60V200" fill="none" stroke="#1c1a17" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <text x="321.2" y="50.0" fill="#1c1a17" font-size="12" text-anchor="middle">battery changed, clock back to midnight</text>
+  <circle cx="73.9" cy="130.0" r="6" fill="#0f5c73" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="73.9" y="172.0" fill="#0f5c73" font-size="12" text-anchor="middle">exchange</text>
+  <circle cx="524.9" cy="130.0" r="6" fill="#0f5c73" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="524.9" y="172.0" fill="#0f5c73" font-size="12" text-anchor="middle">exchange</text>
+  <path d="M210.06 114V146" fill="none" stroke="#1c1a17" stroke-width="2.4"/>
+  <text x="210.1" y="222.0" fill="#1c1a17" font-size="12.5" text-anchor="middle">07:47</text>
+  <path d="M299.44 114V146" fill="none" stroke="#1c1a17" stroke-width="2.4"/>
+  <text x="299.4" y="222.0" fill="#1c1a17" font-size="12.5" text-anchor="middle">08:52</text>
+  <path d="M347.0 114V146" fill="none" stroke="#1c1a17" stroke-width="2.4"/>
+  <text x="347.0" y="222.0" fill="#1c1a17" font-size="12.5" text-anchor="middle">00:18</text>
+  <path d="M394.56 114V146" fill="none" stroke="#1c1a17" stroke-width="2.4"/>
+  <text x="394.6" y="222.0" fill="#1c1a17" font-size="12.5" text-anchor="middle">00:53</text>
+  <text x="60.0" y="222.0" fill="#6b665c" font-size="12" text-anchor="middle">shows</text>
+  <path d="M82.94 130H206.06" fill="none" stroke="#0f5c73" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M515.94 130H398.56" fill="none" stroke="#0f5c73" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M524.94 122C486.3999999999999 84 388 78 349.0 110" fill="none" stroke="#0f5c73" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="40.0" y="250.0" fill="#6b665c" font-size="12" text-anchor="start">device clock at the four scans; the uptime counter is right for all of them</text>
+</svg>

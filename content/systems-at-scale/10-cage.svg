@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="360" viewBox="0 0 760 360" font-family="ui-monospace, Menlo, monospace" font-size="13" text-anchor="middle">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#0f5c73" stroke-width="1.6"/></marker></defs>
+  <rect width="760" height="360" fill="#f7f4ec"/>
+  <text x="20.0" y="54.0" fill="#1c1a17" font-size="13" text-anchor="start">cage C0552</text>
+  <path d="M303.3600000000002 76V285" fill="none" stroke="#8a8478" stroke-width="1.2" stroke-dasharray="4 4"/>
+  <rect x="231.4" y="34.0" width="144.0" height="34.0" rx="4" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="303.4" y="56.0" fill="#1c1a17" font-size="12.5" text-anchor="middle">left Leeds 19:10</text>
+  <path d="M663.0 76V285" fill="none" stroke="#8a8478" stroke-width="1.2" stroke-dasharray="4 4"/>
+  <rect x="591.0" y="34.0" width="144.0" height="34.0" rx="4" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="663.0" y="56.0" fill="#1c1a17" font-size="12.5" text-anchor="middle">arrived hub 22:30</text>
+  <text x="20.0" y="120.0" fill="#1c1a17" font-size="12" text-anchor="start">PX7K29QF4MTR</text>
+  <rect x="177.0" y="103.0" width="540.0" height="24.0" rx="4" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.2"/>
+  <text x="181.0" y="119.0" fill="#6b665c" font-size="12" text-anchor="start">in</text>
+  <circle cx="303.4" cy="115.0" r="6" fill="#0f5c73" stroke="#0f5c73" stroke-width="1.5"/>
+  <circle cx="663.0" cy="115.0" r="6" fill="#0f5c73" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="20.0" y="185.0" fill="#1c1a17" font-size="12" text-anchor="start">parcel 2</text>
+  <rect x="180.2" y="168.0" width="536.8" height="24.0" rx="4" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.2"/>
+  <text x="184.2" y="184.0" fill="#6b665c" font-size="12" text-anchor="start">in</text>
+  <circle cx="303.4" cy="180.0" r="6" fill="#0f5c73" stroke="#0f5c73" stroke-width="1.5"/>
+  <circle cx="663.0" cy="180.0" r="6" fill="#0f5c73" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="20.0" y="250.0" fill="#1c1a17" font-size="12" text-anchor="start">parcel 3</text>
+  <rect x="182.4" y="233.0" width="67.0" height="24.0" rx="4" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.2"/>
+  <text x="186.4" y="249.0" fill="#6b665c" font-size="12" text-anchor="start">in</text>
+  <circle cx="303.4" cy="245.0" r="6" fill="#f7f4ec" stroke="#0f5c73" stroke-width="1.5"/>
+  <circle cx="663.0" cy="245.0" r="6" fill="#f7f4ec" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="245.4" y="249.0" fill="#6b665c" font-size="12" text-anchor="end">out</text>
+  <path d="M294.3600000000002 236L312.3600000000002 254M294.3600000000002 254L312.3600000000002 236" fill="none" stroke="#1c1a17" stroke-width="2"/>
+  <path d="M654.0 236L672.0 254M654.0 254L672.0 236" fill="none" stroke="#1c1a17" stroke-width="2"/>
+  <text x="484.8" y="241.0" fill="#6b665c" font-size="11.5" text-anchor="middle">news of the taking out</text>
+  <text x="484.8" y="257.0" fill="#6b665c" font-size="11.5" text-anchor="middle">arrives only at 23:15</text>
+  <path d="M150.0 285H738.5999999999999" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <path d="M177.0 285v6" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="177.0" y="307.0" fill="#6b665c" font-size="11.5" text-anchor="middle">18:00</text>
+  <path d="M285.0 285v6" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="285.0" y="307.0" fill="#6b665c" font-size="11.5" text-anchor="middle">19:00</text>
+  <path d="M393.0 285v6" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="393.0" y="307.0" fill="#6b665c" font-size="11.5" text-anchor="middle">20:00</text>
+  <path d="M501.0 285v6" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="501.0" y="307.0" fill="#6b665c" font-size="11.5" text-anchor="middle">21:00</text>
+  <path d="M609.0 285v6" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="609.0" y="307.0" fill="#6b665c" font-size="11.5" text-anchor="middle">22:00</text>
+  <path d="M717.0 285v6" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="717.0" y="307.0" fill="#6b665c" font-size="11.5" text-anchor="middle">23:00</text>
+  <text x="20.0" y="340.0" fill="#6b665c" font-size="12" text-anchor="start">filled: a scan derived for the parcel. Crossed: derived at first, then voided</text>
+</svg>
