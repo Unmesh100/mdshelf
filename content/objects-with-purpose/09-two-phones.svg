@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="420" viewBox="0 0 740 420" font-family="ui-monospace, Menlo, monospace" font-size="13">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#bf4f1f" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+  <rect width="740" height="420" fill="#f7f4ec"/>
+  <rect x="30.0" y="14.0" width="200.0" height="30.0" rx="5" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.4" />
+  <text x="130.0" y="34.0" fill="#1c1a17" font-size="13" text-anchor="middle" font-weight="bold">Cass&#x27;s request</text>
+  <path d="M130.0 44.0L130.0 400.0" fill="none" stroke="#cfc8b8" stroke-width="1.2" stroke-dasharray="4 4"/>
+  <rect x="270.0" y="14.0" width="200.0" height="30.0" rx="5" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.4" />
+  <text x="370.0" y="34.0" fill="#1c1a17" font-size="13" text-anchor="middle" font-weight="bold">lines, in the database</text>
+  <path d="M370.0 44.0L370.0 400.0" fill="none" stroke="#cfc8b8" stroke-width="1.2" stroke-dasharray="4 4"/>
+  <rect x="510.0" y="14.0" width="200.0" height="30.0" rx="5" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.4" />
+  <text x="610.0" y="34.0" fill="#1c1a17" font-size="13" text-anchor="middle" font-weight="bold">Ben&#x27;s request</text>
+  <path d="M610.0 44.0L610.0 400.0" fill="none" stroke="#cfc8b8" stroke-width="1.2" stroke-dasharray="4 4"/>
+  <path d="M370.0 76.0L136.0 76.0" fill="none" stroke="#8a8478" stroke-width="1.5" marker-end="url(#m)"/>
+  <text x="250.0" y="68.0" fill="#6b665c" font-size="12" text-anchor="middle">e4 has revision 1</text>
+  <path d="M370.0 106.0L604.0 106.0" fill="none" stroke="#8a8478" stroke-width="1.5" marker-end="url(#m)"/>
+  <text x="490.0" y="98.0" fill="#6b665c" font-size="12" text-anchor="middle">e4 has revision 1</text>
+  <text x="130.0" y="136.0" fill="#1c1a17" font-size="13" text-anchor="middle">2 is free</text>
+  <text x="610.0" y="136.0" fill="#1c1a17" font-size="13" text-anchor="middle">2 is free</text>
+  <path d="M130.0 172.0L364.0 172.0" fill="none" stroke="#bf4f1f" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="250.0" y="164.0" fill="#bf4f1f" font-size="12" text-anchor="middle">insert (e4, 2)</text>
+  <rect x="316.0" y="186.0" width="108.0" height="30.0" rx="5" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.6" />
+  <text x="370.0" y="206.0" fill="#1c1a17" font-size="13" text-anchor="middle" font-weight="bold">e4, 2, cass</text>
+  <path d="M610.0 248.0L376.0 248.0" fill="none" stroke="#8a8478" stroke-width="1.5" marker-end="url(#m)"/>
+  <text x="490.0" y="240.0" fill="#6b665c" font-size="12" text-anchor="middle">insert (e4, 2)</text>
+  <path d="M370.0 280.0L604.0 280.0" fill="none" stroke="#bf4f1f" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="490.0" y="272.0" fill="#bf4f1f" font-size="12" text-anchor="middle">key exists already</text>
+  <path d="M610.0 322.0L376.0 322.0" fill="none" stroke="#8a8478" stroke-width="1.5" marker-end="url(#m)"/>
+  <text x="490.0" y="314.0" fill="#6b665c" font-size="12" text-anchor="middle">load again</text>
+  <path d="M370.0 352.0L604.0 352.0" fill="none" stroke="#8a8478" stroke-width="1.5" marker-end="url(#m)"/>
+  <text x="490.0" y="344.0" fill="#6b665c" font-size="12" text-anchor="middle">revision 2 by cass</text>
+  <rect x="470.0" y="368.0" width="262.0" height="30.0" rx="5" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.6" />
+  <text x="601.0" y="388.0" fill="#bf4f1f" font-size="13" text-anchor="middle" font-weight="bold">Taken: cass wrote it first</text>
+</svg>

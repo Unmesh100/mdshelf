@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="360" viewBox="0 0 740 360" font-family="ui-monospace, Menlo, monospace" font-size="13">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#bf4f1f" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+  <rect width="740" height="360" fill="#f7f4ec"/>
+  <text x="20.0" y="28.0" fill="#6b665c" font-size="13" text-anchor="start">Receipt</text>
+  <rect x="20.0" y="40.0" width="170.0" height="124.0" rx="6" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.4" />
+  <text x="34.0" y="66.0" fill="#1c1a17" font-size="13" text-anchor="start">Ana</text>
+  <text x="176.0" y="66.0" fill="#1c1a17" font-size="13" text-anchor="end">3,150</text>
+  <text x="34.0" y="90.0" fill="#1c1a17" font-size="13" text-anchor="start">Cass</text>
+  <text x="176.0" y="90.0" fill="#1c1a17" font-size="13" text-anchor="end">7,500</text>
+  <text x="34.0" y="114.0" fill="#1c1a17" font-size="13" text-anchor="start">Dev</text>
+  <text x="176.0" y="114.0" fill="#1c1a17" font-size="13" text-anchor="end">7,750</text>
+  <path d="M34.0 124.0L176.0 124.0" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="34.0" y="148.0" fill="#6b665c" font-size="13" text-anchor="start">yen</text>
+  <text x="176.0" y="148.0" fill="#1c1a17" font-size="13" text-anchor="end" font-weight="bold">18,400</text>
+  <rect x="20.0" y="210.0" width="170.0" height="56.0" rx="6" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.4" />
+  <text x="34.0" y="233.0" fill="#6b665c" font-size="13" text-anchor="start">Ana&#x27;s bank took</text>
+  <text x="34.0" y="254.0" fill="#1c1a17" font-size="14" text-anchor="start" font-weight="bold">118.36</text>
+  <rect x="330.0" y="40.0" width="390.0" height="130.0" rx="6" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.5" />
+  <text x="346.0" y="64.0" fill="#6b665c" font-size="13" text-anchor="start">each part converted, then rounded</text>
+  <text x="346.0" y="94.0" fill="#6b665c" font-size="13" text-anchor="start">Ana</text>
+  <text x="346.0" y="116.0" fill="#1c1a17" font-size="15" text-anchor="start" font-weight="bold">20.26</text>
+  <text x="468.0" y="94.0" fill="#6b665c" font-size="13" text-anchor="start">Cass</text>
+  <text x="468.0" y="116.0" fill="#1c1a17" font-size="15" text-anchor="start" font-weight="bold">48.24</text>
+  <text x="590.0" y="94.0" fill="#6b665c" font-size="13" text-anchor="start">Dev</text>
+  <text x="590.0" y="116.0" fill="#1c1a17" font-size="15" text-anchor="start" font-weight="bold">49.85</text>
+  <text x="346.0" y="152.0" fill="#bf4f1f" font-size="13" text-anchor="start" font-weight="bold">together 118.35, a cent short</text>
+  <rect x="330.0" y="206.0" width="390.0" height="130.0" rx="6" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5" />
+  <text x="346.0" y="230.0" fill="#1c1a17" font-size="13" text-anchor="start" font-weight="bold">the yen as weights for 118.36</text>
+  <text x="346.0" y="260.0" fill="#6b665c" font-size="13" text-anchor="start">Ana</text>
+  <text x="346.0" y="282.0" fill="#1c1a17" font-size="15" text-anchor="start" font-weight="bold">20.26</text>
+  <text x="468.0" y="260.0" fill="#6b665c" font-size="13" text-anchor="start">Cass</text>
+  <text x="468.0" y="282.0" fill="#1c1a17" font-size="15" text-anchor="start" font-weight="bold">48.25</text>
+  <text x="590.0" y="260.0" fill="#6b665c" font-size="13" text-anchor="start">Dev</text>
+  <text x="590.0" y="282.0" fill="#1c1a17" font-size="15" text-anchor="start" font-weight="bold">49.85</text>
+  <text x="346.0" y="318.0" fill="#bf4f1f" font-size="13" text-anchor="start" font-weight="bold">together 118.36, as it should be</text>
+  <path d="M192.0 100.0L326.0 100.0" fill="none" stroke="#8a8478" stroke-width="1.4" marker-end="url(#m)"/>
+  <path d="M192.0 226.0L258.0 226.0L258.0 116.0L326.0 116.0" fill="none" stroke="#8a8478" stroke-width="1.4" marker-end="url(#m)"/>
+  <path d="M192.0 140.0L226.0 140.0L226.0 262.0L326.0 262.0" fill="none" stroke="#bf4f1f" stroke-width="1.6" marker-end="url(#a)"/>
+  <path d="M192.0 246.0L326.0 246.0" fill="none" stroke="#bf4f1f" stroke-width="1.6" marker-end="url(#a)"/>
+</svg>

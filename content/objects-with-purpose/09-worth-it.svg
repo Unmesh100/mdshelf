@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="310" viewBox="0 0 740 310" font-family="ui-monospace, Menlo, monospace" font-size="13">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#bf4f1f" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+  <rect width="740" height="310" fill="#f7f4ec"/>
+  <text x="20.0" y="28.0" fill="#1c1a17" font-size="14" text-anchor="start" font-weight="bold">Trips in which the exact search saved a payment</text>
+  <path d="M70.0 250.0L724.0 250.0" fill="none" stroke="#ddd6c7" stroke-width="1"/>
+  <text x="60.0" y="254.0" fill="#6b665c" font-size="12" text-anchor="end">0%</text>
+  <path d="M70.0 202.5L724.0 202.5" fill="none" stroke="#ddd6c7" stroke-width="1"/>
+  <text x="60.0" y="206.5" fill="#6b665c" font-size="12" text-anchor="end">25%</text>
+  <path d="M70.0 155.0L724.0 155.0" fill="none" stroke="#ddd6c7" stroke-width="1"/>
+  <text x="60.0" y="159.0" fill="#6b665c" font-size="12" text-anchor="end">50%</text>
+  <path d="M70.0 107.5L724.0 107.5" fill="none" stroke="#ddd6c7" stroke-width="1"/>
+  <text x="60.0" y="111.5" fill="#6b665c" font-size="12" text-anchor="end">75%</text>
+  <path d="M70.0 60.0L724.0 60.0" fill="none" stroke="#ddd6c7" stroke-width="1"/>
+  <text x="60.0" y="64.0" fill="#6b665c" font-size="12" text-anchor="end">100%</text>
+  <rect x="110.0" y="250.0" width="66.0" height="1.5" rx="0" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.4" />
+  <text x="143.0" y="242.0" fill="#bf4f1f" font-size="14" text-anchor="middle" font-weight="bold">0%</text>
+  <text x="143.0" y="268.0" fill="#6b665c" font-size="12" text-anchor="middle">1 circle</text>
+  <rect x="192.0" y="185.4" width="66.0" height="64.6" rx="0" fill="#bf4f1f" stroke="#bf4f1f" stroke-width="1.4" />
+  <text x="225.0" y="177.4" fill="#bf4f1f" font-size="14" text-anchor="middle" font-weight="bold">34%</text>
+  <text x="225.0" y="268.0" fill="#6b665c" font-size="12" text-anchor="middle">2 circles</text>
+  <text x="184.0" y="292.0" fill="#1c1a17" font-size="13" text-anchor="middle">6 people</text>
+  <rect x="320.0" y="250.0" width="66.0" height="1.5" rx="0" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.4" />
+  <text x="353.0" y="242.0" fill="#bf4f1f" font-size="14" text-anchor="middle" font-weight="bold">0%</text>
+  <text x="353.0" y="268.0" fill="#6b665c" font-size="12" text-anchor="middle">1 circle</text>
+  <rect x="402.0" y="130.3" width="66.0" height="119.7" rx="0" fill="#bf4f1f" stroke="#bf4f1f" stroke-width="1.4" />
+  <text x="435.0" y="122.3" fill="#bf4f1f" font-size="14" text-anchor="middle" font-weight="bold">63%</text>
+  <text x="435.0" y="268.0" fill="#6b665c" font-size="12" text-anchor="middle">2 circles</text>
+  <text x="394.0" y="292.0" fill="#1c1a17" font-size="13" text-anchor="middle">8 people</text>
+  <rect x="530.0" y="250.0" width="66.0" height="1.5" rx="0" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.4" />
+  <text x="563.0" y="242.0" fill="#bf4f1f" font-size="14" text-anchor="middle" font-weight="bold">0%</text>
+  <text x="563.0" y="268.0" fill="#6b665c" font-size="12" text-anchor="middle">1 circle</text>
+  <rect x="612.0" y="88.5" width="66.0" height="161.5" rx="0" fill="#bf4f1f" stroke="#bf4f1f" stroke-width="1.4" />
+  <text x="645.0" y="80.5" fill="#bf4f1f" font-size="14" text-anchor="middle" font-weight="bold">85%</text>
+  <text x="645.0" y="268.0" fill="#6b665c" font-size="12" text-anchor="middle">2 circles</text>
+  <text x="604.0" y="292.0" fill="#1c1a17" font-size="13" text-anchor="middle">10 people</text>
+</svg>

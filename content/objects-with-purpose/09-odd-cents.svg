@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="290" viewBox="0 0 740 290" font-family="ui-monospace, Menlo, monospace" font-size="13">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#bf4f1f" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+  <rect width="740" height="290" fill="#f7f4ec"/>
+  <text x="20.0" y="28.0" fill="#1c1a17" font-size="14" text-anchor="start" font-weight="bold">Odd cents paid after 300 invented bills</text>
+  <path d="M170.0 48.0L170.0 240.0" fill="none" stroke="#ddd6c7" stroke-width="1"/>
+  <text x="170.0" y="260.0" fill="#6b665c" font-size="12" text-anchor="middle">0</text>
+  <path d="M258.0 48.0L258.0 240.0" fill="none" stroke="#ddd6c7" stroke-width="1"/>
+  <text x="258.0" y="260.0" fill="#6b665c" font-size="12" text-anchor="middle">40</text>
+  <path d="M346.0 48.0L346.0 240.0" fill="none" stroke="#ddd6c7" stroke-width="1"/>
+  <text x="346.0" y="260.0" fill="#6b665c" font-size="12" text-anchor="middle">80</text>
+  <path d="M434.0 48.0L434.0 240.0" fill="none" stroke="#ddd6c7" stroke-width="1"/>
+  <text x="434.0" y="260.0" fill="#6b665c" font-size="12" text-anchor="middle">120</text>
+  <path d="M522.0 48.0L522.0 240.0" fill="none" stroke="#ddd6c7" stroke-width="1"/>
+  <text x="522.0" y="260.0" fill="#6b665c" font-size="12" text-anchor="middle">160</text>
+  <path d="M610.0 48.0L610.0 240.0" fill="none" stroke="#ddd6c7" stroke-width="1"/>
+  <text x="610.0" y="260.0" fill="#6b665c" font-size="12" text-anchor="middle">200</text>
+  <path d="M698.0 48.0L698.0 240.0" fill="none" stroke="#ddd6c7" stroke-width="1"/>
+  <text x="698.0" y="260.0" fill="#6b665c" font-size="12" text-anchor="middle">240</text>
+  <text x="434.0" y="280.0" fill="#6b665c" font-size="12" text-anchor="middle">odd cents</text>
+  <text x="150.0" y="76.0" fill="#1c1a17" font-size="13" text-anchor="end">by name</text>
+  <path d="M170.0 72.0L676.0 72.0" fill="none" stroke="#bf4f1f" stroke-width="3"/>
+  <circle cx="676.0" cy="72.0" r="6.5" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.8"/>
+  <circle cx="511.0" cy="72.0" r="6.5" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.8"/>
+  <circle cx="326.2" cy="72.0" r="6.5" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.8"/>
+  <circle cx="170.0" cy="72.0" r="6.5" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.8"/>
+  <text x="150.0" y="124.0" fill="#1c1a17" font-size="13" text-anchor="end">at random</text>
+  <path d="M394.4 120.0L447.2 120.0" fill="none" stroke="#bf4f1f" stroke-width="3"/>
+  <circle cx="447.2" cy="120.0" r="6.5" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.8"/>
+  <circle cx="401.0" cy="120.0" r="6.5" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.8"/>
+  <circle cx="394.4" cy="120.0" r="6.5" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.8"/>
+  <circle cx="412.0" cy="120.0" r="6.5" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.8"/>
+  <text x="150.0" y="172.0" fill="#1c1a17" font-size="13" text-anchor="end">in turn</text>
+  <path d="M401.0 168.0L447.2 168.0" fill="none" stroke="#bf4f1f" stroke-width="3"/>
+  <circle cx="429.6" cy="168.0" r="6.5" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.8"/>
+  <circle cx="405.4" cy="168.0" r="6.5" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.8"/>
+  <circle cx="401.0" cy="168.0" r="6.5" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.8"/>
+  <circle cx="447.2" cy="168.0" r="6.5" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.8"/>
+  <text x="150.0" y="220.0" fill="#1c1a17" font-size="13" text-anchor="end">fewest so far</text>
+  <path d="M420.8 216.0L420.8 216.0" fill="none" stroke="#bf4f1f" stroke-width="3"/>
+  <circle cx="420.8" cy="216.0" r="6.5" fill="#bf4f1f" stroke="#bf4f1f" stroke-width="1.8"/>
+  <circle cx="420.8" cy="216.0" r="6.5" fill="#bf4f1f" stroke="#bf4f1f" stroke-width="1.8"/>
+  <circle cx="420.8" cy="216.0" r="6.5" fill="#bf4f1f" stroke="#bf4f1f" stroke-width="1.8"/>
+  <circle cx="420.8" cy="216.0" r="6.5" fill="#bf4f1f" stroke="#bf4f1f" stroke-width="1.8"/>
+  <text x="434.8" y="220.0" fill="#bf4f1f" font-size="12" text-anchor="start">all four at 114</text>
+</svg>

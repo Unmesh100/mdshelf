@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="400" viewBox="0 0 740 400" font-family="ui-monospace, Menlo, monospace" font-size="13">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#bf4f1f" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+  <rect width="740" height="400" fill="#f7f4ec"/>
+  <rect x="20.0" y="20.0" width="210.0" height="70.0" rx="6" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.5" />
+  <text x="32.0" y="41.0" fill="#1c1a17" font-size="13" text-anchor="start" font-weight="bold">Ana&#x27;s phone</text>
+  <text x="32.0" y="62.0" fill="#6b665c" font-size="13" text-anchor="start">e1 e2 e3 e4</text>
+  <text x="32.0" y="82.0" fill="#6b665c" font-size="13" text-anchor="start">e5 dinner</text>
+  <rect x="265.0" y="20.0" width="210.0" height="70.0" rx="6" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.5" />
+  <text x="277.0" y="41.0" fill="#1c1a17" font-size="13" text-anchor="start" font-weight="bold">Cass&#x27;s phone</text>
+  <text x="277.0" y="62.0" fill="#6b665c" font-size="13" text-anchor="start">e1 e2 e3 e4</text>
+  <text x="277.0" y="82.0" fill="#bf4f1f" font-size="13" text-anchor="start">e4 rev 2 by cass</text>
+  <rect x="510.0" y="20.0" width="210.0" height="70.0" rx="6" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.5" />
+  <text x="522.0" y="41.0" fill="#1c1a17" font-size="13" text-anchor="start" font-weight="bold">Dev&#x27;s phone</text>
+  <text x="522.0" y="62.0" fill="#6b665c" font-size="13" text-anchor="start">e1 e2 e3 e4</text>
+  <text x="522.0" y="82.0" fill="#bf4f1f" font-size="13" text-anchor="start">e4 rev 2 by dev</text>
+  <text x="20.0" y="128.0" fill="#6b665c" font-size="12" text-anchor="start">order 1</text>
+  <text x="720.0" y="128.0" fill="#6b665c" font-size="12" text-anchor="end">order 2</text>
+  <rect x="130.0" y="160.0" width="150.0" height="34.0" rx="5" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.4" />
+  <text x="205.0" y="182.0" fill="#1c1a17" font-size="13" text-anchor="middle">Ana + Cass</text>
+  <rect x="460.0" y="160.0" width="150.0" height="34.0" rx="5" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.4" />
+  <text x="535.0" y="182.0" fill="#1c1a17" font-size="13" text-anchor="middle">Dev + Cass</text>
+  <path d="M125.0 92.0L180.0 156.0" fill="none" stroke="#8a8478" stroke-width="1.4" marker-end="url(#m)"/>
+  <path d="M340.0 92.0L230.0 156.0" fill="none" stroke="#8a8478" stroke-width="1.4" marker-end="url(#m)"/>
+  <path d="M400.0 92.0L510.0 156.0" fill="none" stroke="#8a8478" stroke-width="1.4" marker-end="url(#m)"/>
+  <path d="M615.0 92.0L560.0 156.0" fill="none" stroke="#8a8478" stroke-width="1.4" marker-end="url(#m)"/>
+  <rect x="130.0" y="226.0" width="150.0" height="34.0" rx="5" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.4" />
+  <text x="205.0" y="248.0" fill="#1c1a17" font-size="13" text-anchor="middle">then Dev</text>
+  <rect x="460.0" y="226.0" width="150.0" height="34.0" rx="5" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.4" />
+  <text x="535.0" y="248.0" fill="#1c1a17" font-size="13" text-anchor="middle">then Ana</text>
+  <path d="M205.0 194.0L205.0 222.0" fill="none" stroke="#8a8478" stroke-width="1.4" marker-end="url(#m)"/>
+  <path d="M535.0 194.0L535.0 222.0" fill="none" stroke="#8a8478" stroke-width="1.4" marker-end="url(#m)"/>
+  <rect x="205.0" y="300.0" width="330.0" height="84.0" rx="6" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.8" />
+  <text x="370.0" y="324.0" fill="#bf4f1f" font-size="14" text-anchor="middle" font-weight="bold">the same journal</text>
+  <text x="370.0" y="347.0" fill="#1c1a17" font-size="13" text-anchor="middle">e1 to e5, with e4 rev 2 by dev</text>
+  <text x="370.0" y="369.0" fill="#6b665c" font-size="13" text-anchor="middle">set aside: e4 rev 2 by cass</text>
+  <path d="M205.0 260.0L270.0 296.0" fill="none" stroke="#bf4f1f" stroke-width="1.6" marker-end="url(#a)"/>
+  <path d="M535.0 260.0L470.0 296.0" fill="none" stroke="#bf4f1f" stroke-width="1.6" marker-end="url(#a)"/>
+</svg>

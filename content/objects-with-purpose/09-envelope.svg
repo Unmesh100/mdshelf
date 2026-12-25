@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="340" viewBox="0 0 740 340" font-family="ui-monospace, Menlo, monospace" font-size="13">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#bf4f1f" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+  <rect width="740" height="340" fill="#f7f4ec"/>
+  <text x="20.0" y="28.0" fill="#6b665c" font-size="13" text-anchor="start">In</text>
+  <text x="720.0" y="28.0" fill="#6b665c" font-size="13" text-anchor="end">Out</text>
+  <rect x="20.0" y="44.0" width="130.0" height="32.0" rx="5" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.3" />
+  <text x="30.0" y="65.0" fill="#1c1a17" font-size="13" text-anchor="start">Ana</text>
+  <text x="140.0" y="65.0" fill="#1c1a17" font-size="13" text-anchor="end">40.00</text>
+  <path d="M152.0 60.0L270.0 100.0" fill="none" stroke="#8a8478" stroke-width="1.3" marker-end="url(#m)"/>
+  <rect x="20.0" y="90.0" width="130.0" height="32.0" rx="5" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.3" />
+  <text x="30.0" y="111.0" fill="#1c1a17" font-size="13" text-anchor="start">Ben</text>
+  <text x="140.0" y="111.0" fill="#1c1a17" font-size="13" text-anchor="end">40.00</text>
+  <path d="M152.0 106.0L270.0 122.0" fill="none" stroke="#8a8478" stroke-width="1.3" marker-end="url(#m)"/>
+  <rect x="20.0" y="136.0" width="130.0" height="32.0" rx="5" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.3" />
+  <text x="30.0" y="157.0" fill="#1c1a17" font-size="13" text-anchor="start">Cass</text>
+  <text x="140.0" y="157.0" fill="#1c1a17" font-size="13" text-anchor="end">40.00</text>
+  <path d="M152.0 152.0L270.0 144.0" fill="none" stroke="#8a8478" stroke-width="1.3" marker-end="url(#m)"/>
+  <rect x="20.0" y="182.0" width="130.0" height="32.0" rx="5" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.3" />
+  <text x="30.0" y="203.0" fill="#1c1a17" font-size="13" text-anchor="start">Dev</text>
+  <text x="140.0" y="203.0" fill="#1c1a17" font-size="13" text-anchor="end">40.00</text>
+  <path d="M152.0 198.0L270.0 166.0" fill="none" stroke="#8a8478" stroke-width="1.3" marker-end="url(#m)"/>
+  <rect x="20.0" y="228.0" width="130.0" height="32.0" rx="5" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.3" />
+  <text x="30.0" y="249.0" fill="#1c1a17" font-size="13" text-anchor="start">Ema</text>
+  <text x="140.0" y="249.0" fill="#1c1a17" font-size="13" text-anchor="end">40.00</text>
+  <path d="M152.0 244.0L270.0 188.0" fill="none" stroke="#8a8478" stroke-width="1.3" marker-end="url(#m)"/>
+  <rect x="276.0" y="60.0" width="180.0" height="200.0" rx="6" fill="#fbf8f2" stroke="#1c1a17" stroke-width="1.8" />
+  <rect x="277.0" y="211.4" width="178.0" height="47.6" rx="0" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.2" />
+  <rect x="277.0" y="207.9" width="178.0" height="3.5" rx="0" fill="none" stroke="#bf4f1f" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <text x="366.0" y="82.0" fill="#6b665c" font-size="13" text-anchor="middle">200.00 went in</text>
+  <text x="366.0" y="236.0" fill="#1c1a17" font-size="14" text-anchor="middle" font-weight="bold">47.60 counted</text>
+  <text x="366.0" y="192.0" fill="#6b665c" font-size="13" text-anchor="middle">51.10 expected</text>
+  <rect x="550.0" y="44.0" width="170.0" height="32.0" rx="5" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.3" />
+  <text x="560.0" y="65.0" fill="#1c1a17" font-size="13" text-anchor="start">groceries</text>
+  <text x="710.0" y="65.0" fill="#1c1a17" font-size="13" text-anchor="end">63.40</text>
+  <path d="M460.0 100.0L546.0 60.0" fill="none" stroke="#8a8478" stroke-width="1.3" marker-end="url(#m)"/>
+  <rect x="550.0" y="90.0" width="170.0" height="32.0" rx="5" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.3" />
+  <text x="560.0" y="111.0" fill="#1c1a17" font-size="13" text-anchor="start">sledges</text>
+  <text x="710.0" y="111.0" fill="#1c1a17" font-size="13" text-anchor="end">48.00</text>
+  <path d="M460.0 122.0L546.0 106.0" fill="none" stroke="#8a8478" stroke-width="1.3" marker-end="url(#m)"/>
+  <rect x="550.0" y="136.0" width="170.0" height="32.0" rx="5" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.3" />
+  <text x="560.0" y="157.0" fill="#1c1a17" font-size="13" text-anchor="start">soup</text>
+  <text x="710.0" y="157.0" fill="#1c1a17" font-size="13" text-anchor="end">37.50</text>
+  <path d="M460.0 144.0L546.0 152.0" fill="none" stroke="#8a8478" stroke-width="1.3" marker-end="url(#m)"/>
+  <rect x="550.0" y="194.0" width="170.0" height="32.0" rx="5" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.6" />
+  <text x="560.0" y="215.0" fill="#bf4f1f" font-size="13" text-anchor="start" font-weight="bold">missing</text>
+  <text x="710.0" y="215.0" fill="#bf4f1f" font-size="13" text-anchor="end" font-weight="bold">3.50</text>
+  <path d="M460.0 207.0L546.0 210.0" fill="none" stroke="#bf4f1f" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#a)"/>
+  <text x="366.0" y="292.0" fill="#bf4f1f" font-size="14" text-anchor="middle" font-weight="bold">balance in the journal: −47.60</text>
+  <text x="366.0" y="316.0" fill="#6b665c" font-size="12" text-anchor="middle">an expense of 3.50, 70 cents each, makes the books agree with the cash</text>
+</svg>
