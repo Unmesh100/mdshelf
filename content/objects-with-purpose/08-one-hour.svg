@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="296" viewBox="0 0 740 296" font-family="ui-monospace, Menlo, monospace" font-size="13">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#bf4f1f" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+  <rect width="740" height="296" fill="#f7f4ec"/>
+  <text x="20" y="26" fill="#6b665c" font-size="12" text-anchor="start">Saturday 27 March: UTC + 1 on the wall, UTC + 1 in the program</text>
+  <text x="20" y="57" fill="#1c1a17" font-size="12" text-anchor="start">wall</text>
+  <path d="M170 52H690" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+  <path d="M170 46V58" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="170" y="74" fill="#1c1a17" font-size="12" text-anchor="middle">06:00</text>
+  <path d="M300 46V58" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="300" y="74" fill="#bf4f1f" font-size="12" text-anchor="middle" font-weight="bold">07:00</text>
+  <path d="M430 46V58" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="430" y="74" fill="#1c1a17" font-size="12" text-anchor="middle">08:00</text>
+  <path d="M560 46V58" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="560" y="74" fill="#1c1a17" font-size="12" text-anchor="middle">09:00</text>
+  <path d="M690 46V58" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="690" y="74" fill="#1c1a17" font-size="12" text-anchor="middle">10:00</text>
+  <text x="20" y="99" fill="#1c1a17" font-size="12" text-anchor="start">program</text>
+  <path d="M170 94H690" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+  <path d="M170 88V100" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="170" y="116" fill="#1c1a17" font-size="12" text-anchor="middle">06:00</text>
+  <path d="M300 88V100" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="300" y="116" fill="#bf4f1f" font-size="12" text-anchor="middle" font-weight="bold">07:00</text>
+  <path d="M430 88V100" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="430" y="116" fill="#1c1a17" font-size="12" text-anchor="middle">08:00</text>
+  <path d="M560 88V100" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="560" y="116" fill="#1c1a17" font-size="12" text-anchor="middle">09:00</text>
+  <path d="M690 88V100" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="690" y="116" fill="#1c1a17" font-size="12" text-anchor="middle">10:00</text>
+  <path d="M300 78V86" fill="none" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="20" y="154" fill="#6b665c" font-size="12" text-anchor="start">Saturday 3 April: UTC + 2 on the wall, still UTC + 1 in the program</text>
+  <text x="20" y="185" fill="#1c1a17" font-size="12" text-anchor="start">wall</text>
+  <path d="M170 180H690" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+  <path d="M170 174V186" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="170" y="202" fill="#1c1a17" font-size="12" text-anchor="middle">06:00</text>
+  <path d="M300 174V186" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="300" y="202" fill="#1c1a17" font-size="12" text-anchor="middle">07:00</text>
+  <path d="M430 174V186" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="430" y="202" fill="#bf4f1f" font-size="12" text-anchor="middle" font-weight="bold">08:00</text>
+  <path d="M560 174V186" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="560" y="202" fill="#1c1a17" font-size="12" text-anchor="middle">09:00</text>
+  <path d="M690 174V186" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="690" y="202" fill="#1c1a17" font-size="12" text-anchor="middle">10:00</text>
+  <text x="20" y="227" fill="#1c1a17" font-size="12" text-anchor="start">program</text>
+  <path d="M170 222H690" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+  <path d="M170 216V228" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="170" y="244" fill="#1c1a17" font-size="12" text-anchor="middle">05:00</text>
+  <path d="M300 216V228" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="300" y="244" fill="#1c1a17" font-size="12" text-anchor="middle">06:00</text>
+  <path d="M430 216V228" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="430" y="244" fill="#bf4f1f" font-size="12" text-anchor="middle" font-weight="bold">07:00</text>
+  <path d="M560 216V228" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="560" y="244" fill="#1c1a17" font-size="12" text-anchor="middle">08:00</text>
+  <path d="M690 216V228" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="690" y="244" fill="#1c1a17" font-size="12" text-anchor="middle">09:00</text>
+  <path d="M430 206V214" fill="none" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="20" y="282" fill="#bf4f1f" font-size="12" text-anchor="start">orange: the moment at which the program opens the week</text>
+</svg>

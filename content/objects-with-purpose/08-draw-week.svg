@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="226" viewBox="0 0 740 226" font-family="ui-monospace, Menlo, monospace" font-size="13">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#bf4f1f" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+  <rect width="740" height="226" fill="#f7f4ec"/>
+  <text x="95" y="40" fill="#6b665c" font-size="12" text-anchor="middle">until Fri 20:00</text>
+  <rect x="15" y="56" width="160" height="92" rx="4" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="95" y="82" fill="#1c1a17" font-size="13" text-anchor="middle" font-weight="bold">entries</text>
+  <text x="95" y="108" fill="#1c1a17" font-size="11" text-anchor="middle">up to three</text>
+  <text x="95" y="126" fill="#1c1a17" font-size="11" text-anchor="middle">choices each</text>
+  <text x="278" y="40" fill="#6b665c" font-size="12" text-anchor="middle">Fri 20:05</text>
+  <rect x="198" y="56" width="160" height="92" rx="4" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="278" y="82" fill="#1c1a17" font-size="13" text-anchor="middle" font-weight="bold">five dice</text>
+  <text x="278" y="108" fill="#1c1a17" font-size="11" text-anchor="middle">rolled in the hall,</text>
+  <text x="278" y="126" fill="#1c1a17" font-size="11" text-anchor="middle">written on the board</text>
+  <text x="461" y="40" fill="#6b665c" font-size="12" text-anchor="middle">Fri evening</text>
+  <rect x="381" y="56" width="160" height="92" rx="4" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="461" y="82" fill="#1c1a17" font-size="13" text-anchor="middle" font-weight="bold">anybody</text>
+  <text x="461" y="108" fill="#1c1a17" font-size="11" text-anchor="middle">hash of flat + seed</text>
+  <text x="461" y="126" fill="#1c1a17" font-size="11" text-anchor="middle">gives the order</text>
+  <text x="644" y="40" fill="#6b665c" font-size="12" text-anchor="middle">Sat 07:00</text>
+  <rect x="564" y="56" width="160" height="92" rx="4" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="644" y="82" fill="#1c1a17" font-size="13" text-anchor="middle" font-weight="bold">the draw</text>
+  <text x="644" y="108" fill="#1c1a17" font-size="11" text-anchor="middle">each flat in turn:</text>
+  <text x="644" y="126" fill="#1c1a17" font-size="11" text-anchor="middle">first choice that fits</text>
+  <path d="M177 102H195" fill="none" stroke="#8a8478" stroke-width="1.5" marker-end="url(#m)"/>
+  <path d="M360 102H378" fill="none" stroke="#8a8478" stroke-width="1.5" marker-end="url(#m)"/>
+  <path d="M543 102H561" fill="none" stroke="#8a8478" stroke-width="1.5" marker-end="url(#m)"/>
+  <text x="20" y="186" fill="#bf4f1f" font-size="12" text-anchor="start">the list closes first, so no entry can depend on the seed,</text>
+  <text x="20" y="206" fill="#bf4f1f" font-size="12" text-anchor="start">and the seed is made in public, so nobody can pick one that suits him</text>
+</svg>

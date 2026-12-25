@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="300" viewBox="0 0 740 300" font-family="ui-monospace, Menlo, monospace" font-size="13">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#bf4f1f" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+  <rect width="740" height="300" fill="#f7f4ec"/>
+  <text x="20" y="28" fill="#6b665c" font-size="12" text-anchor="start">a lock in each object</text>
+  <rect x="306" y="44" width="152" height="92" rx="0" fill="#f6e2d6" stroke="none" stroke-width="1.5"/>
+  <text x="20" y="70" fill="#1c1a17" font-size="12" text-anchor="start">2A</text>
+  <rect x="110" y="48" width="190" height="34" rx="4" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="205" y="70" fill="#1c1a17" font-size="12" text-anchor="middle">desk.cancel</text>
+  <rect x="464" y="48" width="220" height="34" rx="4" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="574" y="70" fill="#1c1a17" font-size="12" text-anchor="middle">waiting.tick: too late</text>
+  <text x="20" y="118" fill="#1c1a17" font-size="12" text-anchor="start">7C</text>
+  <rect x="312" y="96" width="140" height="34" rx="4" fill="#eccbb9" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="382" y="118" fill="#1c1a17" font-size="12" text-anchor="middle">desk.book</text>
+  <path d="M20 158H720" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+  <text x="20" y="184" fill="#6b665c" font-size="12" text-anchor="start">one lock around the request</text>
+  <rect x="104" y="198" width="392" height="44" rx="6" fill="none" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="20" y="225" fill="#1c1a17" font-size="12" text-anchor="start">2A</text>
+  <rect x="110" y="203" width="190" height="34" rx="4" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="205" y="225" fill="#1c1a17" font-size="12" text-anchor="middle">desk.cancel</text>
+  <rect x="304" y="203" width="186" height="34" rx="4" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="397" y="225" fill="#1c1a17" font-size="12" text-anchor="middle">waiting.tick: 1C</text>
+  <text x="20" y="272" fill="#1c1a17" font-size="12" text-anchor="start">7C</text>
+  <rect x="502" y="250" width="140" height="34" rx="4" fill="#eccbb9" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="572" y="272" fill="#1c1a17" font-size="12" text-anchor="middle">desk.book: full</text>
+</svg>

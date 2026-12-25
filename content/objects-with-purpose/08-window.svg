@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="236" viewBox="0 0 740 236" font-family="ui-monospace, Menlo, monospace" font-size="13">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#bf4f1f" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+  <rect width="740" height="236" fill="#f7f4ec"/>
+  <text x="167.5" y="30" fill="#6b665c" font-size="12" text-anchor="middle">M</text>
+  <text x="167.5" y="48" fill="#1c1a17" font-size="12" text-anchor="middle">1</text>
+  <text x="202.5" y="30" fill="#6b665c" font-size="12" text-anchor="middle">T</text>
+  <text x="202.5" y="48" fill="#1c1a17" font-size="12" text-anchor="middle">2</text>
+  <text x="237.5" y="30" fill="#6b665c" font-size="12" text-anchor="middle">W</text>
+  <text x="237.5" y="48" fill="#1c1a17" font-size="12" text-anchor="middle">3</text>
+  <text x="272.5" y="30" fill="#6b665c" font-size="12" text-anchor="middle">T</text>
+  <text x="272.5" y="48" fill="#1c1a17" font-size="12" text-anchor="middle">4</text>
+  <text x="307.5" y="30" fill="#6b665c" font-size="12" text-anchor="middle">F</text>
+  <text x="307.5" y="48" fill="#1c1a17" font-size="12" text-anchor="middle">5</text>
+  <text x="342.5" y="30" fill="#6b665c" font-size="12" text-anchor="middle">S</text>
+  <text x="342.5" y="48" fill="#1c1a17" font-size="12" text-anchor="middle">6</text>
+  <text x="377.5" y="30" fill="#6b665c" font-size="12" text-anchor="middle">S</text>
+  <text x="377.5" y="48" fill="#1c1a17" font-size="12" text-anchor="middle">7</text>
+  <text x="412.5" y="30" fill="#6b665c" font-size="12" text-anchor="middle">M</text>
+  <text x="412.5" y="48" fill="#1c1a17" font-size="12" text-anchor="middle">8</text>
+  <text x="447.5" y="30" fill="#6b665c" font-size="12" text-anchor="middle">T</text>
+  <text x="447.5" y="48" fill="#1c1a17" font-size="12" text-anchor="middle">9</text>
+  <text x="482.5" y="30" fill="#6b665c" font-size="12" text-anchor="middle">W</text>
+  <text x="482.5" y="48" fill="#1c1a17" font-size="12" text-anchor="middle">10</text>
+  <text x="517.5" y="30" fill="#6b665c" font-size="12" text-anchor="middle">T</text>
+  <text x="517.5" y="48" fill="#1c1a17" font-size="12" text-anchor="middle">11</text>
+  <text x="552.5" y="30" fill="#6b665c" font-size="12" text-anchor="middle">F</text>
+  <text x="552.5" y="48" fill="#1c1a17" font-size="12" text-anchor="middle">12</text>
+  <text x="587.5" y="30" fill="#6b665c" font-size="12" text-anchor="middle">S</text>
+  <text x="587.5" y="48" fill="#1c1a17" font-size="12" text-anchor="middle">13</text>
+  <text x="622.5" y="30" fill="#6b665c" font-size="12" text-anchor="middle">S</text>
+  <text x="622.5" y="48" fill="#1c1a17" font-size="12" text-anchor="middle">14</text>
+  <text x="136" y="83" fill="#1c1a17" font-size="12" text-anchor="end">Fri 5, 18:00</text>
+  <rect x="151.5" y="62" width="32" height="32" rx="3" fill="#fbf8f2" stroke="#ddd6c6" stroke-width="1"/>
+  <rect x="186.5" y="62" width="32" height="32" rx="3" fill="#fbf8f2" stroke="#ddd6c6" stroke-width="1"/>
+  <rect x="221.5" y="62" width="32" height="32" rx="3" fill="#fbf8f2" stroke="#ddd6c6" stroke-width="1"/>
+  <rect x="256.5" y="62" width="32" height="32" rx="3" fill="#fbf8f2" stroke="#ddd6c6" stroke-width="1"/>
+  <rect x="291.5" y="62" width="32" height="32" rx="3" fill="#eccbb9" stroke="#bf4f1f" stroke-width="1.5"/>
+  <rect x="326.5" y="62" width="32" height="32" rx="3" fill="#eccbb9" stroke="#bf4f1f" stroke-width="1.5"/>
+  <rect x="361.5" y="62" width="32" height="32" rx="3" fill="#eccbb9" stroke="#bf4f1f" stroke-width="1.5"/>
+  <rect x="396.5" y="62" width="32" height="32" rx="3" fill="#fbf8f2" stroke="#ddd6c6" stroke-width="1"/>
+  <rect x="431.5" y="62" width="32" height="32" rx="3" fill="#fbf8f2" stroke="#ddd6c6" stroke-width="1"/>
+  <rect x="466.5" y="62" width="32" height="32" rx="3" fill="#fbf8f2" stroke="#ddd6c6" stroke-width="1"/>
+  <rect x="501.5" y="62" width="32" height="32" rx="3" fill="#fbf8f2" stroke="#ddd6c6" stroke-width="1"/>
+  <rect x="536.5" y="62" width="32" height="32" rx="3" fill="#fbf8f2" stroke="#ddd6c6" stroke-width="1"/>
+  <rect x="571.5" y="62" width="32" height="32" rx="3" fill="#fbf8f2" stroke="#ddd6c6" stroke-width="1"/>
+  <rect x="606.5" y="62" width="32" height="32" rx="3" fill="#fbf8f2" stroke="#ddd6c6" stroke-width="1"/>
+  <text x="650" y="83" fill="#bf4f1f" font-size="12" text-anchor="start">3 days</text>
+  <text x="136" y="129" fill="#1c1a17" font-size="12" text-anchor="end">Sat 6, 06:59</text>
+  <rect x="151.5" y="108" width="32" height="32" rx="3" fill="#fbf8f2" stroke="#ddd6c6" stroke-width="1"/>
+  <rect x="186.5" y="108" width="32" height="32" rx="3" fill="#fbf8f2" stroke="#ddd6c6" stroke-width="1"/>
+  <rect x="221.5" y="108" width="32" height="32" rx="3" fill="#fbf8f2" stroke="#ddd6c6" stroke-width="1"/>
+  <rect x="256.5" y="108" width="32" height="32" rx="3" fill="#fbf8f2" stroke="#ddd6c6" stroke-width="1"/>
+  <rect x="291.5" y="108" width="32" height="32" rx="3" fill="#fbf8f2" stroke="#ddd6c6" stroke-width="1"/>
+  <rect x="326.5" y="108" width="32" height="32" rx="3" fill="#eccbb9" stroke="#bf4f1f" stroke-width="1.5"/>
+  <rect x="361.5" y="108" width="32" height="32" rx="3" fill="#eccbb9" stroke="#bf4f1f" stroke-width="1.5"/>
+  <rect x="396.5" y="108" width="32" height="32" rx="3" fill="#fbf8f2" stroke="#ddd6c6" stroke-width="1"/>
+  <rect x="431.5" y="108" width="32" height="32" rx="3" fill="#fbf8f2" stroke="#ddd6c6" stroke-width="1"/>
+  <rect x="466.5" y="108" width="32" height="32" rx="3" fill="#fbf8f2" stroke="#ddd6c6" stroke-width="1"/>
+  <rect x="501.5" y="108" width="32" height="32" rx="3" fill="#fbf8f2" stroke="#ddd6c6" stroke-width="1"/>
+  <rect x="536.5" y="108" width="32" height="32" rx="3" fill="#fbf8f2" stroke="#ddd6c6" stroke-width="1"/>
+  <rect x="571.5" y="108" width="32" height="32" rx="3" fill="#fbf8f2" stroke="#ddd6c6" stroke-width="1"/>
+  <rect x="606.5" y="108" width="32" height="32" rx="3" fill="#fbf8f2" stroke="#ddd6c6" stroke-width="1"/>
+  <text x="650" y="129" fill="#bf4f1f" font-size="12" text-anchor="start">2 days</text>
+  <text x="136" y="175" fill="#1c1a17" font-size="12" text-anchor="end">Sat 6, 07:00</text>
+  <rect x="151.5" y="154" width="32" height="32" rx="3" fill="#fbf8f2" stroke="#ddd6c6" stroke-width="1"/>
+  <rect x="186.5" y="154" width="32" height="32" rx="3" fill="#fbf8f2" stroke="#ddd6c6" stroke-width="1"/>
+  <rect x="221.5" y="154" width="32" height="32" rx="3" fill="#fbf8f2" stroke="#ddd6c6" stroke-width="1"/>
+  <rect x="256.5" y="154" width="32" height="32" rx="3" fill="#fbf8f2" stroke="#ddd6c6" stroke-width="1"/>
+  <rect x="291.5" y="154" width="32" height="32" rx="3" fill="#fbf8f2" stroke="#ddd6c6" stroke-width="1"/>
+  <rect x="326.5" y="154" width="32" height="32" rx="3" fill="#eccbb9" stroke="#bf4f1f" stroke-width="1.5"/>
+  <rect x="361.5" y="154" width="32" height="32" rx="3" fill="#eccbb9" stroke="#bf4f1f" stroke-width="1.5"/>
+  <rect x="396.5" y="154" width="32" height="32" rx="3" fill="#eccbb9" stroke="#bf4f1f" stroke-width="1.5"/>
+  <rect x="431.5" y="154" width="32" height="32" rx="3" fill="#eccbb9" stroke="#bf4f1f" stroke-width="1.5"/>
+  <rect x="466.5" y="154" width="32" height="32" rx="3" fill="#eccbb9" stroke="#bf4f1f" stroke-width="1.5"/>
+  <rect x="501.5" y="154" width="32" height="32" rx="3" fill="#eccbb9" stroke="#bf4f1f" stroke-width="1.5"/>
+  <rect x="536.5" y="154" width="32" height="32" rx="3" fill="#eccbb9" stroke="#bf4f1f" stroke-width="1.5"/>
+  <rect x="571.5" y="154" width="32" height="32" rx="3" fill="#eccbb9" stroke="#bf4f1f" stroke-width="1.5"/>
+  <rect x="606.5" y="154" width="32" height="32" rx="3" fill="#eccbb9" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="650" y="175" fill="#bf4f1f" font-size="12" text-anchor="start">9 days</text>
+  <text x="150" y="218" fill="#6b665c" font-size="12" text-anchor="start">March 2027, shaded: days that can be booked at that moment</text>
+</svg>

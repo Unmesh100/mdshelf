@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="360" viewBox="0 0 740 360" font-family="ui-monospace, Menlo, monospace" font-size="13">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#bf4f1f" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+  <rect width="740" height="360" fill="#f7f4ec"/>
+  <text x="20" y="26" fill="#6b665c" font-size="12" text-anchor="start">washers, by ref</text>
+  <text x="100" y="56" fill="#1c1a17" font-size="13" text-anchor="middle" font-weight="bold">A</text>
+  <path d="M130 51H680" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+  <rect x="131.5" y="38" width="217" height="26" rx="4" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="240" y="55.5" fill="#1c1a17" font-size="12" text-anchor="middle">1: 2A</text>
+  <rect x="351.5" y="38" width="107" height="26" rx="4" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="405" y="55.5" fill="#1c1a17" font-size="12" text-anchor="middle">4: 7C</text>
+  <text x="100" y="90" fill="#1c1a17" font-size="13" text-anchor="middle" font-weight="bold">B</text>
+  <path d="M130 85H680" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+  <rect x="131.5" y="72" width="217" height="26" rx="4" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="240" y="89.5" fill="#1c1a17" font-size="12" text-anchor="middle">2: 3B</text>
+  <rect x="351.5" y="72" width="107" height="26" rx="4" fill="none" stroke="#bf4f1f" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text x="405" y="89.5" fill="#1c1a17" font-size="12" text-anchor="middle">8A?</text>
+  <text x="100" y="124" fill="#1c1a17" font-size="13" text-anchor="middle" font-weight="bold">C</text>
+  <path d="M130 119H680" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+  <rect x="241.5" y="106" width="107" height="26" rx="4" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="295" y="123.5" fill="#1c1a17" font-size="12" text-anchor="middle">3: 4D</text>
+  <text x="20" y="170" fill="#6b665c" font-size="12" text-anchor="start">dryers, same refs</text>
+  <text x="100" y="200" fill="#1c1a17" font-size="13" text-anchor="middle" font-weight="bold">X</text>
+  <path d="M130 195H680" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+  <rect x="351.5" y="182" width="107" height="26" rx="4" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="405" y="199.5" fill="#1c1a17" font-size="12" text-anchor="middle">1</text>
+  <rect x="461.5" y="182" width="217" height="26" rx="4" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="570" y="199.5" fill="#1c1a17" font-size="12" text-anchor="middle">3</text>
+  <text x="100" y="234" fill="#1c1a17" font-size="13" text-anchor="middle" font-weight="bold">Y</text>
+  <path d="M130 229H680" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+  <rect x="351.5" y="216" width="107" height="26" rx="4" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="405" y="233.5" fill="#1c1a17" font-size="12" text-anchor="middle">2</text>
+  <rect x="461.5" y="216" width="217" height="26" rx="4" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="570" y="233.5" fill="#1c1a17" font-size="12" text-anchor="middle">4</text>
+  <text x="130" y="268" fill="#6b665c" font-size="12" text-anchor="middle">9</text>
+  <text x="240" y="268" fill="#6b665c" font-size="12" text-anchor="middle">10</text>
+  <text x="350" y="268" fill="#6b665c" font-size="12" text-anchor="middle">11</text>
+  <text x="460" y="268" fill="#6b665c" font-size="12" text-anchor="middle">12</text>
+  <text x="570" y="268" fill="#6b665c" font-size="12" text-anchor="middle">13</text>
+  <text x="680" y="268" fill="#6b665c" font-size="12" text-anchor="middle">14</text>
+  <text x="20" y="300" fill="#bf4f1f" font-size="12" text-anchor="start">load 3 waits an hour in the basket, from 11 to 12</text>
+  <text x="20" y="320" fill="#6b665c" font-size="12" text-anchor="start">8A wants to wash from 11 to 12 and dry for an hour: a washer is free, and no dryer</text>
+  <text x="20" y="340" fill="#6b665c" font-size="12" text-anchor="start">at 12 or at 13. Neither is booked, and no ref is used</text>
+</svg>

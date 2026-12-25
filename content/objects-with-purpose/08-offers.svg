@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="330" viewBox="0 0 740 330" font-family="ui-monospace, Menlo, monospace" font-size="13">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#bf4f1f" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+  <rect width="740" height="330" fill="#f7f4ec"/>
+  <text x="120" y="58" fill="#6b665c" font-size="12" text-anchor="middle">18:00</text>
+  <path d="M120.0 66V246" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+  <text x="378" y="58" fill="#6b665c" font-size="12" text-anchor="middle">18:30</text>
+  <path d="M378.0 66V246" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+  <text x="464" y="58" fill="#6b665c" font-size="12" text-anchor="middle">18:40</text>
+  <path d="M464.0 66V246" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+  <text x="550" y="58" fill="#6b665c" font-size="12" text-anchor="middle">18:50</text>
+  <path d="M550.0 66V246" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+  <text x="120" y="30" fill="#bf4f1f" font-size="12" text-anchor="middle">2A cancels</text>
+  <text x="507" y="30" fill="#bf4f1f" font-size="12" text-anchor="middle">3B cancels at 18:45</text>
+  <path d="M120.0 36V46" fill="none" stroke="#bf4f1f" stroke-width="1.5"/>
+  <path d="M507.0 36V246" fill="none" stroke="#bf4f1f" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text x="60" y="100" fill="#1c1a17" font-size="13" text-anchor="middle" font-weight="bold">1C</text>
+  <rect x="121" y="80" width="256" height="34" rx="4" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="249" y="102" fill="#1c1a17" font-size="12" text-anchor="middle">offer: 9 to 11</text>
+  <text x="60" y="158" fill="#1c1a17" font-size="13" text-anchor="middle" font-weight="bold">5A</text>
+  <rect x="379" y="138" width="84" height="34" rx="4" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="421" y="160" fill="#1c1a17" font-size="12" text-anchor="middle">offer</text>
+  <rect x="465" y="138" width="213" height="34" rx="4" fill="#eccbb9" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="571.5" y="160" fill="#1c1a17" font-size="12" text-anchor="middle">booked, 9 to 12</text>
+  <text x="60" y="216" fill="#1c1a17" font-size="13" text-anchor="middle" font-weight="bold">6B</text>
+  <rect x="508" y="196" width="41" height="34" rx="4" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+  <rect x="551" y="196" width="127" height="34" rx="4" fill="#eccbb9" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="614.5" y="218" fill="#1c1a17" font-size="12" text-anchor="middle">booked, 10 to 11</text>
+  <path d="M378.0 118V134" fill="none" stroke="#bf4f1f" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="386.6" y="102" fill="#bf4f1f" font-size="12" text-anchor="start">runs out</text>
+  <text x="20" y="278" fill="#6b665c" font-size="12" text-anchor="start">Friday evening. The slot is Saturday, 9 to 11. 5A asked for 9 to 12 and gets it, since 11 to 12</text>
+  <text x="20" y="298" fill="#6b665c" font-size="12" text-anchor="start">was free all along. 6B is asked at 18:45 and says yes five minutes later.</text>
+</svg>

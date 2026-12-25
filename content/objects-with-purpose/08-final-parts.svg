@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="430" viewBox="0 0 740 430" font-family="ui-monospace, Menlo, monospace" font-size="13">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#bf4f1f" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+  <rect width="740" height="430" fill="#f7f4ec"/>
+  <rect x="270" y="18" width="200" height="56" rx="4" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="370" y="39" fill="#1c1a17" font-size="13" text-anchor="middle" font-weight="bold">Laundry</text>
+  <text x="370" y="58" fill="#6b665c" font-size="11" text-anchor="middle">one lock, one clock, messages</text>
+  <rect x="20" y="130" width="200" height="72" rx="4" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="120" y="151" fill="#1c1a17" font-size="13" text-anchor="middle" font-weight="bold">StandingOrders</text>
+  <text x="120" y="170" fill="#6b665c" font-size="11" text-anchor="middle">which week it has got to</text>
+  <text x="120" y="186" fill="#6b665c" font-size="11" text-anchor="middle">(version seven)</text>
+  <rect x="270" y="130" width="200" height="72" rx="4" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="370" y="151" fill="#1c1a17" font-size="13" text-anchor="middle" font-weight="bold">WaitingList</text>
+  <text x="370" y="170" fill="#6b665c" font-size="11" text-anchor="middle">wishes, and by when an</text>
+  <text x="370" y="186" fill="#6b665c" font-size="11" text-anchor="middle">offer must be answered (five)</text>
+  <rect x="520" y="130" width="200" height="72" rx="4" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="620" y="151" fill="#1c1a17" font-size="13" text-anchor="middle" font-weight="bold">hold_draw</text>
+  <text x="620" y="170" fill="#6b665c" font-size="11" text-anchor="middle">order from a public seed</text>
+  <text x="620" y="186" fill="#6b665c" font-size="11" text-anchor="middle">(six)</text>
+  <rect x="245" y="262" width="250" height="56" rx="4" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="370" y="283" fill="#1c1a17" font-size="13" text-anchor="middle" font-weight="bold">Desk</text>
+  <text x="370" y="302" fill="#6b665c" font-size="11" text-anchor="middle">house rules, refs, one load (three)</text>
+  <rect x="120" y="366" width="210" height="48" rx="4" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="225" y="387" fill="#1c1a17" font-size="13" text-anchor="middle" font-weight="bold">Pool: washers</text>
+  <text x="225" y="406" fill="#6b665c" font-size="11" text-anchor="middle">bookings per hour (two)</text>
+  <rect x="410" y="366" width="210" height="48" rx="4" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="515" y="387" fill="#1c1a17" font-size="13" text-anchor="middle" font-weight="bold">Pool: dryers</text>
+  <text x="515" y="406" fill="#6b665c" font-size="11" text-anchor="middle">the same class (four)</text>
+  <path d="M370 74V127" fill="none" stroke="#8a8478" stroke-width="1.5" marker-end="url(#m)"/>
+  <path d="M120 202V290H242" fill="none" stroke="#8a8478" stroke-width="1.5" marker-end="url(#m)"/>
+  <path d="M370 202V259" fill="none" stroke="#8a8478" stroke-width="1.5" marker-end="url(#m)"/>
+  <path d="M620 202V290H498" fill="none" stroke="#8a8478" stroke-width="1.5" marker-end="url(#m)"/>
+  <path d="M310 318V340H225V363" fill="none" stroke="#8a8478" stroke-width="1.5" marker-end="url(#m)"/>
+  <path d="M430 318V340H515V363" fill="none" stroke="#8a8478" stroke-width="1.5" marker-end="url(#m)"/>
+  <text x="20" y="236" fill="#6b665c" font-size="13" text-anchor="middle"></text>
+</svg>

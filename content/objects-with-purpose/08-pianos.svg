@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="262" viewBox="0 0 740 262" font-family="ui-monospace, Menlo, monospace" font-size="13">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#bf4f1f" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+  <rect width="740" height="262" fill="#f7f4ec"/>
+  <rect x="360" y="24" width="160" height="150" rx="0" fill="#f6e2d6" stroke="none" stroke-width="1.5"/>
+  <text x="100" y="58" fill="#1c1a17" font-size="12" text-anchor="middle">piano room</text>
+  <path d="M200 24V174" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+  <text x="200" y="194" fill="#6b665c" font-size="12" text-anchor="middle">9</text>
+  <path d="M360 24V174" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+  <text x="360" y="194" fill="#6b665c" font-size="12" text-anchor="middle">10</text>
+  <path d="M520 24V174" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+  <text x="520" y="194" fill="#6b665c" font-size="12" text-anchor="middle">11</text>
+  <path d="M680 24V174" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+  <text x="680" y="194" fill="#6b665c" font-size="12" text-anchor="middle">12</text>
+  <rect x="201.5" y="40" width="157" height="26" rx="4" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="280" y="57.5" fill="#1c1a17" font-size="12" text-anchor="middle">pianist 1</text>
+  <rect x="521.5" y="40" width="157" height="26" rx="4" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.5"/>
+  <text x="600" y="57.5" fill="#1c1a17" font-size="12" text-anchor="middle">pianist 2</text>
+  <text x="100" y="98" fill="#1c1a17" font-size="12" text-anchor="middle">violin 1</text>
+  <text x="100" y="138" fill="#1c1a17" font-size="12" text-anchor="middle">violin 2</text>
+  <rect x="201.5" y="80" width="317" height="26" rx="4" fill="#eccbb9" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="360" y="97.5" fill="#1c1a17" font-size="12" text-anchor="middle">meets pianist 1 in the piano room</text>
+  <rect x="361.5" y="120" width="317" height="26" rx="4" fill="#eccbb9" stroke="#bf4f1f" stroke-width="1.5"/>
+  <text x="520" y="137.5" fill="#1c1a17" font-size="12" text-anchor="middle">meets pianist 2 in the piano room</text>
+  <text x="20" y="226" fill="#6b665c" font-size="12" text-anchor="start">from 10 to 11 both violins are there, and only one of them can have the plain room.</text>
+  <text x="20" y="246" fill="#bf4f1f" font-size="12" text-anchor="start">The other has the piano room for her whole booking, and that clashes with a pianist</text>
+</svg>
