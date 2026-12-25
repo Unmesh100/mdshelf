@@ -218,7 +218,7 @@ npm start        # serve out/
 
 ## Contributing
 
-Corrections, new chapters, puzzles and problems are welcome. Text, code and figures must be your own work. Run `npm run lint` and `npm run build` before you open a pull request.
+Corrections, new chapters, puzzles and problems are welcome. Text, code and figures must be your own work. Run `npm run lint` and `npm run build` before you open a pull request. Everyone who takes part is expected to follow the [code of conduct](CODE_OF_CONDUCT.md).
 
 ## License
 
