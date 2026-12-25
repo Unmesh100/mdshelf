@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="330" viewBox="0 0 740 330" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#bf4f1f" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="330" fill="#f7f4ec"/>
+<text x="20" y="74" fill="#1c1a17" font-size="13" text-anchor="start" font-weight="bold">the original</text>
+<text x="20" y="92" fill="#6b665c" font-size="12" text-anchor="start">never changed</text>
+<rect x="150" y="60" width="560" height="36" rx="2" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.4"/>
+<rect x="262" y="60" width="37.3333" height="36" rx="0" fill="#e9e3d5" stroke="#8a8478" stroke-width="1"/>
+<path d="M262.0 96L299.33333333333337 60M262.0 60L299.33333333333337 96" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="280.667" y="114" fill="#6b665c" font-size="12" text-anchor="middle">telephone</text>
+<rect x="473.556" y="60" width="24.8889" height="36" rx="0" fill="#e9e3d5" stroke="#8a8478" stroke-width="1"/>
+<path d="M473.55555555555554 96L498.44444444444446 60M473.55555555555554 60L498.44444444444446 96" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="486" y="114" fill="#6b665c" font-size="12" text-anchor="middle">coughs</text>
+<text x="585.556" y="28" fill="#bf4f1f" font-size="13" text-anchor="middle" font-weight="bold">"harbour"</text>
+<path d="M585.5555555555555 34V300" fill="none" stroke="#bf4f1f" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text x="20" y="159" fill="#1c1a17" font-size="13" text-anchor="start">version 0</text>
+<rect x="150" y="140" width="560" height="28" rx="2" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.4"/>
+<text x="156" y="159" fill="#1c1a17" font-size="12" text-anchor="start">0 to 90</text>
+<text x="20" y="209" fill="#1c1a17" font-size="13" text-anchor="start">version 1</text>
+<rect x="150" y="190" width="112" height="28" rx="2" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.4"/>
+<rect x="299.333" y="190" width="410.667" height="28" rx="2" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.4"/>
+<text x="156" y="209" fill="#1c1a17" font-size="12" text-anchor="start">0 to 18</text>
+<text x="305.333" y="209" fill="#1c1a17" font-size="12" text-anchor="start">24 to 90</text>
+<text x="20" y="259" fill="#1c1a17" font-size="13" text-anchor="start">version 2</text>
+<rect x="150" y="240" width="112" height="28" rx="2" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.4"/>
+<rect x="299.333" y="240" width="174.222" height="28" rx="2" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.4"/>
+<rect x="498.444" y="240" width="211.556" height="28" rx="2" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.4"/>
+<text x="156" y="259" fill="#1c1a17" font-size="12" text-anchor="start">0 to 18</text>
+<text x="305.333" y="259" fill="#1c1a17" font-size="12" text-anchor="start">24 to 52</text>
+<text x="504.444" y="259" fill="#1c1a17" font-size="12" text-anchor="start">56 to 90</text>
+<text x="150" y="318" fill="#6b665c" font-size="12" text-anchor="start">0 min</text>
+<text x="336.667" y="318" fill="#6b665c" font-size="12" text-anchor="middle">30 min</text>
+<text x="523.333" y="318" fill="#6b665c" font-size="12" text-anchor="middle">60 min</text>
+<text x="710" y="318" fill="#6b665c" font-size="12" text-anchor="end">90 min</text>
+<path d="M150 300H710" fill="none" stroke="#8a8478" stroke-width="1"/>
+</svg>

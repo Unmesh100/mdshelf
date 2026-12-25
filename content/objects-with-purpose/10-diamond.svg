@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="356" viewBox="0 0 740 356" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#bf4f1f" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="356" fill="#f7f4ec"/>
+<rect x="310.7" y="22" width="118.6" height="36" rx="4" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.5"/><text x="370" y="45" fill="#1c1a17" font-size="14" text-anchor="middle">Enter Maid.</text>
+<rect x="72" y="150" width="196" height="36" rx="4" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.5"/><text x="170" y="173" fill="#1c1a17" font-size="14" text-anchor="middle">Enter Maid. He bows.</text>
+<rect x="472" y="150" width="196" height="36" rx="4" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.5"/><text x="570" y="173" fill="#1c1a17" font-size="14" text-anchor="middle">Act One. Enter Maid.</text>
+<rect x="233.3" y="282" width="273.4" height="36" rx="4" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/><text x="370" y="305" fill="#1c1a17" font-size="14" text-anchor="middle">Act One. Enter Maid. He bows.</text>
+<path d="M330 62L214 144" fill="none" stroke="#bf4f1f" stroke-width="1.8" marker-end="url(#a)"/>
+<path d="M410 62L526 144" fill="none" stroke="#1c1a17" stroke-width="1.8" marker-end="url(#a)"/>
+<path d="M214 192L330 276" fill="none" stroke="#1c1a17" stroke-width="1.8" marker-end="url(#a)"/>
+<path d="M526 192L410 276" fill="none" stroke="#bf4f1f" stroke-width="1.8" marker-end="url(#a)"/>
+<text x="238" y="92" fill="#bf4f1f" font-size="13" text-anchor="end" font-weight="bold">Theo</text>
+<text x="238" y="110" fill="#bf4f1f" font-size="12" text-anchor="end">(11, "", " He bows.")</text>
+<text x="502" y="92" fill="#1c1a17" font-size="13" text-anchor="start" font-weight="bold">Ines</text>
+<text x="502" y="110" fill="#1c1a17" font-size="12" text-anchor="start">(0, "", "Act One. ")</text>
+<text x="238" y="236" fill="#1c1a17" font-size="13" text-anchor="end" font-weight="bold">Ines, adjusted</text>
+<text x="238" y="254" fill="#1c1a17" font-size="12" text-anchor="end">(0, "", "Act One. ")</text>
+<text x="502" y="236" fill="#bf4f1f" font-size="13" text-anchor="start" font-weight="bold">Theo, adjusted</text>
+<text x="502" y="254" fill="#bf4f1f" font-size="12" text-anchor="start">(20, "", " He bows.")</text>
+<text x="170" y="206" fill="#6b665c" font-size="12" text-anchor="middle">Theo's laptop</text>
+<text x="545" y="206" fill="#6b665c" font-size="12" text-anchor="start">server and Ines's laptop</text>
+<text x="370" y="342" fill="#6b665c" font-size="12" text-anchor="middle">both ways end here</text>
+</svg>

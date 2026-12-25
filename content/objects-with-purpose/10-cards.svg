@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="250" viewBox="0 0 740 250" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#bf4f1f" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="250" fill="#f7f4ec"/>
+<text x="20" y="28" fill="#1c1a17" font-size="13" text-anchor="start" font-weight="bold">one field of one card: the village</text>
+<rect x="40" y="96" width="180" height="92" rx="4" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="130" y="120" fill="#1c1a17" font-size="13" text-anchor="middle" font-weight="bold">change 1, Hanne</text>
+<text x="130" y="144" fill="#6b665c" font-size="13" text-anchor="middle">Dale →</text>
+<text x="130" y="162" fill="#1c1a17" font-size="13" text-anchor="middle">Upper Dale</text>
+<text x="130" y="180" fill="#6b665c" font-size="12" text-anchor="middle">nobody before</text>
+<rect x="285" y="96" width="180" height="92" rx="4" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="375" y="120" fill="#1c1a17" font-size="13" text-anchor="middle" font-weight="bold">change 7, Ama</text>
+<text x="375" y="144" fill="#6b665c" font-size="13" text-anchor="middle">Upper Dale →</text>
+<text x="375" y="162" fill="#1c1a17" font-size="13" text-anchor="middle">Withy</text>
+<text x="375" y="180" fill="#6b665c" font-size="12" text-anchor="middle">before: change 1</text>
+<rect x="530" y="96" width="180" height="92" rx="4" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="620" y="120" fill="#1c1a17" font-size="13" text-anchor="middle" font-weight="bold">change 8, Ama</text>
+<text x="620" y="144" fill="#6b665c" font-size="13" text-anchor="middle">Withy →</text>
+<text x="620" y="162" fill="#1c1a17" font-size="13" text-anchor="middle">Upper Dale</text>
+<text x="620" y="180" fill="#6b665c" font-size="12" text-anchor="middle">takes back 7</text>
+<path d="M604 90C600 58 392 58 385 88" fill="none" stroke="#bf4f1f" stroke-width="1.7" marker-end="url(#a)"/>
+<text x="494" y="58" fill="#1c1a17" font-size="12" text-anchor="middle">an undoing: look at 7 instead</text>
+<path d="M340 90C336 58 142 58 135 88" fill="none" stroke="#bf4f1f" stroke-width="1.7" marker-end="url(#a)"/>
+<text x="238" y="58" fill="#1c1a17" font-size="12" text-anchor="middle">and before 7 came 1</text>
+<text x="620" y="212" fill="#6b665c" font-size="12" text-anchor="middle">who stands here now?</text>
+<text x="620" y="230" fill="#6b665c" font-size="12" text-anchor="middle">start at the last writer</text>
+<text x="130" y="212" fill="#6b665c" font-size="12" text-anchor="middle">Hanne's change stands,</text>
+<text x="130" y="230" fill="#6b665c" font-size="12" text-anchor="middle">so it can go back</text>
+</svg>

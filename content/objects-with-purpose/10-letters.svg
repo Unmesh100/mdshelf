@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="330" viewBox="0 0 740 330" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#bf4f1f" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="330" fill="#f7f4ec"/>
+<text x="270" y="24" fill="#6b665c" font-size="12" text-anchor="start">the last letters of the script, each with its name</text>
+<text x="20" y="56" fill="#1c1a17" font-size="13" text-anchor="start" font-weight="bold">typing on, cut on</text>
+<text x="20" y="74" fill="#6b665c" font-size="12" text-anchor="start">Enter Mid.</text>
+<rect x="270" y="40" width="48" height="44" rx="4" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.4"/>
+<text x="294" y="60" fill="#1c1a17" font-size="16" text-anchor="middle">r</text>
+<text x="294" y="77" fill="#6b665c" font-size="11" text-anchor="middle">4</text>
+<rect x="326" y="40" width="48" height="44" rx="4" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.4"/>
+<text x="350" y="60" fill="#1c1a17" font-size="12" text-anchor="middle">blank</text>
+<text x="350" y="77" fill="#6b665c" font-size="11" text-anchor="middle">5</text>
+<rect x="382" y="40" width="48" height="44" rx="4" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.4"/>
+<text x="406" y="60" fill="#1c1a17" font-size="16" text-anchor="middle">M</text>
+<text x="406" y="77" fill="#6b665c" font-size="11" text-anchor="middle">7</text>
+<rect x="438" y="40" width="48" height="44" rx="4" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.4" stroke-dasharray="4 3"/>
+<text x="462" y="60" fill="#6b665c" font-size="16" text-anchor="middle">a</text>
+<text x="462" y="77" fill="#6b665c" font-size="11" text-anchor="middle">8</text>
+<rect x="494" y="40" width="48" height="44" rx="4" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.4"/>
+<text x="518" y="60" fill="#1c1a17" font-size="16" text-anchor="middle">i</text>
+<text x="518" y="77" fill="#6b665c" font-size="11" text-anchor="middle">9</text>
+<rect x="550" y="40" width="48" height="44" rx="4" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.4"/>
+<text x="574" y="60" fill="#1c1a17" font-size="16" text-anchor="middle">d</text>
+<text x="574" y="77" fill="#6b665c" font-size="11" text-anchor="middle">10</text>
+<rect x="606" y="40" width="48" height="44" rx="4" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.4"/>
+<text x="630" y="60" fill="#1c1a17" font-size="16" text-anchor="middle">.</text>
+<text x="630" y="77" fill="#6b665c" font-size="11" text-anchor="middle">6</text>
+<text x="20" y="140" fill="#1c1a17" font-size="13" text-anchor="start" font-weight="bold">typing on, cut off</text>
+<text x="20" y="158" fill="#6b665c" font-size="12" text-anchor="start">Enter Maid.</text>
+<rect x="270" y="124" width="48" height="44" rx="4" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.4"/>
+<text x="294" y="144" fill="#1c1a17" font-size="16" text-anchor="middle">r</text>
+<text x="294" y="161" fill="#6b665c" font-size="11" text-anchor="middle">4</text>
+<rect x="326" y="124" width="48" height="44" rx="4" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.4"/>
+<text x="350" y="144" fill="#1c1a17" font-size="12" text-anchor="middle">blank</text>
+<text x="350" y="161" fill="#6b665c" font-size="11" text-anchor="middle">5</text>
+<rect x="382" y="124" width="48" height="44" rx="4" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.4"/>
+<text x="406" y="144" fill="#1c1a17" font-size="16" text-anchor="middle">M</text>
+<text x="406" y="161" fill="#6b665c" font-size="11" text-anchor="middle">7</text>
+<rect x="438" y="124" width="48" height="44" rx="4" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.4"/>
+<text x="462" y="144" fill="#1c1a17" font-size="16" text-anchor="middle">a</text>
+<text x="462" y="161" fill="#6b665c" font-size="11" text-anchor="middle">8</text>
+<rect x="494" y="124" width="48" height="44" rx="4" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.4"/>
+<text x="518" y="144" fill="#1c1a17" font-size="16" text-anchor="middle">i</text>
+<text x="518" y="161" fill="#6b665c" font-size="11" text-anchor="middle">9</text>
+<rect x="550" y="124" width="48" height="44" rx="4" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.4"/>
+<text x="574" y="144" fill="#1c1a17" font-size="16" text-anchor="middle">d</text>
+<text x="574" y="161" fill="#6b665c" font-size="11" text-anchor="middle">10</text>
+<rect x="606" y="124" width="48" height="44" rx="4" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.4"/>
+<text x="630" y="144" fill="#1c1a17" font-size="16" text-anchor="middle">.</text>
+<text x="630" y="161" fill="#6b665c" font-size="11" text-anchor="middle">6</text>
+<text x="20" y="224" fill="#1c1a17" font-size="13" text-anchor="start" font-weight="bold">both off</text>
+<text x="20" y="242" fill="#6b665c" font-size="12" text-anchor="start">Enter .</text>
+<rect x="270" y="208" width="48" height="44" rx="4" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.4"/>
+<text x="294" y="228" fill="#1c1a17" font-size="16" text-anchor="middle">r</text>
+<text x="294" y="245" fill="#6b665c" font-size="11" text-anchor="middle">4</text>
+<rect x="326" y="208" width="48" height="44" rx="4" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.4"/>
+<text x="350" y="228" fill="#1c1a17" font-size="12" text-anchor="middle">blank</text>
+<text x="350" y="245" fill="#6b665c" font-size="11" text-anchor="middle">5</text>
+<rect x="382" y="208" width="48" height="44" rx="4" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.4" stroke-dasharray="4 3"/>
+<text x="406" y="228" fill="#6b665c" font-size="16" text-anchor="middle">M</text>
+<text x="406" y="245" fill="#6b665c" font-size="11" text-anchor="middle">7</text>
+<rect x="438" y="208" width="48" height="44" rx="4" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.4" stroke-dasharray="4 3"/>
+<text x="462" y="228" fill="#6b665c" font-size="16" text-anchor="middle">a</text>
+<text x="462" y="245" fill="#6b665c" font-size="11" text-anchor="middle">8</text>
+<rect x="494" y="208" width="48" height="44" rx="4" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.4" stroke-dasharray="4 3"/>
+<text x="518" y="228" fill="#6b665c" font-size="16" text-anchor="middle">i</text>
+<text x="518" y="245" fill="#6b665c" font-size="11" text-anchor="middle">9</text>
+<rect x="550" y="208" width="48" height="44" rx="4" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.4" stroke-dasharray="4 3"/>
+<text x="574" y="228" fill="#6b665c" font-size="16" text-anchor="middle">d</text>
+<text x="574" y="245" fill="#6b665c" font-size="11" text-anchor="middle">10</text>
+<rect x="606" y="208" width="48" height="44" rx="4" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.4"/>
+<text x="630" y="228" fill="#1c1a17" font-size="16" text-anchor="middle">.</text>
+<text x="630" y="245" fill="#6b665c" font-size="11" text-anchor="middle">6</text>
+<path d="M20 98H720" fill="none" stroke="#ddd6c6" stroke-width="1.2"/>
+<path d="M20 182H720" fill="none" stroke="#ddd6c6" stroke-width="1.2"/>
+<path d="M20 266H720" fill="none" stroke="#ddd6c6" stroke-width="1.2"/>
+<text x="20" y="292" fill="#6b665c" font-size="12" text-anchor="start">7 to 10 were typed by Theo; his cut hides 8 for as long as it is on</text>
+<text x="20" y="312" fill="#6b665c" font-size="12" text-anchor="start">dashed: hidden, but still there</text>
+</svg>

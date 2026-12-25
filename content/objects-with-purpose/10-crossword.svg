@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="330" viewBox="0 0 740 330" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#bf4f1f" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="330" fill="#f7f4ec"/>
+<text x="180" y="28" fill="#1c1a17" font-size="14" text-anchor="middle" font-weight="bold">before</text>
+<text x="556" y="28" fill="#1c1a17" font-size="14" text-anchor="middle" font-weight="bold">one door</text>
+<path d="M368 16V314" fill="none" stroke="#ddd6c6" stroke-width="1.4"/>
+<rect x="44" y="60" width="80" height="36" rx="4" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="84" y="83" fill="#1c1a17" font-size="13" text-anchor="middle">letter</text>
+<rect x="396" y="60" width="86" height="36" rx="4" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="439" y="83" fill="#1c1a17" font-size="13" text-anchor="middle">letter</text>
+<rect x="44" y="120" width="80" height="36" rx="4" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="84" y="143" fill="#1c1a17" font-size="13" text-anchor="middle">word</text>
+<rect x="396" y="120" width="86" height="36" rx="4" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="439" y="143" fill="#1c1a17" font-size="13" text-anchor="middle">word</text>
+<rect x="44" y="180" width="80" height="36" rx="4" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="84" y="203" fill="#1c1a17" font-size="13" text-anchor="middle">black</text>
+<rect x="396" y="180" width="86" height="36" rx="4" fill="#fbf8f2" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="439" y="203" fill="#1c1a17" font-size="13" text-anchor="middle">black</text>
+<rect x="250" y="60" width="96" height="50" rx="4" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="298" y="90" fill="#1c1a17" font-size="13" text-anchor="middle">cells</text>
+<rect x="250" y="150" width="96" height="50" rx="4" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="298" y="172" fill="#1c1a17" font-size="13" text-anchor="middle">log</text>
+<text x="298" y="190" fill="#6b665c" font-size="11" text-anchor="middle">of kinds</text>
+<rect x="120" y="256" width="96" height="36" rx="4" fill="none" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="168" y="279" fill="#1c1a17" font-size="13" text-anchor="middle">undo</text>
+<path d="M128 74L244 84" fill="none" stroke="#bf4f1f" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M128 82L244 172" fill="none" stroke="#bf4f1f" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M128 194L244 84" fill="none" stroke="#bf4f1f" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M128 202L244 172" fill="none" stroke="#bf4f1f" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M84 118V100" fill="none" stroke="#bf4f1f" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M216 268C290 262 298 240 298 206" fill="none" stroke="#8a8478" stroke-width="1.5" marker-end="url(#m)"/>
+<path d="M150 254C130 240 112 230 94 220" fill="none" stroke="#8a8478" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#m)"/>
+<path d="M118 268C10 262 4 120 40 82" fill="none" stroke="#8a8478" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#m)"/>
+<text x="24" y="314" fill="#6b665c" font-size="12" text-anchor="start">undo performs the commands again</text>
+<rect x="516" y="120" width="82" height="36" rx="4" fill="#f6e2d6" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="557" y="143" fill="#1c1a17" font-size="14" text-anchor="middle" font-weight="bold">_put</text>
+<path d="M486 78L522 114" fill="none" stroke="#bf4f1f" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M486 138H510" fill="none" stroke="#bf4f1f" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M486 198L522 162" fill="none" stroke="#bf4f1f" stroke-width="1.4" marker-end="url(#a)"/>
+<rect x="620" y="60" width="88" height="50" rx="4" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="664" y="90" fill="#1c1a17" font-size="13" text-anchor="middle">cells</text>
+<rect x="620" y="166" width="88" height="50" rx="4" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="664" y="188" fill="#1c1a17" font-size="13" text-anchor="middle">log</text>
+<text x="664" y="206" fill="#6b665c" font-size="11" text-anchor="middle">of squares</text>
+<path d="M600 128L616 104" fill="none" stroke="#bf4f1f" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M600 148L616 172" fill="none" stroke="#bf4f1f" stroke-width="1.4" marker-end="url(#a)"/>
+<rect x="500" y="256" width="96" height="36" rx="4" fill="none" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="548" y="279" fill="#1c1a17" font-size="13" text-anchor="middle">undo</text>
+<path d="M598 266C650 262 664 244 664 222" fill="none" stroke="#8a8478" stroke-width="1.5" marker-end="url(#m)"/>
+<path d="M600 280C738 280 734 150 712 92" fill="none" stroke="#8a8478" stroke-width="1.5" marker-end="url(#m)"/>
+<text x="396" y="314" fill="#6b665c" font-size="12" text-anchor="start">undo puts back what the squares held</text>
+</svg>

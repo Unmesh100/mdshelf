@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="312" viewBox="0 0 740 312" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#bf4f1f" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="312" fill="#f7f4ec"/>
+<text x="125" y="30" fill="#1c1a17" font-size="13" text-anchor="middle" font-weight="bold">nothing written yet</text>
+<rect x="20" y="48" width="210" height="40" rx="4" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.5"/>
+<text x="125" y="73" fill="#1c1a17" font-size="13" text-anchor="middle">journal: old text</text>
+<rect x="20" y="104" width="210" height="40" rx="4" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.5"/>
+<text x="125" y="129" fill="#1c1a17" font-size="13" text-anchor="middle">script: old text</text>
+<path d="M125 152v40" fill="none" stroke="#8a8478" stroke-width="1.5" stroke-dasharray="4 4" marker-end="url(#m)"/>
+<rect x="20" y="200" width="210" height="62" rx="4" fill="none" stroke="#1c1a17" stroke-width="1.2"/>
+<text x="125" y="225" fill="#1c1a17" font-size="12" text-anchor="middle">opens as before</text>
+<text x="125" y="246" fill="#1c1a17" font-size="13" text-anchor="middle" font-weight="bold">old text</text>
+<path d="M234 96h26" fill="none" stroke="#bf4f1f" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="370" y="30" fill="#1c1a17" font-size="13" text-anchor="middle" font-weight="bold">journal written</text>
+<rect x="265" y="48" width="210" height="40" rx="4" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="370" y="73" fill="#1c1a17" font-size="13" text-anchor="middle">journal: new text</text>
+<rect x="265" y="104" width="210" height="40" rx="4" fill="#fbf8f2" stroke="#8a8478" stroke-width="1.5"/>
+<text x="370" y="129" fill="#1c1a17" font-size="13" text-anchor="middle">script: old text</text>
+<path d="M370 152v40" fill="none" stroke="#8a8478" stroke-width="1.5" stroke-dasharray="4 4" marker-end="url(#m)"/>
+<rect x="265" y="200" width="210" height="62" rx="4" fill="none" stroke="#1c1a17" stroke-width="1.2"/>
+<text x="370" y="225" fill="#1c1a17" font-size="12" text-anchor="middle">script = "file before"</text>
+<text x="370" y="246" fill="#bf4f1f" font-size="13" text-anchor="middle" font-weight="bold">new text</text>
+<path d="M479 96h26" fill="none" stroke="#bf4f1f" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="615" y="30" fill="#1c1a17" font-size="13" text-anchor="middle" font-weight="bold">both written</text>
+<rect x="510" y="48" width="210" height="40" rx="4" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="615" y="73" fill="#1c1a17" font-size="13" text-anchor="middle">journal: new text</text>
+<rect x="510" y="104" width="210" height="40" rx="4" fill="#f6e2d6" stroke="#bf4f1f" stroke-width="1.5"/>
+<text x="615" y="129" fill="#1c1a17" font-size="13" text-anchor="middle">script: new text</text>
+<path d="M615 152v40" fill="none" stroke="#8a8478" stroke-width="1.5" stroke-dasharray="4 4" marker-end="url(#m)"/>
+<rect x="510" y="200" width="210" height="62" rx="4" fill="none" stroke="#1c1a17" stroke-width="1.2"/>
+<text x="615" y="225" fill="#1c1a17" font-size="12" text-anchor="middle">both agree</text>
+<text x="615" y="246" fill="#bf4f1f" font-size="13" text-anchor="middle" font-weight="bold">new text</text>
+<text x="20" y="292" fill="#6b665c" font-size="12" text-anchor="start">the battery may die in any of the three; the dashed arrow is what opening finds then</text>
+</svg>
