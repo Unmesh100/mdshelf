@@ -39,12 +39,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       className={`${archivo.variable} ${literata.variable} ${mono.variable}`}
       suppressHydrationWarning
     >
-      <head>
-        <script dangerouslySetInnerHTML={{ __html: themeScript }} />
-      </head>
       {/* Browser extensions (e.g. ColorZilla's cz-shortcut-listen) add attributes to <body>
           before React hydrates; that mismatch is harmless, so don't warn about it. */}
       <body className="min-h-dvh" suppressHydrationWarning>
+        {/* First in <body>, not in <head>: Netlify adds a comment to the head of every page, and React
+            would then fail to match a script of ours there and draw the whole page again. */}
+        <script dangerouslySetInnerHTML={{ __html: themeScript }} />
         <SmoothScroll />
         <a
           href="#main"
