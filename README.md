@@ -2,7 +2,7 @@
 
 Six original books for software engineers, with lessons that move, a board where you draw systems, and a workshop where you write and run code. Free, open source, and all in one website.
 
-- **Read.** 67 in-depth chapters, about half an hour each, on coding problems, system design, object-oriented design, machine learning, generative AI and mobile apps. The code in them has been run and tested.
+- **Read.** 67 in-depth chapters, each 100 minutes or more to read, on coding problems, system design, object-oriented design, machine learning, generative AI and mobile apps. They hold more than 1,100 drawn figures, and the code in them has been run and tested.
 - **Watch.** 42 interactive lessons in the Lab, where a diagram of a real system changes one step at a time, with 23 exercises, 6 blueprints and 12 cheatsheets.
 - **Draw.** 7 system design puzzles on a drag-and-drop board, each with a worked answer to compare with.
 - **Code.** 45 problems judged in your browser, 15 step-by-step animations, 10 multi-file labs, 134 quiz questions and 14 timed mock interviews in the Workshop.
