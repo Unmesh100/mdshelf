@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="370" viewBox="0 0 720 370" font-family="ui-monospace, Menlo, monospace" font-size="13" text-anchor="middle">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#46337f" stroke-width="1.6"/></marker></defs>
+  <rect width="720" height="370" fill="#f7f4ec"/>
+  <path d="M66 70V165H656" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <path d="M66 165h590" fill="none" stroke="#d9d4c6" stroke-width="0.8"/>
+  <text x="58" y="169" fill="#6b665c" font-size="12" text-anchor="end">0</text>
+  <path d="M66 117.5h590" fill="none" stroke="#d9d4c6" stroke-width="0.8"/>
+  <text x="58" y="121.5" fill="#6b665c" font-size="12" text-anchor="end">50</text>
+  <path d="M66 70h590" fill="none" stroke="#d9d4c6" stroke-width="0.8"/>
+  <text x="58" y="74" fill="#6b665c" font-size="12" text-anchor="end">100</text>
+  <text x="361" y="203" fill="#6b665c" font-size="12"></text>
+  <text x="26" y="58" fill="#6b665c" font-size="12" text-anchor="start"></text>
+  <text x="26" y="46" fill="#6b665c" font-size="12" text-anchor="start">input read from the cache, %</text>
+  <rect x="76" y="75.7" width="53.8" height="89.3" fill="#e4dff0" stroke="#46337f" stroke-width="1"/>
+  <text x="102.9" y="70.7" fill="#1c1a17" font-size="12">94</text>
+  <text x="102.9" y="182" fill="#6b665c" font-size="12">Tue</text>
+  <rect x="149.8" y="75.7" width="53.8" height="89.3" fill="#e4dff0" stroke="#46337f" stroke-width="1"/>
+  <text x="176.6" y="70.7" fill="#1c1a17" font-size="12">94</text>
+  <text x="176.6" y="182" fill="#6b665c" font-size="12">Wed</text>
+  <rect x="223.5" y="111.8" width="53.8" height="53.2" fill="#46337f" stroke="#46337f" stroke-width="1"/>
+  <text x="250.4" y="106.8" fill="#1c1a17" font-size="12">56</text>
+  <text x="250.4" y="182" fill="#6b665c" font-size="12">Thu</text>
+  <rect x="297.2" y="163.1" width="53.8" height="1.9" fill="#46337f" stroke="#46337f" stroke-width="1"/>
+  <text x="324.1" y="158.1" fill="#1c1a17" font-size="12">2</text>
+  <text x="324.1" y="182" fill="#6b665c" font-size="12">Fri</text>
+  <rect x="371" y="163.1" width="53.8" height="1.9" fill="#46337f" stroke="#46337f" stroke-width="1"/>
+  <text x="397.9" y="158.1" fill="#1c1a17" font-size="12">2</text>
+  <text x="397.9" y="182" fill="#6b665c" font-size="12">Sat</text>
+  <rect x="444.8" y="163.1" width="53.8" height="1.9" fill="#46337f" stroke="#46337f" stroke-width="1"/>
+  <text x="471.6" y="158.1" fill="#1c1a17" font-size="12">2</text>
+  <text x="471.6" y="182" fill="#6b665c" font-size="12">Sun</text>
+  <rect x="518.5" y="111.8" width="53.8" height="53.2" fill="#46337f" stroke="#46337f" stroke-width="1"/>
+  <text x="545.4" y="106.8" fill="#1c1a17" font-size="12">56</text>
+  <text x="545.4" y="182" fill="#6b665c" font-size="12">Mon</text>
+  <rect x="592.2" y="75.7" width="53.8" height="89.3" fill="#e4dff0" stroke="#46337f" stroke-width="1"/>
+  <text x="619.1" y="70.7" fill="#1c1a17" font-size="12">94</text>
+  <text x="619.1" y="182" fill="#6b665c" font-size="12">Tue</text>
+  <path d="M66 245V340H656" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <path d="M66 340h590" fill="none" stroke="#d9d4c6" stroke-width="0.8"/>
+  <text x="58" y="344" fill="#6b665c" font-size="12" text-anchor="end">0</text>
+  <path d="M66 308.3h590" fill="none" stroke="#d9d4c6" stroke-width="0.8"/>
+  <text x="58" y="312.3" fill="#6b665c" font-size="12" text-anchor="end">500</text>
+  <path d="M66 276.7h590" fill="none" stroke="#d9d4c6" stroke-width="0.8"/>
+  <text x="58" y="280.7" fill="#6b665c" font-size="12" text-anchor="end">1,000</text>
+  <path d="M66 245h590" fill="none" stroke="#d9d4c6" stroke-width="0.8"/>
+  <text x="58" y="249" fill="#6b665c" font-size="12" text-anchor="end">1,500</text>
+  <text x="361" y="378" fill="#6b665c" font-size="12"></text>
+  <text x="26" y="233" fill="#6b665c" font-size="12" text-anchor="start"></text>
+  <text x="26" y="221" fill="#6b665c" font-size="12" text-anchor="start">cost of the day, pounds</text>
+  <rect x="76" y="316.9" width="53.8" height="23.1" fill="#e4dff0" stroke="#46337f" stroke-width="1"/>
+  <text x="102.9" y="311.9" fill="#1c1a17" font-size="12">364</text>
+  <text x="102.9" y="357" fill="#6b665c" font-size="12">Tue</text>
+  <rect x="149.8" y="316.9" width="53.8" height="23.1" fill="#e4dff0" stroke="#46337f" stroke-width="1"/>
+  <text x="176.6" y="311.9" fill="#1c1a17" font-size="12">364</text>
+  <text x="176.6" y="357" fill="#6b665c" font-size="12">Wed</text>
+  <rect x="223.5" y="291.8" width="53.8" height="48.2" fill="#46337f" stroke="#46337f" stroke-width="1"/>
+  <text x="250.4" y="286.8" fill="#1c1a17" font-size="12">761</text>
+  <text x="250.4" y="357" fill="#6b665c" font-size="12">Thu</text>
+  <rect x="297.2" y="256.6" width="53.8" height="83.4" fill="#46337f" stroke="#46337f" stroke-width="1"/>
+  <text x="324.1" y="251.6" fill="#1c1a17" font-size="12">1,317</text>
+  <text x="324.1" y="357" fill="#6b665c" font-size="12">Fri</text>
+  <rect x="371" y="256.6" width="53.8" height="83.4" fill="#46337f" stroke="#46337f" stroke-width="1"/>
+  <text x="397.9" y="251.6" fill="#1c1a17" font-size="12">1,317</text>
+  <text x="397.9" y="357" fill="#6b665c" font-size="12">Sat</text>
+  <rect x="444.8" y="256.6" width="53.8" height="83.4" fill="#46337f" stroke="#46337f" stroke-width="1"/>
+  <text x="471.6" y="251.6" fill="#1c1a17" font-size="12">1,317</text>
+  <text x="471.6" y="357" fill="#6b665c" font-size="12">Sun</text>
+  <rect x="518.5" y="291.8" width="53.8" height="48.2" fill="#46337f" stroke="#46337f" stroke-width="1"/>
+  <text x="545.4" y="286.8" fill="#1c1a17" font-size="12">761</text>
+  <text x="545.4" y="357" fill="#6b665c" font-size="12">Mon</text>
+  <rect x="592.2" y="316.9" width="53.8" height="23.1" fill="#e4dff0" stroke="#46337f" stroke-width="1"/>
+  <text x="619.1" y="311.9" fill="#1c1a17" font-size="12">364</text>
+  <text x="619.1" y="357" fill="#6b665c" font-size="12">Tue</text>
+  <text x="250.4" y="24" fill="#1c1a17" font-size="12">release, 14:00</text>
+  <path d="M256.3 30V46" fill="none" stroke="#1c1a17" stroke-width="1.2" marker-end="url(#a)"/>
+  <text x="545.4" y="24" fill="#1c1a17" font-size="12">noticed, 10:00</text>
+  <path d="M539.5 30V46" fill="none" stroke="#1c1a17" stroke-width="1.2" marker-end="url(#a)"/>
+</svg>

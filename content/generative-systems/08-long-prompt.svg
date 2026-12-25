@@ -1,0 +1,185 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="385" viewBox="0 0 720 385" font-family="ui-monospace, Menlo, monospace" font-size="13" text-anchor="middle">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#46337f" stroke-width="1.6"/></marker></defs>
+  <rect width="720" height="385" fill="#f7f4ec"/>
+  <path d="M66 60V150H656" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <path d="M111.4 150v5" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="111.4" y="169" fill="#6b665c" font-size="12">0.4</text>
+  <path d="M202.2 150v5" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="202.2" y="169" fill="#6b665c" font-size="12">0.6</text>
+  <path d="M292.9 150v5" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="292.9" y="169" fill="#6b665c" font-size="12">0.8</text>
+  <path d="M383.7 150v5" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="383.7" y="169" fill="#6b665c" font-size="12">1.0</text>
+  <path d="M474.5 150v5" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="474.5" y="169" fill="#6b665c" font-size="12">1.2</text>
+  <path d="M565.2 150v5" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="565.2" y="169" fill="#6b665c" font-size="12">1.4</text>
+  <path d="M656 150v5" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="656" y="169" fill="#6b665c" font-size="12">1.6</text>
+  <path d="M66 150h590" fill="none" stroke="#d9d4c6" stroke-width="0.8"/>
+  <text x="58" y="154" fill="#6b665c" font-size="12" text-anchor="end">0</text>
+  <path d="M66 105h590" fill="none" stroke="#d9d4c6" stroke-width="0.8"/>
+  <text x="58" y="109" fill="#6b665c" font-size="12" text-anchor="end">250</text>
+  <path d="M66 60h590" fill="none" stroke="#d9d4c6" stroke-width="0.8"/>
+  <text x="58" y="64" fill="#6b665c" font-size="12" text-anchor="end">500</text>
+  <text x="361" y="188" fill="#6b665c" font-size="12"></text>
+  <text x="26" y="48" fill="#6b665c" font-size="12" text-anchor="start"></text>
+  <text x="66" y="46" fill="#1c1a17" font-size="13" text-anchor="start" font-weight="bold">whole prompt in one step</text>
+  <rect x="66.6" y="147.7" width="5.1" height="2.3" fill="#46337f"/>
+  <rect x="72.5" y="147.7" width="5.1" height="2.3" fill="#46337f"/>
+  <rect x="78.4" y="147.7" width="5.1" height="2.3" fill="#46337f"/>
+  <rect x="84.3" y="147.7" width="5.1" height="2.3" fill="#46337f"/>
+  <rect x="90.2" y="147.7" width="5.1" height="2.3" fill="#46337f"/>
+  <rect x="96.1" y="147.7" width="5.1" height="2.3" fill="#46337f"/>
+  <rect x="102" y="147.7" width="5.1" height="2.3" fill="#46337f"/>
+  <rect x="107.9" y="147.7" width="5.1" height="2.3" fill="#46337f"/>
+  <rect x="113.8" y="147.7" width="5.1" height="2.3" fill="#46337f"/>
+  <rect x="119.7" y="147.7" width="5.1" height="2.3" fill="#46337f"/>
+  <rect x="125.6" y="147.7" width="5.1" height="2.3" fill="#46337f"/>
+  <rect x="131.5" y="147.7" width="5.1" height="2.3" fill="#46337f"/>
+  <rect x="137.4" y="147.7" width="5.1" height="2.3" fill="#46337f"/>
+  <rect x="143.3" y="147.7" width="5.1" height="2.3" fill="#46337f"/>
+  <rect x="149.2" y="147.7" width="5.1" height="2.3" fill="#46337f"/>
+  <rect x="155.1" y="147.7" width="5.1" height="2.3" fill="#46337f"/>
+  <rect x="161" y="61.2" width="223" height="88.8" fill="#46337f"/>
+  <rect x="384.8" y="147.6" width="5.1" height="2.4" fill="#46337f"/>
+  <rect x="390.8" y="147.6" width="5.1" height="2.4" fill="#46337f"/>
+  <rect x="396.7" y="147.6" width="5.1" height="2.4" fill="#46337f"/>
+  <rect x="402.7" y="147.6" width="5.1" height="2.4" fill="#46337f"/>
+  <rect x="408.6" y="147.6" width="5.1" height="2.4" fill="#46337f"/>
+  <rect x="414.6" y="147.6" width="5.1" height="2.4" fill="#46337f"/>
+  <rect x="420.5" y="147.6" width="5.1" height="2.4" fill="#46337f"/>
+  <rect x="426.4" y="147.6" width="5.1" height="2.4" fill="#46337f"/>
+  <rect x="432.4" y="147.6" width="5.1" height="2.4" fill="#46337f"/>
+  <rect x="438.3" y="147.6" width="5.1" height="2.4" fill="#46337f"/>
+  <rect x="444.3" y="147.6" width="5.1" height="2.4" fill="#46337f"/>
+  <rect x="450.2" y="147.6" width="5.1" height="2.4" fill="#46337f"/>
+  <rect x="456.2" y="147.6" width="5.1" height="2.4" fill="#46337f"/>
+  <rect x="462.1" y="147.6" width="5.1" height="2.4" fill="#46337f"/>
+  <rect x="468.1" y="147.6" width="5.1" height="2.4" fill="#46337f"/>
+  <rect x="474" y="147.6" width="5.1" height="2.4" fill="#46337f"/>
+  <rect x="480" y="147.6" width="5.1" height="2.4" fill="#46337f"/>
+  <rect x="485.9" y="147.6" width="5.1" height="2.4" fill="#46337f"/>
+  <rect x="491.8" y="147.6" width="5.1" height="2.4" fill="#46337f"/>
+  <rect x="497.8" y="147.6" width="5.1" height="2.4" fill="#46337f"/>
+  <rect x="503.7" y="147.6" width="5.1" height="2.4" fill="#46337f"/>
+  <rect x="509.7" y="147.6" width="5.1" height="2.4" fill="#46337f"/>
+  <rect x="515.6" y="147.6" width="5.1" height="2.4" fill="#46337f"/>
+  <rect x="521.6" y="147.6" width="5.1" height="2.4" fill="#46337f"/>
+  <rect x="527.5" y="147.6" width="5.1" height="2.4" fill="#46337f"/>
+  <rect x="533.5" y="147.6" width="5.1" height="2.4" fill="#46337f"/>
+  <rect x="539.4" y="147.6" width="5.1" height="2.4" fill="#46337f"/>
+  <rect x="545.4" y="147.6" width="5.1" height="2.4" fill="#46337f"/>
+  <rect x="551.3" y="147.6" width="5.1" height="2.4" fill="#46337f"/>
+  <rect x="557.2" y="147.6" width="5.1" height="2.4" fill="#46337f"/>
+  <rect x="563.2" y="147.6" width="5.1" height="2.4" fill="#46337f"/>
+  <rect x="569.1" y="147.6" width="5.1" height="2.4" fill="#46337f"/>
+  <rect x="575.1" y="147.6" width="5.1" height="2.4" fill="#46337f"/>
+  <rect x="581" y="147.6" width="5.1" height="2.4" fill="#46337f"/>
+  <rect x="587" y="147.6" width="5.1" height="2.4" fill="#46337f"/>
+  <rect x="592.9" y="147.6" width="5.1" height="2.4" fill="#46337f"/>
+  <rect x="598.9" y="147.6" width="5.1" height="2.4" fill="#46337f"/>
+  <rect x="604.8" y="147.6" width="5.1" height="2.4" fill="#46337f"/>
+  <rect x="610.8" y="147.6" width="5.1" height="2.4" fill="#46337f"/>
+  <rect x="616.7" y="147.6" width="5.1" height="2.4" fill="#46337f"/>
+  <rect x="622.6" y="147.6" width="5.1" height="2.4" fill="#46337f"/>
+  <rect x="628.6" y="147.6" width="5.1" height="2.4" fill="#46337f"/>
+  <rect x="634.5" y="147.6" width="5.1" height="2.4" fill="#46337f"/>
+  <rect x="640.5" y="147.6" width="5.1" height="2.4" fill="#46337f"/>
+  <rect x="646.4" y="147.6" width="5.1" height="2.4" fill="#46337f"/>
+  <path d="M384.8 60V150" fill="none" stroke="#1c1a17" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <text x="390.8" y="70" fill="#1c1a17" font-size="12" text-anchor="start">newcomer's first token, after 0.50 s</text>
+  <path d="M156.8 60V150" fill="none" stroke="#8a8478" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <text x="150.8" y="70" fill="#6b665c" font-size="12" text-anchor="end">it arrives</text>
+  <path d="M66 245V335H656" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <path d="M111.4 335v5" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="111.4" y="354" fill="#6b665c" font-size="12">0.4</text>
+  <path d="M202.2 335v5" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="202.2" y="354" fill="#6b665c" font-size="12">0.6</text>
+  <path d="M292.9 335v5" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="292.9" y="354" fill="#6b665c" font-size="12">0.8</text>
+  <path d="M383.7 335v5" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="383.7" y="354" fill="#6b665c" font-size="12">1.0</text>
+  <path d="M474.5 335v5" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="474.5" y="354" fill="#6b665c" font-size="12">1.2</text>
+  <path d="M565.2 335v5" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="565.2" y="354" fill="#6b665c" font-size="12">1.4</text>
+  <path d="M656 335v5" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="656" y="354" fill="#6b665c" font-size="12">1.6</text>
+  <path d="M66 335h590" fill="none" stroke="#d9d4c6" stroke-width="0.8"/>
+  <text x="58" y="339" fill="#6b665c" font-size="12" text-anchor="end">0</text>
+  <path d="M66 290h590" fill="none" stroke="#d9d4c6" stroke-width="0.8"/>
+  <text x="58" y="294" fill="#6b665c" font-size="12" text-anchor="end">250</text>
+  <path d="M66 245h590" fill="none" stroke="#d9d4c6" stroke-width="0.8"/>
+  <text x="58" y="249" fill="#6b665c" font-size="12" text-anchor="end">500</text>
+  <text x="361" y="373" fill="#6b665c" font-size="12">seconds</text>
+  <text x="26" y="233" fill="#6b665c" font-size="12" text-anchor="start"></text>
+  <text x="66" y="231" fill="#1c1a17" font-size="13" text-anchor="start" font-weight="bold">at most 512 tokens a step</text>
+  <rect x="66.6" y="332.7" width="5.1" height="2.3" fill="#46337f"/>
+  <rect x="72.5" y="332.7" width="5.1" height="2.3" fill="#46337f"/>
+  <rect x="78.4" y="332.7" width="5.1" height="2.3" fill="#46337f"/>
+  <rect x="84.3" y="332.7" width="5.1" height="2.3" fill="#46337f"/>
+  <rect x="90.2" y="332.7" width="5.1" height="2.3" fill="#46337f"/>
+  <rect x="96.1" y="332.7" width="5.1" height="2.3" fill="#46337f"/>
+  <rect x="102" y="332.7" width="5.1" height="2.3" fill="#46337f"/>
+  <rect x="107.9" y="332.7" width="5.1" height="2.3" fill="#46337f"/>
+  <rect x="113.8" y="332.7" width="5.1" height="2.3" fill="#46337f"/>
+  <rect x="119.7" y="332.7" width="5.1" height="2.3" fill="#46337f"/>
+  <rect x="125.6" y="332.7" width="5.1" height="2.3" fill="#46337f"/>
+  <rect x="131.5" y="332.7" width="5.1" height="2.3" fill="#46337f"/>
+  <rect x="137.4" y="332.7" width="5.1" height="2.3" fill="#46337f"/>
+  <rect x="143.3" y="332.7" width="5.1" height="2.3" fill="#46337f"/>
+  <rect x="149.2" y="332.7" width="5.1" height="2.3" fill="#46337f"/>
+  <rect x="155.1" y="332.7" width="5.1" height="2.3" fill="#46337f"/>
+  <rect x="161" y="329.4" width="13.3" height="5.6" fill="#46337f"/>
+  <rect x="175.1" y="329.4" width="13.3" height="5.6" fill="#46337f"/>
+  <rect x="189.2" y="329.4" width="13.3" height="5.6" fill="#46337f"/>
+  <rect x="203.4" y="329.4" width="13.3" height="5.6" fill="#46337f"/>
+  <rect x="217.5" y="329.4" width="13.3" height="5.6" fill="#46337f"/>
+  <rect x="231.6" y="329.4" width="13.3" height="5.6" fill="#46337f"/>
+  <rect x="245.7" y="329.4" width="13.3" height="5.6" fill="#46337f"/>
+  <rect x="259.8" y="329.4" width="13.3" height="5.6" fill="#46337f"/>
+  <rect x="273.9" y="329.4" width="13.3" height="5.6" fill="#46337f"/>
+  <rect x="288" y="329.4" width="13.3" height="5.6" fill="#46337f"/>
+  <rect x="302.1" y="329.4" width="13.3" height="5.6" fill="#46337f"/>
+  <rect x="316.2" y="329.4" width="13.3" height="5.6" fill="#46337f"/>
+  <rect x="330.3" y="329.4" width="13.3" height="5.6" fill="#46337f"/>
+  <rect x="344.4" y="329.4" width="13.3" height="5.6" fill="#46337f"/>
+  <rect x="358.5" y="329.4" width="13.3" height="5.6" fill="#46337f"/>
+  <rect x="372.6" y="329.4" width="13.3" height="5.6" fill="#46337f"/>
+  <rect x="386.7" y="329.4" width="13.3" height="5.6" fill="#46337f"/>
+  <rect x="400.8" y="329.4" width="13.3" height="5.6" fill="#46337f"/>
+  <rect x="414.9" y="329.4" width="13.3" height="5.6" fill="#46337f"/>
+  <rect x="429" y="329.4" width="13.3" height="5.6" fill="#46337f"/>
+  <rect x="443.1" y="329.4" width="13.3" height="5.6" fill="#46337f"/>
+  <rect x="457.3" y="329.4" width="13.3" height="5.6" fill="#46337f"/>
+  <rect x="471.4" y="329.4" width="13.3" height="5.6" fill="#46337f"/>
+  <rect x="485.5" y="329.4" width="13.3" height="5.6" fill="#46337f"/>
+  <rect x="499.6" y="329.4" width="13.3" height="5.6" fill="#46337f"/>
+  <rect x="513.7" y="329.4" width="13.3" height="5.6" fill="#46337f"/>
+  <rect x="527.8" y="330.9" width="9.6" height="4.1" fill="#46337f"/>
+  <rect x="538.2" y="332.6" width="5.1" height="2.4" fill="#46337f"/>
+  <rect x="544.2" y="332.6" width="5.1" height="2.4" fill="#46337f"/>
+  <rect x="550.1" y="332.6" width="5.1" height="2.4" fill="#46337f"/>
+  <rect x="556.1" y="332.6" width="5.1" height="2.4" fill="#46337f"/>
+  <rect x="562" y="332.6" width="5.1" height="2.4" fill="#46337f"/>
+  <rect x="568" y="332.6" width="5.1" height="2.4" fill="#46337f"/>
+  <rect x="573.9" y="332.6" width="5.1" height="2.4" fill="#46337f"/>
+  <rect x="579.8" y="332.6" width="5.1" height="2.4" fill="#46337f"/>
+  <rect x="585.8" y="332.6" width="5.1" height="2.4" fill="#46337f"/>
+  <rect x="591.7" y="332.6" width="5.1" height="2.4" fill="#46337f"/>
+  <rect x="597.7" y="332.6" width="5.1" height="2.4" fill="#46337f"/>
+  <rect x="603.6" y="332.6" width="5.1" height="2.4" fill="#46337f"/>
+  <rect x="609.6" y="332.6" width="5.1" height="2.4" fill="#46337f"/>
+  <rect x="615.5" y="332.6" width="5.1" height="2.4" fill="#46337f"/>
+  <rect x="621.5" y="332.6" width="5.1" height="2.4" fill="#46337f"/>
+  <rect x="627.4" y="332.6" width="5.1" height="2.4" fill="#46337f"/>
+  <rect x="633.4" y="332.6" width="5.1" height="2.4" fill="#46337f"/>
+  <rect x="639.3" y="332.6" width="5.1" height="2.4" fill="#46337f"/>
+  <rect x="645.2" y="332.6" width="5.1" height="2.4" fill="#46337f"/>
+  <path d="M538.2 245V335" fill="none" stroke="#1c1a17" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <text x="532.2" y="255" fill="#1c1a17" font-size="12" text-anchor="end">newcomer's first token, after 0.84 s</text>
+  <path d="M156.8 245V335" fill="none" stroke="#8a8478" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <text x="150.8" y="255" fill="#6b665c" font-size="12" text-anchor="end">it arrives</text>
+  <text x="706" y="22" fill="#6b665c" font-size="12" text-anchor="end">height: milliseconds between two tokens of one existing stream</text>
+</svg>

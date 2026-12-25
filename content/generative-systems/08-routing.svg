@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="315" viewBox="0 0 720 315" font-family="ui-monospace, Menlo, monospace" font-size="13" text-anchor="middle">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#46337f" stroke-width="1.6"/></marker></defs>
+  <rect width="720" height="315" fill="#f7f4ec"/>
+  <path d="M62 70V260H342" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <path d="M62 260v5" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="62" y="279" fill="#6b665c" font-size="12">0%</text>
+  <path d="M132 260v5" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="132" y="279" fill="#6b665c" font-size="12">25%</text>
+  <path d="M202 260v5" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="202" y="279" fill="#6b665c" font-size="12">50%</text>
+  <path d="M272 260v5" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="272" y="279" fill="#6b665c" font-size="12">75%</text>
+  <path d="M342 260v5" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="342" y="279" fill="#6b665c" font-size="12">100%</text>
+  <path d="M62 260h280" fill="none" stroke="#d9d4c6" stroke-width="0.8"/>
+  <text x="54" y="264" fill="#6b665c" font-size="12" text-anchor="end">0.0</text>
+  <path d="M62 212.5h280" fill="none" stroke="#d9d4c6" stroke-width="0.8"/>
+  <text x="54" y="216.5" fill="#6b665c" font-size="12" text-anchor="end">2.0</text>
+  <path d="M62 165h280" fill="none" stroke="#d9d4c6" stroke-width="0.8"/>
+  <text x="54" y="169" fill="#6b665c" font-size="12" text-anchor="end">4.0</text>
+  <path d="M62 117.5h280" fill="none" stroke="#d9d4c6" stroke-width="0.8"/>
+  <text x="54" y="121.5" fill="#6b665c" font-size="12" text-anchor="end">6.0</text>
+  <path d="M62 70h280" fill="none" stroke="#d9d4c6" stroke-width="0.8"/>
+  <text x="54" y="74" fill="#6b665c" font-size="12" text-anchor="end">8.0</text>
+  <text x="202" y="298" fill="#6b665c" font-size="12">share sent to the small model</text>
+  <text x="22" y="58" fill="#6b665c" font-size="12" text-anchor="start">pence per task</text>
+  <path d="M62 196L62 196L62 196L62 196L62.1 196L62.1 196L62.2 196L62.4 196L62.6 196L62.9 196L63.3 196.1L63.8 196.1L64.7 196.1L66 196.1L67.4 196.1L69.4 196.1L71.8 196.3L75.1 196.4L78.7 196.6L83.2 196.7L88.1 196.8L93.9 197.1L100.3 197.3L107.5 197.1L115.5 197.1L123.8 197L132.4 196.8L142.1 196.5L151.5 195.7L161.7 194.7L171.6 193.2L181.4 191.9L191 190.5L200.7 188.1L210.2 186L219.5 183.7L228.2 181L236.9 177.9L244.9 174.5L252.5 171.4L259.9 168.4L267.3 164.4L273.7 160.1L279.9 156.5L285.7 152.3L291 148.1L296.4 143.9L301.1 138.6L305.8 134.4L309.9 130.1L313.5 126.4L316.8 122.5L319.9 118.3L322.8 114.1L325.3 110.9L327.6 107.3L329.4 104.4L331.5 101.2L333.2 98.3L334.6 95.9L335.8 93.1L337.1 91.1L338 88.7L338.8 87.4L339.5 85.7L340.1 84.1L340.6 83.3L340.9 82.6L341.2 82.2L341.4 81.7L341.6 81.2L341.8 80.8L341.8 80.6L341.8 80.5L341.9 80.5L341.9 80.3L341.9 80.3L341.9 80.3L342 80.2L342 80.2L342 80.2L342 80.2L342 80.2L342 80.2L342 80.2L342 80.2L342 80.2L342 80.2L342 80.2L342 80.2L342 80.2L342 80.2L342 80.2L342 80.2L342 80.2L342 80.2L342 80.2L342 80.2L342 80.2L342 80.2" fill="none" stroke="#46337f" stroke-width="2"/>
+  <circle cx="100.3" cy="197.3" r="3.5" fill="#46337f"/>
+  <path d="M287.4 195l10 10m0 -10l-10 10" fill="none" stroke="#1c1a17" stroke-width="2"/>
+  <text x="22" y="30" fill="#1c1a17" font-size="13" text-anchor="start" font-weight="bold">a failure costs 80p</text>
+  <text x="100.3" y="215.3" fill="#46337f" font-size="12">best line</text>
+  <text x="292.4" y="222" fill="#1c1a17" font-size="12">try small, check</text>
+  <path d="M417 70V260H697" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <path d="M417 260v5" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="417" y="279" fill="#6b665c" font-size="12">0%</text>
+  <path d="M487 260v5" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="487" y="279" fill="#6b665c" font-size="12">25%</text>
+  <path d="M557 260v5" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="557" y="279" fill="#6b665c" font-size="12">50%</text>
+  <path d="M627 260v5" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="627" y="279" fill="#6b665c" font-size="12">75%</text>
+  <path d="M697 260v5" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="697" y="279" fill="#6b665c" font-size="12">100%</text>
+  <path d="M417 260h280" fill="none" stroke="#d9d4c6" stroke-width="0.8"/>
+  <text x="409" y="264" fill="#6b665c" font-size="12" text-anchor="end">0.0</text>
+  <path d="M417 212.5h280" fill="none" stroke="#d9d4c6" stroke-width="0.8"/>
+  <text x="409" y="216.5" fill="#6b665c" font-size="12" text-anchor="end">0.3</text>
+  <path d="M417 165h280" fill="none" stroke="#d9d4c6" stroke-width="0.8"/>
+  <text x="409" y="169" fill="#6b665c" font-size="12" text-anchor="end">0.6</text>
+  <path d="M417 117.5h280" fill="none" stroke="#d9d4c6" stroke-width="0.8"/>
+  <text x="409" y="121.5" fill="#6b665c" font-size="12" text-anchor="end">0.9</text>
+  <path d="M417 70h280" fill="none" stroke="#d9d4c6" stroke-width="0.8"/>
+  <text x="409" y="74" fill="#6b665c" font-size="12" text-anchor="end">1.2</text>
+  <text x="557" y="298" fill="#6b665c" font-size="12">share sent to the small model</text>
+  <text x="377" y="58" fill="#6b665c" font-size="12" text-anchor="start">pence per task</text>
+  <path d="M417 78.9L417 78.9L417 78.9L417 79L417.1 79L417.1 79L417.2 79.1L417.4 79.1L417.6 79.2L417.9 79.4L418.3 79.6L418.8 79.9L419.7 80.4L421 81L422.4 81.7L424.4 82.6L426.8 83.9L430.1 85.6L433.7 87.5L438.2 89.7L443.1 92.3L448.9 95.2L455.3 98.5L462.5 102L470.5 105.9L478.8 110L487.4 114.2L497.1 118.9L506.5 123.2L516.7 127.9L526.6 132.2L536.4 136.5L546 140.7L555.7 144.5L565.2 148.3L574.5 152L583.2 155.2L591.9 158.2L599.9 160.8L607.5 163.3L614.9 165.7L622.3 167.7L628.7 169.1L634.9 170.6L640.7 171.7L646 172.7L651.4 173.6L656.1 173.7L660.8 174.3L664.9 174.5L668.5 174.8L671.8 174.8L674.9 174.5L677.8 174.2L680.3 174.2L682.6 173.8L684.4 173.5L686.5 173.2L688.2 172.8L689.6 172.5L690.8 171.9L692.1 171.7L693 171.2L693.8 171.1L694.5 170.7L695.1 170.3L695.6 170.3L696 170.1L696.2 170.1L696.4 170L696.6 169.9L696.8 169.8L696.8 169.7L696.8 169.7L696.9 169.7L696.9 169.7L696.9 169.7L696.9 169.7L697 169.6L697 169.6L697 169.6L697 169.6L697 169.6L697 169.6L697 169.6L697 169.6L697 169.6L697 169.6L697 169.6L697 169.6L697 169.6L697 169.6L697 169.6L697 169.6L697 169.6L697 169.6L697 169.6L697 169.6L697 169.6L697 169.6" fill="none" stroke="#46337f" stroke-width="2"/>
+  <circle cx="671.8" cy="174.8" r="3.5" fill="#46337f"/>
+  <path d="M642.4 187.2l10 10m0 -10l-10 10" fill="none" stroke="#1c1a17" stroke-width="2"/>
+  <text x="377" y="30" fill="#1c1a17" font-size="13" text-anchor="start" font-weight="bold">a failure costs 5p</text>
+  <text x="671.8" y="164.8" fill="#46337f" font-size="12">best line</text>
+  <text x="647.4" y="214.2" fill="#1c1a17" font-size="12">try small, check</text>
+</svg>

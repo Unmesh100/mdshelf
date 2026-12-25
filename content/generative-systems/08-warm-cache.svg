@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="320" viewBox="0 0 720 320" font-family="ui-monospace, Menlo, monospace" font-size="13" text-anchor="middle">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#46337f" stroke-width="1.6"/></marker></defs>
+  <rect width="720" height="320" fill="#f7f4ec"/>
+  <path d="M70 65V265H660" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <path d="M70 265v5" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="70" y="284" fill="#6b665c" font-size="12">0.3</text>
+  <path d="M192.3 265v5" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="192.3" y="284" fill="#6b665c" font-size="12">1</text>
+  <path d="M303.9 265v5" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="303.9" y="284" fill="#6b665c" font-size="12">3</text>
+  <path d="M426.1 265v5" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="426.1" y="284" fill="#6b665c" font-size="12">10</text>
+  <path d="M537.7 265v5" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="537.7" y="284" fill="#6b665c" font-size="12">30</text>
+  <path d="M660 265v5" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="660" y="284" fill="#6b665c" font-size="12">100</text>
+  <path d="M70 265h590" fill="none" stroke="#d9d4c6" stroke-width="0.8"/>
+  <text x="62" y="269" fill="#6b665c" font-size="12" text-anchor="end">0</text>
+  <path d="M70 215h590" fill="none" stroke="#d9d4c6" stroke-width="0.8"/>
+  <text x="62" y="219" fill="#6b665c" font-size="12" text-anchor="end">0.5</text>
+  <path d="M70 165h590" fill="none" stroke="#d9d4c6" stroke-width="0.8"/>
+  <text x="62" y="169" fill="#6b665c" font-size="12" text-anchor="end">1</text>
+  <path d="M70 115h590" fill="none" stroke="#d9d4c6" stroke-width="0.8"/>
+  <text x="62" y="119" fill="#6b665c" font-size="12" text-anchor="end">1.5</text>
+  <path d="M70 65h590" fill="none" stroke="#d9d4c6" stroke-width="0.8"/>
+  <text x="62" y="69" fill="#6b665c" font-size="12" text-anchor="end">2</text>
+  <text x="365" y="303" fill="#6b665c" font-size="12">requests an hour that share the prefix</text>
+  <text x="30" y="53" fill="#6b665c" font-size="12" text-anchor="start">price of a prefix token (an ordinary input token = 1)</text>
+  <path d="M70 142.8L74.9 143L79.8 143.1L84.8 143.3L89.7 143.4L94.6 143.6L99.5 143.8L104.4 144L109.3 144.2L114.2 144.4L119.2 144.6L124.1 144.8L129 145L133.9 145.3L138.8 145.5L143.8 145.8L148.7 146.1L153.6 146.4L158.5 146.7L163.4 147L168.3 147.3L173.2 147.7L178.2 148L183.1 148.4L188 148.8L192.9 149.3L197.8 149.7L202.8 150.1L207.7 150.6L212.6 151.1L217.5 151.7L222.4 152.2L227.3 152.8L232.3 153.4L237.2 154L242.1 154.6L247 155.3L251.9 156L256.8 156.7L261.8 157.5L266.7 158.3L271.6 159.1L276.5 160L281.4 160.9L286.3 161.8L291.2 162.8L296.2 163.8L301.1 164.8L306 165.9L310.9 167L315.8 168.2L320.8 169.4L325.7 170.6L330.6 171.9L335.5 173.3L340.4 174.6L345.3 176L350.2 177.5L355.2 179L360.1 180.6L365 182.1L369.9 183.8L374.8 185.4L379.8 187.2L384.7 188.9L389.6 190.7L394.5 192.5L399.4 194.4L404.3 196.3L409.2 198.2L414.2 200.2L419.1 202.1L424 204.1L428.9 206.2L433.8 208.2L438.8 210.2L443.7 212.3L448.6 214.3L453.5 216.4L458.4 218.4L463.3 220.4L468.2 222.4L473.2 224.4L478.1 226.3L483 228.3L487.9 230.1L492.8 231.9L497.8 233.7L502.7 235.4L507.6 237.1L512.5 238.6L517.4 240.2L522.3 241.6L527.2 242.9L532.2 244.2L537.1 245.4L542 246.5L546.9 247.6L551.8 248.5L556.8 249.4L561.7 250.1L566.6 250.8L571.5 251.5L576.4 252L581.3 252.5L586.2 253L591.2 253.3L596.1 253.6L601 253.9L605.9 254.1L610.8 254.3L615.8 254.5L620.7 254.6L625.6 254.7L630.5 254.8L635.4 254.8L640.3 254.9L645.2 254.9L650.2 254.9L655.1 255L660 255" fill="none" stroke="#46337f" stroke-width="2"/>
+  <path d="M70 114.2L74.9 116.3L79.8 118.5L84.8 120.7L89.7 123L94.6 125.3L99.5 127.8L104.4 130.3L109.3 132.9L114.2 135.5L119.2 138.2L124.1 141L129 143.9L133.9 146.8L138.8 149.8L143.8 152.8L148.7 155.9L153.6 159L158.5 162.2L163.4 165.5L168.3 168.8L173.2 172.1L178.2 175.4L183.1 178.8L188 182.2L192.9 185.5L197.8 188.9L202.8 192.3L207.7 195.6L212.6 199L217.5 202.3L222.4 205.5L227.3 208.7L232.3 211.8L237.2 214.9L242.1 217.9L247 220.8L251.9 223.6L256.8 226.2L261.8 228.8L266.7 231.3L271.6 233.6L276.5 235.8L281.4 237.9L286.3 239.8L291.2 241.6L296.2 243.2L301.1 244.7L306 246.1L310.9 247.4L315.8 248.5L320.8 249.5L325.7 250.4L330.6 251.2L335.5 251.8L340.4 252.4L345.3 252.9L350.2 253.3L355.2 253.7L360.1 254L365 254.2L369.9 254.4L374.8 254.5L379.8 254.7L384.7 254.8L389.6 254.8L394.5 254.9L399.4 254.9L404.3 254.9L409.2 255L414.2 255L419.1 255L424 255L428.9 255L433.8 255L438.8 255L443.7 255L448.6 255L453.5 255L458.4 255L463.3 255L468.2 255L473.2 255L478.1 255L483 255L487.9 255L492.8 255L497.8 255L502.7 255L507.6 255L512.5 255L517.4 255L522.3 255L527.2 255L532.2 255L537.1 255L542 255L546.9 255L551.8 255L556.8 255L561.7 255L566.6 255L571.5 255L576.4 255L581.3 255L586.2 255L591.2 255L596.1 255L601 255L605.9 255L610.8 255L615.8 255L620.7 255L625.6 255L630.5 255L635.4 255L640.3 255L645.2 255L650.2 255L655.1 255L660 255" fill="none" stroke="#1c1a17" stroke-width="2" stroke-dasharray="4 3"/>
+  <path d="M70 165h590" fill="none" stroke="#1c1a17" stroke-width="1.4"/>
+  <text x="660" y="158" fill="#1c1a17" font-size="12" text-anchor="end">no cache</text>
+  <circle cx="301.9" cy="165" r="3.5" fill="#46337f"/>
+  <text x="309.9" y="157" fill="#46337f" font-size="12" text-anchor="start">2.9 an hour</text>
+  <circle cx="162.7" cy="165" r="3.5" fill="#1c1a17"/>
+  <text x="154.7" y="183" fill="#1c1a17" font-size="12" text-anchor="end">0.7 an hour</text>
+  <text x="415.4" y="197" fill="#46337f" font-size="12" text-anchor="start">kept 5 minutes, writing costs 1.25</text>
+  <text x="76.6" y="80" fill="#1c1a17" font-size="12" text-anchor="start">kept an hour, writing costs 2</text>
+</svg>

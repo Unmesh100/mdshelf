@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="245" viewBox="0 0 720 245" font-family="ui-monospace, Menlo, monospace" font-size="13" text-anchor="middle">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#46337f" stroke-width="1.6"/></marker></defs>
+  <rect width="720" height="245" fill="#f7f4ec"/>
+  <text x="40" y="28" fill="#1c1a17" font-size="13" text-anchor="start">one token more, for a month of 1.2 million conversations</text>
+  <text x="120" y="67" fill="#1c1a17" font-size="13" text-anchor="end">fixed part</text>
+  <rect x="132" y="48" width="8.6" height="28" fill="#e4dff0" stroke="#46337f" stroke-width="1.4"/>
+  <text x="148.6" y="60" fill="#1c1a17" font-size="13" text-anchor="start">£0.96</text>
+  <text x="148.6" y="75" fill="#6b665c" font-size="12" text-anchor="start">instructions, policies, timetable</text>
+  <text x="120" y="113" fill="#1c1a17" font-size="13" text-anchor="end">booking</text>
+  <rect x="132" y="94" width="28.1" height="28" fill="#e4dff0" stroke="#46337f" stroke-width="1.4"/>
+  <text x="168.1" y="106" fill="#1c1a17" font-size="13" text-anchor="start">£3.12</text>
+  <text x="168.1" y="121" fill="#6b665c" font-size="12" text-anchor="start">sent afresh once in a conversation</text>
+  <text x="120" y="159" fill="#1c1a17" font-size="13" text-anchor="end">question</text>
+  <rect x="132" y="140" width="99.4" height="28" fill="#e4dff0" stroke="#46337f" stroke-width="1.4"/>
+  <text x="239.4" y="152" fill="#1c1a17" font-size="13" text-anchor="start">£11.04</text>
+  <text x="239.4" y="167" fill="#6b665c" font-size="12" text-anchor="start">sent afresh at every turn</text>
+  <text x="120" y="205" fill="#1c1a17" font-size="13" text-anchor="end">answer</text>
+  <rect x="132" y="186" width="416.9" height="28" fill="#46337f" stroke="#46337f" stroke-width="1.4"/>
+  <text x="556.9" y="205" fill="#1c1a17" font-size="13" text-anchor="start">£46.32</text>
+  <text x="144" y="205" fill="#f7f4ec" font-size="12" text-anchor="start">written, then read again next turn</text>
+</svg>

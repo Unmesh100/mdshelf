@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="425" viewBox="0 0 720 425" font-family="ui-monospace, Menlo, monospace" font-size="13" text-anchor="middle">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#46337f" stroke-width="1.6"/></marker></defs>
+  <rect width="720" height="425" fill="#f7f4ec"/>
+  <text x="20" y="32" fill="#1c1a17" font-size="13" text-anchor="start" font-weight="bold">one after another</text>
+  <text x="122" y="60" fill="#6b665c" font-size="12" text-anchor="end">intent</text>
+  <rect x="130" y="46" width="57.5" height="18" fill="#46337f" stroke="#46337f" stroke-width="1.4"/>
+  <text x="122" y="84" fill="#6b665c" font-size="12" text-anchor="end">booking</text>
+  <rect x="187.5" y="70" width="69" height="18" fill="#46337f" stroke="#46337f" stroke-width="1.4"/>
+  <text x="122" y="108" fill="#6b665c" font-size="12" text-anchor="end">sailings</text>
+  <rect x="256.5" y="94" width="92" height="18" fill="#46337f" stroke="#46337f" stroke-width="1.4"/>
+  <text x="122" y="132" fill="#6b665c" font-size="12" text-anchor="end">rules</text>
+  <rect x="348.5" y="118" width="46" height="18" fill="#46337f" stroke="#46337f" stroke-width="1.4"/>
+  <text x="122" y="156" fill="#6b665c" font-size="12" text-anchor="end">first words</text>
+  <rect x="394.5" y="142" width="80.5" height="18" fill="#46337f" stroke="#46337f" stroke-width="1.4"/>
+  <text x="122" y="180" fill="#6b665c" font-size="12" text-anchor="end">rest of answer</text>
+  <rect x="475" y="166" width="218.5" height="18" fill="#46337f" stroke="#46337f" stroke-width="1.4"/>
+  <text x="685.5" y="180" fill="#f7f4ec" font-size="12" text-anchor="end">done at 4.25 s</text>
+  <path d="M475 42v146" fill="none" stroke="#1c1a17" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <text x="481" y="58" fill="#1c1a17" font-size="12" text-anchor="start">first words, 1.50 s</text>
+  <text x="20" y="227" fill="#1c1a17" font-size="13" text-anchor="start" font-weight="bold">as soon as possible</text>
+  <text x="122" y="255" fill="#6b665c" font-size="12" text-anchor="end">intent</text>
+  <rect x="130" y="241" width="57.5" height="18" fill="#e4dff0" stroke="#46337f" stroke-width="1.4"/>
+  <text x="122" y="279" fill="#6b665c" font-size="12" text-anchor="end">booking</text>
+  <rect x="130" y="265" width="69" height="18" fill="#46337f" stroke="#46337f" stroke-width="1.4"/>
+  <text x="122" y="303" fill="#6b665c" font-size="12" text-anchor="end">sailings</text>
+  <rect x="199" y="289" width="92" height="18" fill="#46337f" stroke="#46337f" stroke-width="1.4"/>
+  <text x="122" y="327" fill="#6b665c" font-size="12" text-anchor="end">rules</text>
+  <rect x="199" y="313" width="46" height="18" fill="#e4dff0" stroke="#46337f" stroke-width="1.4"/>
+  <text x="122" y="351" fill="#6b665c" font-size="12" text-anchor="end">first words</text>
+  <rect x="291" y="337" width="80.5" height="18" fill="#46337f" stroke="#46337f" stroke-width="1.4"/>
+  <text x="122" y="375" fill="#6b665c" font-size="12" text-anchor="end">rest of answer</text>
+  <rect x="371.5" y="361" width="322" height="18" fill="#46337f" stroke="#46337f" stroke-width="1.4"/>
+  <text x="685.5" y="375" fill="#f7f4ec" font-size="12" text-anchor="end">done at 3.80 s</text>
+  <path d="M371.5 237v146" fill="none" stroke="#1c1a17" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <text x="377.5" y="253" fill="#1c1a17" font-size="12" text-anchor="start">first words, 1.05 s</text>
+  <path d="M130 391h564" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <path d="M130 391v5" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="130" y="410" fill="#6b665c" font-size="12">0 s</text>
+  <path d="M245 391v5" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="245" y="410" fill="#6b665c" font-size="12">0.5 s</text>
+  <path d="M360 391v5" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="360" y="410" fill="#6b665c" font-size="12">1 s</text>
+  <path d="M475 391v5" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="475" y="410" fill="#6b665c" font-size="12">1.5 s</text>
+  <path d="M590 391v5" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="590" y="410" fill="#6b665c" font-size="12">2 s</text>
+</svg>

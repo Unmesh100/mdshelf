@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="445" viewBox="0 0 720 445" font-family="ui-monospace, Menlo, monospace" font-size="13" text-anchor="middle">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#46337f" stroke-width="1.6"/></marker></defs>
+  <rect width="720" height="445" fill="#f7f4ec"/>
+  <path d="M66 60V200H656" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <path d="M66 200v5" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="66" y="219" fill="#6b665c" font-size="12">0</text>
+  <path d="M164.3 200v5" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="164.3" y="219" fill="#6b665c" font-size="12">10</text>
+  <path d="M262.7 200v5" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="262.7" y="219" fill="#6b665c" font-size="12">20</text>
+  <path d="M361 200v5" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="361" y="219" fill="#6b665c" font-size="12">30</text>
+  <path d="M459.3 200v5" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="459.3" y="219" fill="#6b665c" font-size="12">40</text>
+  <path d="M557.7 200v5" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="557.7" y="219" fill="#6b665c" font-size="12">50</text>
+  <path d="M656 200v5" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="656" y="219" fill="#6b665c" font-size="12">60</text>
+  <path d="M66 200h590" fill="none" stroke="#d9d4c6" stroke-width="0.8"/>
+  <text x="58" y="204" fill="#6b665c" font-size="12" text-anchor="end">0</text>
+  <path d="M66 153.3h590" fill="none" stroke="#d9d4c6" stroke-width="0.8"/>
+  <text x="58" y="157.3" fill="#6b665c" font-size="12" text-anchor="end">1</text>
+  <path d="M66 106.7h590" fill="none" stroke="#d9d4c6" stroke-width="0.8"/>
+  <text x="58" y="110.7" fill="#6b665c" font-size="12" text-anchor="end">2</text>
+  <path d="M66 60h590" fill="none" stroke="#d9d4c6" stroke-width="0.8"/>
+  <text x="58" y="64" fill="#6b665c" font-size="12" text-anchor="end">3</text>
+  <text x="361" y="238" fill="#6b665c" font-size="12"></text>
+  <text x="26" y="48" fill="#6b665c" font-size="12" text-anchor="start">first token, 95th percentile, seconds</text>
+  <path d="M115.2 198.7L164.3 198.6L213.5 198.4L262.7 198.2L311.8 198L361 197.7L410.2 197.3L459.3 196.7L508.5 195.9L538 194.1L557.7 174.5L567.5 153.6L577.3 84.1" fill="none" stroke="#46337f" stroke-width="2"/>
+  <path d="M66 153.3h590" fill="none" stroke="#1c1a17" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <text x="74" y="147.3" fill="#1c1a17" font-size="12" text-anchor="start">limit</text>
+  <text x="597" y="78.7" fill="#46337f" font-size="12" text-anchor="start">off the scale</text>
+  <path d="M66 265V395H656" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <path d="M66 395v5" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="66" y="414" fill="#6b665c" font-size="12">0</text>
+  <path d="M164.3 395v5" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="164.3" y="414" fill="#6b665c" font-size="12">10</text>
+  <path d="M262.7 395v5" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="262.7" y="414" fill="#6b665c" font-size="12">20</text>
+  <path d="M361 395v5" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="361" y="414" fill="#6b665c" font-size="12">30</text>
+  <path d="M459.3 395v5" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="459.3" y="414" fill="#6b665c" font-size="12">40</text>
+  <path d="M557.7 395v5" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="557.7" y="414" fill="#6b665c" font-size="12">50</text>
+  <path d="M656 395v5" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="656" y="414" fill="#6b665c" font-size="12">60</text>
+  <path d="M66 395h590" fill="none" stroke="#d9d4c6" stroke-width="0.8"/>
+  <text x="58" y="399" fill="#6b665c" font-size="12" text-anchor="end">0</text>
+  <path d="M66 351.7h590" fill="none" stroke="#d9d4c6" stroke-width="0.8"/>
+  <text x="58" y="355.7" fill="#6b665c" font-size="12" text-anchor="end">20</text>
+  <path d="M66 308.3h590" fill="none" stroke="#d9d4c6" stroke-width="0.8"/>
+  <text x="58" y="312.3" fill="#6b665c" font-size="12" text-anchor="end">40</text>
+  <path d="M66 265h590" fill="none" stroke="#d9d4c6" stroke-width="0.8"/>
+  <text x="58" y="269" fill="#6b665c" font-size="12" text-anchor="end">60</text>
+  <text x="361" y="433" fill="#6b665c" font-size="12">requests arriving in a second</text>
+  <text x="26" y="253" fill="#6b665c" font-size="12" text-anchor="start">requests a second served within both limits</text>
+  <path d="M115.2 384.2L164.3 373.3L213.5 362.5L262.7 351.7L311.8 340.8L361 330L410.2 319.2L459.3 308.3L508.5 297.5L538 291L557.7 286.7L567.5 289.9L577.3 367.7L587.2 371L606.8 377.8L636.3 383.4L656 385.4" fill="none" stroke="#46337f" stroke-width="2"/>
+  <path d="M66 395L656 265" fill="none" stroke="#8a8478" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <path d="M361 60V200" fill="none" stroke="#8a8478" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <path d="M361 265V395" fill="none" stroke="#8a8478" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <text x="355" y="74" fill="#6b665c" font-size="12" text-anchor="end">planned load</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="292" viewBox="0 0 720 292" font-family="ui-monospace, Menlo, monospace" font-size="13" text-anchor="middle">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#46337f" stroke-width="1.6"/></marker></defs>
+  <rect width="720" height="292" fill="#f7f4ec"/>
+  <text x="30" y="26" fill="#1c1a17" font-size="13" text-anchor="start">input tokens a minute in the storm hour, in millions</text>
+  <text x="238" y="66" fill="#1c1a17" font-size="12" text-anchor="end">as designed</text>
+  <rect x="250" y="48" width="412.7" height="28" fill="#46337f" stroke="#46337f" stroke-width="1.4"/>
+  <text x="654.7" y="67" fill="#f7f4ec" font-size="13" text-anchor="end">4.69</text>
+  <text x="258" y="67" fill="#f7f4ec" font-size="12" text-anchor="start">20,000 conversations</text>
+  <text x="238" y="116" fill="#1c1a17" font-size="12" text-anchor="end">cancellations from the table</text>
+  <rect x="250" y="98" width="247.3" height="28" fill="#46337f" stroke="#46337f" stroke-width="1.4"/>
+  <text x="505.3" y="110" fill="#1c1a17" font-size="13" text-anchor="start">2.81</text>
+  <text x="505.3" y="125" fill="#6b665c" font-size="12" text-anchor="start">12,000 conversations</text>
+  <text x="238" y="166" fill="#1c1a17" font-size="12" text-anchor="end">easy half to the small model</text>
+  <rect x="250" y="148" width="124.1" height="28" fill="#e4dff0" stroke="#46337f" stroke-width="1.4"/>
+  <text x="382.1" y="160" fill="#1c1a17" font-size="13" text-anchor="start">1.41</text>
+  <text x="434.4" y="175" fill="#6b665c" font-size="12" text-anchor="start">which has a limit of its own</text>
+  <text x="238" y="234" fill="#1c1a17" font-size="12" text-anchor="end">if cached tokens do not count</text>
+  <rect x="250" y="216" width="24.6" height="28" fill="#e4dff0" stroke="#46337f" stroke-width="1.4"/>
+  <text x="282.6" y="228" fill="#1c1a17" font-size="13" text-anchor="start">0.28</text>
+  <text x="434.4" y="243" fill="#6b665c" font-size="12" text-anchor="start">830 fresh tokens a conversation</text>
+  <path d="M426 38V262" fill="none" stroke="#1c1a17" stroke-width="1.6" stroke-dasharray="4 3"/>
+  <text x="426" y="280" fill="#1c1a17" font-size="12">limit: 2</text>
+</svg>
