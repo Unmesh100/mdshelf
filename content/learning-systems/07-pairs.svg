@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="300" viewBox="0 0 740 300" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8a8478"/></marker></defs>
+<rect width="740" height="300" fill="#f7f4ec"/>
+<text x="220.0" y="28.0" fill="#1c1a17" font-size="14" text-anchor="middle">September</text>
+<text x="160.0" y="50.0" fill="#6b665c" font-size="12" text-anchor="middle">small</text>
+<text x="220.0" y="50.0" fill="#6b665c" font-size="12" text-anchor="middle">medium</text>
+<text x="280.0" y="50.0" fill="#6b665c" font-size="12" text-anchor="middle">large</text>
+<text x="120.0" y="80.0" fill="#6b665c" font-size="12" text-anchor="end">under 25</text>
+<rect x="130.0" y="58.0" width="58.0" height="32.0" fill="#7a2340" opacity="0.39"/>
+<text x="159.0" y="79.0" fill="#1c1a17" font-size="12" text-anchor="middle" font-weight="bold">7.2</text>
+<rect x="190.0" y="58.0" width="58.0" height="32.0" fill="#7a2340" opacity="0.39"/>
+<text x="219.0" y="79.0" fill="#1c1a17" font-size="12" text-anchor="middle">7.2</text>
+<rect x="250.0" y="58.0" width="58.0" height="32.0" fill="#7a2340" opacity="0.23"/>
+<text x="279.0" y="79.0" fill="#1c1a17" font-size="12" text-anchor="middle" font-weight="bold">3.6</text>
+<text x="320.0" y="79.0" fill="#6b665c" font-size="12" text-anchor="start">18</text>
+<text x="120.0" y="114.0" fill="#6b665c" font-size="12" text-anchor="end">25 to 29</text>
+<rect x="130.0" y="92.0" width="58.0" height="32.0" fill="#7a2340" opacity="0.43"/>
+<text x="159.0" y="113.0" fill="#1c1a17" font-size="12" text-anchor="middle">8.0</text>
+<rect x="190.0" y="92.0" width="58.0" height="32.0" fill="#7a2340" opacity="0.43"/>
+<text x="219.0" y="113.0" fill="#1c1a17" font-size="12" text-anchor="middle">8.0</text>
+<rect x="250.0" y="92.0" width="58.0" height="32.0" fill="#7a2340" opacity="0.24"/>
+<text x="279.0" y="113.0" fill="#1c1a17" font-size="12" text-anchor="middle">4.0</text>
+<text x="320.0" y="113.0" fill="#6b665c" font-size="12" text-anchor="start">20</text>
+<text x="120.0" y="148.0" fill="#6b665c" font-size="12" text-anchor="end">30 to 39</text>
+<rect x="130.0" y="126.0" width="58.0" height="32.0" fill="#7a2340" opacity="0.58"/>
+<text x="159.0" y="147.0" fill="#1c1a17" font-size="12" text-anchor="middle">11.2</text>
+<rect x="190.0" y="126.0" width="58.0" height="32.0" fill="#7a2340" opacity="0.58"/>
+<text x="219.0" y="147.0" fill="#1c1a17" font-size="12" text-anchor="middle">11.2</text>
+<rect x="250.0" y="126.0" width="58.0" height="32.0" fill="#7a2340" opacity="0.32"/>
+<text x="279.0" y="147.0" fill="#1c1a17" font-size="12" text-anchor="middle">5.6</text>
+<text x="320.0" y="147.0" fill="#6b665c" font-size="12" text-anchor="start">28</text>
+<text x="120.0" y="182.0" fill="#6b665c" font-size="12" text-anchor="end">40 to 54</text>
+<rect x="130.0" y="160.0" width="58.0" height="32.0" fill="#7a2340" opacity="0.50"/>
+<text x="159.0" y="181.0" fill="#1c1a17" font-size="12" text-anchor="middle">9.6</text>
+<rect x="190.0" y="160.0" width="58.0" height="32.0" fill="#7a2340" opacity="0.50"/>
+<text x="219.0" y="181.0" fill="#1c1a17" font-size="12" text-anchor="middle">9.6</text>
+<rect x="250.0" y="160.0" width="58.0" height="32.0" fill="#7a2340" opacity="0.28"/>
+<text x="279.0" y="181.0" fill="#1c1a17" font-size="12" text-anchor="middle">4.8</text>
+<text x="320.0" y="181.0" fill="#6b665c" font-size="12" text-anchor="start">24</text>
+<text x="120.0" y="216.0" fill="#6b665c" font-size="12" text-anchor="end">55 and over</text>
+<rect x="130.0" y="194.0" width="58.0" height="32.0" fill="#7a2340" opacity="0.24"/>
+<text x="159.0" y="215.0" fill="#1c1a17" font-size="12" text-anchor="middle">4.0</text>
+<rect x="190.0" y="194.0" width="58.0" height="32.0" fill="#7a2340" opacity="0.24"/>
+<text x="219.0" y="215.0" fill="#1c1a17" font-size="12" text-anchor="middle">4.0</text>
+<rect x="250.0" y="194.0" width="58.0" height="32.0" fill="#7a2340" opacity="0.15"/>
+<text x="279.0" y="215.0" fill="#1c1a17" font-size="12" text-anchor="middle">2.0</text>
+<text x="320.0" y="215.0" fill="#6b665c" font-size="12" text-anchor="start">10</text>
+<text x="120.0" y="248.0" fill="#6b665c" font-size="12" text-anchor="end">all</text>
+<text x="159.0" y="248.0" fill="#6b665c" font-size="12" text-anchor="middle">40</text>
+<text x="219.0" y="248.0" fill="#6b665c" font-size="12" text-anchor="middle">40</text>
+<text x="279.0" y="248.0" fill="#6b665c" font-size="12" text-anchor="middle">20</text>
+<text x="320.0" y="50.0" fill="#6b665c" font-size="12" text-anchor="start">all</text>
+<text x="550.0" y="28.0" fill="#1c1a17" font-size="14" text-anchor="middle">October</text>
+<text x="490.0" y="50.0" fill="#6b665c" font-size="12" text-anchor="middle">small</text>
+<text x="550.0" y="50.0" fill="#6b665c" font-size="12" text-anchor="middle">medium</text>
+<text x="610.0" y="50.0" fill="#6b665c" font-size="12" text-anchor="middle">large</text>
+<rect x="460.0" y="58.0" width="58.0" height="32.0" fill="#7a2340" opacity="0.16"/>
+<text x="489.0" y="79.0" fill="#1c1a17" font-size="12" text-anchor="middle" font-weight="bold">2.2</text>
+<rect x="520.0" y="58.0" width="58.0" height="32.0" fill="#7a2340" opacity="0.39"/>
+<text x="549.0" y="79.0" fill="#1c1a17" font-size="12" text-anchor="middle">7.2</text>
+<rect x="580.0" y="58.0" width="58.0" height="32.0" fill="#7a2340" opacity="0.46"/>
+<text x="609.0" y="79.0" fill="#1c1a17" font-size="12" text-anchor="middle" font-weight="bold">8.6</text>
+<text x="650.0" y="79.0" fill="#6b665c" font-size="12" text-anchor="start">18</text>
+<rect x="460.0" y="92.0" width="58.0" height="32.0" fill="#7a2340" opacity="0.48"/>
+<text x="489.0" y="113.0" fill="#1c1a17" font-size="12" text-anchor="middle">9.2</text>
+<rect x="520.0" y="92.0" width="58.0" height="32.0" fill="#7a2340" opacity="0.43"/>
+<text x="549.0" y="113.0" fill="#1c1a17" font-size="12" text-anchor="middle">8.0</text>
+<rect x="580.0" y="92.0" width="58.0" height="32.0" fill="#7a2340" opacity="0.19"/>
+<text x="609.0" y="113.0" fill="#1c1a17" font-size="12" text-anchor="middle">2.8</text>
+<text x="650.0" y="113.0" fill="#6b665c" font-size="12" text-anchor="start">20</text>
+<rect x="460.0" y="126.0" width="58.0" height="32.0" fill="#7a2340" opacity="0.65"/>
+<text x="489.0" y="147.0" fill="#1c1a17" font-size="12" text-anchor="middle">12.9</text>
+<rect x="520.0" y="126.0" width="58.0" height="32.0" fill="#7a2340" opacity="0.58"/>
+<text x="549.0" y="147.0" fill="#1c1a17" font-size="12" text-anchor="middle">11.2</text>
+<rect x="580.0" y="126.0" width="58.0" height="32.0" fill="#7a2340" opacity="0.24"/>
+<text x="609.0" y="147.0" fill="#1c1a17" font-size="12" text-anchor="middle">3.9</text>
+<text x="650.0" y="147.0" fill="#6b665c" font-size="12" text-anchor="start">28</text>
+<rect x="460.0" y="160.0" width="58.0" height="32.0" fill="#7a2340" opacity="0.57"/>
+<text x="489.0" y="181.0" fill="#1c1a17" font-size="12" text-anchor="middle">11.1</text>
+<rect x="520.0" y="160.0" width="58.0" height="32.0" fill="#7a2340" opacity="0.50"/>
+<text x="549.0" y="181.0" fill="#1c1a17" font-size="12" text-anchor="middle">9.6</text>
+<rect x="580.0" y="160.0" width="58.0" height="32.0" fill="#7a2340" opacity="0.21"/>
+<text x="609.0" y="181.0" fill="#1c1a17" font-size="12" text-anchor="middle">3.3</text>
+<text x="650.0" y="181.0" fill="#6b665c" font-size="12" text-anchor="start">24</text>
+<rect x="460.0" y="194.0" width="58.0" height="32.0" fill="#7a2340" opacity="0.27"/>
+<text x="489.0" y="215.0" fill="#1c1a17" font-size="12" text-anchor="middle">4.6</text>
+<rect x="520.0" y="194.0" width="58.0" height="32.0" fill="#7a2340" opacity="0.24"/>
+<text x="549.0" y="215.0" fill="#1c1a17" font-size="12" text-anchor="middle">4.0</text>
+<rect x="580.0" y="194.0" width="58.0" height="32.0" fill="#7a2340" opacity="0.12"/>
+<text x="609.0" y="215.0" fill="#1c1a17" font-size="12" text-anchor="middle">1.4</text>
+<text x="650.0" y="215.0" fill="#6b665c" font-size="12" text-anchor="start">10</text>
+<text x="489.0" y="248.0" fill="#6b665c" font-size="12" text-anchor="middle">40</text>
+<text x="549.0" y="248.0" fill="#6b665c" font-size="12" text-anchor="middle">40</text>
+<text x="609.0" y="248.0" fill="#6b665c" font-size="12" text-anchor="middle">20</text>
+<text x="650.0" y="50.0" fill="#6b665c" font-size="12" text-anchor="start">all</text>
+<text x="370.0" y="284.0" fill="#6b665c" font-size="12" text-anchor="middle">per cent of bookings</text>
+</svg>

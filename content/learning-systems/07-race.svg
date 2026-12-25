@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="260" viewBox="0 0 740 260" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8a8478"/></marker></defs>
+<rect width="740" height="260" fill="#f7f4ec"/>
+<text x="20.0" y="64.0" fill="#1c1a17" font-size="13" text-anchor="start">learns weekly,</text>
+<text x="20.0" y="82.0" fill="#1c1a17" font-size="13" text-anchor="start">refuses at once</text>
+<rect x="190.0" y="50.0" width="151.7" height="36.0" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.2"/>
+<rect x="341.7" y="50.0" width="21.7" height="36.0" fill="#7a2340"/>
+<text x="265.8" y="73.0" fill="#6b665c" font-size="12" text-anchor="middle">not recognised</text>
+<rect x="363.3" y="50.0" width="151.7" height="36.0" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.2"/>
+<rect x="515.0" y="50.0" width="21.7" height="36.0" fill="#7a2340"/>
+<rect x="536.7" y="50.0" width="151.7" height="36.0" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.2"/>
+<rect x="688.3" y="50.0" width="21.7" height="36.0" fill="#7a2340"/>
+<text x="20.0" y="150.0" fill="#1c1a17" font-size="13" text-anchor="start">learns nightly,</text>
+<text x="20.0" y="168.0" fill="#1c1a17" font-size="13" text-anchor="start">cancels later</text>
+<rect x="190.0" y="136.0" width="21.7" height="36.0" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.2"/>
+<rect x="211.7" y="136.0" width="151.7" height="36.0" fill="#7a2340"/>
+<text x="287.5" y="159.0" fill="#f7f4ec" font-size="12" text-anchor="middle">caught</text>
+<rect x="363.3" y="136.0" width="21.7" height="36.0" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.2"/>
+<rect x="385.0" y="136.0" width="151.7" height="36.0" fill="#7a2340"/>
+<rect x="536.7" y="136.0" width="21.7" height="36.0" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.2"/>
+<rect x="558.3" y="136.0" width="151.7" height="36.0" fill="#7a2340"/>
+<path d="M190.0 196.0 L190.0 201.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="190.0" y="218.0" fill="#6b665c" font-size="12" text-anchor="middle">0</text>
+<path d="M276.7 196.0 L276.7 201.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="276.7" y="218.0" fill="#6b665c" font-size="12" text-anchor="middle">8</text>
+<path d="M363.3 196.0 L363.3 201.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="363.3" y="218.0" fill="#6b665c" font-size="12" text-anchor="middle">16</text>
+<path d="M450.0 196.0 L450.0 201.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="450.0" y="218.0" fill="#6b665c" font-size="12" text-anchor="middle">24</text>
+<path d="M536.7 196.0 L536.7 201.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="536.7" y="218.0" fill="#6b665c" font-size="12" text-anchor="middle">32</text>
+<path d="M623.3 196.0 L623.3 201.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="623.3" y="218.0" fill="#6b665c" font-size="12" text-anchor="middle">40</text>
+<path d="M710.0 196.0 L710.0 201.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="710.0" y="218.0" fill="#6b665c" font-size="12" text-anchor="middle">48</text>
+<path d="M190.0 196.0 L710.0 196.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="450.0" y="242.0" fill="#6b665c" font-size="12" text-anchor="middle">nights of the season, one group of resellers</text>
+</svg>

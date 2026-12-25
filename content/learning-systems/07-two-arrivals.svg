@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="270" viewBox="0 0 740 270" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8a8478"/></marker></defs>
+<rect width="740" height="270" fill="#f7f4ec"/>
+<path d="M230.0 40.0 L230.0 210.0" fill="none" stroke="#d9d3c5" stroke-width="1.1"/>
+<text x="230.0" y="228.0" fill="#6b665c" font-size="12" text-anchor="middle">0.8</text>
+<path d="M324.0 40.0 L324.0 210.0" fill="none" stroke="#1c1a17" stroke-width="1.1"/>
+<text x="324.0" y="228.0" fill="#6b665c" font-size="12" text-anchor="middle">1.0</text>
+<path d="M418.0 40.0 L418.0 210.0" fill="none" stroke="#d9d3c5" stroke-width="1.1"/>
+<text x="418.0" y="228.0" fill="#6b665c" font-size="12" text-anchor="middle">1.2</text>
+<path d="M512.0 40.0 L512.0 210.0" fill="none" stroke="#d9d3c5" stroke-width="1.1"/>
+<text x="512.0" y="228.0" fill="#6b665c" font-size="12" text-anchor="middle">1.4</text>
+<path d="M606.0 40.0 L606.0 210.0" fill="none" stroke="#d9d3c5" stroke-width="1.1"/>
+<text x="606.0" y="228.0" fill="#6b665c" font-size="12" text-anchor="middle">1.6</text>
+<path d="M700.0 40.0 L700.0 210.0" fill="none" stroke="#d9d3c5" stroke-width="1.1"/>
+<text x="700.0" y="228.0" fill="#6b665c" font-size="12" text-anchor="middle">1.8</text>
+<text x="465.0" y="252.0" fill="#6b665c" font-size="12" text-anchor="middle">claims for each claim the model expects</text>
+<text x="20.0" y="72.0" fill="#1c1a17" font-size="14" text-anchor="start">university</text>
+<text x="20.0" y="92.0" fill="#6b665c" font-size="12" text-anchor="start">index 0.21</text>
+<path d="M314.1 66.0 L333.6 66.0" fill="none" stroke="#7a2340" stroke-width="7"/>
+<circle cx="323.8" cy="66.0" r="5" fill="#f7f4ec" stroke="#7a2340" stroke-width="1.5"/>
+<path d="M305.2 92.0 L358.7 92.0" fill="none" stroke="#1c1a17" stroke-width="3"/>
+<circle cx="331.5" cy="92.0" r="4" fill="#1c1a17"/>
+<text x="380.4" y="70.0" fill="#7a2340" font-size="12" text-anchor="start">last year's claims, reweighted</text>
+<text x="380.4" y="96.0" fill="#1c1a17" font-size="12" text-anchor="start">what came in, six weeks later</text>
+<text x="20.0" y="152.0" fill="#1c1a17" font-size="14" text-anchor="start">driving school</text>
+<text x="20.0" y="172.0" fill="#6b665c" font-size="12" text-anchor="start">index 0.21</text>
+<path d="M432.8 146.0 L612.6 146.0" fill="none" stroke="#7a2340" stroke-width="7"/>
+<circle cx="519.6" cy="146.0" r="5" fill="#f7f4ec" stroke="#7a2340" stroke-width="1.5"/>
+<path d="M497.5 172.0 L561.1 172.0" fill="none" stroke="#1c1a17" stroke-width="3"/>
+<circle cx="528.9" cy="172.0" r="4" fill="#1c1a17"/>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="340" viewBox="0 0 740 340" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8a8478"/></marker></defs>
+<rect width="740" height="340" fill="#f7f4ec"/>
+<path d="M70.0 270.0 L520.0 270.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<path d="M70.0 270.0 L70.0 40.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<path d="M80.0 270.0 L80.0 275.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="80.0" y="290.0" fill="#6b665c" font-size="12" text-anchor="middle">1</text>
+<path d="M158.2 270.0 L158.2 275.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="158.2" y="290.0" fill="#6b665c" font-size="12" text-anchor="middle">3</text>
+<path d="M236.4 270.0 L236.4 275.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="236.4" y="290.0" fill="#6b665c" font-size="12" text-anchor="middle">5</text>
+<path d="M314.5 270.0 L314.5 275.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="314.5" y="290.0" fill="#6b665c" font-size="12" text-anchor="middle">7</text>
+<path d="M392.7 270.0 L392.7 275.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="392.7" y="290.0" fill="#6b665c" font-size="12" text-anchor="middle">9</text>
+<path d="M470.9 270.0 L470.9 275.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="470.9" y="290.0" fill="#6b665c" font-size="12" text-anchor="middle">11</text>
+<path d="M65.0 270.0 L70.0 270.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="61.0" y="274.0" fill="#6b665c" font-size="12" text-anchor="end">4</text>
+<path d="M65.0 228.2 L70.0 228.2" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="61.0" y="232.2" fill="#6b665c" font-size="12" text-anchor="end">6</text>
+<path d="M65.0 186.4 L70.0 186.4" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="61.0" y="190.4" fill="#6b665c" font-size="12" text-anchor="end">8</text>
+<path d="M65.0 144.5 L70.0 144.5" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="61.0" y="148.5" fill="#6b665c" font-size="12" text-anchor="end">10</text>
+<path d="M65.0 102.7 L70.0 102.7" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="61.0" y="106.7" fill="#6b665c" font-size="12" text-anchor="end">12</text>
+<path d="M65.0 60.9 L70.0 60.9" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="61.0" y="64.9" fill="#6b665c" font-size="12" text-anchor="end">14</text>
+<text x="295.0" y="310.0" fill="#6b665c" font-size="12" text-anchor="middle">month</text>
+<text x="30.0" y="26.0" fill="#6b665c" font-size="12" text-anchor="start">claims per 100 of the chosen tenth, if left alone</text>
+<path d="M80.0 71.1 L119.1 72.1 L158.2 73.6 L197.3 70.1 L236.4 72.9 L275.5 68.8 L314.5 71.2 L353.6 69.4 L392.7 71.3 L431.8 69.7 L470.9 70.3 L510.0 71.0" fill="none" stroke="#1c1a17" stroke-width="2"/>
+<text x="526.0" y="75.0" fill="#1c1a17" font-size="12" text-anchor="start">deposit: real</text>
+<path d="M80.0 63.8 L119.1 126.3 L158.2 134.2 L197.3 131.2 L236.4 125.3 L275.5 118.0 L314.5 125.7 L353.6 132.7 L392.7 122.7 L431.8 133.4 L470.9 128.2 L510.0 132.1" fill="none" stroke="#1c1a17" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="526.0" y="146.1" fill="#1c1a17" font-size="12" text-anchor="start">deposit: model says</text>
+<path d="M80.0 71.1 L119.1 103.7 L158.2 93.1 L197.3 103.7 L236.4 104.3 L275.5 122.5 L314.5 108.4 L353.6 127.4 L392.7 115.5 L431.8 130.4 L470.9 116.3 L510.0 125.6" fill="none" stroke="#7a2340" stroke-width="2"/>
+<text x="526.0" y="121.6" fill="#7a2340" font-size="12" text-anchor="start">strong action: real</text>
+<path d="M80.0 63.8 L119.1 228.7 L158.2 189.6 L197.3 204.9 L236.4 192.1 L275.5 193.2 L314.5 172.3 L353.6 191.3 L392.7 159.0 L431.8 182.1 L470.9 166.4 L510.0 170.8" fill="none" stroke="#7a2340" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="526.0" y="174.8" fill="#7a2340" font-size="12" text-anchor="start">strong: model says</text>
+</svg>

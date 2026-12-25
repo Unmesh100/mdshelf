@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="320" viewBox="0 0 740 320" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8a8478"/></marker></defs>
+<rect width="740" height="320" fill="#f7f4ec"/>
+<path d="M70.0 250.0 L340.0 250.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<path d="M70.0 250.0 L70.0 60.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<path d="M90.0 250.0 L90.0 255.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="90.0" y="270.0" fill="#6b665c" font-size="12" text-anchor="middle">0</text>
+<path d="M166.7 250.0 L166.7 255.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="166.7" y="270.0" fill="#6b665c" font-size="12" text-anchor="middle">1</text>
+<path d="M243.3 250.0 L243.3 255.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="243.3" y="270.0" fill="#6b665c" font-size="12" text-anchor="middle">2</text>
+<path d="M320.0 250.0 L320.0 255.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="320.0" y="270.0" fill="#6b665c" font-size="12" text-anchor="middle">3</text>
+<path d="M65.0 222.9 L70.0 222.9" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="61.0" y="226.9" fill="#6b665c" font-size="12" text-anchor="end">1.0</text>
+<path d="M65.0 168.6 L70.0 168.6" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="61.0" y="172.6" fill="#6b665c" font-size="12" text-anchor="end">1.2</text>
+<path d="M65.0 114.3 L70.0 114.3" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="61.0" y="118.3" fill="#6b665c" font-size="12" text-anchor="end">1.4</text>
+<text x="205.0" y="290.0" fill="#6b665c" font-size="12" text-anchor="middle">weeks after the week of return</text>
+<text x="205.0" y="34.0" fill="#1c1a17" font-size="15" text-anchor="middle">fewer claims</text>
+<path d="M90.0 222.9 L166.7 148.5 L243.3 114.8 L320.0 93.7" fill="none" stroke="#1c1a17" stroke-width="1.6" stroke-dasharray="5 4"/>
+<path d="M90.0 222.9 L166.7 146.0 L243.3 119.8" fill="none" stroke="#7a2340" stroke-width="2.4"/>
+<circle cx="90.0" cy="222.9" r="3.6" fill="#7a2340"/>
+<circle cx="166.7" cy="146.0" r="3.6" fill="#7a2340"/>
+<circle cx="243.3" cy="119.8" r="3.6" fill="#7a2340"/>
+<text x="220.3" y="81.7" fill="#1c1a17" font-size="12" text-anchor="start">before</text>
+<text x="193.5" y="168.6" fill="#7a2340" font-size="12" text-anchor="start">since the change</text>
+<path d="M420.0 250.0 L690.0 250.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<path d="M420.0 250.0 L420.0 60.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<path d="M440.0 250.0 L440.0 255.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="440.0" y="270.0" fill="#6b665c" font-size="12" text-anchor="middle">0</text>
+<path d="M516.7 250.0 L516.7 255.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="516.7" y="270.0" fill="#6b665c" font-size="12" text-anchor="middle">1</text>
+<path d="M593.3 250.0 L593.3 255.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="593.3" y="270.0" fill="#6b665c" font-size="12" text-anchor="middle">2</text>
+<path d="M670.0 250.0 L670.0 255.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="670.0" y="270.0" fill="#6b665c" font-size="12" text-anchor="middle">3</text>
+<path d="M415.0 222.9 L420.0 222.9" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="411.0" y="226.9" fill="#6b665c" font-size="12" text-anchor="end">1.0</text>
+<path d="M415.0 168.6 L420.0 168.6" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="411.0" y="172.6" fill="#6b665c" font-size="12" text-anchor="end">1.2</text>
+<path d="M415.0 114.3 L420.0 114.3" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="411.0" y="118.3" fill="#6b665c" font-size="12" text-anchor="end">1.4</text>
+<text x="555.0" y="290.0" fill="#6b665c" font-size="12" text-anchor="middle">weeks after the week of return</text>
+<text x="555.0" y="34.0" fill="#1c1a17" font-size="15" text-anchor="middle">later reports</text>
+<path d="M440.0 222.9 L516.7 148.5 L593.3 114.8 L670.0 93.7" fill="none" stroke="#1c1a17" stroke-width="1.6" stroke-dasharray="5 4"/>
+<path d="M440.0 222.9 L516.7 222.9 L593.3 222.9" fill="none" stroke="#7a2340" stroke-width="2.4"/>
+<circle cx="440.0" cy="222.9" r="3.6" fill="#7a2340"/>
+<circle cx="516.7" cy="222.9" r="3.6" fill="#7a2340"/>
+<circle cx="593.3" cy="222.9" r="3.6" fill="#7a2340"/>
+<text x="570.3" y="81.7" fill="#1c1a17" font-size="12" text-anchor="start">before</text>
+<text x="509.0" y="209.3" fill="#7a2340" font-size="12" text-anchor="start">since the change</text>
+<text x="70.0" y="310.0" fill="#6b665c" font-size="12" text-anchor="start">claims known so far, as a multiple of those known at the end of the week of return</text>
+</svg>

@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="350" viewBox="0 0 740 350" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8a8478"/></marker></defs>
+<rect width="740" height="350" fill="#f7f4ec"/>
+<path d="M60.0 280.0 L340.0 280.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<path d="M60.0 280.0 L60.0 60.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<path d="M70.0 280.0 L70.0 285.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="70.0" y="300.0" fill="#6b665c" font-size="12" text-anchor="middle">0.5</text>
+<path d="M116.6 280.0 L116.6 285.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="116.6" y="300.0" fill="#6b665c" font-size="12" text-anchor="middle">1</text>
+<path d="M163.1 280.0 L163.1 285.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="163.1" y="300.0" fill="#6b665c" font-size="12" text-anchor="middle">2</text>
+<path d="M190.3 280.0 L190.3 285.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="190.3" y="300.0" fill="#6b665c" font-size="12" text-anchor="middle">3</text>
+<path d="M236.9 280.0 L236.9 285.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="236.9" y="300.0" fill="#6b665c" font-size="12" text-anchor="middle">6</text>
+<path d="M283.4 280.0 L283.4 285.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="283.4" y="300.0" fill="#6b665c" font-size="12" text-anchor="middle">12</text>
+<path d="M330.0 280.0 L330.0 285.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="330.0" y="300.0" fill="#6b665c" font-size="12" text-anchor="middle">24</text>
+<path d="M55.0 280.0 L60.0 280.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="51.0" y="284.0" fill="#6b665c" font-size="12" text-anchor="end">0</text>
+<path d="M55.0 232.2 L60.0 232.2" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="51.0" y="236.2" fill="#6b665c" font-size="12" text-anchor="end">1</text>
+<path d="M55.0 184.3 L60.0 184.3" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="51.0" y="188.3" fill="#6b665c" font-size="12" text-anchor="end">2</text>
+<path d="M55.0 136.5 L60.0 136.5" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="51.0" y="140.5" fill="#6b665c" font-size="12" text-anchor="end">3</text>
+<path d="M55.0 88.7 L60.0 88.7" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="51.0" y="92.7" fill="#6b665c" font-size="12" text-anchor="end">4</text>
+<text x="200.0" y="320.0" fill="#6b665c" font-size="12" text-anchor="middle">half-life, months</text>
+<text x="200.0" y="34.0" fill="#1c1a17" font-size="15" text-anchor="middle">the whole firm</text>
+<path d="M70.0 233.7 L116.6 229.5 L163.1 213.9 L190.3 194.2 L236.9 145.0 L283.4 101.6 L330.0 75.2" fill="none" stroke="#7a2340" stroke-width="2"/>
+<circle cx="70.0" cy="233.7" r="4.5" fill="#f7f4ec" stroke="#7a2340" stroke-width="1.5"/>
+<text x="230.9" y="135.0" fill="#7a2340" font-size="12" text-anchor="end">fast change</text>
+<path d="M70.0 235.8 L116.6 238.1 L163.1 239.1 L190.3 238.5 L236.9 235.0 L283.4 230.7 L330.0 227.8" fill="none" stroke="#1c1a17" stroke-width="2" stroke-dasharray="5 4"/>
+<circle cx="163.1" cy="239.1" r="4.5" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="236.9" y="215.4" fill="#1c1a17" font-size="12" text-anchor="start">slow change</text>
+<path d="M70.0 238.2 L116.6 239.2 L163.1 240.0 L190.3 240.4 L236.9 240.9 L283.4 241.1 L330.0 241.1" fill="none" stroke="#8a8478" stroke-width="2"/>
+<circle cx="330.0" cy="241.1" r="4.5" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.5"/>
+<text x="236.9" y="259.9" fill="#6b665c" font-size="12" text-anchor="start">no change</text>
+<path d="M410.0 280.0 L690.0 280.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<path d="M410.0 280.0 L410.0 60.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<path d="M420.0 280.0 L420.0 285.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="420.0" y="300.0" fill="#6b665c" font-size="12" text-anchor="middle">0.5</text>
+<path d="M466.6 280.0 L466.6 285.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="466.6" y="300.0" fill="#6b665c" font-size="12" text-anchor="middle">1</text>
+<path d="M513.1 280.0 L513.1 285.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="513.1" y="300.0" fill="#6b665c" font-size="12" text-anchor="middle">2</text>
+<path d="M540.3 280.0 L540.3 285.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="540.3" y="300.0" fill="#6b665c" font-size="12" text-anchor="middle">3</text>
+<path d="M586.9 280.0 L586.9 285.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="586.9" y="300.0" fill="#6b665c" font-size="12" text-anchor="middle">6</text>
+<path d="M633.4 280.0 L633.4 285.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="633.4" y="300.0" fill="#6b665c" font-size="12" text-anchor="middle">12</text>
+<path d="M680.0 280.0 L680.0 285.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="680.0" y="300.0" fill="#6b665c" font-size="12" text-anchor="middle">24</text>
+<path d="M405.0 280.0 L410.0 280.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="401.0" y="284.0" fill="#6b665c" font-size="12" text-anchor="end">0</text>
+<path d="M405.0 232.2 L410.0 232.2" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="401.0" y="236.2" fill="#6b665c" font-size="12" text-anchor="end">1</text>
+<path d="M405.0 184.3 L410.0 184.3" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="401.0" y="188.3" fill="#6b665c" font-size="12" text-anchor="end">2</text>
+<path d="M405.0 136.5 L410.0 136.5" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="401.0" y="140.5" fill="#6b665c" font-size="12" text-anchor="end">3</text>
+<path d="M405.0 88.7 L410.0 88.7" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="401.0" y="92.7" fill="#6b665c" font-size="12" text-anchor="end">4</text>
+<text x="550.0" y="320.0" fill="#6b665c" font-size="12" text-anchor="middle">half-life, months</text>
+<text x="550.0" y="34.0" fill="#1c1a17" font-size="15" text-anchor="middle">a firm an eighth the size</text>
+<path d="M420.0 209.9 L466.6 214.6 L513.1 206.6 L540.3 189.6 L586.9 142.5 L633.4 99.0 L680.0 72.2" fill="none" stroke="#7a2340" stroke-width="2"/>
+<circle cx="466.6" cy="214.6" r="4.5" fill="#f7f4ec" stroke="#7a2340" stroke-width="1.5"/>
+<path d="M420.0 218.9 L466.6 227.3 L513.1 233.9 L540.3 235.9 L586.9 236.1 L633.4 233.7 L680.0 231.6" fill="none" stroke="#1c1a17" stroke-width="2" stroke-dasharray="5 4"/>
+<circle cx="586.9" cy="236.1" r="4.5" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.5"/>
+<path d="M420.0 197.5 L466.6 217.2 L513.1 232.3 L540.3 236.7 L586.9 239.2 L633.4 239.5 L680.0 239.4" fill="none" stroke="#8a8478" stroke-width="2"/>
+<circle cx="633.4" cy="239.5" r="4.5" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.5"/>
+<text x="60.0" y="340.0" fill="#6b665c" font-size="12" text-anchor="start">typical error of a chance, in points; circles mark the best half-life</text>
+</svg>

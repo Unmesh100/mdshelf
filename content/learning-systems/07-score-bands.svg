@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="330" viewBox="0 0 740 330" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8a8478"/></marker></defs>
+<rect width="740" height="330" fill="#f7f4ec"/>
+<path d="M80.0 260.0 L700.0 260.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<path d="M80.0 260.0 L80.0 40.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="71.0" y="264.0" fill="#6b665c" font-size="12" text-anchor="end">0</text>
+<text x="71.0" y="202.9" fill="#6b665c" font-size="12" text-anchor="end">0.5</text>
+<text x="71.0" y="141.8" fill="#6b665c" font-size="12" text-anchor="end">1</text>
+<text x="71.0" y="80.7" fill="#6b665c" font-size="12" text-anchor="end">1.5</text>
+<rect x="112.0" y="140.6" width="36.0" height="119.4" fill="#f1e1e6" stroke="#7a2340" stroke-width="1.2"/>
+<text x="130.0" y="134.6" fill="#1c1a17" font-size="12" text-anchor="middle">0.98</text>
+<rect x="150.0" y="61.4" width="36.0" height="198.6" fill="#7a2340"/>
+<text x="168.0" y="55.4" fill="#1c1a17" font-size="12" text-anchor="middle">1.62</text>
+<text x="150.0" y="280.0" fill="#6b665c" font-size="12" text-anchor="middle">under 2%</text>
+<rect x="230.0" y="128.9" width="36.0" height="131.1" fill="#f1e1e6" stroke="#7a2340" stroke-width="1.2"/>
+<text x="248.0" y="122.9" fill="#1c1a17" font-size="12" text-anchor="middle">1.07</text>
+<rect x="268.0" y="103.9" width="36.0" height="156.1" fill="#7a2340"/>
+<text x="286.0" y="97.9" fill="#1c1a17" font-size="12" text-anchor="middle">1.28</text>
+<text x="268.0" y="280.0" fill="#6b665c" font-size="12" text-anchor="middle">2% to 4%</text>
+<rect x="348.0" y="140.7" width="36.0" height="119.3" fill="#f1e1e6" stroke="#7a2340" stroke-width="1.2"/>
+<text x="366.0" y="134.7" fill="#1c1a17" font-size="12" text-anchor="middle">0.98</text>
+<rect x="386.0" y="141.6" width="36.0" height="118.4" fill="#7a2340"/>
+<text x="404.0" y="135.6" fill="#1c1a17" font-size="12" text-anchor="middle">0.97</text>
+<text x="386.0" y="280.0" fill="#6b665c" font-size="12" text-anchor="middle">4% to 8.5%</text>
+<rect x="466.0" y="141.2" width="36.0" height="118.8" fill="#f1e1e6" stroke="#7a2340" stroke-width="1.2"/>
+<text x="484.0" y="135.2" fill="#1c1a17" font-size="12" text-anchor="middle">0.97</text>
+<rect x="504.0" y="185.5" width="36.0" height="74.5" fill="#7a2340"/>
+<text x="522.0" y="179.5" fill="#1c1a17" font-size="12" text-anchor="middle">0.61</text>
+<text x="504.0" y="280.0" fill="#6b665c" font-size="12" text-anchor="middle">over 8.5%</text>
+<rect x="606.0" y="138.6" width="36.0" height="121.4" fill="#f1e1e6" stroke="#7a2340" stroke-width="1.2"/>
+<text x="624.0" y="132.6" fill="#1c1a17" font-size="12" text-anchor="middle">0.99</text>
+<rect x="644.0" y="138.7" width="36.0" height="121.3" fill="#7a2340"/>
+<text x="662.0" y="132.7" fill="#1c1a17" font-size="12" text-anchor="middle">0.99</text>
+<text x="644.0" y="280.0" fill="#1c1a17" font-size="12" text-anchor="middle">all bookings</text>
+<path d="M80.0 137.8 L700.0 137.8" fill="none" stroke="#1c1a17" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="330.0" y="302.0" fill="#6b665c" font-size="12" text-anchor="middle">score</text>
+<rect x="470.0" y="20.0" width="14.0" height="12.0" fill="#f1e1e6" stroke="#7a2340" stroke-width="1.2"/>
+<text x="490.0" y="30.0" fill="#6b665c" font-size="12" text-anchor="start">healthy</text>
+<rect x="570.0" y="20.0" width="14.0" height="12.0" fill="#7a2340"/>
+<text x="590.0" y="30.0" fill="#6b665c" font-size="12" text-anchor="start">history mixed up</text>
+<text x="40.0" y="26.0" fill="#6b665c" font-size="12" text-anchor="start">claims over expected</text>
+</svg>

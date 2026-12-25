@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="360" viewBox="0 0 740 360" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8a8478"/></marker></defs>
+<rect width="740" height="360" fill="#f7f4ec"/>
+<path d="M80.0 300.0 L520.0 300.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<path d="M80.0 300.0 L80.0 40.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<path d="M156.7 300.0 L156.7 305.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="156.7" y="320.0" fill="#6b665c" font-size="12" text-anchor="middle">100</text>
+<path d="M303.4 300.0 L303.4 305.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="303.4" y="320.0" fill="#6b665c" font-size="12" text-anchor="middle">1,000</text>
+<path d="M450.0 300.0 L450.0 305.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="450.0" y="320.0" fill="#6b665c" font-size="12" text-anchor="middle">10,000</text>
+<path d="M75.0 284.7 L80.0 284.7" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="71.0" y="288.7" fill="#6b665c" font-size="12" text-anchor="end">0.001</text>
+<path d="M75.0 208.2 L80.0 208.2" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="71.0" y="212.2" fill="#6b665c" font-size="12" text-anchor="end">0.01</text>
+<path d="M75.0 131.8 L80.0 131.8" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="71.0" y="135.8" fill="#6b665c" font-size="12" text-anchor="end">0.1</text>
+<path d="M75.0 55.3 L80.0 55.3" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="71.0" y="59.3" fill="#6b665c" font-size="12" text-anchor="end">1</text>
+<text x="300.0" y="340.0" fill="#6b665c" font-size="12" text-anchor="middle">bookings in each of the two samples</text>
+<text x="40.0" y="26.0" fill="#6b665c" font-size="12" text-anchor="start">index</text>
+<path d="M80.0 101.3 L520.0 101.3" fill="none" stroke="#1c1a17" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="528.0" y="105.3" fill="#1c1a17" font-size="12" text-anchor="start">0.25, “investigate”</text>
+<path d="M80.0 131.8 L520.0 131.8" fill="none" stroke="#1c1a17" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="528.0" y="135.8" fill="#1c1a17" font-size="12" text-anchor="start">0.1, “steady”</text>
+<path d="M80.0 43.0 L91.0 48.8 L102.0 54.5 L113.0 60.2 L124.0 66.0 L135.0 71.7 L146.0 77.4 L157.0 83.2 L168.0 88.9 L179.0 94.7 L190.0 100.4 L201.0 106.1 L212.0 111.9 L223.0 117.6 L234.0 123.3 L245.0 129.1 L256.0 134.8 L267.0 140.5 L278.0 146.3 L289.0 152.0 L300.0 157.7 L311.0 163.5 L322.0 169.2 L333.0 174.9 L344.0 180.7 L355.0 186.4 L366.0 192.2 L377.0 197.9 L388.0 203.6 L399.0 209.4 L410.0 215.1 L421.0 220.8 L432.0 226.6 L443.0 232.3 L454.0 238.0 L465.0 243.8 L476.0 249.5 L487.0 255.2 L498.0 261.0 L509.0 266.7 L520.0 272.4" fill="none" stroke="#7a2340" stroke-width="2.2"/>
+<path d="M80.0 72.3 L91.0 78.0 L102.0 83.7 L113.0 89.5 L124.0 95.2 L135.0 100.9 L146.0 106.7 L157.0 112.4 L168.0 118.1 L179.0 123.9 L190.0 129.6 L201.0 135.3 L212.0 141.1 L223.0 146.8 L234.0 152.6 L245.0 158.3 L256.0 164.0 L267.0 169.8 L278.0 175.5 L289.0 181.2 L300.0 187.0 L311.0 192.7 L322.0 198.4 L333.0 204.2 L344.0 209.9 L355.0 215.6 L366.0 221.4 L377.0 227.1 L388.0 232.8 L399.0 238.6 L410.0 244.3 L421.0 250.1 L432.0 255.8 L443.0 261.5 L454.0 267.3 L465.0 273.0 L476.0 278.7 L487.0 284.5 L498.0 290.2 L509.0 295.9 L520.0 301.7" fill="none" stroke="#7a2340" stroke-width="1.4" stroke-dasharray="2 3"/>
+<text x="528.0" y="270.4" fill="#7a2340" font-size="12" text-anchor="start">1 time in 100</text>
+<text x="528.0" y="307.7" fill="#7a2340" font-size="12" text-anchor="start">average</text>
+<circle cx="112.5" cy="91.6" r="3.4" fill="#f7f4ec" stroke="#7a2340" stroke-width="1.5"/>
+<circle cx="112.5" cy="60.6" r="3.4" fill="#7a2340"/>
+<circle cx="156.7" cy="113.8" r="3.4" fill="#f7f4ec" stroke="#7a2340" stroke-width="1.5"/>
+<circle cx="156.7" cy="85.5" r="3.4" fill="#7a2340"/>
+<circle cx="259.2" cy="166.0" r="3.4" fill="#f7f4ec" stroke="#7a2340" stroke-width="1.5"/>
+<circle cx="259.2" cy="138.8" r="3.4" fill="#7a2340"/>
+<circle cx="303.4" cy="187.7" r="3.4" fill="#f7f4ec" stroke="#7a2340" stroke-width="1.5"/>
+<circle cx="303.4" cy="159.5" r="3.4" fill="#7a2340"/>
+</svg>

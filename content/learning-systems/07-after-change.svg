@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="350" viewBox="0 0 740 350" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8a8478"/></marker></defs>
+<rect width="740" height="350" fill="#f7f4ec"/>
+<path d="M70.0 290.0 L540.0 290.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<path d="M70.0 290.0 L70.0 40.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<path d="M90.0 290.0 L90.0 295.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="90.0" y="310.0" fill="#6b665c" font-size="12" text-anchor="middle">1</text>
+<path d="M197.5 290.0 L197.5 295.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="197.5" y="310.0" fill="#6b665c" font-size="12" text-anchor="middle">2</text>
+<path d="M305.0 290.0 L305.0 295.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="305.0" y="310.0" fill="#6b665c" font-size="12" text-anchor="middle">4</text>
+<path d="M412.5 290.0 L412.5 295.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="412.5" y="310.0" fill="#6b665c" font-size="12" text-anchor="middle">8</text>
+<path d="M520.0 290.0 L520.0 295.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="520.0" y="310.0" fill="#6b665c" font-size="12" text-anchor="middle">16</text>
+<path d="M65.0 290.0 L70.0 290.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="61.0" y="294.0" fill="#6b665c" font-size="12" text-anchor="end">0.0</text>
+<path d="M65.0 237.9 L70.0 237.9" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="61.0" y="241.9" fill="#6b665c" font-size="12" text-anchor="end">0.5</text>
+<path d="M65.0 185.8 L70.0 185.8" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="61.0" y="189.8" fill="#6b665c" font-size="12" text-anchor="end">1.0</text>
+<path d="M65.0 133.8 L70.0 133.8" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="61.0" y="137.8" fill="#6b665c" font-size="12" text-anchor="end">1.5</text>
+<path d="M65.0 81.7 L70.0 81.7" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="61.0" y="85.7" fill="#6b665c" font-size="12" text-anchor="end">2.0</text>
+<text x="305.0" y="330.0" fill="#6b665c" font-size="12" text-anchor="middle">weeks of finished bookings since the change</text>
+<text x="30.0" y="26.0" fill="#6b665c" font-size="12" text-anchor="start">error, points</text>
+<path d="M90.0 70.7 L197.5 70.7 L305.0 70.7 L412.5 70.7 L520.0 70.7" fill="none" stroke="#1c1a17" stroke-width="1.8"/>
+<text x="546.0" y="74.7" fill="#1c1a17" font-size="12" text-anchor="start">leave it</text>
+<path d="M90.0 181.4 L197.5 180.1 L305.0 182.6 L412.5 185.0 L520.0 183.0" fill="none" stroke="#1c1a17" stroke-width="1.8" stroke-dasharray="5 4"/>
+<text x="546.0" y="187.0" fill="#1c1a17" font-size="12" text-anchor="start">shift the level</text>
+<path d="M90.0 196.7 L197.5 206.7 L305.0 218.3 L412.5 221.1 L520.0 229.5" fill="none" stroke="#8a8478" stroke-width="1.8"/>
+<text x="546.0" y="225.5" fill="#6b665c" font-size="12" text-anchor="start">only new data</text>
+<path d="M90.0 213.3 L197.5 221.4 L305.0 227.6 L412.5 227.0 L520.0 231.8" fill="none" stroke="#7a2340" stroke-width="2.4"/>
+<text x="546.0" y="243.8" fill="#7a2340" font-size="12" text-anchor="start">cause as a fact</text>
+</svg>

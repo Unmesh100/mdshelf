@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="420" viewBox="0 0 740 420" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8a8478"/></marker></defs>
+<rect width="740" height="420" fill="#f7f4ec"/>
+<path d="M60.0 175.0 L360.0 175.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<path d="M60.0 175.0 L60.0 50.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<path d="M60.0 175.0 L60.0 180.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="60.0" y="195.0" fill="#6b665c" font-size="12" text-anchor="middle">0</text>
+<path d="M136.3 175.0 L136.3 180.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="136.3" y="195.0" fill="#6b665c" font-size="12" text-anchor="middle">15</text>
+<path d="M212.5 175.0 L212.5 180.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="212.5" y="195.0" fill="#6b665c" font-size="12" text-anchor="middle">30</text>
+<path d="M263.4 175.0 L263.4 180.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="263.4" y="195.0" fill="#6b665c" font-size="12" text-anchor="middle">40</text>
+<path d="M360.0 175.0 L360.0 180.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="360.0" y="195.0" fill="#6b665c" font-size="12" text-anchor="middle">59</text>
+<path d="M55.0 175.0 L60.0 175.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="51.0" y="179.0" fill="#6b665c" font-size="12" text-anchor="end">1.0</text>
+<path d="M55.0 122.9 L60.0 122.9" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="51.0" y="126.9" fill="#6b665c" font-size="12" text-anchor="end">1.5</text>
+<path d="M55.0 70.8 L60.0 70.8" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="51.0" y="74.8" fill="#6b665c" font-size="12" text-anchor="end">2.0</text>
+<text x="60.0" y="36.0" fill="#1c1a17" font-size="13" text-anchor="start">pool 9: what the probe says</text>
+<path d="M60.0 120.9 L65.1 117.7 L70.2 121.6 L75.3 120.5 L80.3 123.2 L85.4 123.5 L90.5 118.6 L95.6 121.0 L100.7 122.0 L105.8 124.8 L110.8 130.6 L115.9 123.3 L121.0 118.5 L126.1 120.4 L131.2 120.9 L136.3 118.4 L141.4 120.4 L146.4 115.7 L151.5 126.3 L156.6 123.5 L161.7 124.7 L166.8 124.0 L171.9 121.9 L176.9 119.5 L182.0 122.5 L187.1 122.3 L192.2 115.6 L197.3 121.0 L202.4 121.4 L207.5 118.7 L212.5 120.2 L217.6 125.2 L222.7 119.4 L227.8 122.7 L232.9 122.6 L238.0 121.1 L243.1 120.5 L248.1 122.4 L253.2 128.6 L258.3 124.1 L263.4 121.6 L268.5 118.2 L273.6 117.4 L278.6 125.3 L283.7 123.2 L288.8 119.3 L293.9 124.4 L299.0 125.8 L304.1 122.6 L309.2 121.4 L314.2 125.9 L319.3 119.7 L324.4 119.9 L329.5 125.9 L334.6 127.0 L339.7 126.0 L344.7 123.3 L349.8 125.4 L354.9 122.2 L360.0 124.1" fill="none" stroke="#7a2340" stroke-width="1.8"/>
+<path d="M415.0 175.0 L715.0 175.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<path d="M415.0 175.0 L415.0 50.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<path d="M415.0 175.0 L415.0 180.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="415.0" y="195.0" fill="#6b665c" font-size="12" text-anchor="middle">0</text>
+<path d="M491.3 175.0 L491.3 180.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="491.3" y="195.0" fill="#6b665c" font-size="12" text-anchor="middle">15</text>
+<path d="M567.5 175.0 L567.5 180.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="567.5" y="195.0" fill="#6b665c" font-size="12" text-anchor="middle">30</text>
+<path d="M618.4 175.0 L618.4 180.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="618.4" y="195.0" fill="#6b665c" font-size="12" text-anchor="middle">40</text>
+<path d="M715.0 175.0 L715.0 180.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="715.0" y="195.0" fill="#6b665c" font-size="12" text-anchor="middle">59</text>
+<path d="M410.0 175.0 L415.0 175.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="406.0" y="179.0" fill="#6b665c" font-size="12" text-anchor="end">6</text>
+<path d="M410.0 136.5 L415.0 136.5" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="406.0" y="140.5" fill="#6b665c" font-size="12" text-anchor="end">8</text>
+<path d="M410.0 98.1 L415.0 98.1" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="406.0" y="102.1" fill="#6b665c" font-size="12" text-anchor="end">10</text>
+<path d="M410.0 59.6 L415.0 59.6" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="406.0" y="63.6" fill="#6b665c" font-size="12" text-anchor="end">12</text>
+<text x="415.0" y="36.0" fill="#1c1a17" font-size="13" text-anchor="start">pool 9: grams given per bather</text>
+<path d="M415.0 148.2 L420.1 135.9 L425.2 136.4 L430.3 121.4 L435.3 139.5 L440.4 137.1 L445.5 139.5 L450.6 127.1 L455.7 138.2 L460.8 140.3 L465.8 147.9 L470.9 144.6 L476.0 134.3 L481.1 131.2 L486.2 126.7 L491.3 125.2 L496.4 129.3 L501.4 126.8 L506.5 129.0 L511.6 127.4 L516.7 131.8 L521.8 121.2 L526.9 129.5 L531.9 120.6 L537.0 125.6 L542.1 126.1 L547.2 114.7 L552.3 111.5 L557.4 124.0 L562.5 114.1 L567.5 113.3 L572.6 119.8 L577.7 104.0 L582.8 129.5 L587.9 106.4 L593.0 95.2 L598.1 95.5 L603.1 99.0 L608.2 107.3 L613.3 101.1 L618.4 101.6 L623.5 107.9 L628.6 96.7 L633.6 112.4 L638.7 99.5 L643.8 121.5 L648.9 85.7 L654.0 112.0 L659.1 97.8 L664.2 90.8 L669.2 97.3 L674.3 85.3 L679.4 85.1 L684.5 107.7 L689.6 89.8 L694.7 96.3 L699.7 94.0 L704.8 93.1 L709.9 84.3 L715.0 90.4" fill="none" stroke="#7a2340" stroke-width="1.8"/>
+<path d="M60.0 370.0 L360.0 370.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<path d="M60.0 370.0 L60.0 245.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<path d="M60.0 370.0 L60.0 375.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="60.0" y="390.0" fill="#6b665c" font-size="12" text-anchor="middle">0</text>
+<path d="M136.3 370.0 L136.3 375.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="136.3" y="390.0" fill="#6b665c" font-size="12" text-anchor="middle">15</text>
+<path d="M212.5 370.0 L212.5 375.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="212.5" y="390.0" fill="#6b665c" font-size="12" text-anchor="middle">30</text>
+<path d="M263.4 370.0 L263.4 375.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="263.4" y="390.0" fill="#6b665c" font-size="12" text-anchor="middle">40</text>
+<path d="M360.0 370.0 L360.0 375.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="360.0" y="390.0" fill="#6b665c" font-size="12" text-anchor="middle">59</text>
+<path d="M55.0 357.5 L60.0 357.5" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="51.0" y="361.5" fill="#6b665c" font-size="12" text-anchor="end">−0.3</text>
+<path d="M55.0 320.0 L60.0 320.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="51.0" y="324.0" fill="#6b665c" font-size="12" text-anchor="end">0</text>
+<path d="M55.0 282.5 L60.0 282.5" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="51.0" y="286.5" fill="#6b665c" font-size="12" text-anchor="end">0.3</text>
+<text x="60.0" y="231.0" fill="#1c1a17" font-size="13" text-anchor="start">by hand − probe: shared by all pools</text>
+<path d="M60.0 320.9 L65.1 320.4 L70.2 320.2 L75.3 324.1 L80.3 319.1 L85.4 316.0 L90.5 318.0 L95.6 318.9 L100.7 320.4 L105.8 320.5 L110.8 318.8 L115.9 318.4 L121.0 326.4 L126.1 319.4 L131.2 320.5 L136.3 322.0 L141.4 319.1 L146.4 321.4 L151.5 321.5 L156.6 318.7 L161.7 314.9 L166.8 322.1 L171.9 322.7 L176.9 316.4 L182.0 320.0 L187.1 312.0 L192.2 320.6 L197.3 322.5 L202.4 323.9 L207.5 315.1 L212.5 322.1 L217.6 320.7 L222.7 325.2 L227.8 314.5 L232.9 317.0 L238.0 317.8 L243.1 323.0 L248.1 313.6 L253.2 319.4 L258.3 321.7 L263.4 336.0 L268.5 338.3 L273.6 336.4 L278.6 340.0 L283.7 334.3 L288.8 340.7 L293.9 338.2 L299.0 336.6 L304.1 336.9 L309.2 335.5 L314.2 341.8 L319.3 340.3 L324.4 341.8 L329.5 339.4 L334.6 333.2 L339.7 343.7 L344.7 335.2 L349.8 339.5 L354.9 334.7 L360.0 342.1" fill="none" stroke="#7a2340" stroke-width="1.8"/>
+<path d="M268.5 370.0 L268.5 245.0" fill="none" stroke="#1c1a17" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="273.5" y="255.0" fill="#1c1a17" font-size="12" text-anchor="start">alarm, day 41</text>
+<path d="M415.0 370.0 L715.0 370.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<path d="M415.0 370.0 L415.0 245.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<path d="M415.0 370.0 L415.0 375.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="415.0" y="390.0" fill="#6b665c" font-size="12" text-anchor="middle">0</text>
+<path d="M491.3 370.0 L491.3 375.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="491.3" y="390.0" fill="#6b665c" font-size="12" text-anchor="middle">15</text>
+<path d="M567.5 370.0 L567.5 375.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="567.5" y="390.0" fill="#6b665c" font-size="12" text-anchor="middle">30</text>
+<path d="M618.4 370.0 L618.4 375.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="618.4" y="390.0" fill="#6b665c" font-size="12" text-anchor="middle">40</text>
+<path d="M715.0 370.0 L715.0 375.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="715.0" y="390.0" fill="#6b665c" font-size="12" text-anchor="middle">59</text>
+<path d="M410.0 357.5 L415.0 357.5" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="406.0" y="361.5" fill="#6b665c" font-size="12" text-anchor="end">−0.3</text>
+<path d="M410.0 320.0 L415.0 320.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="406.0" y="324.0" fill="#6b665c" font-size="12" text-anchor="end">0</text>
+<path d="M410.0 282.5 L415.0 282.5" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="406.0" y="286.5" fill="#6b665c" font-size="12" text-anchor="end">0.3</text>
+<text x="415.0" y="231.0" fill="#1c1a17" font-size="13" text-anchor="start">by hand − probe: pool 9's own part</text>
+<path d="M415.0 320.8 L420.1 318.7 L425.2 313.6 L430.3 315.4 L435.3 328.0 L440.4 317.7 L445.5 317.1 L450.6 322.5 L455.7 320.2 L460.8 322.0 L465.8 343.7 L470.9 328.3 L476.0 329.4 L481.1 338.2 L486.2 332.9 L491.3 313.5 L496.4 311.3 L501.4 320.7 L506.5 309.8 L511.6 321.6 L516.7 315.0 L521.8 297.5 L526.9 297.3 L531.9 319.3 L537.0 298.8 L542.1 313.3 L547.2 294.6 L552.3 293.1 L557.4 281.9 L562.5 314.4 L567.5 298.7 L572.6 292.5 L577.7 284.3 L582.8 295.9 L587.9 280.1 L593.0 300.5 L598.1 284.1 L603.1 289.7 L608.2 272.0 L613.3 284.8 L618.4 281.1 L623.5 297.1 L628.6 290.8 L633.6 288.7 L638.7 291.0 L643.8 284.4 L648.9 285.5 L654.0 282.6 L659.1 268.9 L664.2 266.0 L669.2 262.7 L674.3 265.6 L679.4 256.6 L684.5 287.0 L689.6 276.9 L694.7 267.6 L699.7 266.3 L704.8 255.0 L709.9 250.1 L715.0 277.9" fill="none" stroke="#7a2340" stroke-width="1.8"/>
+<path d="M547.2 370.0 L547.2 245.0" fill="none" stroke="#1c1a17" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="552.2" y="255.0" fill="#1c1a17" font-size="12" text-anchor="start">alarm, day 26</text>
+<text x="60.0" y="412.0" fill="#6b665c" font-size="12" text-anchor="start">days from left to right; the probe fouls from day 15, the new tablets arrive on day 40</text>
+</svg>

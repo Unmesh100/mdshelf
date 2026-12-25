@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="330" viewBox="0 0 740 330" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8a8478"/></marker></defs>
+<rect width="740" height="330" fill="#f7f4ec"/>
+<rect x="153.2" y="60.0" width="68.2" height="200.0" fill="#e4dfd2"/>
+<text x="187.3" y="74.0" fill="#6b665c" font-size="12" text-anchor="middle">cold</text>
+<path d="M60.0 260.0 L360.0 260.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<path d="M60.0 260.0 L60.0 60.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<path d="M68.0 260.0 L68.0 265.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="68.0" y="280.0" fill="#6b665c" font-size="12" text-anchor="middle">0</text>
+<path d="M124.8 260.0 L124.8 265.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="124.8" y="280.0" fill="#6b665c" font-size="12" text-anchor="middle">5</text>
+<path d="M181.6 260.0 L181.6 265.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="181.6" y="280.0" fill="#6b665c" font-size="12" text-anchor="middle">10</text>
+<path d="M238.4 260.0 L238.4 265.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="238.4" y="280.0" fill="#6b665c" font-size="12" text-anchor="middle">15</text>
+<path d="M295.2 260.0 L295.2 265.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="295.2" y="280.0" fill="#6b665c" font-size="12" text-anchor="middle">20</text>
+<path d="M352.0 260.0 L352.0 265.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="352.0" y="280.0" fill="#6b665c" font-size="12" text-anchor="middle">25</text>
+<path d="M55.0 237.8 L60.0 237.8" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="51.0" y="241.8" fill="#6b665c" font-size="12" text-anchor="end">0.8</text>
+<path d="M55.0 193.3 L60.0 193.3" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="51.0" y="197.3" fill="#6b665c" font-size="12" text-anchor="end">1.0</text>
+<path d="M55.0 148.9 L60.0 148.9" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="51.0" y="152.9" fill="#6b665c" font-size="12" text-anchor="end">1.2</text>
+<path d="M55.0 104.4 L60.0 104.4" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="51.0" y="108.4" fill="#6b665c" font-size="12" text-anchor="end">1.4</text>
+<path d="M55.0 60.0 L60.0 60.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="51.0" y="64.0" fill="#6b665c" font-size="12" text-anchor="end">1.6</text>
+<text x="210.0" y="300.0" fill="#6b665c" font-size="12" text-anchor="middle">week</text>
+<text x="210.0" y="34.0" fill="#1c1a17" font-size="15" text-anchor="middle">by the calendar</text>
+<path d="M153.2 260.0 L153.2 248.0" fill="none" stroke="#7a2340" stroke-width="2"/>
+<path d="M221.4 260.0 L221.4 248.0" fill="none" stroke="#7a2340" stroke-width="2"/>
+<path d="M278.2 260.0 L278.2 248.0" fill="none" stroke="#7a2340" stroke-width="2"/>
+<path d="M68.0 193.3 L79.4 215.4 L90.7 213.6 L102.1 200.4 L113.4 170.4 L124.8 197.7 L136.2 186.3 L147.5 192.5 L158.9 123.7 L170.2 124.6 L181.6 150.1 L193.0 135.1 L204.3 111.3 L215.7 106.9 L227.0 184.5 L238.4 158.1 L249.8 181.0 L261.1 137.8 L272.5 144.8 L283.8 150.1 L295.2 165.1 L306.6 145.7 L317.9 141.3 L329.3 173.1 L340.6 146.6 L352.0 166.0" fill="none" stroke="#7a2340" stroke-width="1.6"/>
+<circle cx="68.0" cy="193.3" r="2.8" fill="#7a2340"/>
+<circle cx="79.4" cy="215.4" r="2.8" fill="#7a2340"/>
+<circle cx="90.7" cy="213.6" r="2.8" fill="#7a2340"/>
+<circle cx="102.1" cy="200.4" r="2.8" fill="#7a2340"/>
+<circle cx="113.4" cy="170.4" r="2.8" fill="#7a2340"/>
+<circle cx="124.8" cy="197.7" r="2.8" fill="#7a2340"/>
+<circle cx="136.2" cy="186.3" r="2.8" fill="#7a2340"/>
+<circle cx="147.5" cy="192.5" r="2.8" fill="#7a2340"/>
+<circle cx="158.9" cy="123.7" r="2.8" fill="#7a2340"/>
+<circle cx="170.2" cy="124.6" r="2.8" fill="#7a2340"/>
+<circle cx="181.6" cy="150.1" r="2.8" fill="#7a2340"/>
+<circle cx="193.0" cy="135.1" r="2.8" fill="#7a2340"/>
+<circle cx="204.3" cy="111.3" r="2.8" fill="#7a2340"/>
+<circle cx="215.7" cy="106.9" r="2.8" fill="#7a2340"/>
+<circle cx="227.0" cy="184.5" r="2.8" fill="#7a2340"/>
+<circle cx="238.4" cy="158.1" r="2.8" fill="#7a2340"/>
+<circle cx="249.8" cy="181.0" r="2.8" fill="#7a2340"/>
+<circle cx="261.1" cy="137.8" r="2.8" fill="#7a2340"/>
+<circle cx="272.5" cy="144.8" r="2.8" fill="#7a2340"/>
+<circle cx="283.8" cy="150.1" r="2.8" fill="#7a2340"/>
+<circle cx="295.2" cy="165.1" r="2.8" fill="#7a2340"/>
+<circle cx="306.6" cy="145.7" r="2.8" fill="#7a2340"/>
+<circle cx="317.9" cy="141.3" r="2.8" fill="#7a2340"/>
+<circle cx="329.3" cy="173.1" r="2.8" fill="#7a2340"/>
+<circle cx="340.6" cy="146.6" r="2.8" fill="#7a2340"/>
+<circle cx="352.0" cy="166.0" r="2.8" fill="#7a2340"/>
+<path d="M410.0 260.0 L710.0 260.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<path d="M410.0 260.0 L410.0 60.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<path d="M418.0 260.0 L418.0 265.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="418.0" y="280.0" fill="#6b665c" font-size="12" text-anchor="middle">−8</text>
+<path d="M489.0 260.0 L489.0 265.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="489.0" y="280.0" fill="#6b665c" font-size="12" text-anchor="middle">−4</text>
+<path d="M560.0 260.0 L560.0 265.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="560.0" y="280.0" fill="#6b665c" font-size="12" text-anchor="middle">0</text>
+<path d="M631.0 260.0 L631.0 265.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="631.0" y="280.0" fill="#6b665c" font-size="12" text-anchor="middle">4</text>
+<path d="M702.0 260.0 L702.0 265.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="702.0" y="280.0" fill="#6b665c" font-size="12" text-anchor="middle">8</text>
+<path d="M405.0 237.8 L410.0 237.8" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="401.0" y="241.8" fill="#6b665c" font-size="12" text-anchor="end">0.8</text>
+<path d="M405.0 193.3 L410.0 193.3" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="401.0" y="197.3" fill="#6b665c" font-size="12" text-anchor="end">1.0</text>
+<path d="M405.0 148.9 L410.0 148.9" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="401.0" y="152.9" fill="#6b665c" font-size="12" text-anchor="end">1.2</text>
+<path d="M405.0 104.4 L410.0 104.4" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="401.0" y="108.4" fill="#6b665c" font-size="12" text-anchor="end">1.4</text>
+<path d="M405.0 60.0 L410.0 60.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="401.0" y="64.0" fill="#6b665c" font-size="12" text-anchor="end">1.6</text>
+<text x="560.0" y="300.0" fill="#6b665c" font-size="12" text-anchor="middle">weeks since these depots switched</text>
+<text x="560.0" y="34.0" fill="#1c1a17" font-size="15" text-anchor="middle">by weeks since the switch</text>
+<path d="M551.1 260.0 L551.1 60.0" fill="none" stroke="#7a2340" stroke-width="1.2" stroke-dasharray="4 3"/>
+<path d="M418.0 174.8 L435.8 175.7 L453.5 181.0 L471.2 179.2 L489.0 159.8 L506.8 197.7 L524.5 169.5 L542.2 144.8 L560.0 112.2 L577.8 146.6 L595.5 149.2 L613.2 106.0 L631.0 144.8 L648.8 120.1 L666.5 173.9 L684.2 139.1 L702.0 168.2" fill="none" stroke="#7a2340" stroke-width="1.6"/>
+<circle cx="418.0" cy="174.8" r="2.8" fill="#7a2340"/>
+<circle cx="435.8" cy="175.7" r="2.8" fill="#7a2340"/>
+<circle cx="453.5" cy="181.0" r="2.8" fill="#7a2340"/>
+<circle cx="471.2" cy="179.2" r="2.8" fill="#7a2340"/>
+<circle cx="489.0" cy="159.8" r="2.8" fill="#7a2340"/>
+<circle cx="506.8" cy="197.7" r="2.8" fill="#7a2340"/>
+<circle cx="524.5" cy="169.5" r="2.8" fill="#7a2340"/>
+<circle cx="542.2" cy="144.8" r="2.8" fill="#7a2340"/>
+<circle cx="560.0" cy="112.2" r="2.8" fill="#7a2340"/>
+<circle cx="577.8" cy="146.6" r="2.8" fill="#7a2340"/>
+<circle cx="595.5" cy="149.2" r="2.8" fill="#7a2340"/>
+<circle cx="613.2" cy="106.0" r="2.8" fill="#7a2340"/>
+<circle cx="631.0" cy="144.8" r="2.8" fill="#7a2340"/>
+<circle cx="648.8" cy="120.1" r="2.8" fill="#7a2340"/>
+<circle cx="666.5" cy="173.9" r="2.8" fill="#7a2340"/>
+<circle cx="684.2" cy="139.1" r="2.8" fill="#7a2340"/>
+<circle cx="702.0" cy="168.2" r="2.8" fill="#7a2340"/>
+<text x="60.0" y="322.0" fill="#6b665c" font-size="12" text-anchor="start">claims over expected, all depots together; short bars mark the three switches</text>
+</svg>
