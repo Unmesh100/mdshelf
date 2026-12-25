@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="280" viewBox="0 0 740 280" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8a8478"/></marker><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7a2340"/></marker></defs>
+<rect width="740" height="280" fill="#f7f4ec"/>
+<text x="236.0" y="24.0" fill="#6b665c" font-size="12" text-anchor="start">cooks per 1,000 screens</text>
+<text x="224.0" y="54.0" fill="#1c1a17" font-size="13" text-anchor="end">ten at random</text>
+<rect x="236.0" y="38.0" width="21.6" height="23.0" fill="#f1e1e6" stroke="#7a2340" stroke-width="1.2"/>
+<text x="265.6" y="54.0" fill="#1c1a17" font-size="13" text-anchor="start">5</text>
+<text x="224.0" y="87.0" fill="#1c1a17" font-size="13" text-anchor="end">most cooked</text>
+<rect x="236.0" y="71.0" width="106.4" height="23.0" fill="#f1e1e6" stroke="#7a2340" stroke-width="1.2"/>
+<text x="350.4" y="87.0" fill="#1c1a17" font-size="13" text-anchor="start">27</text>
+<text x="224.0" y="120.0" fill="#1c1a17" font-size="13" text-anchor="end">highest cook rate</text>
+<rect x="236.0" y="104.0" width="149.6" height="23.0" fill="#f1e1e6" stroke="#7a2340" stroke-width="1.2"/>
+<text x="393.6" y="120.0" fill="#1c1a17" font-size="13" text-anchor="start">37</text>
+<text x="224.0" y="153.0" fill="#1c1a17" font-size="13" text-anchor="end">rate, own kinds, time</text>
+<rect x="236.0" y="137.0" width="223.2" height="23.0" fill="#f1e1e6" stroke="#7a2340" stroke-width="1.2"/>
+<text x="467.2" y="153.0" fill="#1c1a17" font-size="13" text-anchor="start">56</text>
+<text x="224.0" y="186.0" fill="#1c1a17" font-size="13" text-anchor="end">taste vectors alone</text>
+<rect x="236.0" y="170.0" width="234.8" height="23.0" fill="#f1e1e6" stroke="#7a2340" stroke-width="1.2"/>
+<text x="478.8" y="186.0" fill="#1c1a17" font-size="13" text-anchor="start">59</text>
+<text x="224.0" y="219.0" fill="#1c1a17" font-size="13" text-anchor="end">small ranker</text>
+<rect x="236.0" y="203.0" width="303.2" height="23.0" fill="#7a2340" stroke="#7a2340" stroke-width="1.2"/>
+<text x="547.2" y="219.0" fill="#1c1a17" font-size="13" text-anchor="start">76</text>
+<text x="224.0" y="252.0" fill="#1c1a17" font-size="13" text-anchor="end">best possible</text>
+<rect x="236.0" y="236.0" width="457.6" height="23.0" fill="none" stroke="#7a2340" stroke-width="1.4" stroke-dasharray="5 3"/>
+<text x="701.6" y="252.0" fill="#1c1a17" font-size="13" text-anchor="start">114</text>
+</svg>

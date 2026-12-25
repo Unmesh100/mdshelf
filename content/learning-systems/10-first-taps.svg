@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="340" viewBox="0 0 740 340" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8a8478"/></marker><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7a2340"/></marker></defs>
+<rect width="740" height="340" fill="#f7f4ec"/>
+<path d="M70.0 280.0 L560.0 280.0" fill="none" stroke="#8a8478" stroke-width="1.2" stroke-linejoin="round"/>
+<path d="M70.0 280.0 L70.0 40.0" fill="none" stroke="#8a8478" stroke-width="1.2" stroke-linejoin="round"/>
+<path d="M70.0 280.0 L70.0 285.0" fill="none" stroke="#8a8478" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="70.0" y="300.0" fill="#6b665c" font-size="12" text-anchor="middle">0</text>
+<path d="M94.5 280.0 L94.5 285.0" fill="none" stroke="#8a8478" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="94.5" y="300.0" fill="#6b665c" font-size="12" text-anchor="middle">1</text>
+<path d="M119.0 280.0 L119.0 285.0" fill="none" stroke="#8a8478" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="119.0" y="300.0" fill="#6b665c" font-size="12" text-anchor="middle">2</text>
+<path d="M143.5 280.0 L143.5 285.0" fill="none" stroke="#8a8478" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="143.5" y="300.0" fill="#6b665c" font-size="12" text-anchor="middle">3</text>
+<path d="M192.5 280.0 L192.5 285.0" fill="none" stroke="#8a8478" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="192.5" y="300.0" fill="#6b665c" font-size="12" text-anchor="middle">5</text>
+<path d="M266.0 280.0 L266.0 285.0" fill="none" stroke="#8a8478" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="266.0" y="300.0" fill="#6b665c" font-size="12" text-anchor="middle">8</text>
+<path d="M364.0 280.0 L364.0 285.0" fill="none" stroke="#8a8478" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="364.0" y="300.0" fill="#6b665c" font-size="12" text-anchor="middle">12</text>
+<path d="M560.0 280.0 L560.0 285.0" fill="none" stroke="#8a8478" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="560.0" y="300.0" fill="#6b665c" font-size="12" text-anchor="middle">20</text>
+<path d="M65.0 280.0 L70.0 280.0" fill="none" stroke="#8a8478" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="61.0" y="284.0" fill="#6b665c" font-size="12" text-anchor="end">0</text>
+<path d="M65.0 240.0 L70.0 240.0" fill="none" stroke="#8a8478" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="61.0" y="244.0" fill="#6b665c" font-size="12" text-anchor="end">20</text>
+<path d="M65.0 200.0 L70.0 200.0" fill="none" stroke="#8a8478" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="61.0" y="204.0" fill="#6b665c" font-size="12" text-anchor="end">40</text>
+<path d="M65.0 160.0 L70.0 160.0" fill="none" stroke="#8a8478" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="61.0" y="164.0" fill="#6b665c" font-size="12" text-anchor="end">60</text>
+<path d="M65.0 120.0 L70.0 120.0" fill="none" stroke="#8a8478" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="61.0" y="124.0" fill="#6b665c" font-size="12" text-anchor="end">80</text>
+<path d="M65.0 80.0 L70.0 80.0" fill="none" stroke="#8a8478" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="61.0" y="84.0" fill="#6b665c" font-size="12" text-anchor="end">100</text>
+<path d="M65.0 40.0 L70.0 40.0" fill="none" stroke="#8a8478" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="61.0" y="44.0" fill="#6b665c" font-size="12" text-anchor="end">120</text>
+<text x="315.0" y="320.0" fill="#6b665c" font-size="12" text-anchor="middle">dishes cooked so far</text>
+<text x="30.0" y="26.0" fill="#6b665c" font-size="12" text-anchor="start">cooks per 1,000 screens</text>
+<path d="M70.0 200.8 L560.0 200.8" fill="none" stroke="#1c1a17" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<text x="570.0" y="204.8" fill="#1c1a17" font-size="12" text-anchor="start">popular list</text>
+<path d="M94.5 168.2 L119.0 131.8 L143.5 109.0 L192.5 84.6 L266.0 72.6 L364.0 60.4 L560.0 53.0" fill="none" stroke="#7a2340" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="M94.5 186.8 L119.0 173.2 L143.5 166.4 L192.5 155.6 L266.0 147.0 L364.0 142.8 L560.0 140.0" fill="none" stroke="#6b665c" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="94.5" cy="168.2" r="3.4" fill="#7a2340"/>
+<circle cx="119.0" cy="131.8" r="3.4" fill="#7a2340"/>
+<circle cx="143.5" cy="109.0" r="3.4" fill="#7a2340"/>
+<circle cx="192.5" cy="84.6" r="3.4" fill="#7a2340"/>
+<circle cx="266.0" cy="72.6" r="3.4" fill="#7a2340"/>
+<circle cx="364.0" cy="60.4" r="3.4" fill="#7a2340"/>
+<circle cx="560.0" cy="53.0" r="3.4" fill="#7a2340"/>
+<circle cx="94.5" cy="186.8" r="3" fill="#6b665c"/>
+<circle cx="119.0" cy="173.2" r="3" fill="#6b665c"/>
+<circle cx="143.5" cy="166.4" r="3" fill="#6b665c"/>
+<circle cx="192.5" cy="155.6" r="3" fill="#6b665c"/>
+<circle cx="266.0" cy="147.0" r="3" fill="#6b665c"/>
+<circle cx="364.0" cy="142.8" r="3" fill="#6b665c"/>
+<circle cx="560.0" cy="140.0" r="3" fill="#6b665c"/>
+<text x="570.0" y="57.0" fill="#7a2340" font-size="12" text-anchor="start">ranker with</text>
+<text x="570.0" y="72.0" fill="#7a2340" font-size="12" text-anchor="start">averaged taste</text>
+<text x="570.0" y="144.0" fill="#6b665c" font-size="12" text-anchor="start">averaged taste</text>
+<text x="570.0" y="159.0" fill="#6b665c" font-size="12" text-anchor="start">alone</text>
+<rect x="65.0" y="91.6" width="10.0" height="10.0" fill="#1c1a17"/>
+<text x="82.0" y="60.0" fill="#1c1a17" font-size="12" text-anchor="start">two taps, no cooks yet</text>
+<path d="M86.0 65.0 L75.0 90.6" fill="none" stroke="#1c1a17" stroke-width="1" stroke-linejoin="round"/>
+</svg>

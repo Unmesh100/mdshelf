@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="340" viewBox="0 0 740 340" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8a8478"/></marker><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7a2340"/></marker></defs>
+<rect width="740" height="340" fill="#f7f4ec"/>
+<path d="M70.0 280.0 L590.0 280.0" fill="none" stroke="#8a8478" stroke-width="1.2" stroke-linejoin="round"/>
+<path d="M70.0 280.0 L70.0 40.0" fill="none" stroke="#8a8478" stroke-width="1.2" stroke-linejoin="round"/>
+<path d="M70.0 280.0 L70.0 285.0" fill="none" stroke="#8a8478" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="70.0" y="300.0" fill="#6b665c" font-size="12" text-anchor="middle">0</text>
+<path d="M172.0 280.0 L172.0 285.0" fill="none" stroke="#8a8478" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="172.0" y="300.0" fill="#6b665c" font-size="12" text-anchor="middle">10</text>
+<path d="M273.9 280.0 L273.9 285.0" fill="none" stroke="#8a8478" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="273.9" y="300.0" fill="#6b665c" font-size="12" text-anchor="middle">20</text>
+<path d="M375.9 280.0 L375.9 285.0" fill="none" stroke="#8a8478" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="375.9" y="300.0" fill="#6b665c" font-size="12" text-anchor="middle">30</text>
+<path d="M477.8 280.0 L477.8 285.0" fill="none" stroke="#8a8478" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="477.8" y="300.0" fill="#6b665c" font-size="12" text-anchor="middle">40</text>
+<path d="M579.8 280.0 L579.8 285.0" fill="none" stroke="#8a8478" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="579.8" y="300.0" fill="#6b665c" font-size="12" text-anchor="middle">50</text>
+<path d="M65.0 280.0 L70.0 280.0" fill="none" stroke="#8a8478" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="61.0" y="284.0" fill="#6b665c" font-size="12" text-anchor="end">0</text>
+<path d="M65.0 245.7 L70.0 245.7" fill="none" stroke="#8a8478" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="61.0" y="249.7" fill="#6b665c" font-size="12" text-anchor="end">200</text>
+<path d="M65.0 211.4 L70.0 211.4" fill="none" stroke="#8a8478" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="61.0" y="215.4" fill="#6b665c" font-size="12" text-anchor="end">400</text>
+<path d="M65.0 177.1 L70.0 177.1" fill="none" stroke="#8a8478" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="61.0" y="181.1" fill="#6b665c" font-size="12" text-anchor="end">600</text>
+<path d="M65.0 142.9 L70.0 142.9" fill="none" stroke="#8a8478" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="61.0" y="146.9" fill="#6b665c" font-size="12" text-anchor="end">800</text>
+<path d="M65.0 108.6 L70.0 108.6" fill="none" stroke="#8a8478" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="61.0" y="112.6" fill="#6b665c" font-size="12" text-anchor="end">1,000</text>
+<path d="M65.0 74.3 L70.0 74.3" fill="none" stroke="#8a8478" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="61.0" y="78.3" fill="#6b665c" font-size="12" text-anchor="end">1,200</text>
+<path d="M65.0 40.0 L70.0 40.0" fill="none" stroke="#8a8478" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="61.0" y="44.0" fill="#6b665c" font-size="12" text-anchor="end">1,400</text>
+<text x="330.0" y="320.0" fill="#6b665c" font-size="12" text-anchor="middle">week of the year</text>
+<text x="30.0" y="26.0" fill="#6b665c" font-size="12" text-anchor="start">soup cooks per 100,000</text>
+<path d="M70.0 114.4 L80.2 101.6 L90.4 88.9 L100.6 80.8 L110.8 75.0 L121.0 74.5 L131.2 75.7 L141.4 73.2 L151.6 74.2 L161.8 79.3 L172.0 84.8 L182.2 91.2 L192.4 98.5 L202.5 107.0 L212.7 116.5 L222.9 124.9 L233.1 130.7 L243.3 138.6 L253.5 148.0 L263.7 159.3 L273.9 171.9 L284.1 184.6 L294.3 195.2 L304.5 204.1 L314.7 212.2 L324.9 218.8 L335.1 223.9 L345.3 229.6 L355.5 233.9 L365.7 237.6 L375.9 241.1 L386.1 242.6 L396.3 243.1 L406.5 241.6 L416.7 237.9 L426.9 233.8 L437.1 229.2 L447.3 222.7 L457.5 216.1 L467.6 208.1 L477.8 198.1 L488.0 189.1 L498.2 179.3 L508.4 170.6 L518.6 159.7 L528.8 148.4 L539.0 140.9 L549.2 129.2 L559.4 120.5 L569.6 113.7 L579.8 103.6 L590.0 97.3" fill="none" stroke="#6b665c" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 3"/>
+<path d="M70.0 103.3 L80.2 92.2 L90.4 82.0 L100.6 75.2 L110.8 73.6 L121.0 76.0 L131.2 81.0 L141.4 83.6 L151.6 84.9 L161.8 93.4 L172.0 101.3 L182.2 109.4 L192.4 116.9 L202.5 127.9 L212.7 139.3 L222.9 148.8 L233.1 159.8 L243.3 173.9 L253.5 183.4 L263.7 191.0 L273.9 200.8 L284.1 204.4 L294.3 207.9 L304.5 216.7 L314.7 225.8 L324.9 233.6 L335.1 237.5 L345.3 240.0 L355.5 241.4 L365.7 241.8 L375.9 242.4 L386.1 241.1 L396.3 239.0 L406.5 235.0 L416.7 227.3 L426.9 220.0 L437.1 212.8 L447.3 204.5 L457.5 194.3 L467.6 184.8 L477.8 174.8 L488.0 165.7 L498.2 153.8 L508.4 145.4 L518.6 133.3 L528.8 121.6 L539.0 114.1 L549.2 104.1 L559.4 99.6 L569.6 96.3 L579.8 89.2 L590.0 83.8" fill="none" stroke="#7a2340" stroke-width="2.4" stroke-linejoin="round"/>
+<circle cx="70.0" cy="67.4" r="2.8" fill="#1c1a17"/>
+<circle cx="80.2" cy="64.5" r="2.8" fill="#1c1a17"/>
+<circle cx="90.4" cy="84.6" r="2.8" fill="#1c1a17"/>
+<circle cx="100.6" cy="83.4" r="2.8" fill="#1c1a17"/>
+<circle cx="110.8" cy="65.4" r="2.8" fill="#1c1a17"/>
+<circle cx="121.0" cy="69.7" r="2.8" fill="#1c1a17"/>
+<circle cx="131.2" cy="74.5" r="2.8" fill="#1c1a17"/>
+<circle cx="141.4" cy="87.3" r="2.8" fill="#1c1a17"/>
+<circle cx="151.6" cy="85.6" r="2.8" fill="#1c1a17"/>
+<circle cx="161.8" cy="91.9" r="2.8" fill="#1c1a17"/>
+<circle cx="172.0" cy="99.8" r="2.8" fill="#1c1a17"/>
+<circle cx="182.2" cy="116.6" r="2.8" fill="#1c1a17"/>
+<circle cx="192.4" cy="119.7" r="2.8" fill="#1c1a17"/>
+<circle cx="202.5" cy="129.7" r="2.8" fill="#1c1a17"/>
+<circle cx="212.7" cy="133.6" r="2.8" fill="#1c1a17"/>
+<circle cx="222.9" cy="139.8" r="2.8" fill="#1c1a17"/>
+<circle cx="233.1" cy="151.3" r="2.8" fill="#1c1a17"/>
+<circle cx="243.3" cy="167.4" r="2.8" fill="#1c1a17"/>
+<circle cx="253.5" cy="178.7" r="2.8" fill="#1c1a17"/>
+<circle cx="263.7" cy="190.3" r="2.8" fill="#1c1a17"/>
+<circle cx="273.9" cy="201.8" r="2.8" fill="#1c1a17"/>
+<circle cx="284.1" cy="210.1" r="2.8" fill="#1c1a17"/>
+<circle cx="294.3" cy="214.3" r="2.8" fill="#1c1a17"/>
+<circle cx="304.5" cy="222.6" r="2.8" fill="#1c1a17"/>
+<circle cx="314.7" cy="228.2" r="2.8" fill="#1c1a17"/>
+<circle cx="324.9" cy="230.6" r="2.8" fill="#1c1a17"/>
+<circle cx="335.1" cy="237.0" r="2.8" fill="#1c1a17"/>
+<circle cx="345.3" cy="239.7" r="2.8" fill="#1c1a17"/>
+<circle cx="355.5" cy="243.1" r="2.8" fill="#1c1a17"/>
+<circle cx="365.7" cy="244.7" r="2.8" fill="#1c1a17"/>
+<circle cx="375.9" cy="242.8" r="2.8" fill="#1c1a17"/>
+<circle cx="386.1" cy="241.8" r="2.8" fill="#1c1a17"/>
+<circle cx="396.3" cy="237.0" r="2.8" fill="#1c1a17"/>
+<circle cx="406.5" cy="229.9" r="2.8" fill="#1c1a17"/>
+<circle cx="416.7" cy="226.5" r="2.8" fill="#1c1a17"/>
+<circle cx="426.9" cy="223.4" r="2.8" fill="#1c1a17"/>
+<circle cx="437.1" cy="210.9" r="2.8" fill="#1c1a17"/>
+<circle cx="447.3" cy="203.4" r="2.8" fill="#1c1a17"/>
+<circle cx="457.5" cy="194.8" r="2.8" fill="#1c1a17"/>
+<circle cx="467.6" cy="183.3" r="2.8" fill="#1c1a17"/>
+<circle cx="477.8" cy="174.9" r="2.8" fill="#1c1a17"/>
+<circle cx="488.0" cy="164.1" r="2.8" fill="#1c1a17"/>
+<circle cx="498.2" cy="160.0" r="2.8" fill="#1c1a17"/>
+<circle cx="508.4" cy="139.9" r="2.8" fill="#1c1a17"/>
+<circle cx="518.6" cy="129.7" r="2.8" fill="#1c1a17"/>
+<circle cx="528.8" cy="133.9" r="2.8" fill="#1c1a17"/>
+<circle cx="539.0" cy="113.4" r="2.8" fill="#1c1a17"/>
+<circle cx="549.2" cy="105.1" r="2.8" fill="#1c1a17"/>
+<circle cx="559.4" cy="102.4" r="2.8" fill="#1c1a17"/>
+<circle cx="569.6" cy="93.7" r="2.8" fill="#1c1a17"/>
+<circle cx="579.8" cy="88.2" r="2.8" fill="#1c1a17"/>
+<circle cx="590.0" cy="72.6" r="2.8" fill="#1c1a17"/>
+<text x="602.0" y="70.0" fill="#1c1a17" font-size="12" text-anchor="start">• this year</text>
+<text x="602.0" y="95.0" fill="#6b665c" font-size="12" text-anchor="start">last four</text>
+<text x="602.0" y="110.0" fill="#6b665c" font-size="12" text-anchor="start">weeks</text>
+<text x="602.0" y="135.0" fill="#7a2340" font-size="12" text-anchor="start">with last</text>
+<text x="602.0" y="150.0" fill="#7a2340" font-size="12" text-anchor="start">year's shape</text>
+</svg>
