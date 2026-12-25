@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="300" viewBox="0 0 740 300" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#9c7420" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="300" fill="#f7f4ec"/>
+<text x="24" y="26" text-anchor="start" font-size="13" fill="#1c1a17">build 5.2, from the first byte of the app</text>
+<rect x="24" y="100" width="65.0943" height="44" rx="0" fill="#efe4c8" stroke="#9c7420" stroke-width="1"/>
+<text x="56.5472" y="127" text-anchor="middle" font-size="11" fill="#1c1a17">App.start</text>
+<rect x="89.0943" y="100" width="221.321" height="44" rx="0" fill="none" stroke="#9c7420" stroke-width="1"/>
+<text x="199.755" y="127" text-anchor="middle" font-size="12" fill="#1c1a17">Map.draw</text>
+<rect x="310.415" y="100" width="81.3679" height="44" rx="0" fill="#e7cf94" stroke="#9c7420" stroke-width="1"/>
+<text x="351.099" y="127" text-anchor="middle" font-size="12" fill="#1c1a17">byNumber</text>
+<rect x="391.783" y="100" width="104.151" height="44" rx="0" fill="none" stroke="#9c7420" stroke-width="1"/>
+<text x="443.858" y="127" text-anchor="middle" font-size="12" fill="#1c1a17">start</text>
+<rect x="495.934" y="100" width="52.0755" height="44" rx="0" fill="#efe4c8" stroke="#9c7420" stroke-width="1"/>
+<text x="521.972" y="127" text-anchor="middle" font-size="11" fill="#1c1a17">finish</text>
+<rect x="548.009" y="100" width="146.462" height="44" rx="0" fill="none" stroke="#9c7420" stroke-width="1"/>
+<text x="621.241" y="127" text-anchor="middle" font-size="12" fill="#1c1a17">confirm</text>
+<rect x="694.472" y="100" width="19.5283" height="44" rx="0" fill="#efe4c8" stroke="#9c7420" stroke-width="1"/>
+<text x="714" y="162" text-anchor="end" font-size="12" fill="#1c1a17">Check.stop</text>
+<path d="M704.2 152V146" fill="none" stroke="#8a8478" stroke-width="1"/>
+<path d="M701.0 62V96" fill="none" stroke="#1c1a17" stroke-width="1.8" marker-end="url(#a)"/>
+<text x="714" y="54" text-anchor="end" font-size="12" fill="#1c1a17">0: 4,160</text>
+<path d="M391.8 62V96" fill="none" stroke="#1c1a17" stroke-width="1.8" marker-end="url(#a)"/>
+<text x="391.783" y="54" text-anchor="middle" font-size="12" fill="#1c1a17">1: 2,260</text>
+<path d="M74.8 62V96" fill="none" stroke="#1c1a17" stroke-width="1.8" marker-end="url(#a)"/>
+<text x="74.7736" y="54" text-anchor="middle" font-size="12" fill="#1c1a17">2: 312</text>
+<path d="M378.8 146L150 196M404.8 146L590 196" fill="none" stroke="#8a8478" stroke-width="1" stroke-dasharray="3 3"/>
+<rect x="150" y="196" width="220" height="40" rx="0" fill="#e7cf94" stroke="#9c7420" stroke-width="1"/>
+<text x="260" y="221" text-anchor="middle" font-size="12" fill="#1c1a17">...call Check.stop</text>
+<rect x="370" y="196" width="220" height="40" rx="0" fill="none" stroke="#9c7420" stroke-width="1"/>
+<text x="480" y="221" text-anchor="middle" font-size="12" fill="#1c1a17">UnlockModel.start</text>
+<text x="144" y="221" text-anchor="end" font-size="12" fill="#6b665c">byNumber</text>
+<path d="M372 268V240" fill="none" stroke="#1c1a17" stroke-width="1.8" marker-end="url(#a)"/>
+<text x="384" y="266" text-anchor="start" font-size="12" fill="#1c1a17">2,260: where it would return to</text>
+<path d="M356 268V240" fill="none" stroke="#9c7420" stroke-width="1.8" marker-end="url(#a)"/>
+<text x="344" y="266" text-anchor="end" font-size="12" fill="#1c1a17">2,259: who made the call</text>
+</svg>

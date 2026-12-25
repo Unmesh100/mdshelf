@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="330" viewBox="0 0 740 330" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#9c7420" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="330" fill="#f7f4ec"/>
+<text x="24" y="28" text-anchor="start" font-size="13" fill="#1c1a17">both start at schema 3</text>
+<text x="24" y="74" text-anchor="start" font-size="13" fill="#1c1a17">beta of 5.2</text>
+<rect x="180" y="54" width="112" height="30" rx="4" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5"/>
+<text x="236" y="74" text-anchor="middle" font-size="12" fill="#1c1a17">end dock</text>
+<path d="M292 69H336" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="340" y="54" width="70" height="30" rx="4" fill="#e7cf94" stroke="#9c7420" stroke-width="1.5"/>
+<text x="375" y="74" text-anchor="middle" font-size="14" fill="#1c1a17">4</text>
+<text x="24" y="124" text-anchor="start" font-size="13" fill="#1c1a17">hotfix 5.1.1</text>
+<rect x="180" y="104" width="112" height="30" rx="4" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5"/>
+<text x="236" y="124" text-anchor="middle" font-size="12" fill="#1c1a17">currency</text>
+<path d="M292 119H336" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="340" y="104" width="70" height="30" rx="4" fill="#e7cf94" stroke="#9c7420" stroke-width="1.5"/>
+<text x="375" y="124" text-anchor="middle" font-size="14" fill="#1c1a17">4</text>
+<text x="430" y="90" text-anchor="start" font-size="12" fill="#6b665c">the same number, two different</text>
+<text x="430" y="106" text-anchor="start" font-size="12" fill="#6b665c">shapes of data</text>
+<path d="M24 158H716" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="24" y="184" text-anchor="start" font-size="12" fill="#6b665c">5.2 as released: metres, rating, currency, end dock. A phone at 4 gets the last step only.</text>
+<text x="24" y="226" text-anchor="start" font-size="13" fill="#1c1a17">beta phone, 4</text>
+<rect x="180" y="206" width="112" height="30" rx="4" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5"/>
+<text x="236" y="226" text-anchor="middle" font-size="12" fill="#1c1a17">end dock again</text>
+<path d="M292 221H336" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="340" y="206" width="70" height="30" rx="4" fill="#e7cf94" stroke="#9c7420" stroke-width="1.5"/>
+<text x="375" y="226" text-anchor="middle" font-size="14" fill="#1c1a17">5</text>
+<text x="430" y="226" text-anchor="start" font-size="13" fill="#1c1a17">no currency, and no error</text>
+<path d="M693 214L707 228M707 214L693 228" fill="none" stroke="#1c1a17" stroke-width="2"/>
+<text x="24" y="280" text-anchor="start" font-size="13" fill="#1c1a17">hotfix phone, 4</text>
+<rect x="180" y="260" width="112" height="30" rx="4" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5"/>
+<text x="236" y="280" text-anchor="middle" font-size="12" fill="#1c1a17">end dock</text>
+<path d="M292 275H336" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="340" y="260" width="70" height="30" rx="4" fill="#e7cf94" stroke="#9c7420" stroke-width="1.5"/>
+<text x="375" y="280" text-anchor="middle" font-size="14" fill="#1c1a17">5</text>
+<text x="430" y="280" text-anchor="start" font-size="13" fill="#1c1a17">has both</text>
+</svg>

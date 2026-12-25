@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="310" viewBox="0 0 740 310" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#9c7420" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="310" fill="#f7f4ec"/>
+<text x="185.556" y="292" text-anchor="middle" font-size="12" fill="#6b665c">day 100</text>
+<path d="M185.6 40V274" fill="none" stroke="#8a8478" stroke-width="0.4"/>
+<text x="316.667" y="292" text-anchor="middle" font-size="12" fill="#6b665c">day 110</text>
+<path d="M316.7 40V274" fill="none" stroke="#8a8478" stroke-width="0.4"/>
+<text x="447.778" y="292" text-anchor="middle" font-size="12" fill="#6b665c">day 120</text>
+<path d="M447.8 40V274" fill="none" stroke="#8a8478" stroke-width="0.4"/>
+<text x="578.889" y="292" text-anchor="middle" font-size="12" fill="#6b665c">day 130</text>
+<path d="M578.9 40V274" fill="none" stroke="#8a8478" stroke-width="0.4"/>
+<text x="710" y="292" text-anchor="middle" font-size="12" fill="#6b665c">day 140</text>
+<path d="M710.0 40V274" fill="none" stroke="#8a8478" stroke-width="0.4"/>
+<text x="24" y="76" text-anchor="start" font-size="13" fill="#1c1a17">phone</text>
+<rect x="120" y="56" width="39.3333" height="30" rx="3" fill="none" stroke="#9c7420" stroke-width="1"/>
+<text x="139.667" y="76" text-anchor="middle" font-size="12" fill="#1c1a17"></text>
+<rect x="159.333" y="56" width="550.667" height="30" rx="3" fill="#efe4c8" stroke="#9c7420" stroke-width="1"/>
+<text x="434.667" y="76" text-anchor="middle" font-size="12" fill="#1c1a17">new version, reads 1 and 2</text>
+<text x="24" y="134" text-anchor="start" font-size="13" fill="#1c1a17">tablet</text>
+<rect x="120" y="114" width="222.889" height="30" rx="3" fill="none" stroke="#9c7420" stroke-width="1"/>
+<text x="231.444" y="134" text-anchor="middle" font-size="12" fill="#1c1a17">old version, reads only 1</text>
+<rect x="342.889" y="114" width="367.111" height="30" rx="3" fill="#efe4c8" stroke="#9c7420" stroke-width="1"/>
+<text x="526.444" y="134" text-anchor="middle" font-size="12" fill="#1c1a17">new version, reads 1 and 2</text>
+<text x="24" y="202" text-anchor="start" font-size="13" fill="#1c1a17">the file</text>
+<rect x="120" y="182" width="222.889" height="30" rx="3" fill="none" stroke="#9c7420" stroke-width="1"/>
+<text x="231.444" y="202" text-anchor="middle" font-size="12" fill="#1c1a17">format 1</text>
+<rect x="342.889" y="182" width="367.111" height="30" rx="3" fill="#e7cf94" stroke="#9c7420" stroke-width="1"/>
+<text x="526.444" y="202" text-anchor="middle" font-size="12" fill="#1c1a17">format 2</text>
+<path d="M342.9 146V178" fill="none" stroke="#1c1a17" stroke-width="1.8" marker-end="url(#a)"/>
+<text x="350.889" y="168" text-anchor="start" font-size="12" fill="#1c1a17">opens the file on day 112</text>
+<path d="M605.1 214V266" fill="none" stroke="#1c1a17" stroke-width="1.3" stroke-dasharray="5 4"/>
+<text x="597.111" y="244" text-anchor="end" font-size="12" fill="#6b665c">a tablet silent since day 71 would</text>
+<text x="597.111" y="260" text-anchor="end" font-size="12" fill="#6b665c">stop holding the phone back on day 132</text>
+<text x="159.333" y="48" text-anchor="start" font-size="12" fill="#6b665c">updates on day 98</text>
+</svg>

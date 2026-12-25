@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="320" viewBox="0 0 740 320" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#9c7420" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="320" fill="#f7f4ec"/>
+<text x="24" y="28" text-anchor="start" font-size="13" fill="#1c1a17">what quick_unlock means to each version</text>
+<text x="24" y="72" text-anchor="start" font-size="13" fill="#1c1a17">4.3</text>
+<rect x="105" y="52" width="600" height="30" rx="3" fill="#efe4c8" stroke="#9c7420" stroke-width="1"/>
+<text x="405" y="72" text-anchor="middle" font-size="12" fill="#1c1a17">Bluetooth</text>
+<text x="24" y="112" text-anchor="start" font-size="13" fill="#1c1a17">4.9</text>
+<rect x="240" y="92" width="465" height="30" rx="3" fill="#efe4c8" stroke="#9c7420" stroke-width="1"/>
+<text x="472.5" y="112" text-anchor="middle" font-size="12" fill="#1c1a17">Bluetooth</text>
+<text x="24" y="152" text-anchor="start" font-size="13" fill="#1c1a17">5.0</text>
+<rect x="330" y="132" width="375" height="30" rx="3" fill="none" stroke="#9c7420" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="517.5" y="152" text-anchor="middle" font-size="12" fill="#1c1a17">nothing: the code is gone</text>
+<text x="24" y="192" text-anchor="start" font-size="13" fill="#1c1a17">5.2</text>
+<rect x="510" y="172" width="195" height="30" rx="3" fill="#e7cf94" stroke="#9c7420" stroke-width="1"/>
+<text x="607.5" y="192" text-anchor="middle" font-size="12" fill="#1c1a17">unlock by number</text>
+<path d="M24 218H716" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="24" y="250" text-anchor="start" font-size="13" fill="#1c1a17">server</text>
+<path d="M120.0 262H120.0V240H225.0V262H570.0V240H705.0" fill="none" stroke="#9c7420" stroke-width="2.5"/>
+<text x="172.5" y="280" text-anchor="middle" font-size="12" fill="#6b665c">trial on</text>
+<text x="397.5" y="280" text-anchor="middle" font-size="12" fill="#6b665c">flag deleted</text>
+<text x="637.5" y="280" text-anchor="middle" font-size="12" fill="#6b665c">same name, 100%</text>
+<path d="M585.0 236V206" fill="none" stroke="#1c1a17" stroke-width="1.8" marker-end="url(#a)"/>
+<path d="M687.0 236V126" fill="none" stroke="#1c1a17" stroke-width="1.8" marker-end="url(#a)"/>
+<path d="M681.0 61L693.0 73M693.0 61L681.0 73" fill="none" stroke="#1c1a17" stroke-width="2"/>
+<path d="M681.0 101L693.0 113M693.0 101L681.0 113" fill="none" stroke="#1c1a17" stroke-width="2"/>
+</svg>

@@ -1,0 +1,215 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="380" viewBox="0 0 740 380" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#9c7420" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="380" fill="#f7f4ec"/>
+<text x="24" y="26" text-anchor="start" font-size="13" fill="#1c1a17">one at a time</text>
+<text x="24" y="53" text-anchor="start" font-size="12" fill="#6b665c">launch 1</text>
+<rect x="104" y="38" width="21" height="21" rx="3" fill="#9c7420" stroke="#9c7420" stroke-width="1"/>
+<text x="114.5" y="53" text-anchor="middle" font-size="11" fill="#f7f4ec">1</text>
+<rect x="130" y="38" width="21" height="21" rx="3" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="140.5" y="53" text-anchor="middle" font-size="11" fill="#6b665c">2</text>
+<rect x="156" y="38" width="21" height="21" rx="3" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="166.5" y="53" text-anchor="middle" font-size="11" fill="#6b665c">3</text>
+<rect x="182" y="38" width="21" height="21" rx="3" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="192.5" y="53" text-anchor="middle" font-size="11" fill="#6b665c">4</text>
+<rect x="208" y="38" width="21" height="21" rx="3" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="218.5" y="53" text-anchor="middle" font-size="11" fill="#6b665c">5</text>
+<rect x="234" y="38" width="21" height="21" rx="3" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="244.5" y="53" text-anchor="middle" font-size="11" fill="#6b665c">6</text>
+<rect x="260" y="38" width="21" height="21" rx="3" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="270.5" y="53" text-anchor="middle" font-size="11" fill="#6b665c">7</text>
+<rect x="286" y="38" width="21" height="21" rx="3" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="296.5" y="53" text-anchor="middle" font-size="11" fill="#6b665c">8</text>
+<text x="320" y="53" text-anchor="start" font-size="12" fill="#6b665c">works</text>
+<text x="24" y="79" text-anchor="start" font-size="12" fill="#6b665c">launch 2</text>
+<rect x="104" y="64" width="21" height="21" rx="3" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="114.5" y="79" text-anchor="middle" font-size="11" fill="#6b665c">1</text>
+<rect x="130" y="64" width="21" height="21" rx="3" fill="#9c7420" stroke="#9c7420" stroke-width="1"/>
+<text x="140.5" y="79" text-anchor="middle" font-size="11" fill="#f7f4ec">2</text>
+<rect x="156" y="64" width="21" height="21" rx="3" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="166.5" y="79" text-anchor="middle" font-size="11" fill="#6b665c">3</text>
+<rect x="182" y="64" width="21" height="21" rx="3" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="192.5" y="79" text-anchor="middle" font-size="11" fill="#6b665c">4</text>
+<rect x="208" y="64" width="21" height="21" rx="3" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="218.5" y="79" text-anchor="middle" font-size="11" fill="#6b665c">5</text>
+<rect x="234" y="64" width="21" height="21" rx="3" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="244.5" y="79" text-anchor="middle" font-size="11" fill="#6b665c">6</text>
+<rect x="260" y="64" width="21" height="21" rx="3" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="270.5" y="79" text-anchor="middle" font-size="11" fill="#6b665c">7</text>
+<rect x="286" y="64" width="21" height="21" rx="3" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="296.5" y="79" text-anchor="middle" font-size="11" fill="#6b665c">8</text>
+<text x="320" y="79" text-anchor="start" font-size="12" fill="#6b665c">works</text>
+<text x="24" y="105" text-anchor="start" font-size="12" fill="#6b665c">launch 3</text>
+<rect x="104" y="90" width="21" height="21" rx="3" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="114.5" y="105" text-anchor="middle" font-size="11" fill="#6b665c">1</text>
+<rect x="130" y="90" width="21" height="21" rx="3" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="140.5" y="105" text-anchor="middle" font-size="11" fill="#6b665c">2</text>
+<rect x="156" y="90" width="21" height="21" rx="3" fill="#9c7420" stroke="#9c7420" stroke-width="1"/>
+<text x="166.5" y="105" text-anchor="middle" font-size="11" fill="#f7f4ec">3</text>
+<rect x="182" y="90" width="21" height="21" rx="3" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="192.5" y="105" text-anchor="middle" font-size="11" fill="#6b665c">4</text>
+<rect x="208" y="90" width="21" height="21" rx="3" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="218.5" y="105" text-anchor="middle" font-size="11" fill="#6b665c">5</text>
+<rect x="234" y="90" width="21" height="21" rx="3" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="244.5" y="105" text-anchor="middle" font-size="11" fill="#6b665c">6</text>
+<rect x="260" y="90" width="21" height="21" rx="3" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="270.5" y="105" text-anchor="middle" font-size="11" fill="#6b665c">7</text>
+<rect x="286" y="90" width="21" height="21" rx="3" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="296.5" y="105" text-anchor="middle" font-size="11" fill="#6b665c">8</text>
+<text x="320" y="105" text-anchor="start" font-size="12" fill="#6b665c">works</text>
+<text x="24" y="131" text-anchor="start" font-size="12" fill="#6b665c">launch 4</text>
+<rect x="104" y="116" width="21" height="21" rx="3" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="114.5" y="131" text-anchor="middle" font-size="11" fill="#6b665c">1</text>
+<rect x="130" y="116" width="21" height="21" rx="3" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="140.5" y="131" text-anchor="middle" font-size="11" fill="#6b665c">2</text>
+<rect x="156" y="116" width="21" height="21" rx="3" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="166.5" y="131" text-anchor="middle" font-size="11" fill="#6b665c">3</text>
+<rect x="182" y="116" width="21" height="21" rx="3" fill="#9c7420" stroke="#9c7420" stroke-width="1"/>
+<text x="192.5" y="131" text-anchor="middle" font-size="11" fill="#f7f4ec">4</text>
+<rect x="208" y="116" width="21" height="21" rx="3" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="218.5" y="131" text-anchor="middle" font-size="11" fill="#6b665c">5</text>
+<rect x="234" y="116" width="21" height="21" rx="3" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="244.5" y="131" text-anchor="middle" font-size="11" fill="#6b665c">6</text>
+<rect x="260" y="116" width="21" height="21" rx="3" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="270.5" y="131" text-anchor="middle" font-size="11" fill="#6b665c">7</text>
+<rect x="286" y="116" width="21" height="21" rx="3" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="296.5" y="131" text-anchor="middle" font-size="11" fill="#6b665c">8</text>
+<text x="320" y="131" text-anchor="start" font-size="12" fill="#6b665c">works</text>
+<text x="24" y="157" text-anchor="start" font-size="12" fill="#6b665c">launch 5</text>
+<rect x="104" y="142" width="21" height="21" rx="3" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="114.5" y="157" text-anchor="middle" font-size="11" fill="#6b665c">1</text>
+<rect x="130" y="142" width="21" height="21" rx="3" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="140.5" y="157" text-anchor="middle" font-size="11" fill="#6b665c">2</text>
+<rect x="156" y="142" width="21" height="21" rx="3" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="166.5" y="157" text-anchor="middle" font-size="11" fill="#6b665c">3</text>
+<rect x="182" y="142" width="21" height="21" rx="3" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="192.5" y="157" text-anchor="middle" font-size="11" fill="#6b665c">4</text>
+<rect x="208" y="142" width="21" height="21" rx="3" fill="#9c7420" stroke="#9c7420" stroke-width="1"/>
+<text x="218.5" y="157" text-anchor="middle" font-size="11" fill="#f7f4ec">5</text>
+<rect x="234" y="142" width="21" height="21" rx="3" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="244.5" y="157" text-anchor="middle" font-size="11" fill="#6b665c">6</text>
+<rect x="260" y="142" width="21" height="21" rx="3" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="270.5" y="157" text-anchor="middle" font-size="11" fill="#6b665c">7</text>
+<rect x="286" y="142" width="21" height="21" rx="3" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="296.5" y="157" text-anchor="middle" font-size="11" fill="#6b665c">8</text>
+<text x="320" y="157" text-anchor="start" font-size="12" fill="#6b665c">works</text>
+<text x="24" y="183" text-anchor="start" font-size="12" fill="#6b665c">launch 6</text>
+<rect x="104" y="168" width="21" height="21" rx="3" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="114.5" y="183" text-anchor="middle" font-size="11" fill="#6b665c">1</text>
+<rect x="130" y="168" width="21" height="21" rx="3" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="140.5" y="183" text-anchor="middle" font-size="11" fill="#6b665c">2</text>
+<rect x="156" y="168" width="21" height="21" rx="3" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="166.5" y="183" text-anchor="middle" font-size="11" fill="#6b665c">3</text>
+<rect x="182" y="168" width="21" height="21" rx="3" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="192.5" y="183" text-anchor="middle" font-size="11" fill="#6b665c">4</text>
+<rect x="208" y="168" width="21" height="21" rx="3" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="218.5" y="183" text-anchor="middle" font-size="11" fill="#6b665c">5</text>
+<rect x="234" y="168" width="21" height="21" rx="3" fill="#9c7420" stroke="#9c7420" stroke-width="1"/>
+<text x="244.5" y="183" text-anchor="middle" font-size="11" fill="#f7f4ec">6</text>
+<rect x="260" y="168" width="21" height="21" rx="3" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="270.5" y="183" text-anchor="middle" font-size="11" fill="#6b665c">7</text>
+<rect x="286" y="168" width="21" height="21" rx="3" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="296.5" y="183" text-anchor="middle" font-size="11" fill="#6b665c">8</text>
+<text x="320" y="183" text-anchor="start" font-size="12" fill="#6b665c">works</text>
+<text x="24" y="209" text-anchor="start" font-size="12" fill="#6b665c">launch 7</text>
+<rect x="104" y="194" width="21" height="21" rx="3" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="114.5" y="209" text-anchor="middle" font-size="11" fill="#6b665c">1</text>
+<rect x="130" y="194" width="21" height="21" rx="3" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="140.5" y="209" text-anchor="middle" font-size="11" fill="#6b665c">2</text>
+<rect x="156" y="194" width="21" height="21" rx="3" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="166.5" y="209" text-anchor="middle" font-size="11" fill="#6b665c">3</text>
+<rect x="182" y="194" width="21" height="21" rx="3" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="192.5" y="209" text-anchor="middle" font-size="11" fill="#6b665c">4</text>
+<rect x="208" y="194" width="21" height="21" rx="3" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="218.5" y="209" text-anchor="middle" font-size="11" fill="#6b665c">5</text>
+<rect x="234" y="194" width="21" height="21" rx="3" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="244.5" y="209" text-anchor="middle" font-size="11" fill="#6b665c">6</text>
+<rect x="260" y="194" width="21" height="21" rx="3" fill="#1c1a17" stroke="#9c7420" stroke-width="1"/>
+<text x="270.5" y="209" text-anchor="middle" font-size="11" fill="#f7f4ec">7</text>
+<rect x="286" y="194" width="21" height="21" rx="3" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="296.5" y="209" text-anchor="middle" font-size="11" fill="#6b665c">8</text>
+<text x="320" y="209" text-anchor="start" font-size="12" fill="#1c1a17">crash</text>
+<text x="24" y="250" text-anchor="start" font-size="13" fill="#1c1a17">halving</text>
+<text x="24" y="277" text-anchor="start" font-size="12" fill="#6b665c">launch 1</text>
+<rect x="104" y="262" width="21" height="21" rx="3" fill="#9c7420" stroke="#9c7420" stroke-width="1"/>
+<text x="114.5" y="277" text-anchor="middle" font-size="11" fill="#f7f4ec">1</text>
+<rect x="130" y="262" width="21" height="21" rx="3" fill="#9c7420" stroke="#9c7420" stroke-width="1"/>
+<text x="140.5" y="277" text-anchor="middle" font-size="11" fill="#f7f4ec">2</text>
+<rect x="156" y="262" width="21" height="21" rx="3" fill="#9c7420" stroke="#9c7420" stroke-width="1"/>
+<text x="166.5" y="277" text-anchor="middle" font-size="11" fill="#f7f4ec">3</text>
+<rect x="182" y="262" width="21" height="21" rx="3" fill="#9c7420" stroke="#9c7420" stroke-width="1"/>
+<text x="192.5" y="277" text-anchor="middle" font-size="11" fill="#f7f4ec">4</text>
+<rect x="208" y="262" width="21" height="21" rx="3" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="218.5" y="277" text-anchor="middle" font-size="11" fill="#6b665c">5</text>
+<rect x="234" y="262" width="21" height="21" rx="3" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="244.5" y="277" text-anchor="middle" font-size="11" fill="#6b665c">6</text>
+<rect x="260" y="262" width="21" height="21" rx="3" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="270.5" y="277" text-anchor="middle" font-size="11" fill="#6b665c">7</text>
+<rect x="286" y="262" width="21" height="21" rx="3" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="296.5" y="277" text-anchor="middle" font-size="11" fill="#6b665c">8</text>
+<text x="320" y="277" text-anchor="start" font-size="12" fill="#6b665c">works</text>
+<text x="24" y="303" text-anchor="start" font-size="12" fill="#6b665c">launch 2</text>
+<rect x="104" y="288" width="21" height="21" rx="3" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="114.5" y="303" text-anchor="middle" font-size="11" fill="#6b665c">1</text>
+<rect x="130" y="288" width="21" height="21" rx="3" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="140.5" y="303" text-anchor="middle" font-size="11" fill="#6b665c">2</text>
+<rect x="156" y="288" width="21" height="21" rx="3" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="166.5" y="303" text-anchor="middle" font-size="11" fill="#6b665c">3</text>
+<rect x="182" y="288" width="21" height="21" rx="3" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="192.5" y="303" text-anchor="middle" font-size="11" fill="#6b665c">4</text>
+<rect x="208" y="288" width="21" height="21" rx="3" fill="#9c7420" stroke="#9c7420" stroke-width="1"/>
+<text x="218.5" y="303" text-anchor="middle" font-size="11" fill="#f7f4ec">5</text>
+<rect x="234" y="288" width="21" height="21" rx="3" fill="#9c7420" stroke="#9c7420" stroke-width="1"/>
+<text x="244.5" y="303" text-anchor="middle" font-size="11" fill="#f7f4ec">6</text>
+<rect x="260" y="288" width="21" height="21" rx="3" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="270.5" y="303" text-anchor="middle" font-size="11" fill="#6b665c">7</text>
+<rect x="286" y="288" width="21" height="21" rx="3" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="296.5" y="303" text-anchor="middle" font-size="11" fill="#6b665c">8</text>
+<text x="320" y="303" text-anchor="start" font-size="12" fill="#6b665c">works</text>
+<text x="24" y="329" text-anchor="start" font-size="12" fill="#6b665c">launch 3</text>
+<rect x="104" y="314" width="21" height="21" rx="3" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="114.5" y="329" text-anchor="middle" font-size="11" fill="#6b665c">1</text>
+<rect x="130" y="314" width="21" height="21" rx="3" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="140.5" y="329" text-anchor="middle" font-size="11" fill="#6b665c">2</text>
+<rect x="156" y="314" width="21" height="21" rx="3" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="166.5" y="329" text-anchor="middle" font-size="11" fill="#6b665c">3</text>
+<rect x="182" y="314" width="21" height="21" rx="3" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="192.5" y="329" text-anchor="middle" font-size="11" fill="#6b665c">4</text>
+<rect x="208" y="314" width="21" height="21" rx="3" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="218.5" y="329" text-anchor="middle" font-size="11" fill="#6b665c">5</text>
+<rect x="234" y="314" width="21" height="21" rx="3" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="244.5" y="329" text-anchor="middle" font-size="11" fill="#6b665c">6</text>
+<rect x="260" y="314" width="21" height="21" rx="3" fill="#1c1a17" stroke="#9c7420" stroke-width="1"/>
+<text x="270.5" y="329" text-anchor="middle" font-size="11" fill="#f7f4ec">7</text>
+<rect x="286" y="314" width="21" height="21" rx="3" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="296.5" y="329" text-anchor="middle" font-size="11" fill="#6b665c">8</text>
+<text x="320" y="329" text-anchor="start" font-size="12" fill="#1c1a17">crash</text>
+<text x="24" y="364" text-anchor="start" font-size="12" fill="#6b665c">The suspects switched on in each launch. The seventh is guilty.</text>
+<text x="420" y="26" text-anchor="start" font-size="13" fill="#1c1a17">crashes until it is found, on average</text>
+<path d="M440 290H710" fill="none" stroke="#8a8478" stroke-width="0.5"/>
+<text x="434" y="294" text-anchor="end" font-size="11" fill="#6b665c">0</text>
+<path d="M440 232.5H710" fill="none" stroke="#8a8478" stroke-width="0.5"/>
+<text x="434" y="236.5" text-anchor="end" font-size="11" fill="#6b665c">0.5</text>
+<path d="M440 175H710" fill="none" stroke="#8a8478" stroke-width="0.5"/>
+<text x="434" y="179" text-anchor="end" font-size="11" fill="#6b665c">1</text>
+<path d="M440 117.5H710" fill="none" stroke="#8a8478" stroke-width="0.5"/>
+<text x="434" y="121.5" text-anchor="end" font-size="11" fill="#6b665c">1.5</text>
+<path d="M440 60H710" fill="none" stroke="#8a8478" stroke-width="0.5"/>
+<text x="434" y="64" text-anchor="end" font-size="11" fill="#6b665c">2</text>
+<text x="470" y="310" text-anchor="middle" font-size="12" fill="#6b665c">2</text>
+<text x="540" y="310" text-anchor="middle" font-size="12" fill="#6b665c">4</text>
+<text x="610" y="310" text-anchor="middle" font-size="12" fill="#6b665c">8</text>
+<text x="680" y="310" text-anchor="middle" font-size="12" fill="#6b665c">16</text>
+<text x="575" y="330" text-anchor="middle" font-size="12" fill="#6b665c">suspects</text>
+<path d="M470 232.5L540 203.8L610 189.4L680 182.2" fill="none" stroke="#9c7420" stroke-width="2"/>
+<circle cx="470" cy="232.5" r="4" fill="#9c7420" stroke="none" stroke-width="1.5"/>
+<circle cx="540" cy="203.75" r="4" fill="#9c7420" stroke="none" stroke-width="1.5"/>
+<circle cx="610" cy="189.375" r="4" fill="#9c7420" stroke="none" stroke-width="1.5"/>
+<circle cx="680" cy="182.188" r="4" fill="#9c7420" stroke="none" stroke-width="1.5"/>
+<path d="M470 232.5L540 175.0L610 117.5L680 60.0" fill="none" stroke="#1c1a17" stroke-width="2"/>
+<circle cx="470" cy="232.5" r="4" fill="#1c1a17" stroke="none" stroke-width="1.5"/>
+<circle cx="540" cy="175" r="4" fill="#1c1a17" stroke="none" stroke-width="1.5"/>
+<circle cx="610" cy="117.5" r="4" fill="#1c1a17" stroke="none" stroke-width="1.5"/>
+<circle cx="680" cy="60" r="4" fill="#1c1a17" stroke="none" stroke-width="1.5"/>
+<text x="680" y="204.188" text-anchor="end" font-size="12" fill="#1c1a17">one at a time</text>
+<text x="600" y="111.5" text-anchor="end" font-size="12" fill="#1c1a17">halving</text>
+</svg>
