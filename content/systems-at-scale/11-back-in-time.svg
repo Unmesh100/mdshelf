@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="330" viewBox="0 0 720 330" font-family="ui-monospace, Menlo, monospace" font-size="13">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#0f5c73" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+  <rect width="720" height="330" fill="#f7f4ec"/>
+  <text x="20" y="83" fill="#1c1a17" font-size="13" text-anchor="start">server</text>
+  <path d="M130 78H700" fill="none" stroke="#8a8478" stroke-width="0.8"/>
+  <text x="20" y="183" fill="#1c1a17" font-size="13" text-anchor="start">Tom's phone</text>
+  <path d="M130 178H700" fill="none" stroke="#8a8478" stroke-width="0.8"/>
+  <text x="20" y="283" fill="#1c1a17" font-size="13" text-anchor="start">Priya's phone</text>
+  <path d="M130 278H700" fill="none" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="140" y="54" width="92" height="48" rx="4" fill="#d5e6ea" stroke="#0f5c73" stroke-width="1.4"/>
+  <text x="186" y="75" fill="#1c1a17" font-size="13" text-anchor="middle">812</text>
+  <text x="186" y="92" fill="#6b665c" font-size="12" text-anchor="middle">epoch 1</text>
+  <rect x="292" y="54" width="92" height="48" rx="4" fill="#f7f4ec" stroke="#8c3b1f" stroke-width="1.4"/>
+  <text x="338" y="75" fill="#8c3b1f" font-size="13" text-anchor="middle">790</text>
+  <text x="338" y="92" fill="#6b665c" font-size="12" text-anchor="middle">epoch 2</text>
+  <rect x="420" y="54" width="92" height="48" rx="4" fill="#f7f4ec" stroke="#0f5c73" stroke-width="1.4"/>
+  <text x="466" y="75" fill="#1c1a17" font-size="13" text-anchor="middle">791</text>
+  <text x="466" y="92" fill="#6b665c" font-size="12" text-anchor="middle">bread</text>
+  <rect x="600" y="54" width="92" height="48" rx="4" fill="#d5e6ea" stroke="#0f5c73" stroke-width="1.4"/>
+  <text x="646" y="75" fill="#1c1a17" font-size="13" text-anchor="middle">813</text>
+  <text x="646" y="92" fill="#6b665c" font-size="12" text-anchor="middle">epoch 2</text>
+  <path d="M234 78H288" fill="none" stroke="#8c3b1f" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="262" y="44" fill="#8c3b1f" font-size="12" text-anchor="middle">restored</text>
+  <text x="262" y="28" fill="#6b665c" font-size="12" text-anchor="middle">10:47</text>
+  <rect x="140" y="154" width="92" height="48" rx="4" fill="#d5e6ea" stroke="#0f5c73" stroke-width="1.4"/>
+  <text x="186" y="175" fill="#1c1a17" font-size="13" text-anchor="middle">812</text>
+  <text x="186" y="192" fill="#6b665c" font-size="12" text-anchor="middle">epoch 1</text>
+  <rect x="600" y="154" width="92" height="48" rx="4" fill="#d5e6ea" stroke="#0f5c73" stroke-width="1.4"/>
+  <text x="646" y="175" fill="#1c1a17" font-size="13" text-anchor="middle">813</text>
+  <text x="646" y="192" fill="#6b665c" font-size="12" text-anchor="middle">epoch 2</text>
+  <rect x="140" y="254" width="92" height="48" rx="4" fill="#d5e6ea" stroke="#0f5c73" stroke-width="1.4"/>
+  <text x="186" y="275" fill="#1c1a17" font-size="13" text-anchor="middle">812</text>
+  <text x="186" y="292" fill="#6b665c" font-size="12" text-anchor="middle">epoch 1</text>
+  <rect x="600" y="254" width="92" height="48" rx="4" fill="#d5e6ea" stroke="#0f5c73" stroke-width="1.4"/>
+  <text x="646" y="275" fill="#1c1a17" font-size="13" text-anchor="middle">813</text>
+  <text x="646" y="292" fill="#6b665c" font-size="12" text-anchor="middle">epoch 2</text>
+  <path d="M496 176L536 106" fill="none" stroke="#0f5c73" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="484" y="170" fill="#0f5c73" font-size="12" text-anchor="end">gives back 22</text>
+  <text x="484" y="196" fill="#6b665c" font-size="12" text-anchor="end">still knows all of 812</text>
+  <path d="M560 276V106" fill="none" stroke="#8a8478" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#m)"/>
+  <text x="548" y="270" fill="#6b665c" font-size="12" text-anchor="end">compares: nothing is missing</text>
+</svg>

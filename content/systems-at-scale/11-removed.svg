@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="320" viewBox="0 0 720 320" font-family="ui-monospace, Menlo, monospace" font-size="13">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#0f5c73" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+  <rect width="720" height="320" fill="#f7f4ec"/>
+  <text x="230" y="28" fill="#6b665c" font-size="13" text-anchor="middle">Monday</text>
+  <text x="420" y="28" fill="#6b665c" font-size="13" text-anchor="middle">Tuesday</text>
+  <text x="610" y="28" fill="#6b665c" font-size="13" text-anchor="middle">Wednesday</text>
+  <path d="M325 40V252" fill="none" stroke="#8a8478" stroke-width="0.7" stroke-dasharray="2 4"/>
+  <path d="M515 40V252" fill="none" stroke="#8a8478" stroke-width="0.7" stroke-dasharray="2 4"/>
+  <text x="20" y="95" fill="#1c1a17" font-size="13" text-anchor="start">Tom's phone</text>
+  <text x="20" y="205" fill="#1c1a17" font-size="13" text-anchor="start">server</text>
+  <path d="M130 90H700" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <path d="M130 200H700" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <circle cx="166" cy="90" r="5" fill="#0f5c73"/>
+  <circle cx="182" cy="90" r="5" fill="#0f5c73"/>
+  <circle cx="198" cy="90" r="5" fill="#0f5c73"/>
+  <circle cx="214" cy="90" r="5" fill="#0f5c73"/>
+  <circle cx="230" cy="90" r="5" fill="#0f5c73"/>
+  <circle cx="246" cy="90" r="5" fill="#0f5c73"/>
+  <circle cx="262" cy="90" r="5" fill="#0f5c73"/>
+  <circle cx="278" cy="90" r="5" fill="#0f5c73"/>
+  <circle cx="294" cy="90" r="5" fill="#0f5c73"/>
+  <text x="230" y="72" fill="#1c1a17" font-size="12" text-anchor="middle">nine changes, no signal</text>
+  <rect x="340" y="76" width="160" height="28" rx="4" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <text x="420" y="95" fill="#6b665c" font-size="12" text-anchor="middle">switched off</text>
+  <circle cx="420" cy="200" r="6" fill="#1c1a17"/>
+  <text x="420" y="226" fill="#1c1a17" font-size="12" text-anchor="middle">Priya removes Tom</text>
+  <path d="M570 96L590 192" fill="none" stroke="#0f5c73" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="573" y="150" fill="#1c1a17" font-size="12" text-anchor="end">sends 9</text>
+  <path d="M620 194L640 98" fill="none" stroke="#8c3b1f" stroke-width="1.5"/>
+  <path d="M634 106L640 98L645 107" fill="none" stroke="#8c3b1f" stroke-width="1.5"/>
+  <text x="642" y="150" fill="#8c3b1f" font-size="12" text-anchor="start">404</text>
+  <text x="610" y="226" fill="#1c1a17" font-size="12" text-anchor="middle">not a member now</text>
+  <text x="610" y="242" fill="#6b665c" font-size="12" text-anchor="middle">nothing stored</text>
+  <text x="610" y="60" fill="#0f5c73" font-size="12" text-anchor="middle">keeps the list, with</text>
+  <text x="610" y="76" fill="#0f5c73" font-size="12" text-anchor="middle">the nine, as his own</text>
+  <text x="130" y="284" fill="#6b665c" font-size="12" text-anchor="start">The stamps say Monday. The decision is made on Wednesday.</text>
+</svg>

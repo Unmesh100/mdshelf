@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="340" viewBox="0 0 720 340" font-family="ui-monospace, Menlo, monospace" font-size="13">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#0f5c73" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+  <rect width="720" height="340" fill="#f7f4ec"/>
+  <text x="182" y="28" fill="#1c1a17" font-size="14" text-anchor="middle">keep mine, drop the other</text>
+  <text x="30" y="58" fill="#6b665c" font-size="12" text-anchor="start">Priya's phone</text>
+  <rect x="30" y="68" width="140" height="28" rx="4" fill="#d5e6ea" stroke="#0f5c73" stroke-width="1.4"/>
+  <text x="40" y="86" fill="#1c1a17" font-size="12" text-anchor="start">i-2c milk</text>
+  <rect x="30" y="104" width="140" height="28" rx="4" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.4" stroke-dasharray="4 3"/>
+  <text x="40" y="122" fill="#6b665c" font-size="12" text-anchor="start">i-7f Milk</text>
+  <path d="M38 118H110" fill="none" stroke="#6b665c" stroke-width="1.2"/>
+  <text x="195" y="58" fill="#6b665c" font-size="12" text-anchor="start">Tom's phone</text>
+  <rect x="195" y="68" width="140" height="28" rx="4" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.4" stroke-dasharray="4 3"/>
+  <text x="205" y="86" fill="#6b665c" font-size="12" text-anchor="start">i-2c milk</text>
+  <path d="M203 82H275" fill="none" stroke="#6b665c" stroke-width="1.2"/>
+  <rect x="195" y="104" width="140" height="28" rx="4" fill="#d5e6ea" stroke="#0f5c73" stroke-width="1.4"/>
+  <text x="205" y="122" fill="#1c1a17" font-size="12" text-anchor="start">i-7f Milk</text>
+  <path d="M100 146L156 190" fill="none" stroke="#0f5c73" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M265 146L209 190" fill="none" stroke="#0f5c73" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="112" y="212" fill="#6b665c" font-size="12" text-anchor="start">merged, everywhere</text>
+  <rect x="112" y="222" width="140" height="28" rx="4" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.4" stroke-dasharray="4 3"/>
+  <text x="122" y="240" fill="#6b665c" font-size="12" text-anchor="start">i-2c milk</text>
+  <path d="M120 236H192" fill="none" stroke="#6b665c" stroke-width="1.2"/>
+  <rect x="112" y="258" width="140" height="28" rx="4" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.4" stroke-dasharray="4 3"/>
+  <text x="122" y="276" fill="#6b665c" font-size="12" text-anchor="start">i-7f Milk</text>
+  <path d="M120 272H192" fill="none" stroke="#6b665c" stroke-width="1.2"/>
+  <text x="182" y="318" fill="#8c3b1f" font-size="13" text-anchor="middle">no milk at all</text>
+  <text x="537" y="28" fill="#1c1a17" font-size="14" text-anchor="middle">keep the smaller id</text>
+  <text x="385" y="58" fill="#6b665c" font-size="12" text-anchor="start">Priya's phone</text>
+  <rect x="385" y="68" width="140" height="28" rx="4" fill="#d5e6ea" stroke="#0f5c73" stroke-width="1.4"/>
+  <text x="395" y="86" fill="#1c1a17" font-size="12" text-anchor="start">i-2c milk</text>
+  <rect x="385" y="104" width="140" height="28" rx="4" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.4" stroke-dasharray="4 3"/>
+  <text x="395" y="122" fill="#6b665c" font-size="12" text-anchor="start">i-7f Milk</text>
+  <path d="M393 118H465" fill="none" stroke="#6b665c" stroke-width="1.2"/>
+  <text x="550" y="58" fill="#6b665c" font-size="12" text-anchor="start">Tom's phone</text>
+  <rect x="550" y="68" width="140" height="28" rx="4" fill="#d5e6ea" stroke="#0f5c73" stroke-width="1.4"/>
+  <text x="560" y="86" fill="#1c1a17" font-size="12" text-anchor="start">i-2c milk</text>
+  <rect x="550" y="104" width="140" height="28" rx="4" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.4" stroke-dasharray="4 3"/>
+  <text x="560" y="122" fill="#6b665c" font-size="12" text-anchor="start">i-7f Milk</text>
+  <path d="M558 118H630" fill="none" stroke="#6b665c" stroke-width="1.2"/>
+  <path d="M455 146L511 190" fill="none" stroke="#0f5c73" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M620 146L564 190" fill="none" stroke="#0f5c73" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="467" y="212" fill="#6b665c" font-size="12" text-anchor="start">merged, everywhere</text>
+  <rect x="467" y="222" width="140" height="28" rx="4" fill="#d5e6ea" stroke="#0f5c73" stroke-width="1.4"/>
+  <text x="477" y="240" fill="#1c1a17" font-size="12" text-anchor="start">i-2c milk</text>
+  <rect x="467" y="258" width="140" height="28" rx="4" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.4" stroke-dasharray="4 3"/>
+  <text x="477" y="276" fill="#6b665c" font-size="12" text-anchor="start">i-7f Milk</text>
+  <path d="M475 272H547" fill="none" stroke="#6b665c" stroke-width="1.2"/>
+  <text x="537" y="318" fill="#0f5c73" font-size="13" text-anchor="middle">one row left</text>
+  <path d="M360 20V324" fill="none" stroke="#8a8478" stroke-width="0.8" stroke-dasharray="2 4"/>
+</svg>

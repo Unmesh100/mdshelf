@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="330" viewBox="0 0 720 330" font-family="ui-monospace, Menlo, monospace" font-size="13">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#0f5c73" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+  <rect width="720" height="330" fill="#f7f4ec"/>
+  <text x="210" y="30" fill="#1c1a17" font-size="14" text-anchor="middle">Tom's phone</text>
+  <text x="210" y="48" fill="#6b665c" font-size="12" text-anchor="middle">has 811</text>
+  <text x="500" y="30" fill="#1c1a17" font-size="14" text-anchor="middle">server</text>
+  <text x="500" y="48" fill="#6b665c" font-size="12" text-anchor="middle">latest is 811</text>
+  <path d="M210 60V316" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <path d="M500 60V316" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <path d="M210 92H494" fill="none" stroke="#0f5c73" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="355" y="85" fill="#1c1a17" font-size="12" text-anchor="middle">ask: after 811?</text>
+  <path d="M500 122H216" fill="none" stroke="#0f5c73" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="355" y="115" fill="#1c1a17" font-size="12" text-anchor="middle">nothing new</text>
+  <circle cx="500" cy="162" r="5" fill="#0f5c73"/>
+  <text x="516" y="166" fill="#1c1a17" font-size="13" text-anchor="start">saves 812</text>
+  <circle cx="500" cy="202" r="5" fill="#0f5c73"/>
+  <text x="516" y="206" fill="#1c1a17" font-size="13" text-anchor="start">announces 812</text>
+  <path d="M492 202H410" fill="none" stroke="#8a8478" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="398" y="207" fill="#8c3b1f" font-size="15" text-anchor="middle">x</text>
+  <text x="384" y="206" fill="#6b665c" font-size="12" text-anchor="end">nobody listens</text>
+  <path d="M210 246H494" fill="none" stroke="#0f5c73" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="355" y="239" fill="#1c1a17" font-size="12" text-anchor="middle">listen to list 81</text>
+  <text x="194" y="96" fill="#0f5c73" font-size="12" text-anchor="end">1</text>
+  <text x="194" y="250" fill="#0f5c73" font-size="12" text-anchor="end">4</text>
+  <text x="630" y="166" fill="#0f5c73" font-size="12" text-anchor="start">2</text>
+  <text x="630" y="206" fill="#0f5c73" font-size="12" text-anchor="start">3</text>
+  <text x="194" y="290" fill="#8c3b1f" font-size="12" text-anchor="end">stands at 811</text>
+  <text x="226" y="290" fill="#6b665c" font-size="12" text-anchor="start">until the next change shows a gap</text>
+</svg>

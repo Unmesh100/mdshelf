@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="330" viewBox="0 0 720 330" font-family="ui-monospace, Menlo, monospace" font-size="13">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#0f5c73" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+  <rect width="720" height="330" fill="#f7f4ec"/>
+  <rect x="190" y="18" width="14" height="12" rx="2" fill="#0f5c73" stroke="#0f5c73" stroke-width="1.4"/>
+  <text x="212" y="29" fill="#6b665c" font-size="12" text-anchor="start">had seen the older edit</text>
+  <rect x="420" y="18" width="14" height="12" rx="2" fill="#d5e6ea" stroke="#0f5c73" stroke-width="1.4"/>
+  <text x="442" y="29" fill="#6b665c" font-size="12" text-anchor="start">had not seen it</text>
+  <path d="M190 46V296" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+  <text x="190" y="314" fill="#6b665c" font-size="12" text-anchor="middle">0%</text>
+  <path d="M282 46V296" fill="none" stroke="#8a8478" stroke-width="0.6" stroke-dasharray="2 4"/>
+  <text x="282" y="314" fill="#6b665c" font-size="12" text-anchor="middle">10%</text>
+  <path d="M374 46V296" fill="none" stroke="#8a8478" stroke-width="0.6" stroke-dasharray="2 4"/>
+  <text x="374" y="314" fill="#6b665c" font-size="12" text-anchor="middle">20%</text>
+  <path d="M466 46V296" fill="none" stroke="#8a8478" stroke-width="0.6" stroke-dasharray="2 4"/>
+  <text x="466" y="314" fill="#6b665c" font-size="12" text-anchor="middle">30%</text>
+  <path d="M558 46V296" fill="none" stroke="#8a8478" stroke-width="0.6" stroke-dasharray="2 4"/>
+  <text x="558" y="314" fill="#6b665c" font-size="12" text-anchor="middle">40%</text>
+  <path d="M650 46V296" fill="none" stroke="#8a8478" stroke-width="0.6" stroke-dasharray="2 4"/>
+  <text x="650" y="314" fill="#6b665c" font-size="12" text-anchor="middle">50%</text>
+  <text x="176" y="84" fill="#1c1a17" font-size="13" text-anchor="end">own clock</text>
+  <rect x="190" y="58" width="14.9112" height="17" rx="1" fill="#0f5c73" stroke="#0f5c73" stroke-width="1.4"/>
+  <text x="212.911" y="71" fill="#1c1a17" font-size="12" text-anchor="start">1.6%</text>
+  <rect x="190" y="79" width="39.5339" height="17" rx="1" fill="#d5e6ea" stroke="#0f5c73" stroke-width="1.4"/>
+  <text x="237.534" y="92" fill="#1c1a17" font-size="12" text-anchor="start">4.3%</text>
+  <text x="176" y="144" fill="#1c1a17" font-size="13" text-anchor="end">order of arrival</text>
+  <text x="198" y="131" fill="#6b665c" font-size="12" text-anchor="start">none</text>
+  <rect x="190" y="139" width="416.781" height="17" rx="1" fill="#d5e6ea" stroke="#0f5c73" stroke-width="1.4"/>
+  <text x="614.781" y="152" fill="#1c1a17" font-size="12" text-anchor="start">45.3%</text>
+  <text x="176" y="204" fill="#1c1a17" font-size="13" text-anchor="end">Lamport counter</text>
+  <text x="198" y="191" fill="#6b665c" font-size="12" text-anchor="start">none</text>
+  <rect x="190" y="199" width="300.859" height="17" rx="1" fill="#d5e6ea" stroke="#0f5c73" stroke-width="1.4"/>
+  <text x="498.859" y="212" fill="#1c1a17" font-size="12" text-anchor="start">32.7%</text>
+  <text x="176" y="264" fill="#1c1a17" font-size="13" text-anchor="end">hybrid clock</text>
+  <text x="198" y="251" fill="#6b665c" font-size="12" text-anchor="start">none</text>
+  <rect x="190" y="259" width="36.5186" height="17" rx="1" fill="#d5e6ea" stroke="#0f5c73" stroke-width="1.4"/>
+  <text x="234.519" y="272" fill="#1c1a17" font-size="12" text-anchor="start">4.0%</text>
+</svg>

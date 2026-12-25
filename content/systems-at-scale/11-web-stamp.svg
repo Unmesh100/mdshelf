@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="280" viewBox="0 0 720 280" font-family="ui-monospace, Menlo, monospace" font-size="13">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#0f5c73" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+  <rect width="720" height="280" fill="#f7f4ec"/>
+  <text x="20" y="85" fill="#1c1a17" font-size="13" text-anchor="start">phones</text>
+  <text x="20" y="205" fill="#1c1a17" font-size="13" text-anchor="start">browser</text>
+  <path d="M110 80H518" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <path d="M110 200H671" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <path d="M110 86L110 193" fill="none" stroke="#0f5c73" stroke-width="0.9"/>
+  <circle cx="110" cy="80" r="4" fill="#0f5c73"/>
+  <text x="110" y="64" fill="#1c1a17" font-size="12" text-anchor="middle">0</text>
+  <path d="M127 86L110 193" fill="none" stroke="#0f5c73" stroke-width="0.9"/>
+  <circle cx="127" cy="80" r="4" fill="#0f5c73"/>
+  <path d="M144 86L110 193" fill="none" stroke="#0f5c73" stroke-width="0.9"/>
+  <circle cx="144" cy="80" r="4" fill="#0f5c73"/>
+  <path d="M161 86L110 193" fill="none" stroke="#0f5c73" stroke-width="0.9"/>
+  <circle cx="161" cy="80" r="4" fill="#0f5c73"/>
+  <path d="M178 86L110 193" fill="none" stroke="#0f5c73" stroke-width="0.9"/>
+  <circle cx="178" cy="80" r="4" fill="#0f5c73"/>
+  <path d="M195 86L110 193" fill="none" stroke="#0f5c73" stroke-width="0.9"/>
+  <circle cx="195" cy="80" r="4" fill="#0f5c73"/>
+  <path d="M212 86L110 193" fill="none" stroke="#0f5c73" stroke-width="0.9"/>
+  <circle cx="212" cy="80" r="4" fill="#0f5c73"/>
+  <path d="M229 86L110 193" fill="none" stroke="#0f5c73" stroke-width="0.9"/>
+  <circle cx="229" cy="80" r="4" fill="#0f5c73"/>
+  <path d="M246 86L110 193" fill="none" stroke="#0f5c73" stroke-width="0.9"/>
+  <circle cx="246" cy="80" r="4" fill="#0f5c73"/>
+  <text x="246" y="64" fill="#1c1a17" font-size="12" text-anchor="middle">8</text>
+  <path d="M263 86L382 193" fill="none" stroke="#8a8478" stroke-width="0.9"/>
+  <circle cx="263" cy="80" r="4" fill="#0f5c73"/>
+  <text x="263" y="64" fill="#1c1a17" font-size="12" text-anchor="middle">9</text>
+  <path d="M280 86L382 193" fill="none" stroke="#8a8478" stroke-width="0.9"/>
+  <circle cx="280" cy="80" r="4" fill="#0f5c73"/>
+  <path d="M297 86L382 193" fill="none" stroke="#8a8478" stroke-width="0.9"/>
+  <circle cx="297" cy="80" r="4" fill="#0f5c73"/>
+  <path d="M314 86L382 193" fill="none" stroke="#8a8478" stroke-width="0.9"/>
+  <circle cx="314" cy="80" r="4" fill="#0f5c73"/>
+  <path d="M331 86L382 193" fill="none" stroke="#8a8478" stroke-width="0.9"/>
+  <circle cx="331" cy="80" r="4" fill="#0f5c73"/>
+  <path d="M348 86L382 193" fill="none" stroke="#8a8478" stroke-width="0.9"/>
+  <circle cx="348" cy="80" r="4" fill="#0f5c73"/>
+  <path d="M365 86L382 193" fill="none" stroke="#8a8478" stroke-width="0.9"/>
+  <circle cx="365" cy="80" r="4" fill="#0f5c73"/>
+  <path d="M382 86L382 193" fill="none" stroke="#8a8478" stroke-width="0.9"/>
+  <circle cx="382" cy="80" r="4" fill="#0f5c73"/>
+  <text x="382" y="64" fill="#1c1a17" font-size="12" text-anchor="middle">16</text>
+  <path d="M399 86L382 193" fill="none" stroke="#8a8478" stroke-width="0.9"/>
+  <circle cx="399" cy="80" r="4" fill="#0f5c73"/>
+  <path d="M416 86L382 193" fill="none" stroke="#8a8478" stroke-width="0.9"/>
+  <circle cx="416" cy="80" r="4" fill="#0f5c73"/>
+  <path d="M433 86L382 193" fill="none" stroke="#8a8478" stroke-width="0.9"/>
+  <circle cx="433" cy="80" r="4" fill="#0f5c73"/>
+  <path d="M450 86L382 193" fill="none" stroke="#8a8478" stroke-width="0.9"/>
+  <circle cx="450" cy="80" r="4" fill="#0f5c73"/>
+  <path d="M467 86L382 193" fill="none" stroke="#8a8478" stroke-width="0.9"/>
+  <circle cx="467" cy="80" r="4" fill="#0f5c73"/>
+  <path d="M484 86L382 193" fill="none" stroke="#8a8478" stroke-width="0.9"/>
+  <circle cx="484" cy="80" r="4" fill="#0f5c73"/>
+  <path d="M501 86L382 193" fill="none" stroke="#8a8478" stroke-width="0.9"/>
+  <circle cx="501" cy="80" r="4" fill="#0f5c73"/>
+  <text x="501" y="64" fill="#1c1a17" font-size="12" text-anchor="middle">23</text>
+  <path d="M518 86L654 193" fill="none" stroke="#8a8478" stroke-width="0.9"/>
+  <circle cx="518" cy="80" r="4" fill="#0f5c73"/>
+  <text x="518" y="64" fill="#1c1a17" font-size="12" text-anchor="middle">24</text>
+  <text x="110" y="36" fill="#6b665c" font-size="12" text-anchor="start">counter in the stamp</text>
+  <circle cx="110" cy="200" r="7" fill="#0f5c73"/>
+  <text x="110" y="228" fill="#1c1a17" font-size="13" text-anchor="middle">+0</text>
+  <text x="110" y="246" fill="#6b665c" font-size="12" text-anchor="middle">0 to 8</text>
+  <circle cx="382" cy="200" r="7" fill="#0f5c73"/>
+  <text x="382" y="228" fill="#1c1a17" font-size="13" text-anchor="middle">+16</text>
+  <text x="382" y="246" fill="#6b665c" font-size="12" text-anchor="middle">9 to 23</text>
+  <circle cx="654" cy="200" r="7" fill="#0f5c73"/>
+  <text x="654" y="228" fill="#1c1a17" font-size="13" text-anchor="middle">+32</text>
+  <text x="654" y="246" fill="#6b665c" font-size="12" text-anchor="middle">24</text>
+</svg>

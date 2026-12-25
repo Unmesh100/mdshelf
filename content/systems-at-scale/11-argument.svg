@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="340" viewBox="0 0 720 340" font-family="ui-monospace, Menlo, monospace" font-size="13">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#0f5c73" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+  <rect width="720" height="340" fill="#f7f4ec"/>
+  <path d="M90 280H650" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+  <text x="82" y="284" fill="#6b665c" font-size="12" text-anchor="end">0</text>
+  <path d="M90 234H650" fill="none" stroke="#8a8478" stroke-width="0.6" stroke-dasharray="2 4"/>
+  <text x="82" y="238" fill="#6b665c" font-size="12" text-anchor="end">50,000</text>
+  <path d="M90 188H650" fill="none" stroke="#8a8478" stroke-width="0.6" stroke-dasharray="2 4"/>
+  <text x="82" y="192" fill="#6b665c" font-size="12" text-anchor="end">100,000</text>
+  <path d="M90 142H650" fill="none" stroke="#8a8478" stroke-width="0.6" stroke-dasharray="2 4"/>
+  <text x="82" y="146" fill="#6b665c" font-size="12" text-anchor="end">150,000</text>
+  <path d="M90 96H650" fill="none" stroke="#8a8478" stroke-width="0.6" stroke-dasharray="2 4"/>
+  <text x="82" y="100" fill="#6b665c" font-size="12" text-anchor="end">200,000</text>
+  <path d="M90 50H650" fill="none" stroke="#8a8478" stroke-width="0.6" stroke-dasharray="2 4"/>
+  <text x="82" y="54" fill="#6b665c" font-size="12" text-anchor="end">250,000</text>
+  <text x="90" y="300" fill="#6b665c" font-size="12" text-anchor="middle">0%</text>
+  <text x="230" y="300" fill="#6b665c" font-size="12" text-anchor="middle">25%</text>
+  <text x="370" y="300" fill="#6b665c" font-size="12" text-anchor="middle">50%</text>
+  <text x="510" y="300" fill="#6b665c" font-size="12" text-anchor="middle">75%</text>
+  <text x="650" y="300" fill="#6b665c" font-size="12" text-anchor="middle">100%</text>
+  <text x="20" y="26" fill="#6b665c" font-size="12" text-anchor="start">extra changes a second</text>
+  <text x="650" y="322" fill="#6b665c" font-size="12" text-anchor="end">share of phones on the new version</text>
+  <path d="M90.0 280.0L95.6 270.9L101.2 262.0L106.8 253.2L112.4 244.7L118.0 236.3L123.6 228.1L129.2 220.1L134.8 212.3L140.4 204.7L146.0 197.2L151.6 189.9L157.2 182.8L162.8 175.9L168.4 169.2L174.0 162.7L179.6 156.4L185.2 150.2L190.8 144.2L196.4 138.4L202.0 132.8L207.6 127.4L213.2 122.1L218.8 117.1L224.4 112.2L230.0 107.5L235.6 103.0L241.2 98.7L246.8 94.5L252.4 90.6L258.0 86.8L263.6 83.2L269.2 79.8L274.8 76.6L280.4 73.6L286.0 70.7L291.6 68.0L297.2 65.5L302.8 63.2L308.4 61.1L314.0 59.2L319.6 57.5L325.2 55.9L330.8 54.5L336.4 53.3L342.0 52.3L347.6 51.5L353.2 50.8L358.8 50.4L364.4 50.1L370.0 50.0L375.6 50.1L381.2 50.4L386.8 50.8L392.4 51.5L398.0 52.3L403.6 53.3L409.2 54.5L414.8 55.9L420.4 57.5L426.0 59.2L431.6 61.1L437.2 63.2L442.8 65.5L448.4 68.0L454.0 70.7L459.6 73.6L465.2 76.6L470.8 79.8L476.4 83.2L482.0 86.8L487.6 90.6L493.2 94.5L498.8 98.7L504.4 103.0L510.0 107.5L515.6 112.2L521.2 117.1L526.8 122.1L532.4 127.4L538.0 132.8L543.6 138.4L549.2 144.2L554.8 150.2L560.4 156.4L566.0 162.7L571.6 169.2L577.2 175.9L582.8 182.8L588.4 189.9L594.0 197.2L599.6 204.7L605.2 212.3L610.8 220.1L616.4 228.1L622.0 236.3L627.6 244.7L633.2 253.2L638.8 262.0L644.4 270.9L650.0 280.0" fill="none" stroke="#0f5c73" stroke-width="2.2"/>
+  <path d="M90 274.8H650" fill="none" stroke="#8c3b1f" stroke-width="1.4" stroke-dasharray="6 4"/>
+  <text x="370" y="266.848" fill="#8c3b1f" font-size="12" text-anchor="middle">normal Saturday peak: 5,600</text>
+  <circle cx="95.6" cy="270.892" r="4.5" fill="#0f5c73"/>
+  <text x="121.6" y="263.892" fill="#1c1a17" font-size="12" text-anchor="start">1%: 9,900</text>
+  <circle cx="146" cy="197.2" r="4.5" fill="#0f5c73"/>
+  <text x="160" y="201.2" fill="#1c1a17" font-size="12" text-anchor="start">10%: 90,000</text>
+  <circle cx="370" cy="50" r="4.5" fill="#0f5c73"/>
+  <text x="370" y="38" fill="#1c1a17" font-size="12" text-anchor="middle">50%: 250,000</text>
+</svg>

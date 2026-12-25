@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="330" viewBox="0 0 720 330" font-family="ui-monospace, Menlo, monospace" font-size="13">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#0f5c73" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+  <rect width="720" height="330" fill="#f7f4ec"/>
+  <text x="185" y="26" fill="#6b665c" font-size="13" text-anchor="middle">a plain tick</text>
+  <rect x="40" y="40" width="290" height="270" rx="16" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.6"/>
+  <text x="62" y="70" fill="#1c1a17" font-size="15" text-anchor="start">Home</text>
+  <path d="M40 84H330" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <rect x="62" y="100" width="16" height="16" rx="3" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.4"/>
+  <text x="90" y="113" fill="#1c1a17" font-size="13" text-anchor="start">bread</text>
+  <rect x="62" y="132" width="16" height="16" rx="3" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.4"/>
+  <text x="90" y="145" fill="#1c1a17" font-size="13" text-anchor="start">eggs, 1 box</text>
+  <text x="535" y="26" fill="#6b665c" font-size="13" text-anchor="middle">a tick that remembers its words</text>
+  <rect x="390" y="40" width="290" height="270" rx="16" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.6"/>
+  <text x="412" y="70" fill="#1c1a17" font-size="15" text-anchor="start">Home</text>
+  <path d="M390 84H680" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <rect x="412" y="100" width="16" height="16" rx="3" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.4"/>
+  <text x="440" y="113" fill="#1c1a17" font-size="13" text-anchor="start">bread</text>
+  <rect x="412" y="132" width="16" height="16" rx="3" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.4"/>
+  <text x="440" y="145" fill="#1c1a17" font-size="13" text-anchor="start">eggs, 1 box</text>
+  <path d="M40 172H330" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="62" y="194" fill="#6b665c" font-size="12" text-anchor="start">In the trolley</text>
+  <rect x="62" y="208" width="16" height="16" rx="3" fill="#d5e6ea" stroke="#0f5c73" stroke-width="1.4"/>
+  <path d="M65.5 216.5l3.5 4 6-9" fill="none" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="90" y="221" fill="#6b665c" font-size="13" text-anchor="start">oat milk, 2 pints</text>
+  <path d="M88 217H226" fill="none" stroke="#6b665c" stroke-width="1.2"/>
+  <path d="M390 172H680" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="412" y="194" fill="#0f5c73" font-size="13" text-anchor="start">Look again</text>
+  <rect x="402" y="204" width="266" height="92" rx="4" fill="#d5e6ea" stroke="#0f5c73" stroke-width="1.4"/>
+  <rect x="412" y="214" width="16" height="16" rx="3" fill="#d5e6ea" stroke="#0f5c73" stroke-width="1.4"/>
+  <path d="M415.5 222.5l3.5 4 6-9" fill="none" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="440" y="227" fill="#1c1a17" font-size="13" text-anchor="start">oat milk, 2 pints</text>
+  <text x="440" y="248" fill="#1c1a17" font-size="12" text-anchor="start">Tom ticked "milk" at 10:12,</text>
+  <text x="440" y="264" fill="#1c1a17" font-size="12" text-anchor="start">it now says "oat milk"</text>
+  <text x="440" y="285" fill="#0f5c73" font-size="12" text-anchor="start">fine</text>
+  <text x="500" y="285" fill="#0f5c73" font-size="12" text-anchor="start">still needed</text>
+</svg>

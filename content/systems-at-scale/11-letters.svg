@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="300" viewBox="0 0 720 300" font-family="ui-monospace, Menlo, monospace" font-size="13">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#0f5c73" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+  <rect width="720" height="300" fill="#f7f4ec"/>
+  <rect x="24" y="120" width="64" height="32" rx="4" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.4"/>
+  <text x="56" y="140" fill="#6b665c" font-size="12" text-anchor="middle">start</text>
+  <rect x="130" y="50" width="34" height="32" rx="4" fill="#d5e6ea" stroke="#0f5c73" stroke-width="1.4"/>
+  <text x="147" y="71" fill="#1c1a17" font-size="14" text-anchor="middle">3</text>
+  <text x="176" y="71" fill="#6b665c" font-size="12" text-anchor="start">Tom</text>
+  <path d="M80 118L126 80" fill="none" stroke="#0f5c73" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M90 136H126" fill="none" stroke="#0f5c73" stroke-width="1.5" marker-end="url(#a)"/>
+  <rect x="130" y="120" width="32" height="32" rx="4" fill="#f7f4ec" stroke="#8a8478" stroke-width="1.4" stroke-dasharray="4 3"/>
+  <text x="146" y="141" fill="#6b665c" font-size="14" text-anchor="middle">2</text>
+  <rect x="168" y="120" width="32" height="32" rx="4" fill="#f7f4ec" stroke="#0f5c73" stroke-width="1.4"/>
+  <text x="184" y="141" fill="#1c1a17" font-size="14" text-anchor="middle">·</text>
+  <path d="M162 136H168" fill="none" stroke="#0f5c73" stroke-width="1.4"/>
+  <rect x="206" y="120" width="32" height="32" rx="4" fill="#f7f4ec" stroke="#0f5c73" stroke-width="1.4"/>
+  <text x="222" y="141" fill="#1c1a17" font-size="14" text-anchor="middle">p</text>
+  <path d="M200 136H206" fill="none" stroke="#0f5c73" stroke-width="1.4"/>
+  <rect x="244" y="120" width="32" height="32" rx="4" fill="#f7f4ec" stroke="#0f5c73" stroke-width="1.4"/>
+  <text x="260" y="141" fill="#1c1a17" font-size="14" text-anchor="middle">i</text>
+  <path d="M238 136H244" fill="none" stroke="#0f5c73" stroke-width="1.4"/>
+  <rect x="282" y="120" width="32" height="32" rx="4" fill="#f7f4ec" stroke="#0f5c73" stroke-width="1.4"/>
+  <text x="298" y="141" fill="#1c1a17" font-size="14" text-anchor="middle">n</text>
+  <path d="M276 136H282" fill="none" stroke="#0f5c73" stroke-width="1.4"/>
+  <rect x="320" y="120" width="32" height="32" rx="4" fill="#f7f4ec" stroke="#0f5c73" stroke-width="1.4"/>
+  <text x="336" y="141" fill="#1c1a17" font-size="14" text-anchor="middle">t</text>
+  <path d="M314 136H320" fill="none" stroke="#0f5c73" stroke-width="1.4"/>
+  <rect x="358" y="120" width="32" height="32" rx="4" fill="#f7f4ec" stroke="#0f5c73" stroke-width="1.4"/>
+  <text x="374" y="141" fill="#1c1a17" font-size="14" text-anchor="middle">s</text>
+  <path d="M352 136H358" fill="none" stroke="#0f5c73" stroke-width="1.4"/>
+  <path d="M137 143L155 129" fill="none" stroke="#6b665c" stroke-width="1.6"/>
+  <text x="146" y="172" fill="#6b665c" font-size="12" text-anchor="middle">erased</text>
+  <path d="M394 128L438 92" fill="none" stroke="#0f5c73" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M394 144L438 180" fill="none" stroke="#0f5c73" stroke-width="1.5" marker-end="url(#a)"/>
+  <rect x="442" y="64" width="176" height="32" rx="4" fill="#d5e6ea" stroke="#0f5c73" stroke-width="1.4"/>
+  <text x="530" y="85" fill="#1c1a17" font-size="13" text-anchor="middle">, not the blue one</text>
+  <text x="630" y="85" fill="#6b665c" font-size="12" text-anchor="start">Tom</text>
+  <rect x="442" y="176" width="134" height="32" rx="4" fill="#d5e6ea" stroke="#0f5c73" stroke-width="1.4"/>
+  <text x="509" y="197" fill="#1c1a17" font-size="13" text-anchor="middle">·of·oat·milk</text>
+  <text x="588" y="197" fill="#6b665c" font-size="12" text-anchor="start">Priya</text>
+  <text x="147" y="40" fill="#0f5c73" font-size="12" text-anchor="middle">1</text>
+  <text x="244" y="108" fill="#0f5c73" font-size="12" text-anchor="middle">2</text>
+  <text x="530" y="54" fill="#0f5c73" font-size="12" text-anchor="middle">3</text>
+  <text x="509" y="166" fill="#0f5c73" font-size="12" text-anchor="middle">4</text>
+  <path d="M24 238H696" fill="none" stroke="#8a8478" stroke-width="0.8"/>
+  <text x="24" y="264" fill="#6b665c" font-size="12" text-anchor="start">read in the order 1 to 4:</text>
+  <text x="214" y="264" fill="#1c1a17" font-size="13" text-anchor="start">3 pints, not the blue one of oat milk</text>
+</svg>
