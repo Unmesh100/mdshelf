@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="320" viewBox="0 0 760 320" font-family="ui-monospace, Menlo, monospace" font-size="13" role="img" aria-label="Chambers across, breath held down">
+<rect width="760" height="320" fill="#f7f4ec"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1l8 4-8 4" fill="none" stroke="#2a43c4" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+<text x="150" y="34" font-size="14" fill="#1c1a17" text-anchor="middle" font-weight="bold">Mouth</text>
+<text x="150" y="50" font-size="12" fill="#6b665c" text-anchor="middle">air</text>
+<rect x="222" y="58" width="80" height="236" rx="6" fill="#dfe3f7" stroke="#dfe3f7" stroke-width="1"/>
+<text x="262" y="34" font-size="14" fill="#1c1a17" text-anchor="middle" font-weight="bold">Sump</text>
+<text x="262" y="50" font-size="12" fill="#6b665c" text-anchor="middle">water</text>
+<rect x="334" y="58" width="80" height="236" rx="6" fill="#dfe3f7" stroke="#dfe3f7" stroke-width="1"/>
+<text x="374" y="34" font-size="14" fill="#1c1a17" text-anchor="middle" font-weight="bold">Hall</text>
+<text x="374" y="50" font-size="12" fill="#6b665c" text-anchor="middle">water</text>
+<text x="486" y="34" font-size="14" fill="#1c1a17" text-anchor="middle" font-weight="bold">Nook</text>
+<text x="486" y="50" font-size="12" fill="#6b665c" text-anchor="middle">air</text>
+<rect x="558" y="58" width="80" height="236" rx="6" fill="#dfe3f7" stroke="#dfe3f7" stroke-width="1"/>
+<text x="598" y="34" font-size="14" fill="#1c1a17" text-anchor="middle" font-weight="bold">Long</text>
+<text x="598" y="50" font-size="12" fill="#6b665c" text-anchor="middle">water</text>
+<text x="710" y="34" font-size="14" fill="#1c1a17" text-anchor="middle" font-weight="bold">Lake</text>
+<text x="710" y="50" font-size="12" fill="#6b665c" text-anchor="middle">air</text>
+<text x="18" y="100" font-size="13" fill="#6b665c" text-anchor="start">0 held</text>
+<text x="18" y="180" font-size="13" fill="#6b665c" text-anchor="start">1 held</text>
+<text x="18" y="260" font-size="13" fill="#6b665c" text-anchor="start">2 held</text>
+<path d="M164.6 105.5L245.7 163.4" fill="none" stroke="#2a43c4" stroke-width="2.4" marker-end="url(#a)"/>
+<rect x="197.2" y="125.4" width="15.9" height="18" fill="#f7f4ec"/>
+<text x="205.2" y="138.9" font-size="13" fill="#2a43c4" text-anchor="middle" font-weight="bold">1</text>
+<path d="M276.6 185.5L357.7 243.4" fill="none" stroke="#2a43c4" stroke-width="2.4" marker-end="url(#a)"/>
+<rect x="309.2" y="205.4" width="15.9" height="18" fill="#f7f4ec"/>
+<text x="317.2" y="218.9" font-size="13" fill="#2a43c4" text-anchor="middle" font-weight="bold">2</text>
+<path d="M384.3 240.3L474.5 111.4" fill="none" stroke="#2a43c4" stroke-width="2.4" marker-end="url(#a)"/>
+<rect x="405.2" y="190.0" width="15.9" height="18" fill="#f7f4ec"/>
+<text x="413.2" y="203.5" font-size="13" fill="#2a43c4" text-anchor="middle" font-weight="bold">3</text>
+<path d="M471.4 105.5L390.3 163.4" fill="none" stroke="#2a43c4" stroke-width="2.4" marker-end="url(#a)"/>
+<rect x="422.9" y="125.4" width="15.9" height="18" fill="#f7f4ec"/>
+<text x="430.8" y="138.9" font-size="13" fill="#2a43c4" text-anchor="middle" font-weight="bold">4</text>
+<path d="M391.0 181.1L579.2 248.3" fill="none" stroke="#2a43c4" stroke-width="2.4" marker-end="url(#a)"/>
+<rect x="495.9" y="212.4" width="15.9" height="18" fill="#f7f4ec"/>
+<text x="503.9" y="225.9" font-size="13" fill="#2a43c4" text-anchor="middle" font-weight="bold">5</text>
+<path d="M608.3 240.3L698.5 111.4" fill="none" stroke="#2a43c4" stroke-width="2.4" marker-end="url(#a)"/>
+<rect x="645.5" y="166.8" width="15.9" height="18" fill="#f7f4ec"/>
+<text x="653.4" y="180.3" font-size="13" fill="#2a43c4" text-anchor="middle" font-weight="bold">6</text>
+<circle cx="150" cy="95" r="17" fill="#f7f4ec" stroke="#2a43c4" stroke-width="2"/>
+<text x="150" y="100" font-size="13" fill="#1c1a17" text-anchor="middle">0</text>
+<circle cx="262" cy="175" r="17" fill="#f7f4ec" stroke="#2a43c4" stroke-width="2"/>
+<text x="262" y="180" font-size="13" fill="#1c1a17" text-anchor="middle">1</text>
+<circle cx="262" cy="255" r="17" fill="none" stroke="#8a8478" stroke-width="1.2" stroke-dasharray="3 3"/>
+<text x="262" y="260" font-size="13" fill="#6b665c" text-anchor="middle">2</text>
+<circle cx="374" cy="175" r="17" fill="#f7f4ec" stroke="#2a43c4" stroke-width="2"/>
+<text x="374" y="180" font-size="13" fill="#1c1a17" text-anchor="middle">1</text>
+<circle cx="374" cy="255" r="17" fill="#f7f4ec" stroke="#2a43c4" stroke-width="2"/>
+<text x="374" y="260" font-size="13" fill="#1c1a17" text-anchor="middle">2</text>
+<circle cx="486" cy="95" r="17" fill="#f7f4ec" stroke="#2a43c4" stroke-width="2"/>
+<text x="486" y="100" font-size="13" fill="#1c1a17" text-anchor="middle">0</text>
+<circle cx="598" cy="175" r="17" fill="none" stroke="#8a8478" stroke-width="1.2" stroke-dasharray="3 3"/>
+<text x="598" y="180" font-size="13" fill="#6b665c" text-anchor="middle">1</text>
+<circle cx="598" cy="255" r="17" fill="#f7f4ec" stroke="#2a43c4" stroke-width="2"/>
+<text x="598" y="260" font-size="13" fill="#1c1a17" text-anchor="middle">2</text>
+<circle cx="710" cy="95" r="17" fill="#f7f4ec" stroke="#2a43c4" stroke-width="2"/>
+<text x="710" y="100" font-size="13" fill="#1c1a17" text-anchor="middle">0</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="290" viewBox="0 0 760 290" font-family="ui-monospace, Menlo, monospace" font-size="13" role="img" aria-label="Sizes as points and hoses as links">
+<rect width="760" height="290" fill="#f7f4ec"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1l8 4-8 4" fill="none" stroke="#2a43c4" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+<path d="M635.0 135.0L527.0 135.0" fill="none" stroke="#8a8478" stroke-width="1.4" marker-end="url(#m)"/>
+<rect x="573.0" y="126.0" width="15.9" height="18" fill="#f7f4ec"/>
+<text x="581" y="139.5" font-size="13" fill="#6b665c" text-anchor="middle">1</text>
+<path d="M475.0 135.0L357.0 135.0" fill="none" stroke="#8a8478" stroke-width="1.4" marker-end="url(#m)"/>
+<rect x="408.1" y="126.0" width="15.9" height="18" fill="#f7f4ec"/>
+<text x="416" y="139.5" font-size="13" fill="#6b665c" text-anchor="middle">2</text>
+<path d="M307.2 124.8L174.7 66.0" fill="none" stroke="#2a43c4" stroke-width="2.4" marker-end="url(#a)"/>
+<rect x="233.0" y="86.4" width="15.9" height="18" fill="#f7f4ec"/>
+<text x="240.9" y="99.9" font-size="13" fill="#2a43c4" text-anchor="middle" font-weight="bold">3</text>
+<path d="M150.0 80.0L150.0 188.0" fill="none" stroke="#2a43c4" stroke-width="2.4" marker-end="url(#a)"/>
+<rect x="142.1" y="125.0" width="15.9" height="18" fill="#f7f4ec"/>
+<text x="150" y="138.5" font-size="13" fill="#2a43c4" text-anchor="middle" font-weight="bold">4</text>
+<path d="M172.8 204.8L305.3 146.0" fill="none" stroke="#2a43c4" stroke-width="2.4" marker-end="url(#a)"/>
+<rect x="231.1" y="166.4" width="15.9" height="18" fill="#f7f4ec"/>
+<text x="239.1" y="179.9" font-size="13" fill="#2a43c4" text-anchor="middle" font-weight="bold">5</text>
+<circle cx="330" cy="135" r="24" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.8"/>
+<text x="330" y="140" font-size="14" fill="#1c1a17" text-anchor="middle">38</text>
+<circle cx="150" cy="55" r="24" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.4"/>
+<text x="150" y="60" font-size="14" fill="#1c1a17" text-anchor="middle">52</text>
+<circle cx="150" cy="215" r="24" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.4"/>
+<text x="150" y="220" font-size="14" fill="#1c1a17" text-anchor="middle">65</text>
+<circle cx="500" cy="135" r="24" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.4"/>
+<text x="500" y="140" font-size="14" fill="#1c1a17" text-anchor="middle">45</text>
+<circle cx="660" cy="135" r="24" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.8"/>
+<text x="660" y="140" font-size="14" fill="#1c1a17" text-anchor="middle">75</text>
+<text x="660" y="184" font-size="12" fill="#6b665c" text-anchor="middle">1 end: start</text>
+<text x="345" y="184" font-size="12" fill="#6b665c" text-anchor="middle">3 ends: finish</text>
+<text x="380" y="268" font-size="12" fill="#6b665c" text-anchor="middle">all other sizes have an even number of ends</text>
+</svg>

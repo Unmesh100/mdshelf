@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="290" viewBox="0 0 760 290" font-family="ui-monospace, Menlo, monospace" font-size="13" role="img" aria-label="Paintings in rings around Harbour">
+<rect width="760" height="290" fill="#f7f4ec"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1l8 4-8 4" fill="none" stroke="#2a43c4" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+<rect x="38" y="24" width="124" height="236" rx="6" fill="#f1ecdf" stroke="#e6e0d2" stroke-width="1"/>
+<text x="100" y="46" font-size="13" fill="#6b665c" text-anchor="middle">ring 0</text>
+<text x="100" y="248" font-size="12" fill="#6b665c" text-anchor="middle">first wall</text>
+<rect x="223" y="24" width="124" height="236" rx="6" fill="#f1ecdf" stroke="#e6e0d2" stroke-width="1"/>
+<text x="285" y="46" font-size="13" fill="#6b665c" text-anchor="middle">ring 1</text>
+<text x="285" y="248" font-size="12" fill="#6b665c" text-anchor="middle">second wall</text>
+<rect x="408" y="24" width="124" height="236" rx="6" fill="#f1ecdf" stroke="#e6e0d2" stroke-width="1"/>
+<text x="470" y="46" font-size="13" fill="#6b665c" text-anchor="middle">ring 2</text>
+<text x="470" y="248" font-size="12" fill="#6b665c" text-anchor="middle">first wall</text>
+<path d="M147.0 132.3L238.0 107.7" fill="none" stroke="#2a43c4" stroke-width="2.2"/>
+<path d="M332.0 95.0L423.0 95.0" fill="none" stroke="#2a43c4" stroke-width="2.2"/>
+<path d="M470.0 113.0L470.0 177.0" fill="none" stroke="#2a43c4" stroke-width="2.2" stroke-dasharray="6 4"/>
+<path d="M423.0 195.0L332.0 195.0" fill="none" stroke="#2a43c4" stroke-width="2.2"/>
+<path d="M660.0 113.0L660.0 177.0" fill="none" stroke="#8a8478" stroke-width="1.4"/>
+<path d="M238.0 182.3L147.0 157.7" fill="none" stroke="#2a43c4" stroke-width="2.2"/>
+<rect x="54" y="128" width="92" height="34" rx="4" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.8"/>
+<text x="100" y="150" font-size="13" fill="#1c1a17" text-anchor="middle">Harbour</text>
+<rect x="239" y="78" width="92" height="34" rx="4" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.8"/>
+<text x="285" y="100" font-size="13" fill="#1c1a17" text-anchor="middle">Storm</text>
+<rect x="424" y="78" width="92" height="34" rx="4" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.8"/>
+<text x="470" y="100" font-size="13" fill="#1c1a17" text-anchor="middle">Kitchen</text>
+<rect x="424" y="178" width="92" height="34" rx="4" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.8"/>
+<text x="470" y="200" font-size="13" fill="#1c1a17" text-anchor="middle">Orchard</text>
+<rect x="239" y="178" width="92" height="34" rx="4" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.8"/>
+<text x="285" y="200" font-size="13" fill="#1c1a17" text-anchor="middle">Bridge</text>
+<rect x="614" y="78" width="92" height="34" rx="4" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.4"/>
+<text x="660" y="100" font-size="13" fill="#1c1a17" text-anchor="middle">Portrait</text>
+<rect x="614" y="178" width="92" height="34" rx="4" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.4"/>
+<text x="660" y="200" font-size="13" fill="#1c1a17" text-anchor="middle">Snow</text>
+<text x="660" y="248" font-size="12" fill="#6b665c" text-anchor="middle">a group of its own</text>
+</svg>

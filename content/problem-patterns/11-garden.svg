@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="340" viewBox="0 0 760 340" font-family="ui-monospace, Menlo, monospace" font-size="13" role="img" aria-label="The one-way paths of the garden">
+<rect width="760" height="340" fill="#f7f4ec"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1l8 4-8 4" fill="none" stroke="#2a43c4" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+<path d="M107.5 158.4L190.9 92.9" fill="none" stroke="#2a43c4" stroke-width="2.4" marker-end="url(#a)"/>
+<path d="M373.0 180.0L129.0 180.0" fill="none" stroke="#8a8478" stroke-width="1.4" marker-end="url(#m)"/>
+<path d="M373.0 266.2L128.9 194.4" fill="none" stroke="#8a8478" stroke-width="1.4" marker-end="url(#m)"/>
+<path d="M267.0 70.0L371.0 70.0" fill="none" stroke="#2a43c4" stroke-width="2.4" marker-end="url(#a)"/>
+<path d="M420.0 92.0L420.0 156.0" fill="none" stroke="#2a43c4" stroke-width="2.4" marker-end="url(#a)"/>
+<path d="M623.0 180.0L469.0 180.0" fill="none" stroke="#2a43c4" stroke-width="2.4" stroke-dasharray="7 5" marker-end="url(#a)"/>
+<rect x="486.7" y="171.0" width="118.6" height="18" fill="#f7f4ec"/>
+<text x="546" y="184.5" font-size="13" fill="#2a43c4" text-anchor="middle" font-weight="bold">turn this sign</text>
+<path d="M623.1 198.8L468.8 260.5" fill="none" stroke="#8a8478" stroke-width="1.4" marker-end="url(#m)"/>
+<rect x="34" y="159" width="92" height="42" rx="4" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.8"/>
+<text x="80" y="177" font-size="13" fill="#1c1a17" text-anchor="middle">Gate</text>
+<text x="80" y="193" font-size="12" fill="#2a43c4" text-anchor="middle">0 signs</text>
+<rect x="174" y="49" width="92" height="42" rx="4" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.8"/>
+<text x="220" y="67" font-size="13" fill="#1c1a17" text-anchor="middle">Fern</text>
+<text x="220" y="83" font-size="12" fill="#2a43c4" text-anchor="middle">0 signs</text>
+<rect x="374" y="49" width="92" height="42" rx="4" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.8"/>
+<text x="420" y="67" font-size="13" fill="#1c1a17" text-anchor="middle">Pond</text>
+<text x="420" y="83" font-size="12" fill="#2a43c4" text-anchor="middle">0 signs</text>
+<rect x="374" y="159" width="92" height="42" rx="4" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.8"/>
+<text x="420" y="177" font-size="13" fill="#1c1a17" text-anchor="middle">Rose</text>
+<text x="420" y="193" font-size="12" fill="#2a43c4" text-anchor="middle">0 signs</text>
+<rect x="374" y="259" width="92" height="42" rx="4" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.4"/>
+<text x="420" y="277" font-size="13" fill="#1c1a17" text-anchor="middle">Palm</text>
+<text x="420" y="293" font-size="12" fill="#6b665c" text-anchor="middle">1 sign</text>
+<rect x="624" y="159" width="92" height="42" rx="4" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.8"/>
+<text x="670" y="177" font-size="13" fill="#1c1a17" text-anchor="middle">Café</text>
+<text x="670" y="193" font-size="12" fill="#2a43c4" text-anchor="middle">1 sign</text>
+<text x="380" y="326" font-size="12" fill="#6b665c" text-anchor="middle">arrows show the signs as they are now</text>
+</svg>

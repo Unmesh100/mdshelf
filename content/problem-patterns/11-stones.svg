@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" viewBox="0 0 760 330" font-family="ui-monospace, Menlo, monospace" font-size="13" role="img" aria-label="Eight stepping stones">
+<rect width="760" height="330" fill="#f7f4ec"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1l8 4-8 4" fill="none" stroke="#2a43c4" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+<path d="M497.1 234.6L566.5 171.8" fill="none" stroke="#8a8478" stroke-width="1.4" marker-end="url(#m)"/>
+<path d="M467.0 231.0L364.1 80.6" fill="none" stroke="#8a8478" stroke-width="1.4" marker-end="url(#m)"/>
+<path d="M177.1 231.0L102.2 166.3" fill="none" stroke="#8a8478" stroke-width="1.4" marker-end="url(#m)"/>
+<path d="M204.8 232.4L333.9 79.1" fill="none" stroke="#8a8478" stroke-width="1.4" marker-end="url(#m)"/>
+<path d="M100.7 145.1L175.6 80.3" fill="none" stroke="#8a8478" stroke-width="1.4" marker-end="url(#m)"/>
+<path d="M92.9 174.0L167.8 238.7" fill="none" stroke="#8a8478" stroke-width="1.4" marker-end="url(#m)"/>
+<path d="M212.2 66.0L325.8 66.0" fill="none" stroke="#8a8478" stroke-width="1.4" marker-end="url(#m)"/>
+<path d="M169.3 69.9L94.4 134.7" fill="none" stroke="#8a8478" stroke-width="1.4" marker-end="url(#m)"/>
+<path d="M373.0 60.0L455.0 60.0" fill="none" stroke="#8a8478" stroke-width="1.4" marker-end="url(#m)"/>
+<path d="M327.8 54.0L214.2 54.0" fill="none" stroke="#8a8478" stroke-width="1.4" marker-end="url(#m)"/>
+<path d="M497.1 75.4L566.5 138.2" fill="none" stroke="#8a8478" stroke-width="1.4" marker-end="url(#m)"/>
+<path d="M608.0 155.0L670.0 155.0" fill="none" stroke="#8a8478" stroke-width="1.4" marker-end="url(#m)"/>
+<circle cx="190" cy="60" r="22" fill="#e6e0d2" stroke="#8a8478" stroke-width="1.4"/>
+<text x="190" y="65" font-size="14" fill="#1c1a17" text-anchor="middle">D</text>
+<circle cx="80" cy="155" r="22" fill="#e6e0d2" stroke="#8a8478" stroke-width="1.4"/>
+<text x="80" y="160" font-size="14" fill="#1c1a17" text-anchor="middle">C</text>
+<circle cx="190" cy="250" r="22" fill="#e6e0d2" stroke="#8a8478" stroke-width="1.4"/>
+<text x="190" y="255" font-size="14" fill="#1c1a17" text-anchor="middle">B</text>
+<circle cx="350" cy="60" r="22" fill="#2a43c4" stroke="#2a43c4" stroke-width="1.4"/>
+<text x="350" y="65" font-size="14" fill="#ffffff" text-anchor="middle">E</text>
+<text x="350" y="31" font-size="13" fill="#6b665c" text-anchor="middle">4</text>
+<circle cx="480" cy="60" r="22" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.4"/>
+<text x="480" y="65" font-size="14" fill="#1c1a17" text-anchor="middle">F</text>
+<text x="480" y="31" font-size="13" fill="#6b665c" text-anchor="middle">3</text>
+<circle cx="480" cy="250" r="22" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.4"/>
+<text x="480" y="255" font-size="14" fill="#1c1a17" text-anchor="middle">A</text>
+<text x="480" y="221" font-size="13" fill="#6b665c" text-anchor="middle">5</text>
+<circle cx="585" cy="155" r="22" fill="#2a43c4" stroke="#2a43c4" stroke-width="1.4"/>
+<text x="585" y="160" font-size="14" fill="#ffffff" text-anchor="middle">G</text>
+<text x="585" y="126" font-size="13" fill="#6b665c" text-anchor="middle">2</text>
+<circle cx="695" cy="155" r="22" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.4"/>
+<text x="695" y="160" font-size="14" fill="#1c1a17" text-anchor="middle">H</text>
+<text x="695" y="126" font-size="13" fill="#6b665c" text-anchor="middle">1</text>
+<circle cx="136" cy="306" r="7" fill="#2a43c4" stroke="#2a43c4" stroke-width="1.4"/>
+<text x="150" y="310" font-size="12" fill="#6b665c" text-anchor="start">to move: wins</text>
+<circle cx="326" cy="306" r="7" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.4"/>
+<text x="340" y="310" font-size="12" fill="#6b665c" text-anchor="start">to move: loses</text>
+<circle cx="526" cy="306" r="7" fill="#e6e0d2" stroke="#8a8478" stroke-width="1.4"/>
+<text x="540" y="310" font-size="12" fill="#6b665c" text-anchor="start">goes on for ever</text>
+</svg>

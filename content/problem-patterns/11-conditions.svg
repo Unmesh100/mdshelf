@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="300" viewBox="0 0 760 300" font-family="ui-monospace, Menlo, monospace" font-size="13" role="img" aria-label="Three small networks that break a condition">
+<rect width="760" height="300" fill="#f7f4ec"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1l8 4-8 4" fill="none" stroke="#2a43c4" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+<path d="M142.0 78.3L178.4 104.8" fill="none" stroke="#8a8478" stroke-width="1.4"/>
+<path d="M188.9 137.1L175.0 179.9" fill="none" stroke="#8a8478" stroke-width="1.4"/>
+<path d="M108.0 78.3L73.2 103.6" fill="none" stroke="#2a43c4" stroke-width="2.4" marker-end="url(#a)"/>
+<path d="M61.1 137.1L74.4 178.0" fill="none" stroke="#2a43c4" stroke-width="2.4" marker-end="url(#a)"/>
+<path d="M102.5 199.9L145.5 199.9" fill="none" stroke="#2a43c4" stroke-width="2.4" marker-end="url(#a)"/>
+<circle cx="125" cy="66" r="20" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.4"/>
+<text x="125" y="71" font-size="14" fill="#1c1a17" text-anchor="middle">A</text>
+<circle cx="195.378" cy="117.133" r="20" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.4"/>
+<text x="195.378" y="122.133" font-size="14" fill="#1c1a17" text-anchor="middle">B</text>
+<circle cx="54.6218" cy="117.133" r="20" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.4"/>
+<text x="54.6218" y="122.133" font-size="14" fill="#1c1a17" text-anchor="middle">C</text>
+<circle cx="81.5039" cy="199.867" r="20" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.4"/>
+<text x="81.5039" y="204.867" font-size="14" fill="#1c1a17" text-anchor="middle">D</text>
+<circle cx="168.496" cy="199.867" r="20" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.8"/>
+<text x="168.496" y="204.867" font-size="14" fill="#1c1a17" text-anchor="middle">E</text>
+<text x="155" y="58" font-size="13" fill="#6b665c" text-anchor="middle">0</text>
+<text x="226.378" y="109.133" font-size="13" fill="#6b665c" text-anchor="middle">1</text>
+<text x="23.6218" y="109.133" font-size="13" fill="#6b665c" text-anchor="middle">1</text>
+<text x="50.5039" y="213.867" font-size="13" fill="#6b665c" text-anchor="middle">2</text>
+<text x="199.496" y="213.867" font-size="13" fill="#2a43c4" text-anchor="middle" font-weight="bold">3</text>
+<text x="125" y="258" font-size="12" fill="#6b665c" text-anchor="middle">taken from a stack:</text>
+<text x="125" y="276" font-size="12" fill="#6b665c" text-anchor="middle">E gets 3 and not 2</text>
+<line x1="255" y1="30" x2="255" y2="280" stroke="#e6e0d2" stroke-width="1.3"/>
+<line x1="500" y1="30" x2="500" y2="280" stroke="#e6e0d2" stroke-width="1.3"/>
+<path d="M366.8 91.8L330.3 146.5" fill="none" stroke="#8a8478" stroke-width="1.4" marker-end="url(#m)"/>
+<path d="M357.0 165.0L397.0 165.0" fill="none" stroke="#8a8478" stroke-width="1.4" marker-end="url(#m)"/>
+<path d="M389.2 91.8L425.7 146.5" fill="none" stroke="#2a43c4" stroke-width="2.4" marker-end="url(#a)"/>
+<rect x="340" y="59" width="76" height="32" rx="4" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.4"/>
+<text x="378" y="80" font-size="13" fill="#1c1a17" text-anchor="middle">bread</text>
+<rect x="280" y="149" width="76" height="32" rx="4" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.4"/>
+<text x="318" y="170" font-size="13" fill="#1c1a17" text-anchor="middle">dough</text>
+<rect x="400" y="149" width="76" height="32" rx="4" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.4"/>
+<text x="438" y="170" font-size="13" fill="#1c1a17" text-anchor="middle">flour</text>
+<text x="378" y="258" font-size="12" fill="#6b665c" text-anchor="middle">flour is met again when</text>
+<text x="378" y="276" font-size="12" fill="#6b665c" text-anchor="middle">it is done: no loop</text>
+<path d="M569.4 108.2Q628.0 35.0 685.3 106.7" fill="none" stroke="#8a8478" stroke-width="1.4" marker-end="url(#m)"/>
+<path d="M569.4 141.8Q628.0 215.0 685.3 143.3" fill="none" stroke="#2a43c4" stroke-width="2.4" marker-end="url(#a)"/>
+<text x="628" y="62" font-size="12" fill="#6b665c" text-anchor="middle">leaves 2, rides 20</text>
+<text x="628" y="196" font-size="12" fill="#2a43c4" text-anchor="middle" font-weight="bold">leaves 3, rides 5</text>
+<rect x="518" y="109" width="76" height="32" rx="4" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.4"/>
+<text x="556" y="130" font-size="13" fill="#1c1a17" text-anchor="middle">bridge</text>
+<rect x="662" y="109" width="76" height="32" rx="4" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.4"/>
+<text x="700" y="130" font-size="13" fill="#1c1a17" text-anchor="middle">station</text>
+<text x="630" y="240" font-size="12" fill="#6b665c" text-anchor="middle">at the bridge at 2: there at 22</text>
+<text x="630" y="258" font-size="12" fill="#6b665c" text-anchor="middle">at the bridge at 3: there at 8</text>
+<text x="630" y="276" font-size="12" fill="#6b665c" text-anchor="middle">(if she may not wait)</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="300" viewBox="0 0 760 300" font-family="ui-monospace, Menlo, monospace" font-size="13" role="img" aria-label="Four cues joined by limits">
+<rect width="760" height="300" fill="#f7f4ec"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1l8 4-8 4" fill="none" stroke="#2a43c4" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+<path d="M239.0 61.0L519.0 61.0" fill="none" stroke="#8a8478" stroke-width="1.4" marker-end="url(#m)"/>
+<rect x="371.1" y="52.0" width="15.9" height="18" fill="#f7f4ec"/>
+<text x="379" y="65.5" font-size="13" fill="#6b665c" text-anchor="middle">4</text>
+<path d="M521.0 79.0L241.0 79.0" fill="none" stroke="#2a43c4" stroke-width="2.4" marker-end="url(#a)"/>
+<rect x="369.1" y="70.0" width="23.8" height="18" fill="#f7f4ec"/>
+<text x="381" y="83.5" font-size="13" fill="#2a43c4" text-anchor="middle" font-weight="bold">−2</text>
+<path d="M570.0 206.0L570.0 91.0" fill="none" stroke="#2a43c4" stroke-width="2.4" marker-end="url(#a)"/>
+<rect x="558.1" y="139.5" width="23.8" height="18" fill="#f7f4ec"/>
+<text x="570" y="153" font-size="13" fill="#2a43c4" text-anchor="middle" font-weight="bold">−3</text>
+<path d="M239.0 225.0L519.0 225.0" fill="none" stroke="#2a43c4" stroke-width="2.4" marker-end="url(#a)"/>
+<rect x="331.6" y="216.0" width="94.9" height="18" fill="#f7f4ec"/>
+<text x="379" y="229.5" font-size="13" fill="#2a43c4" text-anchor="middle" font-weight="bold">−4 (was −2)</text>
+<path d="M190.0 89.0L190.0 204.0" fill="none" stroke="#2a43c4" stroke-width="2.4" marker-end="url(#a)"/>
+<rect x="182.1" y="137.5" width="15.9" height="18" fill="#f7f4ec"/>
+<text x="190" y="151" font-size="13" fill="#2a43c4" text-anchor="middle" font-weight="bold">8</text>
+<rect x="142" y="52" width="96" height="36" rx="4" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.4"/>
+<text x="190" y="75" font-size="13" fill="#1c1a17" text-anchor="middle">curtain</text>
+<rect x="522" y="52" width="96" height="36" rx="4" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.4"/>
+<text x="570" y="75" font-size="13" fill="#1c1a17" text-anchor="middle">drum</text>
+<rect x="522" y="207" width="96" height="36" rx="4" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.4"/>
+<text x="570" y="230" font-size="13" fill="#1c1a17" text-anchor="middle">lamp</text>
+<rect x="142" y="207" width="96" height="36" rx="4" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.4"/>
+<text x="190" y="230" font-size="13" fill="#1c1a17" text-anchor="middle">dragon</text>
+<text x="380" y="146" font-size="14" fill="#2a43c4" text-anchor="middle" font-weight="bold">8 − 4 − 3 − 2 = −1</text>
+<text x="380" y="166" font-size="12" fill="#6b665c" text-anchor="middle">round the blue ring</text>
+<text x="380" y="285" font-size="12" fill="#6b665c" text-anchor="middle">each arrow: the head comes at most so many seconds after the tail</text>
+</svg>
