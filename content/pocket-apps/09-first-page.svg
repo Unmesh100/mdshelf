@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="330" viewBox="0 0 740 330" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#9c7420" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="330" fill="#f7f4ec"/>
+<path d="M70 280.0H550" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="62.0" y="284.0" text-anchor="end" font-size="12" fill="#6b665c">0%</text>
+<path d="M70 220.0H550" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<text x="62.0" y="224.0" text-anchor="end" font-size="12" fill="#6b665c">25%</text>
+<path d="M70 160.0H550" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<text x="62.0" y="164.0" text-anchor="end" font-size="12" fill="#6b665c">50%</text>
+<path d="M70 100.0H550" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<text x="62.0" y="104.0" text-anchor="end" font-size="12" fill="#6b665c">75%</text>
+<path d="M70 40.0H550" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<text x="62.0" y="44.0" text-anchor="end" font-size="12" fill="#6b665c">100%</text>
+<text x="100.0" y="300.0" text-anchor="middle" font-size="12" fill="#6b665c">1</text>
+<text x="190.0" y="300.0" text-anchor="middle" font-size="12" fill="#6b665c">4</text>
+<text x="250.0" y="300.0" text-anchor="middle" font-size="12" fill="#6b665c">6</text>
+<text x="310.0" y="300.0" text-anchor="middle" font-size="12" fill="#6b665c">8</text>
+<text x="370.0" y="300.0" text-anchor="middle" font-size="12" fill="#6b665c">10</text>
+<text x="430.0" y="300.0" text-anchor="middle" font-size="12" fill="#6b665c">12</text>
+<text x="550.0" y="300.0" text-anchor="middle" font-size="12" fill="#6b665c">16</text>
+<text x="310.0" y="322.0" text-anchor="middle" font-size="12" fill="#6b665c">buttons on the first page</text>
+<text x="20.0" y="24.0" text-anchor="start" font-size="12" fill="#6b665c">right species is on the page</text>
+<path d="M100.0 206.3L130.0 151.1L160.0 111.3L190.0 90.6L220.0 80.1L250.0 74.6L280.0 72.4L310.0 70.7L340.0 68.6L370.0 67.1L400.0 66.2L430.0 65.2L460.0 64.2L490.0 63.0L520.0 62.1L550.0 60.9" fill="none" stroke="#1c1a17" stroke-width="1.8"/>
+<text x="562.0" y="51.9" text-anchor="start" font-size="12.5" fill="#1c1a17">latest used</text>
+<path d="M100.0 196.5L130.0 152.1L160.0 120.6L190.0 99.5L220.0 87.0L250.0 79.6L280.0 74.8L310.0 70.7L340.0 68.6L370.0 67.4L400.0 65.7L430.0 64.7L460.0 63.3L490.0 62.6L520.0 61.4L550.0 60.4" fill="none" stroke="#9c7420" stroke-width="2.6"/>
+<text x="562.0" y="69.4" text-anchor="start" font-size="12.5" fill="#1c1a17">fading counts</text>
+<path d="M100.0 228.2L130.0 202.5L160.0 178.2L190.0 158.3L220.0 143.4L250.0 131.4L280.0 120.6L310.0 111.8L340.0 103.4L370.0 95.9L400.0 88.7L430.0 83.4L460.0 78.2L490.0 73.6L520.0 69.8L550.0 66.6" fill="none" stroke="#9c7420" stroke-width="1.8" stroke-dasharray="7 4"/>
+<text x="562.0" y="90.6" text-anchor="start" font-size="12.5" fill="#1c1a17">most often</text>
+<path d="M100.0 275.4L130.0 262.0L160.0 239.0L190.0 230.6L220.0 225.5L250.0 218.6L280.0 216.4L310.0 213.8L340.0 210.6L370.0 204.9L400.0 202.5L430.0 198.9L460.0 194.8L490.0 190.7L520.0 188.3L550.0 184.2" fill="none" stroke="#1c1a17" stroke-width="1.8" stroke-dasharray="2 4"/>
+<text x="562.0" y="188.2" text-anchor="start" font-size="12.5" fill="#1c1a17">alphabet</text>
+<path d="M370.0 280V40.0" fill="none" stroke="#8a8478" stroke-width="1" stroke-dasharray="3 4"/>
+</svg>

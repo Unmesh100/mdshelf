@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="750" height="270" viewBox="0 0 750 270" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#9c7420" stroke-width="1.6"/></marker></defs>
+<rect width="750" height="270" fill="#f7f4ec"/>
+<text x="16.0" y="74.0" text-anchor="start" font-size="13" fill="#1c1a17">ranger</text>
+<text x="16.0" y="140.0" text-anchor="start" font-size="13" fill="#1c1a17">position</text>
+<text x="16.0" y="196.0" text-anchor="start" font-size="13" fill="#1c1a17">saved</text>
+<rect x="110.0" y="52.0" width="16.4" height="36.0" rx="2" fill="#dfc587" stroke="#9c7420" stroke-width="1.5"/>
+<rect x="126.4" y="52.0" width="32.8" height="36.0" rx="2" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5"/>
+<rect x="159.2" y="52.0" width="229.6" height="36.0" rx="2" fill="none" stroke="#9c7420" stroke-width="1.5"/>
+<text x="274.0" y="75.0" text-anchor="middle" font-size="12.5" fill="#1c1a17">tape round the trunk</text>
+<rect x="388.8" y="52.0" width="65.6" height="36.0" rx="2" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5"/>
+<text x="421.6" y="75.0" text-anchor="middle" font-size="12.5" fill="#1c1a17">girth</text>
+<rect x="454.4" y="52.0" width="32.8" height="36.0" rx="2" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5"/>
+<rect x="487.2" y="52.0" width="196.8" height="36.0" rx="2" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5"/>
+<text x="585.6" y="75.0" text-anchor="middle" font-size="12.5" fill="#1c1a17">two photos</text>
+<rect x="684.0" y="52.0" width="24.6" height="36.0" rx="2" fill="#dfc587" stroke="#9c7420" stroke-width="1.5"/>
+<text x="118.2" y="28.0" text-anchor="start" font-size="11.5" fill="#6b665c">New tree</text>
+<path d="M118.2 32V50" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="136.2" y="44.0" text-anchor="start" font-size="11.5" fill="#6b665c">species</text>
+<text x="470.8" y="44.0" text-anchor="middle" font-size="11.5" fill="#6b665c">health</text>
+<text x="696.3" y="44.0" text-anchor="middle" font-size="11.5" fill="#6b665c">Done</text>
+<rect x="118.2" y="118.0" width="205.0" height="34.0" rx="2" fill="#dfc587" stroke="#9c7420" stroke-width="1.5"/>
+<text x="220.7" y="140.0" text-anchor="middle" font-size="12.5" fill="#1c1a17">searching, screen off</text>
+<path d="M323.2 110V160" fill="none" stroke="#9c7420" stroke-width="2"/>
+<text x="331.4" y="140.0" text-anchor="start" font-size="12" fill="#6b665c">12 m: stored, switched off</text>
+<path d="M126.4 182V204" fill="none" stroke="#9c7420" stroke-width="3"/>
+<path d="M159.2 182V204" fill="none" stroke="#9c7420" stroke-width="3"/>
+<path d="M323.2 182V204" fill="none" stroke="#9c7420" stroke-width="3"/>
+<path d="M454.4 182V204" fill="none" stroke="#9c7420" stroke-width="3"/>
+<path d="M487.2 182V204" fill="none" stroke="#9c7420" stroke-width="3"/>
+<path d="M585.6 182V204" fill="none" stroke="#9c7420" stroke-width="3"/>
+<path d="M684.0 182V204" fill="none" stroke="#9c7420" stroke-width="3"/>
+<path d="M110.0 193H708.6" fill="none" stroke="#8a8478" stroke-width="1"/>
+<path d="M110.0 226H725.0" fill="none" stroke="#8a8478" stroke-width="1"/>
+<path d="M110.0 222V230" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="110.0" y="248.0" text-anchor="middle" font-size="12" fill="#6b665c">0 s</text>
+<path d="M233.0 222V230" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="233.0" y="248.0" text-anchor="middle" font-size="12" fill="#6b665c">15 s</text>
+<path d="M356.0 222V230" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="356.0" y="248.0" text-anchor="middle" font-size="12" fill="#6b665c">30 s</text>
+<path d="M479.0 222V230" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="479.0" y="248.0" text-anchor="middle" font-size="12" fill="#6b665c">45 s</text>
+<path d="M602.0 222V230" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="602.0" y="248.0" text-anchor="middle" font-size="12" fill="#6b665c">60 s</text>
+<path d="M725.0 222V230" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="725.0" y="248.0" text-anchor="middle" font-size="12" fill="#6b665c">75 s</text>
+</svg>

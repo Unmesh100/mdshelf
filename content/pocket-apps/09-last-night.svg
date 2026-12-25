@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="750" height="250" viewBox="0 0 750 250" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#9c7420" stroke-width="1.6"/></marker></defs>
+<rect width="750" height="250" fill="#f7f4ec"/>
+<path d="M40 170H716" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<path d="M392 162L400 178M404 162L412 178" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<circle cx="110.0" cy="170.0" r="6.0" fill="#9c7420" stroke="none" stroke-width="1.5"/>
+<text x="110.0" y="196.0" text-anchor="middle" font-size="12" fill="#6b665c">21:00</text>
+<text x="110.0" y="212.0" text-anchor="middle" font-size="12" fill="#6b665c">the hut's yard</text>
+<circle cx="110.0" cy="110.0" r="13.0" fill="#dfc587" stroke="#9c7420" stroke-width="1.5"/>
+<text x="134.0" y="106.0" text-anchor="start" font-size="13" fill="#1c1a17">6 m, open sky</text>
+<text x="134.0" y="122.0" text-anchor="start" font-size="12" fill="#6b665c">a good reading</text>
+<path d="M110 124V162" fill="none" stroke="#8a8478" stroke-width="1" stroke-dasharray="3 3"/>
+<circle cx="480.0" cy="170.0" r="6.0" fill="#9c7420" stroke="none" stroke-width="1.5"/>
+<text x="480.0" y="196.0" text-anchor="middle" font-size="12" fill="#6b665c">7:50:00</text>
+<text x="480.0" y="212.0" text-anchor="middle" font-size="12" fill="#6b665c">form opened, 2 km away</text>
+<path d="M124 98C220 20 400 20 474 158" fill="none" stroke="#9c7420" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="300.0" y="34.0" text-anchor="middle" font-size="12.5" fill="#1c1a17">delivered first, because it is ready</text>
+<circle cx="560.0" cy="170.0" r="4.0" fill="#9c7420" stroke="none" stroke-width="1.5"/>
+<circle cx="560.0" cy="110.0" r="24.5" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+<text x="560.0" y="146.0" text-anchor="middle" font-size="12" fill="#6b665c">38 m</text>
+<circle cx="610.0" cy="170.0" r="4.0" fill="#9c7420" stroke="none" stroke-width="1.5"/>
+<circle cx="610.0" cy="110.0" r="17.3" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+<text x="610.0" y="146.0" text-anchor="middle" font-size="12" fill="#6b665c">21 m</text>
+<circle cx="672.0" cy="170.0" r="4.0" fill="#9c7420" stroke="none" stroke-width="1.5"/>
+<circle cx="672.0" cy="110.0" r="13.0" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+<text x="672.0" y="146.0" text-anchor="middle" font-size="12" fill="#6b665c">16 m</text>
+<text x="616.0" y="72.0" text-anchor="middle" font-size="12" fill="#6b665c">readings of this tree</text>
+<text x="614.0" y="196.0" text-anchor="middle" font-size="12" fill="#6b665c">+4   +9   +22 s</text>
+<text x="40.0" y="240.0" text-anchor="start" font-size="12.5" fill="#1c1a17">the collector: 6 m is below the target of 10 m, so "good" at once</text>
+</svg>

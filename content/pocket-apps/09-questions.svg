@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="340" viewBox="0 0 740 340" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#9c7420" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="340" fill="#f7f4ec"/>
+<path d="M70 290.0H590" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="62.0" y="294.0" text-anchor="end" font-size="12" fill="#6b665c">0</text>
+<path d="M70 241.0H590" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<text x="62.0" y="245.0" text-anchor="end" font-size="12" fill="#6b665c">10</text>
+<path d="M70 192.0H590" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<text x="62.0" y="196.0" text-anchor="end" font-size="12" fill="#6b665c">20</text>
+<path d="M70 143.0H590" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<text x="62.0" y="147.0" text-anchor="end" font-size="12" fill="#6b665c">30</text>
+<path d="M70 94.0H590" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<text x="62.0" y="98.0" text-anchor="end" font-size="12" fill="#6b665c">40</text>
+<path d="M70 45.0H590" fill="none" stroke="#8a8478" stroke-width="0.6"/>
+<text x="62.0" y="49.0" text-anchor="end" font-size="12" fill="#6b665c">50</text>
+<text x="70.0" y="310.0" text-anchor="middle" font-size="12" fill="#6b665c">0</text>
+<text x="156.7" y="310.0" text-anchor="middle" font-size="12" fill="#6b665c">25</text>
+<text x="243.3" y="310.0" text-anchor="middle" font-size="12" fill="#6b665c">50</text>
+<text x="330.0" y="310.0" text-anchor="middle" font-size="12" fill="#6b665c">75</text>
+<text x="416.7" y="310.0" text-anchor="middle" font-size="12" fill="#6b665c">100</text>
+<text x="503.3" y="310.0" text-anchor="middle" font-size="12" fill="#6b665c">125</text>
+<text x="590.0" y="310.0" text-anchor="middle" font-size="12" fill="#6b665c">150</text>
+<text x="330.0" y="330.0" text-anchor="middle" font-size="12" fill="#6b665c">pairs shown to the scientist</text>
+<text x="20.0" y="24.0" text-anchor="start" font-size="12" fill="#6b665c">real duplicates among them, of 50</text>
+<path d="M70.0 290.0L73.5 285.1L76.9 280.4L80.4 276.0L83.9 271.6L87.3 267.5L90.8 263.3L94.3 258.9L97.7 254.2L101.2 250.6L104.7 247.1L108.1 242.7L111.6 237.8L115.1 234.4L118.5 229.5L122.0 225.3L125.5 220.9L128.9 216.7L132.4 212.1L135.9 207.7L139.3 203.8L142.8 200.1L146.3 195.9L149.7 192.0L153.2 187.8L156.7 184.7L160.1 181.7L163.6 178.5L167.1 175.6L170.5 172.2L174.0 168.7L177.5 165.1L180.9 160.9L184.4 158.2L187.9 155.0L191.3 151.8L194.8 150.1L198.3 146.7L201.7 143.7L205.2 140.8L208.7 137.6L212.1 135.7L215.6 133.4L219.1 132.2L222.5 129.8L226.0 126.6L229.5 124.6L232.9 121.7L236.4 120.5L239.9 118.3L243.3 115.8L246.8 114.6L250.3 112.9L253.7 111.2L257.2 108.7L260.7 106.0L264.1 102.8L267.6 101.8L271.1 100.9L274.5 98.9L278.0 97.2L281.5 95.7L284.9 93.8L288.4 92.8L291.9 92.3L295.3 91.6L298.8 90.1L302.3 89.3L305.7 88.4L309.2 87.6L312.7 85.9L316.1 85.2L319.6 84.4L323.1 83.2L326.5 82.2L330.0 82.0L333.5 81.3L336.9 80.8L340.4 79.5L343.9 78.6L347.3 78.3L350.8 77.6L354.3 76.8L357.7 76.1L361.2 75.4L364.7 74.4L368.1 74.4L371.6 74.2L375.1 74.2L378.5 73.9L382.0 73.7L385.5 73.4L388.9 72.7L392.4 72.4L395.9 71.7L399.3 71.2L402.8 70.7L406.3 70.5L409.7 70.5L413.2 70.5L416.7 70.0L420.1 69.7L423.6 69.3L427.1 68.8L430.5 68.8L434.0 68.5L437.5 68.5L440.9 68.5L444.4 68.5L447.9 68.3L451.3 68.3L454.8 67.8L458.3 67.8L461.7 67.8L465.2 67.5L468.7 67.3L472.1 67.1L475.6 67.1L479.1 67.1L482.5 67.1L486.0 67.1L489.5 67.1L492.9 67.1L496.4 66.8L499.9 66.8L503.3 66.6L506.8 66.6L510.3 66.3L513.7 66.3L517.2 66.3L520.7 66.3L524.1 66.3L527.6 66.1L531.1 65.8L534.5 65.8L538.0 65.8L541.5 65.8L544.9 65.6L548.4 65.6L551.9 65.6L555.3 65.6L558.8 65.6L562.3 65.3L565.7 65.3L569.2 65.3L572.7 65.3L576.1 65.3L579.6 65.3L583.1 65.1L586.5 65.1L590.0 64.8" fill="none" stroke="#9c7420" stroke-width="2.6"/>
+<text x="402.8" y="58.7" text-anchor="middle" font-size="12.5" fill="#1c1a17">ranked by evidence</text>
+<path d="M70.0 290.0L243.3 45.0" fill="none" stroke="#8a8478" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="184.4" y="62.2" text-anchor="end" font-size="11.5" fill="#6b665c">every one real</text>
+<circle cx="211.1" cy="149.4" r="6.0" fill="#f7f4ec" stroke="#1c1a17" stroke-width="2"/>
+<text x="223.1" y="163.4" text-anchor="start" font-size="12.5" fill="#1c1a17">simple rule, other trips only</text>
+<path d="M479.1 192.0H596" fill="none" stroke="#1c1a17" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="602.0" y="188.0" text-anchor="start" font-size="12" fill="#1c1a17">simple rule:</text>
+<text x="602.0" y="204.0" text-anchor="start" font-size="12" fill="#1c1a17">479 pairs, 29</text>
+</svg>

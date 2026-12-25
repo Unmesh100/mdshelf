@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="330" viewBox="0 0 740 330" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#9c7420" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="330" fill="#f7f4ec"/>
+<text x="24.0" y="28.0" text-anchor="start" font-size="13" fill="#1c1a17">a fresh random step each month</text>
+<circle cx="140.4" cy="188.0" r="62.0" fill="none" stroke="#8a8478" stroke-width="0.8"/>
+<circle cx="178.3" cy="159.7" r="62.0" fill="none" stroke="#8a8478" stroke-width="0.8"/>
+<circle cx="227.9" cy="182.6" r="62.0" fill="none" stroke="#8a8478" stroke-width="0.8"/>
+<circle cx="181.6" cy="235.2" r="62.0" fill="none" stroke="#8a8478" stroke-width="0.8"/>
+<circle cx="172.5" cy="135.2" r="62.0" fill="none" stroke="#8a8478" stroke-width="0.8"/>
+<circle cx="142.9" cy="162.0" r="62.0" fill="none" stroke="#8a8478" stroke-width="0.8"/>
+<circle cx="215.1" cy="212.5" r="62.0" fill="none" stroke="#8a8478" stroke-width="0.8"/>
+<circle cx="220.9" cy="230.3" r="62.0" fill="none" stroke="#8a8478" stroke-width="0.8"/>
+<circle cx="242.3" cy="200.3" r="62.0" fill="none" stroke="#8a8478" stroke-width="0.8"/>
+<circle cx="235.8" cy="203.2" r="62.0" fill="none" stroke="#8a8478" stroke-width="0.8"/>
+<circle cx="169.5" cy="213.7" r="62.0" fill="none" stroke="#8a8478" stroke-width="0.8"/>
+<circle cx="194.6" cy="172.9" r="62.0" fill="none" stroke="#8a8478" stroke-width="0.8"/>
+<path d="M193.0 175.0L191.0 176.0L190.0 177.0L188.0 178.0L187.0 179.0L185.0 180.0L184.0 181.0L184.0 182.0L183.0 183.0L183.0 184.0L183.0 185.0L182.0 186.0L182.0 187.0L182.0 188.0L182.0 189.0L182.0 190.0L182.0 191.0L181.0 192.0L181.0 193.0L181.0 194.0L181.0 195.0L181.0 196.0L184.0 196.0L188.0 195.0L192.0 194.0L194.0 193.0L197.0 192.0L197.0 191.0L198.0 190.0L198.0 189.0L199.0 188.0L199.0 187.0L200.0 186.0L200.0 185.0L200.0 184.0L201.0 183.0L201.0 182.0L201.0 181.0L201.0 180.0L201.0 179.0L201.0 178.0L201.0 177.0L200.0 176.0L196.0 175.0Z" fill="#9c7420" stroke="#9c7420" stroke-width="1.5" fill-opacity="0.8"/>
+<circle cx="140.4" cy="188.0" r="2.5" fill="#1c1a17" stroke="none" stroke-width="1.5"/>
+<circle cx="178.3" cy="159.7" r="2.5" fill="#1c1a17" stroke="none" stroke-width="1.5"/>
+<circle cx="227.9" cy="182.6" r="2.5" fill="#1c1a17" stroke="none" stroke-width="1.5"/>
+<circle cx="181.6" cy="235.2" r="2.5" fill="#1c1a17" stroke="none" stroke-width="1.5"/>
+<circle cx="172.5" cy="135.2" r="2.5" fill="#1c1a17" stroke="none" stroke-width="1.5"/>
+<circle cx="142.9" cy="162.0" r="2.5" fill="#1c1a17" stroke="none" stroke-width="1.5"/>
+<circle cx="215.1" cy="212.5" r="2.5" fill="#1c1a17" stroke="none" stroke-width="1.5"/>
+<circle cx="220.9" cy="230.3" r="2.5" fill="#1c1a17" stroke="none" stroke-width="1.5"/>
+<circle cx="242.3" cy="200.3" r="2.5" fill="#1c1a17" stroke="none" stroke-width="1.5"/>
+<circle cx="235.8" cy="203.2" r="2.5" fill="#1c1a17" stroke="none" stroke-width="1.5"/>
+<circle cx="169.5" cy="213.7" r="2.5" fill="#1c1a17" stroke="none" stroke-width="1.5"/>
+<circle cx="194.6" cy="172.9" r="2.5" fill="#1c1a17" stroke="none" stroke-width="1.5"/>
+<path d="M202 188L330 250" fill="none" stroke="#1c1a17" stroke-width="1"/>
+<text x="300.0" y="268.0" text-anchor="start" font-size="12.5" fill="#1c1a17">the tree is</text>
+<text x="300.0" y="284.0" text-anchor="start" font-size="12.5" fill="#1c1a17">in here</text>
+<text x="24.0" y="318.0" text-anchor="start" font-size="12" fill="#6b665c">12 points, 12 circles of 1 km</text>
+<text x="470.0" y="28.0" text-anchor="start" font-size="13" fill="#1c1a17">a fixed square, every month</text>
+<path d="M470 60V246M470 60H656" fill="none" stroke="#8a8478" stroke-width="0.8"/>
+<path d="M532 60V246M470 122H656" fill="none" stroke="#8a8478" stroke-width="0.8"/>
+<path d="M594 60V246M470 184H656" fill="none" stroke="#8a8478" stroke-width="0.8"/>
+<path d="M656 60V246M470 246H656" fill="none" stroke="#8a8478" stroke-width="0.8"/>
+<rect x="532.0" y="122.0" width="62.0" height="62.0" rx="0" fill="#dfc587" stroke="#9c7420" stroke-width="2"/>
+<circle cx="563.0" cy="153.0" r="4.0" fill="#1c1a17" stroke="none" stroke-width="1.5"/>
+<text x="470.0" y="272.0" text-anchor="start" font-size="12.5" fill="#1c1a17">12 times the same point:</text>
+<text x="470.0" y="288.0" text-anchor="start" font-size="12.5" fill="#1c1a17">somewhere in 100 hectares</text>
+</svg>
