@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" width="720" height="320" font-family="ui-monospace, Menlo, monospace">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#46337f"/></marker></defs>
+<rect width="720" height="320" fill="#f7f4ec"/>
+<text x="24.0" y="28.0" font-size="14" fill="#1c1a17" text-anchor="start">Tenants who are the only one with their combination</text>
+<text x="190.0" y="77.0" font-size="13" fill="#1c1a17" text-anchor="end">estate</text>
+<rect x="200.0" y="56.0" width="1.5" height="30.0" fill="#e4dff0" stroke="#46337f" stroke-width="1.2" rx="0"/>
+<text x="210.0" y="77.0" font-size="13" fill="#1c1a17" text-anchor="start">nobody</text>
+<text x="190.0" y="125.0" font-size="13" fill="#1c1a17" text-anchor="end">+ age band</text>
+<rect x="200.0" y="104.0" width="1.5" height="30.0" fill="#e4dff0" stroke="#46337f" stroke-width="1.2" rx="0"/>
+<text x="210.0" y="125.0" font-size="13" fill="#1c1a17" text-anchor="start">nobody</text>
+<text x="190.0" y="173.0" font-size="13" fill="#1c1a17" text-anchor="end">+ household size</text>
+<rect x="200.0" y="152.0" width="11.0" height="30.0" fill="#e4dff0" stroke="#46337f" stroke-width="1.2" rx="0"/>
+<text x="221.0" y="173.0" font-size="13" fill="#1c1a17" text-anchor="start">0.5%   55 people</text>
+<text x="190.0" y="221.0" font-size="13" fill="#1c1a17" text-anchor="end">+ language</text>
+<rect x="200.0" y="200.0" width="213.6" height="30.0" fill="#e4dff0" stroke="#46337f" stroke-width="1.2" rx="0"/>
+<text x="423.6" y="221.0" font-size="13" fill="#1c1a17" text-anchor="start">8.9%   1,068 people</text>
+<text x="190.0" y="269.0" font-size="13" fill="#1c1a17" text-anchor="end">+ sex</text>
+<rect x="200.0" y="248.0" width="329.4" height="30.0" fill="#46337f" stroke="#46337f" stroke-width="1.2" rx="0"/>
+<text x="539.4" y="269.0" font-size="13" fill="#1c1a17" text-anchor="start">13.7%   1,647 people</text>
+<line x1="200.0" y1="48.0" x2="200.0" y2="296.0" stroke="#8a8478" stroke-width="1.2"/>
+</svg>

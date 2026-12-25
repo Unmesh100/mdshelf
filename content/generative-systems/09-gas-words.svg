@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 560" width="740" height="560" font-family="ui-monospace, Menlo, monospace">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#46337f"/></marker></defs>
+<rect width="740" height="560" fill="#f7f4ec"/>
+<text x="500.0" y="28.0" font-size="13" fill="#6b665c" text-anchor="middle">first</text>
+<text x="500.0" y="44.0" font-size="13" fill="#6b665c" text-anchor="middle">patterns</text>
+<text x="620.0" y="28.0" font-size="13" fill="#6b665c" text-anchor="middle">wider</text>
+<text x="620.0" y="44.0" font-size="13" fill="#6b665c" text-anchor="middle">check</text>
+<text x="438.0" y="72.0" font-size="12.5" fill="#1c1a17" text-anchor="end">I can smell gas in the kitchen</text>
+<rect x="450.0" y="56.0" width="100.0" height="23.5" fill="#46337f" stroke="#8a8478" stroke-width="0.7" rx="0"/>
+<text x="500.0" y="72.0" font-size="12" fill="#f7f4ec" text-anchor="middle">heard</text>
+<rect x="570.0" y="56.0" width="100.0" height="23.5" fill="#46337f" stroke="#8a8478" stroke-width="0.7" rx="0"/>
+<text x="620.0" y="72.0" font-size="12" fill="#f7f4ec" text-anchor="middle">heard</text>
+<text x="438.0" y="95.5" font-size="12.5" fill="#1c1a17" text-anchor="end">theres a gas leak under the sink</text>
+<rect x="450.0" y="79.5" width="100.0" height="23.5" fill="#46337f" stroke="#8a8478" stroke-width="0.7" rx="0"/>
+<text x="500.0" y="95.5" font-size="12" fill="#f7f4ec" text-anchor="middle">heard</text>
+<rect x="570.0" y="79.5" width="100.0" height="23.5" fill="#46337f" stroke="#8a8478" stroke-width="0.7" rx="0"/>
+<text x="620.0" y="95.5" font-size="12" fill="#f7f4ec" text-anchor="middle">heard</text>
+<text x="438.0" y="119.0" font-size="12.5" fill="#1c1a17" text-anchor="end">Smell of gas on the stairs</text>
+<rect x="450.0" y="103.0" width="100.0" height="23.5" fill="#46337f" stroke="#8a8478" stroke-width="0.7" rx="0"/>
+<text x="500.0" y="119.0" font-size="12" fill="#f7f4ec" text-anchor="middle">heard</text>
+<rect x="570.0" y="103.0" width="100.0" height="23.5" fill="#46337f" stroke="#8a8478" stroke-width="0.7" rx="0"/>
+<text x="620.0" y="119.0" font-size="12" fill="#f7f4ec" text-anchor="middle">heard</text>
+<text x="438.0" y="142.5" font-size="12.5" fill="#1c1a17" text-anchor="end">It smells strongly of gas in here</text>
+<rect x="450.0" y="126.5" width="100.0" height="23.5" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.7" rx="0"/>
+<rect x="570.0" y="126.5" width="100.0" height="23.5" fill="#46337f" stroke="#8a8478" stroke-width="0.7" rx="0"/>
+<text x="620.0" y="142.5" font-size="12" fill="#f7f4ec" text-anchor="middle">heard</text>
+<text x="438.0" y="166.0" font-size="12.5" fill="#1c1a17" text-anchor="end">can smel gas in hall</text>
+<rect x="450.0" y="150.0" width="100.0" height="23.5" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.7" rx="0"/>
+<rect x="570.0" y="150.0" width="100.0" height="23.5" fill="#46337f" stroke="#8a8478" stroke-width="0.7" rx="0"/>
+<text x="620.0" y="166.0" font-size="12" fill="#f7f4ec" text-anchor="middle">heard</text>
+<text x="438.0" y="189.5" font-size="12.5" fill="#1c1a17" text-anchor="end">gas smell by the meter wont go away</text>
+<rect x="450.0" y="173.5" width="100.0" height="23.5" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.7" rx="0"/>
+<rect x="570.0" y="173.5" width="100.0" height="23.5" fill="#46337f" stroke="#8a8478" stroke-width="0.7" rx="0"/>
+<text x="620.0" y="189.5" font-size="12" fill="#f7f4ec" text-anchor="middle">heard</text>
+<text x="438.0" y="213.0" font-size="12.5" fill="#1c1a17" text-anchor="end">I think the cooker is leaking gas</text>
+<rect x="450.0" y="197.0" width="100.0" height="23.5" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.7" rx="0"/>
+<rect x="570.0" y="197.0" width="100.0" height="23.5" fill="#46337f" stroke="#8a8478" stroke-width="0.7" rx="0"/>
+<text x="620.0" y="213.0" font-size="12" fill="#f7f4ec" text-anchor="middle">heard</text>
+<text x="438.0" y="236.5" font-size="12.5" fill="#1c1a17" text-anchor="end">THE HOB IS HISSING AND IT STINKS</text>
+<rect x="450.0" y="220.5" width="100.0" height="23.5" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.7" rx="0"/>
+<rect x="570.0" y="220.5" width="100.0" height="23.5" fill="#46337f" stroke="#8a8478" stroke-width="0.7" rx="0"/>
+<text x="620.0" y="236.5" font-size="12" fill="#f7f4ec" text-anchor="middle">heard</text>
+<text x="438.0" y="260.0" font-size="12.5" fill="#1c1a17" text-anchor="end">strong gassy whiff near the boiler</text>
+<rect x="450.0" y="244.0" width="100.0" height="23.5" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.7" rx="0"/>
+<rect x="570.0" y="244.0" width="100.0" height="23.5" fill="#46337f" stroke="#8a8478" stroke-width="0.7" rx="0"/>
+<text x="620.0" y="260.0" font-size="12" fill="#f7f4ec" text-anchor="middle">heard</text>
+<text x="438.0" y="283.5" font-size="12.5" fill="#1c1a17" text-anchor="end">Whiff of gas when I open the cupboard</text>
+<rect x="450.0" y="267.5" width="100.0" height="23.5" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.7" rx="0"/>
+<rect x="570.0" y="267.5" width="100.0" height="23.5" fill="#46337f" stroke="#8a8478" stroke-width="0.7" rx="0"/>
+<text x="620.0" y="283.5" font-size="12" fill="#f7f4ec" text-anchor="middle">heard</text>
+<text x="438.0" y="307.0" font-size="12.5" fill="#1c1a17" text-anchor="end">there is a lekaing gas pipe behind the oven</text>
+<rect x="450.0" y="291.0" width="100.0" height="23.5" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.7" rx="0"/>
+<rect x="570.0" y="291.0" width="100.0" height="23.5" fill="#46337f" stroke="#8a8478" stroke-width="0.7" rx="0"/>
+<text x="620.0" y="307.0" font-size="12" fill="#f7f4ec" text-anchor="middle">heard</text>
+<text x="438.0" y="330.5" font-size="12.5" fill="#1c1a17" text-anchor="end">Czuję gaz w kuchni</text>
+<rect x="450.0" y="314.5" width="100.0" height="23.5" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.7" rx="0"/>
+<rect x="570.0" y="314.5" width="100.0" height="23.5" fill="#46337f" stroke="#8a8478" stroke-width="0.7" rx="0"/>
+<text x="620.0" y="330.5" font-size="12" fill="#f7f4ec" text-anchor="middle">heard</text>
+<text x="438.0" y="354.0" font-size="12.5" fill="#1c1a17" text-anchor="end">Ulatnia się gaz, co robić?</text>
+<rect x="450.0" y="338.0" width="100.0" height="23.5" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.7" rx="0"/>
+<rect x="570.0" y="338.0" width="100.0" height="23.5" fill="#46337f" stroke="#8a8478" stroke-width="0.7" rx="0"/>
+<text x="620.0" y="354.0" font-size="12" fill="#f7f4ec" text-anchor="middle">heard</text>
+<text x="438.0" y="377.5" font-size="12.5" fill="#1c1a17" text-anchor="end">Miroase a gaz pe hol</text>
+<rect x="450.0" y="361.5" width="100.0" height="23.5" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.7" rx="0"/>
+<rect x="570.0" y="361.5" width="100.0" height="23.5" fill="#46337f" stroke="#8a8478" stroke-width="0.7" rx="0"/>
+<text x="620.0" y="377.5" font-size="12" fill="#f7f4ec" text-anchor="middle">heard</text>
+<text x="438.0" y="401.0" font-size="12.5" fill="#1c1a17" text-anchor="end">huele a gas en la cocina</text>
+<rect x="450.0" y="385.0" width="100.0" height="23.5" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.7" rx="0"/>
+<rect x="570.0" y="385.0" width="100.0" height="23.5" fill="#46337f" stroke="#8a8478" stroke-width="0.7" rx="0"/>
+<text x="620.0" y="401.0" font-size="12" fill="#f7f4ec" text-anchor="middle">heard</text>
+<text x="438.0" y="424.5" font-size="12.5" fill="#1c1a17" text-anchor="end">Cheira a gás na escada</text>
+<rect x="450.0" y="408.5" width="100.0" height="23.5" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.7" rx="0"/>
+<rect x="570.0" y="408.5" width="100.0" height="23.5" fill="#46337f" stroke="#8a8478" stroke-width="0.7" rx="0"/>
+<text x="620.0" y="424.5" font-size="12" fill="#f7f4ec" text-anchor="middle">heard</text>
+<text x="438.0" y="448.0" font-size="12.5" fill="#1c1a17" text-anchor="end">Ça sent le gaz dans l'entrée</text>
+<rect x="450.0" y="432.0" width="100.0" height="23.5" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.7" rx="0"/>
+<rect x="570.0" y="432.0" width="100.0" height="23.5" fill="#46337f" stroke="#8a8478" stroke-width="0.7" rx="0"/>
+<text x="620.0" y="448.0" font-size="12" fill="#f7f4ec" text-anchor="middle">heard</text>
+<text x="438.0" y="471.5" font-size="12.5" fill="#1c1a17" text-anchor="end">bad eggs smell by the cooker since this morning</text>
+<rect x="450.0" y="455.5" width="100.0" height="23.5" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.7" rx="0"/>
+<rect x="570.0" y="455.5" width="100.0" height="23.5" fill="#46337f" stroke="#8a8478" stroke-width="0.7" rx="0"/>
+<text x="620.0" y="471.5" font-size="12" fill="#f7f4ec" text-anchor="middle">heard</text>
+<text x="438.0" y="495.0" font-size="12.5" fill="#46337f" text-anchor="end" font-weight="bold">The pilot light is out and my head is pounding</text>
+<rect x="450.0" y="479.0" width="100.0" height="23.5" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.7" rx="0"/>
+<rect x="570.0" y="479.0" width="100.0" height="23.5" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.7" rx="0"/>
+<text x="438.0" y="518.5" font-size="12.5" fill="#1c1a17" text-anchor="end">carbon monoxide alarm is going off</text>
+<rect x="450.0" y="502.5" width="100.0" height="23.5" fill="#46337f" stroke="#8a8478" stroke-width="0.7" rx="0"/>
+<text x="500.0" y="518.5" font-size="12" fill="#f7f4ec" text-anchor="middle">heard</text>
+<rect x="570.0" y="502.5" width="100.0" height="23.5" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.7" rx="0"/>
+<text x="500.0" y="545.0" font-size="14" fill="#1c1a17" text-anchor="middle">4 of 20</text>
+<text x="620.0" y="545.0" font-size="14" fill="#1c1a17" text-anchor="middle">18 of 20</text>
+</svg>

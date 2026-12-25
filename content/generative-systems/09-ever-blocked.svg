@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" width="720" height="340" font-family="ui-monospace, Menlo, monospace">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#46337f"/></marker></defs>
+<rect width="720" height="340" fill="#f7f4ec"/>
+<text x="24.0" y="28.0" font-size="14" fill="#1c1a17" text-anchor="start">Innocent tenants who have been blocked at least once</text>
+<line x1="80.0" y1="280.0" x2="608.0" y2="280.0" stroke="#d9d4c7" stroke-width="1"/>
+<text x="72.0" y="284.0" font-size="12" fill="#6b665c" text-anchor="end">0%</text>
+<line x1="80.0" y1="225.0" x2="608.0" y2="225.0" stroke="#d9d4c7" stroke-width="1"/>
+<text x="72.0" y="229.0" font-size="12" fill="#6b665c" text-anchor="end">25%</text>
+<line x1="80.0" y1="170.0" x2="608.0" y2="170.0" stroke="#d9d4c7" stroke-width="1"/>
+<text x="72.0" y="174.0" font-size="12" fill="#6b665c" text-anchor="end">50%</text>
+<line x1="80.0" y1="115.0" x2="608.0" y2="115.0" stroke="#d9d4c7" stroke-width="1"/>
+<text x="72.0" y="119.0" font-size="12" fill="#6b665c" text-anchor="end">75%</text>
+<line x1="80.0" y1="60.0" x2="608.0" y2="60.0" stroke="#d9d4c7" stroke-width="1"/>
+<text x="72.0" y="64.0" font-size="12" fill="#6b665c" text-anchor="end">100%</text>
+<text x="80.0" y="300.0" font-size="12" fill="#6b665c" text-anchor="middle">0</text>
+<text x="190.0" y="300.0" font-size="12" fill="#6b665c" text-anchor="middle">10</text>
+<text x="300.0" y="300.0" font-size="12" fill="#6b665c" text-anchor="middle">20</text>
+<text x="410.0" y="300.0" font-size="12" fill="#6b665c" text-anchor="middle">30</text>
+<text x="520.0" y="300.0" font-size="12" fill="#6b665c" text-anchor="middle">40</text>
+<text x="344.0" y="324.0" font-size="13" fill="#6b665c" text-anchor="middle">messages sent</text>
+<polyline points="80.0,280.0 91.0,266.8 102.0,254.4 113.0,242.7 124.0,231.8 135.0,221.5 146.0,211.8 157.0,202.7 168.0,194.1 179.0,186.1 190.0,178.5 201.0,171.4 212.0,164.7 223.0,158.4 234.0,152.5 245.0,147.0 256.0,141.7 267.0,136.8 278.0,132.2 289.0,127.9 300.0,123.8 311.0,120.0 322.0,116.4 333.0,113.0 344.0,109.8 355.0,106.8 366.0,104.0 377.0,101.4 388.0,98.9 399.0,96.6 410.0,94.4 421.0,92.3 432.0,90.4 443.0,88.6 454.0,86.8 465.0,85.2 476.0,83.7 487.0,82.3 498.0,81.0 509.0,79.7 520.0,78.5 531.0,77.4 542.0,76.4 553.0,75.4 564.0,74.5 575.0,73.6 586.0,72.8 597.0,72.0 608.0,71.3" fill="none" stroke="#46337f" stroke-width="2.4"/>
+<text x="604.0" y="95.3" font-size="13" fill="#46337f" text-anchor="end">6% a message</text>
+<polyline points="80.0,280.0 91.0,275.6 102.0,271.3 113.0,267.1 124.0,262.9 135.0,258.9 146.0,254.9 157.0,251.0 168.0,247.2 179.0,243.4 190.0,239.8 201.0,236.2 212.0,232.6 223.0,229.2 234.0,225.8 245.0,222.5 256.0,219.2 267.0,216.1 278.0,212.9 289.0,209.9 300.0,206.9 311.0,203.9 322.0,201.1 333.0,198.2 344.0,195.5 355.0,192.8 366.0,190.1 377.0,187.5 388.0,185.0 399.0,182.5 410.0,180.0 421.0,177.6 432.0,175.3 443.0,172.9 454.0,170.7 465.0,168.5 476.0,166.3 487.0,164.2 498.0,162.1 509.0,160.1 520.0,158.1 531.0,156.1 542.0,154.2 553.0,152.3 564.0,150.4 575.0,148.6 586.0,146.9 597.0,145.1 608.0,143.4" fill="none" stroke="#8a8478" stroke-width="1.6" stroke-dasharray="2 3"/>
+<text x="604.0" y="135.4" font-size="12" fill="#6b665c" text-anchor="end">the average, 2%</text>
+<polyline points="80.0,280.0 91.0,277.8 102.0,275.6 113.0,273.5 124.0,271.3 135.0,269.2 146.0,267.1 157.0,265.1 168.0,263.0 179.0,261.0 190.0,259.0 201.0,257.0 212.0,255.0 223.0,253.1 234.0,251.1 245.0,249.2 256.0,247.3 267.0,245.4 278.0,243.6 289.0,241.8 300.0,239.9 311.0,238.1 322.0,236.4 333.0,234.6 344.0,232.8 355.0,231.1 366.0,229.4 377.0,227.7 388.0,226.0 399.0,224.4 410.0,222.7 421.0,221.1 432.0,219.5 443.0,217.9 454.0,216.3 465.0,214.8 476.0,213.2 487.0,211.7 498.0,210.2 509.0,208.7 520.0,207.2 531.0,205.7 542.0,204.2 553.0,202.8 564.0,201.4 575.0,200.0 586.0,198.6 597.0,197.2 608.0,195.8" fill="none" stroke="#46337f" stroke-width="2.4" stroke-dasharray="6 4"/>
+<text x="604.0" y="239.8" font-size="13" fill="#46337f" text-anchor="end">1% a message</text>
+<circle cx="410.0" cy="94.4" r="4" fill="#46337f" stroke="none" stroke-width="1.4"/>
+<text x="402.0" y="86.4" font-size="14" fill="#1c1a17" text-anchor="end">84%</text>
+<circle cx="410.0" cy="222.7" r="4" fill="#46337f" stroke="none" stroke-width="1.4"/>
+<text x="402.0" y="214.7" font-size="14" fill="#1c1a17" text-anchor="end">26%</text>
+<line x1="410.0" y1="280.0" x2="410.0" y2="60.0" stroke="#8a8478" stroke-width="1" stroke-dasharray="2 3"/>
+<text x="416.0" y="272.0" font-size="12" fill="#6b665c" text-anchor="start">a year</text>
+</svg>

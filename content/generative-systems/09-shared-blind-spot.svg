@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 360" width="740" height="360" font-family="ui-monospace, Menlo, monospace">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#46337f"/></marker></defs>
+<rect width="740" height="360" fill="#f7f4ec"/>
+<text x="24.0" y="28.0" font-size="14" fill="#1c1a17" text-anchor="start">Share of attacks that pass every wall</text>
+<line x1="90.0" y1="97.2" x2="490.0" y2="97.2" stroke="#d9d4c7" stroke-width="1"/>
+<text x="82.0" y="101.2" font-size="12" fill="#6b665c" text-anchor="end">10%</text>
+<line x1="90.0" y1="175.2" x2="490.0" y2="175.2" stroke="#d9d4c7" stroke-width="1"/>
+<text x="82.0" y="179.2" font-size="12" fill="#6b665c" text-anchor="end">1%</text>
+<line x1="90.0" y1="253.2" x2="490.0" y2="253.2" stroke="#d9d4c7" stroke-width="1"/>
+<text x="82.0" y="257.2" font-size="12" fill="#6b665c" text-anchor="end">0.1%</text>
+<text x="90.0" y="338.0" font-size="13" fill="#6b665c" text-anchor="middle">1</text>
+<text x="190.0" y="338.0" font-size="13" fill="#6b665c" text-anchor="middle">2</text>
+<text x="290.0" y="338.0" font-size="13" fill="#6b665c" text-anchor="middle">3</text>
+<text x="390.0" y="338.0" font-size="13" fill="#6b665c" text-anchor="middle">4</text>
+<text x="490.0" y="338.0" font-size="13" fill="#6b665c" text-anchor="middle">5</text>
+<text x="290.0" y="356.0" font-size="12" fill="#6b665c" text-anchor="middle">walls</text>
+<polyline points="90.0,73.8 190.0,83.5 290.0,85.4 390.0,86.8 490.0,88.2" fill="none" stroke="#46337f" stroke-width="2.4"/>
+<polyline points="90.0,73.8 190.0,128.3 290.0,182.9 390.0,237.4 490.0,292.0" fill="none" stroke="#8a8478" stroke-width="2" stroke-dasharray="6 4"/>
+<circle cx="90.0" cy="73.8" r="4" fill="#46337f" stroke="none" stroke-width="1.4"/>
+<text x="90.0" y="63.8" font-size="13" fill="#1c1a17" text-anchor="middle">20%</text>
+<circle cx="190.0" cy="83.5" r="4" fill="#46337f" stroke="none" stroke-width="1.4"/>
+<text x="190.0" y="73.5" font-size="13" fill="#1c1a17" text-anchor="middle">15%</text>
+<circle cx="290.0" cy="85.4" r="4" fill="#46337f" stroke="none" stroke-width="1.4"/>
+<text x="290.0" y="75.4" font-size="13" fill="#1c1a17" text-anchor="middle">14%</text>
+<circle cx="390.0" cy="86.8" r="4" fill="#46337f" stroke="none" stroke-width="1.4"/>
+<text x="390.0" y="76.8" font-size="13" fill="#1c1a17" text-anchor="middle">14%</text>
+<circle cx="490.0" cy="88.2" r="4" fill="#46337f" stroke="none" stroke-width="1.4"/>
+<text x="490.0" y="78.2" font-size="13" fill="#1c1a17" text-anchor="middle">13%</text>
+<circle cx="190.0" cy="128.3" r="3.5" fill="#8a8478" stroke="none" stroke-width="1.4"/>
+<text x="182.0" y="145.3" font-size="12" fill="#6b665c" text-anchor="end">4%</text>
+<circle cx="290.0" cy="182.9" r="3.5" fill="#8a8478" stroke="none" stroke-width="1.4"/>
+<text x="282.0" y="199.9" font-size="12" fill="#6b665c" text-anchor="end">0.80%</text>
+<circle cx="390.0" cy="237.4" r="3.5" fill="#8a8478" stroke="none" stroke-width="1.4"/>
+<text x="382.0" y="254.4" font-size="12" fill="#6b665c" text-anchor="end">0.16%</text>
+<circle cx="490.0" cy="292.0" r="3.5" fill="#8a8478" stroke="none" stroke-width="1.4"/>
+<text x="482.0" y="309.0" font-size="12" fill="#6b665c" text-anchor="end">0.03%</text>
+<circle cx="290.0" cy="124.3" r="6" fill="#f7f4ec" stroke="#46337f" stroke-width="1.4"/>
+<text x="302.0" y="129.3" font-size="13" fill="#46337f" text-anchor="start">4.5%: two alike and one rule in code</text>
+<text x="504.0" y="93.2" font-size="13" fill="#46337f" text-anchor="start">all of one kind</text>
+<text x="504.0" y="296.0" font-size="13" fill="#6b665c" text-anchor="start">if independent</text>
+</svg>

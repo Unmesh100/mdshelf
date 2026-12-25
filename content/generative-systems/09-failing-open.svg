@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 380" width="740" height="380" font-family="ui-monospace, Menlo, monospace">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#46337f"/></marker></defs>
+<rect width="740" height="380" fill="#f7f4ec"/>
+<rect x="315.0" y="50.0" width="220.5" height="115.0" fill="#ece7db" stroke="none" stroke-width="0" rx="0"/>
+<line x1="70.0" y1="165.0" x2="658.0" y2="165.0" stroke="#8a8478" stroke-width="1.2"/>
+<text x="70.0" y="42.0" font-size="13" fill="#1c1a17" text-anchor="start">messages per ten minutes</text>
+<line x1="70.0" y1="133.1" x2="658.0" y2="133.1" stroke="#d9d4c7" stroke-width="1"/>
+<text x="62.0" y="137.1" font-size="12" fill="#6b665c" text-anchor="end">50</text>
+<line x1="70.0" y1="69.2" x2="658.0" y2="69.2" stroke="#d9d4c7" stroke-width="1"/>
+<text x="62.0" y="73.2" font-size="12" fill="#6b665c" text-anchor="end">150</text>
+<polyline points="70.0,139.4 94.5,138.2 119.0,135.0 143.5,129.9 168.0,124.1 192.5,116.4 217.0,107.5 241.5,96.0 266.0,84.5 290.5,74.3 315.0,69.2 339.5,64.1 364.0,60.2 388.5,56.4 413.0,58.9 437.5,62.8 462.0,67.9 486.5,71.7 511.0,75.6 535.5,81.9 560.0,89.6 584.5,96.0 609.0,101.1 633.5,104.9 658.0,107.5" fill="none" stroke="#1c1a17" stroke-width="2.4"/>
+<rect x="315.0" y="215.0" width="220.5" height="115.0" fill="#ece7db" stroke="none" stroke-width="0" rx="0"/>
+<line x1="70.0" y1="330.0" x2="658.0" y2="330.0" stroke="#8a8478" stroke-width="1.2"/>
+<text x="70.0" y="207.0" font-size="13" fill="#46337f" text-anchor="start">emergency flags per 100 messages</text>
+<line x1="70.0" y1="301.2" x2="658.0" y2="301.2" stroke="#d9d4c7" stroke-width="1"/>
+<text x="62.0" y="305.2" font-size="12" fill="#6b665c" text-anchor="end">2</text>
+<line x1="70.0" y1="243.8" x2="658.0" y2="243.8" stroke="#d9d4c7" stroke-width="1"/>
+<text x="62.0" y="247.8" font-size="12" fill="#6b665c" text-anchor="end">6</text>
+<polyline points="70.0,301.2 94.5,301.2 119.0,296.9 143.5,292.6 168.0,285.4 192.5,278.2 217.0,269.6 241.5,259.6 266.0,249.5 290.5,242.3 315.0,288.3 339.5,307.0 364.0,311.3 388.5,312.8 413.0,312.8 437.5,311.3 462.0,309.9 486.5,307.0 511.0,301.2 535.5,232.2 560.0,238.0 584.5,243.8 609.0,249.5 633.5,255.2 658.0,258.1" fill="none" stroke="#46337f" stroke-width="2.4"/>
+<text x="70.0" y="350.0" font-size="12" fill="#6b665c" text-anchor="middle">20:00</text>
+<text x="217.0" y="350.0" font-size="12" fill="#6b665c" text-anchor="middle">21:00</text>
+<text x="364.0" y="350.0" font-size="12" fill="#6b665c" text-anchor="middle">22:00</text>
+<text x="511.0" y="350.0" font-size="12" fill="#6b665c" text-anchor="middle">23:00</text>
+<text x="658.0" y="350.0" font-size="12" fill="#6b665c" text-anchor="middle">24:00</text>
+<text x="425.2" y="366.0" font-size="12" fill="#46337f" text-anchor="middle">check not answering, 21:40 to 23:10</text>
+</svg>
