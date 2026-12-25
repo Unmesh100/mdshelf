@@ -1,34 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="720" height="360" viewBox="0 0 720 360" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="middle">
-  <rect width="720" height="360" fill="#f7f4ec"/>
-  <path d="M90 300.0H500" fill="none" stroke="#8a8478" stroke-width="1"/>
-  <text x="80" y="304.0" fill="#6b665c" font-size="12" text-anchor="end">$0.0M</text>
-  <path d="M90 245.8H500" fill="none" stroke="#d9d3c7" stroke-width="1"/>
-  <text x="80" y="249.83333333333331" fill="#6b665c" font-size="12" text-anchor="end">$0.5M</text>
-  <path d="M90 191.7H500" fill="none" stroke="#d9d3c7" stroke-width="1"/>
-  <text x="80" y="195.66666666666666" fill="#6b665c" font-size="12" text-anchor="end">$1.0M</text>
-  <path d="M90 137.5H500" fill="none" stroke="#d9d3c7" stroke-width="1"/>
-  <text x="80" y="141.5" fill="#6b665c" font-size="12" text-anchor="end">$1.5M</text>
-  <path d="M90 83.3H500" fill="none" stroke="#d9d3c7" stroke-width="1"/>
-  <text x="80" y="87.33333333333331" fill="#6b665c" font-size="12" text-anchor="end">$2.0M</text>
-  <path d="M90.0 300V305" fill="none" stroke="#8a8478" stroke-width="1"/>
-  <text x="90.0" y="320" fill="#6b665c" font-size="12">1</text>
-  <path d="M179.1 300V305" fill="none" stroke="#8a8478" stroke-width="1"/>
-  <text x="179.1304347826087" y="320" fill="#6b665c" font-size="12">6</text>
-  <path d="M286.1 300V305" fill="none" stroke="#8a8478" stroke-width="1"/>
-  <text x="286.0869565217391" y="320" fill="#6b665c" font-size="12">12</text>
-  <path d="M393.0 300V305" fill="none" stroke="#8a8478" stroke-width="1"/>
-  <text x="393.04347826086956" y="320" fill="#6b665c" font-size="12">18</text>
-  <path d="M500.0 300V305" fill="none" stroke="#8a8478" stroke-width="1"/>
-  <text x="500.0" y="320" fill="#6b665c" font-size="12">24</text>
-  <text x="295.0" y="344" fill="#6b665c" font-size="12">month</text>
-  <polyline points="90.0,290.1 107.8,280.2 125.7,270.4 143.5,260.5 161.3,250.6 179.1,240.7 197.0,230.8 214.8,221.0 232.6,211.1 250.4,201.2 268.3,191.3 286.1,181.4 303.9,171.6 321.7,161.7 339.6,151.8 357.4,141.9 375.2,132.0 393.0,122.2 410.9,112.3 428.7,102.4 446.5,92.5 464.3,82.6 482.2,72.8 500.0,62.9" fill="none" stroke="#1c1a17" stroke-width="2"/>
-  <text x="512" y="66.88" fill="#1c1a17" font-size="12" text-anchor="start">all hot</text>
-  <text x="512" y="82.88" fill="#6b665c" font-size="12" text-anchor="start">$2.19M a month</text>
-  <polyline points="90.0,290.1 107.8,285.2 125.7,280.2 143.5,275.3 161.3,270.4 179.1,265.4 197.0,260.5 214.8,255.5 232.6,250.6 250.4,245.7 268.3,240.7 286.1,235.8 303.9,230.8 321.7,225.9 339.6,221.0 357.4,216.0 375.2,211.1 393.0,206.1 410.9,201.2 428.7,196.3 446.5,191.3 464.3,186.4 482.2,181.4 500.0,176.5" fill="none" stroke="#8a8478" stroke-width="2" stroke-dasharray="6 4"/>
-  <text x="512" y="180.5" fill="#6b665c" font-size="12" text-anchor="start">cool after 1 month</text>
-  <text x="512" y="196.5" fill="#6b665c" font-size="12" text-anchor="start">$1.14M a month</text>
-  <polyline points="90.0,290.1 107.8,285.2 125.7,280.2 143.5,275.3 161.3,270.4 179.1,265.4 197.0,260.5 214.8,255.5 232.6,250.6 250.4,245.7 268.3,240.7 286.1,235.8 303.9,234.8 321.7,233.8 339.6,232.8 357.4,231.8 375.2,230.8 393.0,229.9 410.9,228.9 428.7,227.9 446.5,226.9 464.3,225.9 482.2,224.9 500.0,223.9" fill="none" stroke="#0f5c73" stroke-width="2"/>
-  <text x="512" y="227.92399999999998" fill="#0f5c73" font-size="12" text-anchor="start">+ archive after 12</text>
-  <text x="512" y="243.92399999999998" fill="#6b665c" font-size="12" text-anchor="start">$0.70M a month</text>
-  <text x="90" y="26" fill="#1c1a17" font-size="13" text-anchor="start">storage bill each month, 4,560 TB of new originals a month</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="360" viewBox="0 0 740 360" font-family="ui-monospace, Menlo, monospace" font-size="14">
+  <rect width="740" height="360" fill="#f7f4ec"/>
+  <text x="80.0" y="30.0" fill="#1c1a17" font-size="13" text-anchor="start">storage bill each month, 4,560 TB of new originals a month</text>
+  <path d="M80.0 300.0L500.0 300.0" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="72.0" y="304.0" fill="#6b665c" font-size="12" text-anchor="end">£0.0M</text>
+  <path d="M80.0 247.8L500.0 247.8" fill="none" stroke="#d9d3c4" stroke-width="1"/>
+  <text x="72.0" y="251.8" fill="#6b665c" font-size="12" text-anchor="end">£0.5M</text>
+  <path d="M80.0 195.7L500.0 195.7" fill="none" stroke="#d9d3c4" stroke-width="1"/>
+  <text x="72.0" y="199.7" fill="#6b665c" font-size="12" text-anchor="end">£1.0M</text>
+  <path d="M80.0 143.5L500.0 143.5" fill="none" stroke="#d9d3c4" stroke-width="1"/>
+  <text x="72.0" y="147.5" fill="#6b665c" font-size="12" text-anchor="end">£1.5M</text>
+  <path d="M80.0 91.3L500.0 91.3" fill="none" stroke="#d9d3c4" stroke-width="1"/>
+  <text x="72.0" y="95.3" fill="#6b665c" font-size="12" text-anchor="end">£2.0M</text>
+  <path d="M80.0 300.0L80.0 305.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="80.0" y="320.0" fill="#6b665c" font-size="12" text-anchor="middle">1</text>
+  <path d="M171.3 300.0L171.3 305.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="171.3" y="320.0" fill="#6b665c" font-size="12" text-anchor="middle">6</text>
+  <path d="M280.9 300.0L280.9 305.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="280.9" y="320.0" fill="#6b665c" font-size="12" text-anchor="middle">12</text>
+  <path d="M390.4 300.0L390.4 305.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="390.4" y="320.0" fill="#6b665c" font-size="12" text-anchor="middle">18</text>
+  <path d="M500.0 300.0L500.0 305.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="500.0" y="320.0" fill="#6b665c" font-size="12" text-anchor="middle">24</text>
+  <text x="290.0" y="342.0" fill="#6b665c" font-size="12" text-anchor="middle">month</text>
+  <polyline points="80.0,290.5 98.3,281.0 116.5,271.5 134.8,261.9 153.0,252.4 171.3,242.9 189.6,233.4 207.8,223.9 226.1,214.4 244.3,204.8 262.6,195.3 280.9,185.8 299.1,176.3 317.4,166.8 335.7,157.3 353.9,147.7 372.2,138.2 390.4,128.7 408.7,119.2 427.0,109.7 445.2,100.2 463.5,90.6 481.7,81.1 500.0,71.6" fill="none" stroke="#1c1a17" stroke-width="2.2"/>
+  <text x="512.0" y="73.6" fill="#1c1a17" font-size="12.5" text-anchor="start">all hot</text>
+  <text x="512.0" y="89.6" fill="#6b665c" font-size="12" text-anchor="start">£2.19M a month</text>
+  <polyline points="80.0,290.5 98.3,285.7 116.5,281.0 134.8,276.2 153.0,271.5 171.3,266.7 189.6,261.9 207.8,257.2 226.1,252.4 244.3,247.7 262.6,242.9 280.9,238.1 299.1,233.4 317.4,228.6 335.7,223.9 353.9,219.1 372.2,214.4 390.4,209.6 408.7,204.8 427.0,200.1 445.2,195.3 463.5,190.6 481.7,185.8 500.0,181.0" fill="none" stroke="#8a8478" stroke-width="2.2" stroke-dasharray="6 4"/>
+  <text x="512.0" y="183.0" fill="#6b665c" font-size="12.5" text-anchor="start">cool after 1 month</text>
+  <text x="512.0" y="199.0" fill="#6b665c" font-size="12" text-anchor="start">£1.14M a month</text>
+  <polyline points="80.0,290.5 98.3,285.7 116.5,281.0 134.8,276.2 153.0,271.5 171.3,266.7 189.6,261.9 207.8,257.2 226.1,252.4 244.3,247.7 262.6,242.9 280.9,238.1 299.1,237.2 317.4,236.2 335.7,235.3 353.9,234.3 372.2,233.4 390.4,232.4 408.7,231.5 427.0,230.5 445.2,229.6 463.5,228.6 481.7,227.7 500.0,226.7" fill="none" stroke="#0f5c73" stroke-width="2.2"/>
+  <text x="512.0" y="232.7" fill="#0f5c73" font-size="12.5" text-anchor="start">+ archive after 12</text>
+  <text x="512.0" y="248.7" fill="#6b665c" font-size="12" text-anchor="start">£0.70M a month</text>
 </svg>

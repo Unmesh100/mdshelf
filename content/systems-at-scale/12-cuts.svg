@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="330" viewBox="0 0 740 330" font-family="ui-monospace, Menlo, monospace" font-size="14">
+  <rect width="740" height="330" fill="#f7f4ec"/>
+  <text x="20.0" y="24.0" fill="#1c1a17" font-size="14" text-anchor="start">even pieces of 8 KB</text>
+  <text x="20.0" y="48.0" fill="#6b665c" font-size="12" text-anchor="start">before</text>
+  <rect x="20.0" y="56.0" width="28.7" height="28.0" fill="#d6e7ec" stroke="#f7f4ec" stroke-width="1.5"/>
+  <rect x="48.7" y="56.0" width="28.7" height="28.0" fill="#d6e7ec" stroke="#f7f4ec" stroke-width="1.5"/>
+  <rect x="77.3" y="56.0" width="28.7" height="28.0" fill="#d6e7ec" stroke="#f7f4ec" stroke-width="1.5"/>
+  <rect x="106.0" y="56.0" width="28.7" height="28.0" fill="#d6e7ec" stroke="#f7f4ec" stroke-width="1.5"/>
+  <rect x="134.7" y="56.0" width="28.7" height="28.0" fill="#d6e7ec" stroke="#f7f4ec" stroke-width="1.5"/>
+  <rect x="163.3" y="56.0" width="28.7" height="28.0" fill="#d6e7ec" stroke="#f7f4ec" stroke-width="1.5"/>
+  <rect x="192.0" y="56.0" width="28.7" height="28.0" fill="#d6e7ec" stroke="#f7f4ec" stroke-width="1.5"/>
+  <rect x="220.7" y="56.0" width="28.7" height="28.0" fill="#d6e7ec" stroke="#f7f4ec" stroke-width="1.5"/>
+  <rect x="249.3" y="56.0" width="28.7" height="28.0" fill="#d6e7ec" stroke="#f7f4ec" stroke-width="1.5"/>
+  <rect x="278.0" y="56.0" width="28.7" height="28.0" fill="#d6e7ec" stroke="#f7f4ec" stroke-width="1.5"/>
+  <rect x="306.7" y="56.0" width="28.7" height="28.0" fill="#d6e7ec" stroke="#f7f4ec" stroke-width="1.5"/>
+  <rect x="335.3" y="56.0" width="28.7" height="28.0" fill="#d6e7ec" stroke="#f7f4ec" stroke-width="1.5"/>
+  <rect x="364.0" y="56.0" width="28.7" height="28.0" fill="#d6e7ec" stroke="#f7f4ec" stroke-width="1.5"/>
+  <rect x="392.7" y="56.0" width="28.7" height="28.0" fill="#d6e7ec" stroke="#f7f4ec" stroke-width="1.5"/>
+  <rect x="421.3" y="56.0" width="28.7" height="28.0" fill="#d6e7ec" stroke="#f7f4ec" stroke-width="1.5"/>
+  <rect x="450.0" y="56.0" width="28.7" height="28.0" fill="#d6e7ec" stroke="#f7f4ec" stroke-width="1.5"/>
+  <rect x="478.7" y="56.0" width="28.7" height="28.0" fill="#d6e7ec" stroke="#f7f4ec" stroke-width="1.5"/>
+  <rect x="507.3" y="56.0" width="28.7" height="28.0" fill="#d6e7ec" stroke="#f7f4ec" stroke-width="1.5"/>
+  <rect x="536.0" y="56.0" width="28.7" height="28.0" fill="#d6e7ec" stroke="#f7f4ec" stroke-width="1.5"/>
+  <rect x="564.7" y="56.0" width="28.7" height="28.0" fill="#d6e7ec" stroke="#f7f4ec" stroke-width="1.5"/>
+  <rect x="593.3" y="56.0" width="28.7" height="28.0" fill="#d6e7ec" stroke="#f7f4ec" stroke-width="1.5"/>
+  <rect x="622.0" y="56.0" width="28.7" height="28.0" fill="#d6e7ec" stroke="#f7f4ec" stroke-width="1.5"/>
+  <rect x="650.7" y="56.0" width="28.7" height="28.0" fill="#d6e7ec" stroke="#f7f4ec" stroke-width="1.5"/>
+  <rect x="679.3" y="56.0" width="28.7" height="28.0" fill="#d6e7ec" stroke="#f7f4ec" stroke-width="1.5"/>
+  <rect x="708.0" y="56.0" width="11.9" height="28.0" fill="#d6e7ec" stroke="#f7f4ec" stroke-width="1.5"/>
+  <text x="20.0" y="104.0" fill="#6b665c" font-size="12" text-anchor="start">40 bytes added in front: every piece is new</text>
+  <rect x="20.0" y="112.0" width="28.7" height="28.0" fill="#0f5c73" stroke="#f7f4ec" stroke-width="1.5"/>
+  <rect x="48.7" y="112.0" width="28.7" height="28.0" fill="#0f5c73" stroke="#f7f4ec" stroke-width="1.5"/>
+  <rect x="77.3" y="112.0" width="28.7" height="28.0" fill="#0f5c73" stroke="#f7f4ec" stroke-width="1.5"/>
+  <rect x="106.0" y="112.0" width="28.7" height="28.0" fill="#0f5c73" stroke="#f7f4ec" stroke-width="1.5"/>
+  <rect x="134.7" y="112.0" width="28.7" height="28.0" fill="#0f5c73" stroke="#f7f4ec" stroke-width="1.5"/>
+  <rect x="163.3" y="112.0" width="28.7" height="28.0" fill="#0f5c73" stroke="#f7f4ec" stroke-width="1.5"/>
+  <rect x="192.0" y="112.0" width="28.7" height="28.0" fill="#0f5c73" stroke="#f7f4ec" stroke-width="1.5"/>
+  <rect x="220.7" y="112.0" width="28.7" height="28.0" fill="#0f5c73" stroke="#f7f4ec" stroke-width="1.5"/>
+  <rect x="249.3" y="112.0" width="28.7" height="28.0" fill="#0f5c73" stroke="#f7f4ec" stroke-width="1.5"/>
+  <rect x="278.0" y="112.0" width="28.7" height="28.0" fill="#0f5c73" stroke="#f7f4ec" stroke-width="1.5"/>
+  <rect x="306.7" y="112.0" width="28.7" height="28.0" fill="#0f5c73" stroke="#f7f4ec" stroke-width="1.5"/>
+  <rect x="335.3" y="112.0" width="28.7" height="28.0" fill="#0f5c73" stroke="#f7f4ec" stroke-width="1.5"/>
+  <rect x="364.0" y="112.0" width="28.7" height="28.0" fill="#0f5c73" stroke="#f7f4ec" stroke-width="1.5"/>
+  <rect x="392.7" y="112.0" width="28.7" height="28.0" fill="#0f5c73" stroke="#f7f4ec" stroke-width="1.5"/>
+  <rect x="421.3" y="112.0" width="28.7" height="28.0" fill="#0f5c73" stroke="#f7f4ec" stroke-width="1.5"/>
+  <rect x="450.0" y="112.0" width="28.7" height="28.0" fill="#0f5c73" stroke="#f7f4ec" stroke-width="1.5"/>
+  <rect x="478.7" y="112.0" width="28.7" height="28.0" fill="#0f5c73" stroke="#f7f4ec" stroke-width="1.5"/>
+  <rect x="507.3" y="112.0" width="28.7" height="28.0" fill="#0f5c73" stroke="#f7f4ec" stroke-width="1.5"/>
+  <rect x="536.0" y="112.0" width="28.7" height="28.0" fill="#0f5c73" stroke="#f7f4ec" stroke-width="1.5"/>
+  <rect x="564.7" y="112.0" width="28.7" height="28.0" fill="#0f5c73" stroke="#f7f4ec" stroke-width="1.5"/>
+  <rect x="593.3" y="112.0" width="28.7" height="28.0" fill="#0f5c73" stroke="#f7f4ec" stroke-width="1.5"/>
+  <rect x="622.0" y="112.0" width="28.7" height="28.0" fill="#0f5c73" stroke="#f7f4ec" stroke-width="1.5"/>
+  <rect x="650.7" y="112.0" width="28.7" height="28.0" fill="#0f5c73" stroke="#f7f4ec" stroke-width="1.5"/>
+  <rect x="679.3" y="112.0" width="28.7" height="28.0" fill="#0f5c73" stroke="#f7f4ec" stroke-width="1.5"/>
+  <rect x="708.0" y="112.0" width="12.0" height="28.0" fill="#0f5c73" stroke="#f7f4ec" stroke-width="1.5"/>
+  <text x="20.0" y="186.0" fill="#1c1a17" font-size="14" text-anchor="start">cut where the content says</text>
+  <text x="20.0" y="210.0" fill="#6b665c" font-size="12" text-anchor="start">before</text>
+  <rect x="20.0" y="218.0" width="62.1" height="28.0" fill="#d6e7ec" stroke="#f7f4ec" stroke-width="1.5"/>
+  <rect x="82.1" y="218.0" width="75.3" height="28.0" fill="#d6e7ec" stroke="#f7f4ec" stroke-width="1.5"/>
+  <rect x="157.4" y="218.0" width="19.3" height="28.0" fill="#d6e7ec" stroke="#f7f4ec" stroke-width="1.5"/>
+  <rect x="176.6" y="218.0" width="37.7" height="28.0" fill="#d6e7ec" stroke="#f7f4ec" stroke-width="1.5"/>
+  <rect x="214.3" y="218.0" width="73.7" height="28.0" fill="#d6e7ec" stroke="#f7f4ec" stroke-width="1.5"/>
+  <rect x="288.0" y="218.0" width="61.7" height="28.0" fill="#d6e7ec" stroke="#f7f4ec" stroke-width="1.5"/>
+  <rect x="349.6" y="218.0" width="78.8" height="28.0" fill="#d6e7ec" stroke="#f7f4ec" stroke-width="1.5"/>
+  <rect x="428.5" y="218.0" width="37.5" height="28.0" fill="#d6e7ec" stroke="#f7f4ec" stroke-width="1.5"/>
+  <rect x="465.9" y="218.0" width="41.1" height="28.0" fill="#d6e7ec" stroke="#f7f4ec" stroke-width="1.5"/>
+  <rect x="507.1" y="218.0" width="7.9" height="28.0" fill="#d6e7ec" stroke="#f7f4ec" stroke-width="1.5"/>
+  <rect x="515.0" y="218.0" width="10.2" height="28.0" fill="#d6e7ec" stroke="#f7f4ec" stroke-width="1.5"/>
+  <rect x="525.1" y="218.0" width="95.9" height="28.0" fill="#d6e7ec" stroke="#f7f4ec" stroke-width="1.5"/>
+  <rect x="621.1" y="218.0" width="15.4" height="28.0" fill="#d6e7ec" stroke="#f7f4ec" stroke-width="1.5"/>
+  <rect x="636.5" y="218.0" width="34.7" height="28.0" fill="#d6e7ec" stroke="#f7f4ec" stroke-width="1.5"/>
+  <rect x="671.2" y="218.0" width="39.5" height="28.0" fill="#d6e7ec" stroke="#f7f4ec" stroke-width="1.5"/>
+  <rect x="710.8" y="218.0" width="9.1" height="28.0" fill="#d6e7ec" stroke="#f7f4ec" stroke-width="1.5"/>
+  <text x="20.0" y="266.0" fill="#6b665c" font-size="12" text-anchor="start">40 bytes added in front: one piece is new</text>
+  <rect x="20.0" y="274.0" width="62.2" height="28.0" fill="#0f5c73" stroke="#f7f4ec" stroke-width="1.5"/>
+  <rect x="82.2" y="274.0" width="75.3" height="28.0" fill="#d6e7ec" stroke="#f7f4ec" stroke-width="1.5"/>
+  <rect x="157.5" y="274.0" width="19.3" height="28.0" fill="#d6e7ec" stroke="#f7f4ec" stroke-width="1.5"/>
+  <rect x="176.8" y="274.0" width="37.7" height="28.0" fill="#d6e7ec" stroke="#f7f4ec" stroke-width="1.5"/>
+  <rect x="214.4" y="274.0" width="73.7" height="28.0" fill="#d6e7ec" stroke="#f7f4ec" stroke-width="1.5"/>
+  <rect x="288.1" y="274.0" width="61.7" height="28.0" fill="#d6e7ec" stroke="#f7f4ec" stroke-width="1.5"/>
+  <rect x="349.8" y="274.0" width="78.8" height="28.0" fill="#d6e7ec" stroke="#f7f4ec" stroke-width="1.5"/>
+  <rect x="428.6" y="274.0" width="37.5" height="28.0" fill="#d6e7ec" stroke="#f7f4ec" stroke-width="1.5"/>
+  <rect x="466.1" y="274.0" width="41.1" height="28.0" fill="#d6e7ec" stroke="#f7f4ec" stroke-width="1.5"/>
+  <rect x="507.2" y="274.0" width="7.9" height="28.0" fill="#d6e7ec" stroke="#f7f4ec" stroke-width="1.5"/>
+  <rect x="515.1" y="274.0" width="10.2" height="28.0" fill="#d6e7ec" stroke="#f7f4ec" stroke-width="1.5"/>
+  <rect x="525.3" y="274.0" width="95.9" height="28.0" fill="#d6e7ec" stroke="#f7f4ec" stroke-width="1.5"/>
+  <rect x="621.2" y="274.0" width="15.4" height="28.0" fill="#d6e7ec" stroke="#f7f4ec" stroke-width="1.5"/>
+  <rect x="636.7" y="274.0" width="34.7" height="28.0" fill="#d6e7ec" stroke="#f7f4ec" stroke-width="1.5"/>
+  <rect x="671.4" y="274.0" width="39.5" height="28.0" fill="#d6e7ec" stroke="#f7f4ec" stroke-width="1.5"/>
+  <rect x="710.9" y="274.0" width="9.1" height="28.0" fill="#d6e7ec" stroke="#f7f4ec" stroke-width="1.5"/>
+</svg>

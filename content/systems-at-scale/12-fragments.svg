@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="300" viewBox="0 0 740 300" font-family="ui-monospace, Menlo, monospace" font-size="14">
+  <rect width="740" height="300" fill="#f7f4ec"/>
+  <text x="20.0" y="30.0" fill="#1c1a17" font-size="14" text-anchor="start">14 fragments on 14 disks</text>
+  <rect x="20.0" y="50.0" width="44.0" height="54.0" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="42.0" y="74.0" fill="#1c1a17" font-size="12.5" text-anchor="middle">D0</text>
+  <path d="M42.0 106.0L266.0 160.0" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <rect x="70.0" y="50.0" width="44.0" height="54.0" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="92.0" y="74.0" fill="#1c1a17" font-size="12.5" text-anchor="middle">D1</text>
+  <path d="M92.0 106.0L282.0 160.0" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <rect x="120.0" y="50.0" width="44.0" height="54.0" fill="none" stroke="#a3431f" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="142.0" y="74.0" fill="#8a8478" font-size="12.5" text-anchor="middle">D2</text>
+  <text x="142.0" y="93.0" fill="#a3431f" font-size="11.5" text-anchor="middle">lost</text>
+  <rect x="170.0" y="50.0" width="44.0" height="54.0" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="192.0" y="74.0" fill="#1c1a17" font-size="12.5" text-anchor="middle">D3</text>
+  <path d="M192.0 106.0L314.0 160.0" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <rect x="220.0" y="50.0" width="44.0" height="54.0" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="242.0" y="74.0" fill="#1c1a17" font-size="12.5" text-anchor="middle">D4</text>
+  <path d="M242.0 106.0L330.0 160.0" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <rect x="270.0" y="50.0" width="44.0" height="54.0" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="292.0" y="74.0" fill="#1c1a17" font-size="12.5" text-anchor="middle">D5</text>
+  <path d="M292.0 106.0L346.0 160.0" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <rect x="320.0" y="50.0" width="44.0" height="54.0" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="342.0" y="74.0" fill="#1c1a17" font-size="12.5" text-anchor="middle">D6</text>
+  <path d="M342.0 106.0L362.0 160.0" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <rect x="370.0" y="50.0" width="44.0" height="54.0" fill="none" stroke="#a3431f" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="392.0" y="74.0" fill="#8a8478" font-size="12.5" text-anchor="middle">D7</text>
+  <text x="392.0" y="93.0" fill="#a3431f" font-size="11.5" text-anchor="middle">lost</text>
+  <rect x="420.0" y="50.0" width="44.0" height="54.0" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="442.0" y="74.0" fill="#1c1a17" font-size="12.5" text-anchor="middle">D8</text>
+  <path d="M442.0 106.0L394.0 160.0" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <rect x="470.0" y="50.0" width="44.0" height="54.0" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="492.0" y="74.0" fill="#1c1a17" font-size="12.5" text-anchor="middle">D9</text>
+  <path d="M492.0 106.0L410.0 160.0" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <rect x="526.0" y="50.0" width="44.0" height="54.0" fill="none" stroke="#a3431f" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="548.0" y="74.0" fill="#8a8478" font-size="12.5" text-anchor="middle">P10</text>
+  <text x="548.0" y="93.0" fill="#a3431f" font-size="11.5" text-anchor="middle">lost</text>
+  <rect x="576.0" y="50.0" width="44.0" height="54.0" fill="#ffffff" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="598.0" y="74.0" fill="#1c1a17" font-size="12.5" text-anchor="middle">P11</text>
+  <path d="M598.0 106.0L443.9 160.0" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <rect x="626.0" y="50.0" width="44.0" height="54.0" fill="#ffffff" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="648.0" y="74.0" fill="#1c1a17" font-size="12.5" text-anchor="middle">P12</text>
+  <path d="M648.0 106.0L459.9 160.0" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <rect x="676.0" y="50.0" width="44.0" height="54.0" fill="none" stroke="#a3431f" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="698.0" y="74.0" fill="#8a8478" font-size="12.5" text-anchor="middle">P13</text>
+  <text x="698.0" y="93.0" fill="#a3431f" font-size="11.5" text-anchor="middle">lost</text>
+  <text x="20.0" y="126.0" fill="#6b665c" font-size="12" text-anchor="start">data</text>
+  <text x="716.0" y="126.0" fill="#6b665c" font-size="12" text-anchor="end">parity</text>
+  <rect x="235.0" y="162.0" width="270.0" height="34.0" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.5"/>
+  <text x="370.0" y="184.0" fill="#1c1a17" font-size="12.5" text-anchor="middle">any ten fix one curve per byte</text>
+  <path d="M296.8 198.0L248.0 236.0" fill="none" stroke="#0f5c73" stroke-width="1.4"/>
+  <path d="M250.9 228.5L248.0 236.0L255.9 235.0Z" fill="#0f5c73"/>
+  <rect x="226.0" y="238.0" width="44.0" height="40.0" fill="#d6e7ec" stroke="#0f5c73" stroke-width="2"/>
+  <text x="248.0" y="263.0" fill="#1c1a17" font-size="12.5" text-anchor="middle">D2</text>
+  <path d="M346.0 198.0L330.0 236.0" fill="none" stroke="#0f5c73" stroke-width="1.4"/>
+  <path d="M328.9 228.1L330.0 236.0L336.5 231.3Z" fill="#0f5c73"/>
+  <rect x="308.0" y="238.0" width="44.0" height="40.0" fill="#d6e7ec" stroke="#0f5c73" stroke-width="2"/>
+  <text x="330.0" y="263.0" fill="#1c1a17" font-size="12.5" text-anchor="middle">D7</text>
+  <path d="M395.2 198.0L412.0 236.0" fill="none" stroke="#0f5c73" stroke-width="1.4"/>
+  <path d="M405.5 231.4L412.0 236.0L413.0 228.1Z" fill="#0f5c73"/>
+  <rect x="390.0" y="238.0" width="44.0" height="40.0" fill="#d6e7ec" stroke="#0f5c73" stroke-width="2"/>
+  <text x="412.0" y="263.0" fill="#1c1a17" font-size="12.5" text-anchor="middle">P10</text>
+  <path d="M444.4 198.0L494.0 236.0" fill="none" stroke="#0f5c73" stroke-width="1.4"/>
+  <path d="M486.1 235.1L494.0 236.0L491.1 228.6Z" fill="#0f5c73"/>
+  <rect x="472.0" y="238.0" width="44.0" height="40.0" fill="#d6e7ec" stroke="#0f5c73" stroke-width="2"/>
+  <text x="494.0" y="263.0" fill="#1c1a17" font-size="12.5" text-anchor="middle">P13</text>
+  <text x="562.0" y="263.0" fill="#6b665c" font-size="12" text-anchor="start">rebuilt on new disks</text>
+</svg>

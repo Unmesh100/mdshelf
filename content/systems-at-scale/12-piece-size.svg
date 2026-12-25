@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="360" viewBox="0 0 720 360" font-family="ui-monospace, Menlo, monospace" font-size="14">
+  <rect width="720" height="360" fill="#f7f4ec"/>
+  <text x="70.0" y="28.0" fill="#1c1a17" font-size="13" text-anchor="start">line time for a 60 MB video, as a multiple of its size</text>
+  <path d="M70.0 300.0L560.0 300.0" fill="none" stroke="#d9d3c4" stroke-width="1"/>
+  <text x="62.0" y="304.0" fill="#6b665c" font-size="12" text-anchor="end">1x</text>
+  <path d="M70.0 237.5L560.0 237.5" fill="none" stroke="#d9d3c4" stroke-width="1"/>
+  <text x="62.0" y="241.5" fill="#6b665c" font-size="12" text-anchor="end">1.25x</text>
+  <path d="M70.0 175.0L560.0 175.0" fill="none" stroke="#d9d3c4" stroke-width="1"/>
+  <text x="62.0" y="179.0" fill="#6b665c" font-size="12" text-anchor="end">1.5x</text>
+  <path d="M70.0 112.5L560.0 112.5" fill="none" stroke="#d9d3c4" stroke-width="1"/>
+  <text x="62.0" y="116.5" fill="#6b665c" font-size="12" text-anchor="end">1.75x</text>
+  <path d="M70.0 50.0L560.0 50.0" fill="none" stroke="#d9d3c4" stroke-width="1"/>
+  <text x="62.0" y="54.0" fill="#6b665c" font-size="12" text-anchor="end">2x</text>
+  <path d="M159.1 300.0L159.1 305.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="159.1" y="320.0" fill="#6b665c" font-size="12" text-anchor="middle">64 KiB</text>
+  <path d="M248.2 300.0L248.2 305.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="248.2" y="320.0" fill="#6b665c" font-size="12" text-anchor="middle">256</text>
+  <path d="M292.7 300.0L292.7 305.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="292.7" y="320.0" fill="#6b665c" font-size="12" text-anchor="middle">512</text>
+  <path d="M337.3 300.0L337.3 305.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="337.3" y="320.0" fill="#6b665c" font-size="12" text-anchor="middle">1 MiB</text>
+  <path d="M470.9 300.0L470.9 305.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="470.9" y="320.0" fill="#6b665c" font-size="12" text-anchor="middle">8</text>
+  <path d="M560.0 300.0L560.0 305.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <text x="560.0" y="320.0" fill="#6b665c" font-size="12" text-anchor="middle">32</text>
+  <text x="315.0" y="344.0" fill="#6b665c" font-size="12" text-anchor="middle">piece size (each step doubles)</text>
+  <polyline points="170.2,83.3 181.4,114.7 192.5,140.8 203.6,162.3 214.8,179.9 225.9,194.1 237.0,205.3 248.2,213.9 259.3,220.0 270.5,223.8 281.6,225.4 292.7,224.8 303.9,221.9 315.0,216.3 326.1,207.8 337.3,195.8 348.4,179.2 359.5,157.0 370.7,127.0 381.8,86.5" fill="none" stroke="#1c1a17" stroke-width="2.2"/>
+  <circle cx="292.7" cy="224.8" r="5" fill="#1c1a17" stroke="none"/>
+  <polyline points="159.1,58.4 170.2,96.3 181.4,128.1 192.5,154.8 203.6,177.2 214.8,195.9 225.9,211.5 237.0,224.5 248.2,235.3 259.3,244.2 270.5,251.4 281.6,257.3 292.7,261.8 303.9,265.3 315.0,267.7 326.1,269.2 337.3,269.8 348.4,269.5 359.5,268.3 370.7,266.0 381.8,262.6 393.0,258.0 404.1,251.9 415.2,243.9 426.4,233.7 437.5,220.7 448.6,204.0 459.8,182.4 470.9,154.2 482.0,116.8 493.2,66.2" fill="none" stroke="#8a8478" stroke-width="2.2" stroke-dasharray="6 4"/>
+  <circle cx="337.3" cy="269.8" r="5" fill="#8a8478" stroke="none"/>
+  <polyline points="192.5,73.1 203.6,109.2 214.8,139.5 225.9,165.0 237.0,186.5 248.2,204.5 259.3,219.7 270.5,232.4 281.6,243.1 292.7,252.1 303.9,259.7 315.0,266.0 326.1,271.4 337.3,275.8 348.4,279.6 359.5,282.7 370.7,285.3 381.8,287.5 393.0,289.3 404.1,290.8 415.2,292.0 426.4,292.9 437.5,293.7 448.6,294.2 459.8,294.6 470.9,294.9 482.0,294.9 493.2,294.9 504.3,294.6 515.5,294.2 526.6,293.6 537.7,292.9 548.9,291.9" fill="none" stroke="#0f5c73" stroke-width="2.2"/>
+  <circle cx="470.9" cy="294.9" r="5" fill="#0f5c73" stroke="none"/>
+  <text x="389.1" y="67.5" fill="#1c1a17" font-size="13" text-anchor="start">train</text>
+  <text x="402.6" y="83.5" fill="#6b665c" font-size="12" text-anchor="middle"></text>
+  <text x="512.0" y="85.0" fill="#6b665c" font-size="13" text-anchor="start">mobile</text>
+  <text x="575.0" y="285.0" fill="#0f5c73" font-size="13" text-anchor="start">home Wi-Fi</text>
+  <text x="512.0" y="102.0" fill="#6b665c" font-size="11.5" text-anchor="start">best 1 MiB</text>
+  <text x="575.0" y="302.0" fill="#6b665c" font-size="11.5" text-anchor="start">best 8 MiB</text>
+  <text x="389.1" y="84.5" fill="#6b665c" font-size="11.5" text-anchor="start">best 512 KiB</text>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="300" viewBox="0 0 740 300" font-family="ui-monospace, Menlo, monospace" font-size="14">
+  <rect width="740" height="300" fill="#f7f4ec"/>
+  <path d="M60.0 150.0L715.0 150.0" fill="none" stroke="#8a8478" stroke-width="1.5"/>
+  <path d="M708.1 154.1L715.0 150.0L708.1 145.9Z" fill="#8a8478"/>
+  <text x="400.0" y="280.0" fill="#6b665c" font-size="12" text-anchor="middle">the account's change numbers</text>
+  <circle cx="90.0" cy="150.0" r="6" fill="#8a8478" stroke="none"/>
+  <text x="90.0" y="174.0" fill="#6b665c" font-size="11" text-anchor="middle">40,010</text>
+  <text x="90.0" y="118.0" fill="#1c1a17" font-size="12.5" text-anchor="middle">5117</text>
+  <text x="90.0" y="134.0" fill="#6b665c" font-size="11.5" text-anchor="middle">kept</text>
+  <circle cx="186.0" cy="150.0" r="6" fill="#8a8478" stroke="none"/>
+  <text x="186.0" y="174.0" fill="#6b665c" font-size="11" text-anchor="middle">40,011</text>
+  <text x="186.0" y="118.0" fill="#1c1a17" font-size="12.5" text-anchor="middle">5118</text>
+  <text x="186.0" y="134.0" fill="#6b665c" font-size="11.5" text-anchor="middle">kept</text>
+  <circle cx="282.0" cy="150.0" r="6" fill="#0f5c73" stroke="none"/>
+  <text x="282.0" y="174.0" fill="#6b665c" font-size="11" text-anchor="middle">40,012</text>
+  <text x="282.0" y="118.0" fill="#1c1a17" font-size="12.5" text-anchor="middle">5119</text>
+  <text x="282.0" y="134.0" fill="#6b665c" font-size="11.5" text-anchor="middle">kept</text>
+  <circle cx="378.0" cy="150.0" r="6" fill="#f7f4ec" stroke="#8a8478"/>
+  <text x="378.0" y="174.0" fill="#6b665c" font-size="11" text-anchor="middle">40,013</text>
+  <text x="378.0" y="118.0" fill="#8a8478" font-size="12.5" text-anchor="middle">5120</text>
+  <text x="378.0" y="134.0" fill="#8a8478" font-size="11.5" text-anchor="middle">kept</text>
+  <circle cx="474.0" cy="150.0" r="6" fill="#0f5c73" stroke="none"/>
+  <text x="474.0" y="174.0" fill="#6b665c" font-size="11" text-anchor="middle">40,014</text>
+  <text x="474.0" y="118.0" fill="#1c1a17" font-size="12.5" text-anchor="middle">4002</text>
+  <text x="474.0" y="134.0" fill="#6b665c" font-size="11.5" text-anchor="middle">binned</text>
+  <circle cx="570.0" cy="150.0" r="6" fill="#0f5c73" stroke="none"/>
+  <text x="570.0" y="174.0" fill="#6b665c" font-size="11" text-anchor="middle">40,015</text>
+  <text x="570.0" y="118.0" fill="#1c1a17" font-size="12.5" text-anchor="middle">5120</text>
+  <text x="570.0" y="134.0" fill="#6b665c" font-size="11.5" text-anchor="middle">binned</text>
+  <circle cx="666.0" cy="150.0" r="6" fill="#0f5c73" stroke="none"/>
+  <text x="666.0" y="174.0" fill="#6b665c" font-size="11" text-anchor="middle">40,016</text>
+  <text x="666.0" y="118.0" fill="#1c1a17" font-size="12.5" text-anchor="middle">5121</text>
+  <text x="666.0" y="134.0" fill="#6b665c" font-size="11.5" text-anchor="middle">kept</text>
+  <path d="M378.0 100.0L378.0 72.0" fill="none" stroke="#8a8478" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <path d="M378.0 72.0L570.0 72.0" fill="none" stroke="#8a8478" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <path d="M570.0 72.0L570.0 102.0" fill="none" stroke="#8a8478" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <path d="M565.9 95.1L570.0 102.0L574.1 95.1Z" fill="#8a8478"/>
+  <text x="474.0" y="62.0" fill="#6b665c" font-size="12" text-anchor="middle">photo 5120 moves to its latest number</text>
+  <path d="M186.0 215.0L186.0 184.0" fill="none" stroke="#1c1a17" stroke-width="1.4"/>
+  <path d="M190.1 190.9L186.0 184.0L181.9 190.9Z" fill="#1c1a17"/>
+  <text x="186.0" y="232.0" fill="#1c1a17" font-size="12" text-anchor="middle">tablet has seen</text>
+  <text x="186.0" y="248.0" fill="#1c1a17" font-size="12" text-anchor="middle">up to here</text>
+  <path d="M666.0 215.0L666.0 184.0" fill="none" stroke="#1c1a17" stroke-width="1.4"/>
+  <path d="M670.1 190.9L666.0 184.0L661.9 190.9Z" fill="#1c1a17"/>
+  <text x="660.0" y="232.0" fill="#1c1a17" font-size="12" text-anchor="middle">phone has seen</text>
+  <text x="660.0" y="248.0" fill="#1c1a17" font-size="12" text-anchor="middle">up to here</text>
+  <path d="M272.0 200.0L642.0 200.0" fill="none" stroke="#0f5c73" stroke-width="3"/>
+  <text x="453.0" y="220.0" fill="#0f5c73" font-size="12" text-anchor="middle">sent to the tablet: four photos</text>
+</svg>

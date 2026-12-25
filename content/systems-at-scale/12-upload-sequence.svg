@@ -2,7 +2,7 @@
   <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#0f5c73" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
   <rect width="720" height="540" fill="#f7f4ec"/>
   <text x="150" y="40" fill="#1c1a17" font-size="14">phone</text>
-  <text x="400" y="40" fill="#1c1a17" font-size="14">API</text>
+  <text x="400" y="40" fill="#1c1a17" font-size="14">API and joiners</text>
   <text x="640" y="40" fill="#1c1a17" font-size="14">object storage</text>
   <path d="M150 52V520" fill="none" stroke="#8a8478" stroke-width="1.2"/>
   <path d="M400 52V520" fill="none" stroke="#8a8478" stroke-width="1.2"/>
@@ -39,5 +39,5 @@
   <path d="M400 512H156" fill="none" stroke="#0f5c73" stroke-width="1.5" marker-end="url(#a)"/>
   <text x="275.0" y="506" fill="#1c1a17" font-size="12">3. backed up: photo 5120</text>
   <text x="138" y="508" fill="#0f5c73" font-size="12" text-anchor="end">now it may</text>
-  <text x="138" y="524" fill="#0f5c73" font-size="12" text-anchor="end">free space</text>
+  <text x="138" y="524" fill="#0f5c73" font-size="12" text-anchor="end">show a tick</text>
 </svg>
