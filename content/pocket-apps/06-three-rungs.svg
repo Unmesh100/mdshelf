@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="330" viewBox="0 0 740 330" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#9c7420" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="330" fill="#f7f4ec"/>
+<rect x="150" y="24" width="446" height="28" rx="0" fill="#efe4c8" stroke="#9c7420" stroke-width="1"/>
+<text x="374" y="43" text-anchor="middle" font-size="12" fill="#1c1a17">Wi-Fi and charger</text>
+<rect x="598" y="24" width="79.4545" height="28" rx="0" fill="#e7cf94" stroke="#9c7420" stroke-width="1"/>
+<text x="638.727" y="43" text-anchor="middle" font-size="12" fill="#1c1a17">Wi-Fi</text>
+<rect x="679.455" y="24" width="28.5455" height="28" rx="0" fill="#e7cf94" stroke="#9c7420" stroke-width="1"/>
+<text x="694.727" y="43" text-anchor="middle" font-size="12" fill="#1c1a17">any</text>
+<text x="20" y="43" text-anchor="start" font-size="13" fill="#1c1a17">the plan</text>
+<text x="20" y="108" text-anchor="start" font-size="13" fill="#1c1a17">plugged in</text>
+<path d="M150 86H710M150 122H710" fill="none" stroke="#8a8478" stroke-width="0.5"/>
+<rect x="160.2" y="89.0" width="549.8" height="13.0" fill="#e7cf94"/>
+<text x="166.182" y="100" text-anchor="start" font-size="11" fill="#1c1a17">Wi-Fi</text>
+<rect x="353.6" y="106.0" width="325.8" height="13.0" fill="#efe4c8"/>
+<text x="359.636" y="117" text-anchor="start" font-size="11" fill="#1c1a17">charger</text>
+<path d="M353.6 82V126" fill="none" stroke="#9c7420" stroke-width="2.4"/>
+<text x="347.636" y="140" text-anchor="end" font-size="12" fill="#9c7420">starts 23:00</text>
+<text x="20" y="180" text-anchor="start" font-size="13" fill="#1c1a17">no charger</text>
+<path d="M150 158H710M150 194H710" fill="none" stroke="#8a8478" stroke-width="0.5"/>
+<rect x="190.7" y="161.0" width="519.3" height="13.0" fill="#e7cf94"/>
+<text x="196.727" y="172" text-anchor="start" font-size="11" fill="#1c1a17">Wi-Fi</text>
+<path d="M598.0 154V198" fill="none" stroke="#9c7420" stroke-width="2.4"/>
+<text x="592" y="212" text-anchor="end" font-size="12" fill="#9c7420">starts 5:00, on battery</text>
+<text x="20" y="252" text-anchor="start" font-size="13" fill="#1c1a17">away from home</text>
+<path d="M150 230H710M150 266H710" fill="none" stroke="#8a8478" stroke-width="0.5"/>
+<rect x="374.0" y="250.0" width="305.5" height="13.0" fill="#efe4c8"/>
+<text x="380" y="261" text-anchor="start" font-size="11" fill="#1c1a17">charger</text>
+<path d="M679.5 226V270" fill="none" stroke="#9c7420" stroke-width="2.4"/>
+<text x="673.455" y="284" text-anchor="end" font-size="12" fill="#9c7420">starts 7:00, mobile data</text>
+<path d="M150 298v5" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="150" y="318" text-anchor="middle" font-size="12" fill="#6b665c">18:00</text>
+<path d="M353.636 298v5" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="353.636" y="318" text-anchor="middle" font-size="12" fill="#6b665c">23:00</text>
+<path d="M598 298v5" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="598" y="318" text-anchor="middle" font-size="12" fill="#6b665c">5:00</text>
+<path d="M710 298v5" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="710" y="318" text-anchor="middle" font-size="12" fill="#6b665c">7:45</text>
+</svg>

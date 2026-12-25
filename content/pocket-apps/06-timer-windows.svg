@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="300" viewBox="0 0 740 300" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#9c7420" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="300" fill="#f7f4ec"/>
+<text x="20" y="59" text-anchor="start" font-size="12" fill="#1c1a17">position</text>
+<path d="M130 54H710" fill="none" stroke="#8a8478" stroke-width="0.5"/>
+<rect x="139.7" y="47.0" width="48.3" height="14.0" fill="#e7cf94"/>
+<rect x="139.7" y="45.0" width="2.0" height="18.0" fill="#1c1a17"/>
+<rect x="236.3" y="47.0" width="48.3" height="14.0" fill="#e7cf94"/>
+<rect x="236.3" y="45.0" width="2.0" height="18.0" fill="#1c1a17"/>
+<rect x="333.0" y="47.0" width="48.3" height="14.0" fill="#e7cf94"/>
+<rect x="333.0" y="45.0" width="2.0" height="18.0" fill="#1c1a17"/>
+<rect x="429.7" y="47.0" width="48.3" height="14.0" fill="#e7cf94"/>
+<rect x="429.7" y="45.0" width="2.0" height="18.0" fill="#1c1a17"/>
+<rect x="526.3" y="47.0" width="48.3" height="14.0" fill="#e7cf94"/>
+<rect x="526.3" y="45.0" width="2.0" height="18.0" fill="#1c1a17"/>
+<rect x="623.0" y="47.0" width="48.3" height="14.0" fill="#e7cf94"/>
+<rect x="623.0" y="45.0" width="2.0" height="18.0" fill="#1c1a17"/>
+<text x="20" y="93" text-anchor="start" font-size="12" fill="#1c1a17">title</text>
+<path d="M130 88H710" fill="none" stroke="#8a8478" stroke-width="0.5"/>
+<rect x="152.6" y="81.0" width="72.5" height="14.0" fill="#e7cf94"/>
+<rect x="152.6" y="79.0" width="2.0" height="18.0" fill="#1c1a17"/>
+<rect x="297.6" y="81.0" width="72.5" height="14.0" fill="#e7cf94"/>
+<rect x="297.6" y="79.0" width="2.0" height="18.0" fill="#1c1a17"/>
+<rect x="442.6" y="81.0" width="72.5" height="14.0" fill="#e7cf94"/>
+<rect x="442.6" y="79.0" width="2.0" height="18.0" fill="#1c1a17"/>
+<rect x="587.6" y="81.0" width="72.5" height="14.0" fill="#e7cf94"/>
+<rect x="587.6" y="79.0" width="2.0" height="18.0" fill="#1c1a17"/>
+<text x="20" y="127" text-anchor="start" font-size="12" fill="#1c1a17">sleep timer</text>
+<path d="M130 122H710" fill="none" stroke="#8a8478" stroke-width="0.5"/>
+<rect x="142.9" y="115.0" width="96.7" height="14.0" fill="#e7cf94"/>
+<rect x="142.9" y="113.0" width="2.0" height="18.0" fill="#1c1a17"/>
+<rect x="336.2" y="115.0" width="96.7" height="14.0" fill="#e7cf94"/>
+<rect x="336.2" y="113.0" width="2.0" height="18.0" fill="#1c1a17"/>
+<rect x="529.6" y="115.0" width="96.7" height="14.0" fill="#e7cf94"/>
+<rect x="529.6" y="113.0" width="2.0" height="18.0" fill="#1c1a17"/>
+<text x="20" y="161" text-anchor="start" font-size="12" fill="#1c1a17">minutes left</text>
+<path d="M130 156H710" fill="none" stroke="#8a8478" stroke-width="0.5"/>
+<rect x="155.8" y="149.0" width="96.7" height="14.0" fill="#e7cf94"/>
+<rect x="155.8" y="147.0" width="2.0" height="18.0" fill="#1c1a17"/>
+<rect x="349.1" y="149.0" width="96.7" height="14.0" fill="#e7cf94"/>
+<rect x="349.1" y="147.0" width="2.0" height="18.0" fill="#1c1a17"/>
+<rect x="542.4" y="149.0" width="96.7" height="14.0" fill="#e7cf94"/>
+<rect x="542.4" y="147.0" width="2.0" height="18.0" fill="#1c1a17"/>
+<path d="M188.0 32V178" fill="none" stroke="#9c7420" stroke-width="1.6"/>
+<path d="M284.7 32V178" fill="none" stroke="#9c7420" stroke-width="1.6"/>
+<path d="M370.1 32V178" fill="none" stroke="#9c7420" stroke-width="1.6"/>
+<path d="M478.0 32V178" fill="none" stroke="#9c7420" stroke-width="1.6"/>
+<path d="M574.7 32V178" fill="none" stroke="#9c7420" stroke-width="1.6"/>
+<path d="M660.1 32V178" fill="none" stroke="#9c7420" stroke-width="1.6"/>
+<text x="20" y="24" text-anchor="start" font-size="12" fill="#6b665c">windows of half the interval</text>
+<text x="20" y="217" text-anchor="start" font-size="12" fill="#1c1a17">no tolerance</text>
+<path d="M130 212H710" fill="none" stroke="#8a8478" stroke-width="0.5"/>
+<path d="M139.7 203V221" fill="none" stroke="#9c7420" stroke-width="2.4"/>
+<path d="M142.9 203V221" fill="none" stroke="#9c7420" stroke-width="2.4"/>
+<path d="M152.6 203V221" fill="none" stroke="#9c7420" stroke-width="2.4"/>
+<path d="M155.8 203V221" fill="none" stroke="#9c7420" stroke-width="2.4"/>
+<path d="M236.3 203V221" fill="none" stroke="#9c7420" stroke-width="2.4"/>
+<path d="M297.6 203V221" fill="none" stroke="#9c7420" stroke-width="2.4"/>
+<path d="M333.0 203V221" fill="none" stroke="#9c7420" stroke-width="2.4"/>
+<path d="M336.2 203V221" fill="none" stroke="#9c7420" stroke-width="2.4"/>
+<path d="M349.1 203V221" fill="none" stroke="#9c7420" stroke-width="2.4"/>
+<path d="M429.7 203V221" fill="none" stroke="#9c7420" stroke-width="2.4"/>
+<path d="M442.6 203V221" fill="none" stroke="#9c7420" stroke-width="2.4"/>
+<path d="M526.3 203V221" fill="none" stroke="#9c7420" stroke-width="2.4"/>
+<path d="M529.6 203V221" fill="none" stroke="#9c7420" stroke-width="2.4"/>
+<path d="M542.4 203V221" fill="none" stroke="#9c7420" stroke-width="2.4"/>
+<path d="M587.6 203V221" fill="none" stroke="#9c7420" stroke-width="2.4"/>
+<path d="M623.0 203V221" fill="none" stroke="#9c7420" stroke-width="2.4"/>
+<text x="20" y="251" text-anchor="start" font-size="12" fill="#1c1a17">half</text>
+<path d="M130 246H710" fill="none" stroke="#8a8478" stroke-width="0.5"/>
+<path d="M188.0 237V255" fill="none" stroke="#9c7420" stroke-width="2.4"/>
+<path d="M284.7 237V255" fill="none" stroke="#9c7420" stroke-width="2.4"/>
+<path d="M370.1 237V255" fill="none" stroke="#9c7420" stroke-width="2.4"/>
+<path d="M478.0 237V255" fill="none" stroke="#9c7420" stroke-width="2.4"/>
+<path d="M574.7 237V255" fill="none" stroke="#9c7420" stroke-width="2.4"/>
+<path d="M660.1 237V255" fill="none" stroke="#9c7420" stroke-width="2.4"/>
+<path d="M130 266v5" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="130" y="286" text-anchor="middle" font-size="12" fill="#6b665c">0 s</text>
+<path d="M323.333 266v5" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="323.333" y="286" text-anchor="middle" font-size="12" fill="#6b665c">60 s</text>
+<path d="M516.667 266v5" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="516.667" y="286" text-anchor="middle" font-size="12" fill="#6b665c">120 s</text>
+<path d="M710 266v5" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="710" y="286" text-anchor="middle" font-size="12" fill="#6b665c">180 s</text>
+</svg>

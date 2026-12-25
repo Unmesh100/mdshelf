@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="250" viewBox="0 0 740 250" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#9c7420" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="250" fill="#f7f4ec"/>
+<path d="M170.0 26V196" fill="none" stroke="#1c1a17" stroke-width="1.6"/>
+<text x="170" y="20" text-anchor="middle" font-size="12" fill="#1c1a17">pause</text>
+<text x="20" y="60" text-anchor="start" font-size="13" fill="#1c1a17">sound</text>
+<rect x="140.0" y="44.0" width="30.0" height="24.0" fill="#e7cf94"/>
+<path d="M140 68H710" fill="none" stroke="#8a8478" stroke-width="0.5"/>
+<text x="20" y="98" text-anchor="start" font-size="13" fill="#1c1a17">position timer</text>
+<rect x="140.0" y="82.0" width="30.0" height="24.0" fill="#e7cf94"/>
+<path d="M140 106H710" fill="none" stroke="#8a8478" stroke-width="0.5"/>
+<text x="20" y="136" text-anchor="start" font-size="13" fill="#1c1a17">network</text>
+<rect x="140.0" y="120.0" width="70.5" height="24.0" fill="#e7cf94"/>
+<path d="M140 144H710" fill="none" stroke="#8a8478" stroke-width="0.5"/>
+<text x="20" y="174" text-anchor="start" font-size="13" fill="#1c1a17">audio session</text>
+<rect x="140.0" y="158.0" width="435.0" height="24.0" fill="#e7cf94"/>
+<path d="M140 182H710" fill="none" stroke="#8a8478" stroke-width="0.5"/>
+<text x="218.6" y="137" text-anchor="start" font-size="12" fill="#6b665c">last report, last filling</text>
+<text x="583.1" y="175" text-anchor="start" font-size="12" fill="#6b665c">released</text>
+<path d="M170 200v5" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="170" y="220" text-anchor="middle" font-size="12" fill="#6b665c">0</text>
+<path d="M210.5 200v5" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="210.5" y="220" text-anchor="middle" font-size="12" fill="#6b665c">30 s</text>
+<path d="M575 200v5" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="575" y="220" text-anchor="middle" font-size="12" fill="#6b665c">5 min</text>
+</svg>

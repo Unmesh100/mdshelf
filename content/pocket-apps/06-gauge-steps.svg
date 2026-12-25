@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="320" viewBox="0 0 740 320" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#9c7420" stroke-width="1.6"/></marker></defs>
+<rect width="740" height="320" fill="#f7f4ec"/>
+<path d="M70 260.0H710" fill="none" stroke="#8a8478" stroke-width="0.4"/>
+<text x="62" y="264" text-anchor="end" font-size="12" fill="#6b665c">75</text>
+<path d="M70 230.0H710" fill="none" stroke="#8a8478" stroke-width="0.4"/>
+<text x="62" y="234" text-anchor="end" font-size="12" fill="#6b665c">76</text>
+<path d="M70 200.0H710" fill="none" stroke="#8a8478" stroke-width="0.4"/>
+<text x="62" y="204" text-anchor="end" font-size="12" fill="#6b665c">77</text>
+<path d="M70 170.0H710" fill="none" stroke="#8a8478" stroke-width="0.4"/>
+<text x="62" y="174" text-anchor="end" font-size="12" fill="#6b665c">78</text>
+<path d="M70 140.0H710" fill="none" stroke="#8a8478" stroke-width="0.4"/>
+<text x="62" y="144" text-anchor="end" font-size="12" fill="#6b665c">79</text>
+<path d="M70 110.0H710" fill="none" stroke="#8a8478" stroke-width="0.4"/>
+<text x="62" y="114" text-anchor="end" font-size="12" fill="#6b665c">80</text>
+<path d="M70 80.0H710" fill="none" stroke="#8a8478" stroke-width="0.4"/>
+<text x="62" y="84" text-anchor="end" font-size="12" fill="#6b665c">81</text>
+<text x="20" y="24" text-anchor="start" font-size="13" fill="#1c1a17">per cent</text>
+<path d="M70.0 98.0L710.0 234.0" fill="none" stroke="#1c1a17" stroke-width="1.4" stroke-dasharray="5 4"/>
+<path d="M70.0 80.0H128.7V110.0H272.7V140.0H411.3V170.0H550.0V200.0H694.0V230.0H710.0" fill="none" stroke="#9c7420" stroke-width="2.4"/>
+<circle cx="128.667" cy="110" r="5" fill="#9c7420" stroke="none" stroke-width="1.5"/>
+<circle cx="694" cy="230" r="5" fill="#9c7420" stroke="none" stroke-width="1.5"/>
+<text x="138.667" y="100" text-anchor="start" font-size="12" fill="#1c1a17">first move, 11 min</text>
+<text x="684" y="248" text-anchor="end" font-size="12" fill="#1c1a17">last move, 117 min</text>
+<text x="336.667" y="128.667" text-anchor="start" font-size="12" fill="#6b665c">dashed: the charge itself</text>
+<path d="M70 260v5" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="70" y="280" text-anchor="middle" font-size="12" fill="#6b665c">0 min</text>
+<path d="M230 260v5" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="230" y="280" text-anchor="middle" font-size="12" fill="#6b665c">30 min</text>
+<path d="M390 260v5" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="390" y="280" text-anchor="middle" font-size="12" fill="#6b665c">60 min</text>
+<path d="M550 260v5" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="550" y="280" text-anchor="middle" font-size="12" fill="#6b665c">90 min</text>
+<path d="M710 260v5" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="710" y="280" text-anchor="middle" font-size="12" fill="#6b665c">120 min</text>
+</svg>
