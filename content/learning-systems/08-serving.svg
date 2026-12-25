@@ -7,7 +7,7 @@
   <rect x="200" y="104" width="290" height="196" rx="4" fill="none" stroke="#7a2340" stroke-width="1.5"/>
   <text x="345" y="128" fill="#1c1a17" font-size="15">promise service</text>
   <rect x="220" y="144" width="250" height="34" rx="4" fill="#f1e1e6" stroke="#7a2340" stroke-width="1.5"/>
-  <text x="345" y="166" fill="#1c1a17" font-size="13">two quantile models</text>
+  <text x="345" y="166" fill="#1c1a17" font-size="13">one forest, any quantile</text>
   <rect x="220" y="190" width="250" height="34" rx="4" fill="#f1e1e6" stroke="#7a2340" stroke-width="1.5"/>
   <text x="345" y="212" fill="#1c1a17" font-size="13">margins, window rules</text>
   <rect x="220" y="236" width="250" height="34" rx="4" fill="none" stroke="#7a2340" stroke-width="1.5" stroke-dasharray="5 4"/>

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="340" viewBox="0 0 740 340" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<rect width="740" height="340" fill="#f7f4ec"/>
+<path d="M70.0 280.0 L710.0 280.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<path d="M70.0 280.0 L70.0 40.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<path d="M70.0 280.0 L70.0 285.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="70.0" y="300.0" fill="#6b665c" font-size="12" text-anchor="middle">−12</text>
+<path d="M150.0 280.0 L150.0 285.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="150.0" y="300.0" fill="#6b665c" font-size="12" text-anchor="middle">−9</text>
+<path d="M230.0 280.0 L230.0 285.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="230.0" y="300.0" fill="#6b665c" font-size="12" text-anchor="middle">−6</text>
+<path d="M310.0 280.0 L310.0 285.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="310.0" y="300.0" fill="#6b665c" font-size="12" text-anchor="middle">−3</text>
+<path d="M390.0 280.0 L390.0 285.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="390.0" y="300.0" fill="#6b665c" font-size="12" text-anchor="middle">0</text>
+<path d="M470.0 280.0 L470.0 285.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="470.0" y="300.0" fill="#6b665c" font-size="12" text-anchor="middle">3</text>
+<path d="M550.0 280.0 L550.0 285.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="550.0" y="300.0" fill="#6b665c" font-size="12" text-anchor="middle">6</text>
+<path d="M630.0 280.0 L630.0 285.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="630.0" y="300.0" fill="#6b665c" font-size="12" text-anchor="middle">9</text>
+<path d="M710.0 280.0 L710.0 285.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="710.0" y="300.0" fill="#6b665c" font-size="12" text-anchor="middle">12</text>
+<path d="M65.0 280.0 L70.0 280.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="61.0" y="284.0" fill="#6b665c" font-size="12" text-anchor="end">0</text>
+<path d="M65.0 220.0 L70.0 220.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="61.0" y="224.0" fill="#6b665c" font-size="12" text-anchor="end">350</text>
+<path d="M65.0 160.0 L70.0 160.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="61.0" y="164.0" fill="#6b665c" font-size="12" text-anchor="end">700</text>
+<path d="M65.0 100.0 L70.0 100.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="61.0" y="104.0" fill="#6b665c" font-size="12" text-anchor="end">1050</text>
+<path d="M65.0 40.0 L70.0 40.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="61.0" y="44.0" fill="#6b665c" font-size="12" text-anchor="end">1400</text>
+<text x="390.0" y="320.0" fill="#6b665c" font-size="12" text-anchor="middle">minutes after the promised end</text>
+<text x="26.0" y="26.0" fill="#6b665c" font-size="12" text-anchor="start">orders</text>
+<rect x="72.0" y="78.6" width="22.7" height="201.4" fill="#c08a9a"/>
+<rect x="98.7" y="69.7" width="22.7" height="210.3" fill="#c08a9a"/>
+<rect x="125.3" y="91.9" width="22.7" height="188.1" fill="#c08a9a"/>
+<rect x="152.0" y="73.8" width="22.7" height="206.2" fill="#c08a9a"/>
+<rect x="178.7" y="84.6" width="22.7" height="195.4" fill="#c08a9a"/>
+<rect x="205.3" y="106.7" width="22.7" height="173.3" fill="#c08a9a"/>
+<rect x="232.0" y="120.4" width="22.7" height="159.6" fill="#c08a9a"/>
+<rect x="258.7" y="143.5" width="22.7" height="136.5" fill="#c08a9a"/>
+<rect x="285.3" y="163.6" width="22.7" height="116.4" fill="#c08a9a"/>
+<rect x="312.0" y="180.2" width="22.7" height="99.8" fill="#c08a9a"/>
+<rect x="338.7" y="191.4" width="22.7" height="88.6" fill="#c08a9a"/>
+<rect x="365.3" y="89.7" width="22.7" height="190.3" fill="#7a2340"/>
+<rect x="392.0" y="239.4" width="22.7" height="40.6" fill="#c08a9a"/>
+<rect x="418.7" y="253.4" width="22.7" height="26.6" fill="#c08a9a"/>
+<rect x="445.3" y="257.7" width="22.7" height="22.3" fill="#c08a9a"/>
+<rect x="472.0" y="262.0" width="22.7" height="18.0" fill="#c08a9a"/>
+<rect x="498.7" y="259.9" width="22.7" height="20.1" fill="#c08a9a"/>
+<rect x="525.3" y="261.8" width="22.7" height="18.2" fill="#c08a9a"/>
+<rect x="552.0" y="265.9" width="22.7" height="14.1" fill="#c08a9a"/>
+<rect x="578.7" y="267.7" width="22.7" height="12.3" fill="#c08a9a"/>
+<rect x="605.3" y="271.1" width="22.7" height="8.9" fill="#c08a9a"/>
+<rect x="632.0" y="275.4" width="22.7" height="4.6" fill="#c08a9a"/>
+<rect x="658.7" y="273.7" width="22.7" height="6.3" fill="#c08a9a"/>
+<rect x="685.3" y="274.5" width="22.7" height="5.5" fill="#c08a9a"/>
+<path d="M70.0 66.2 L96.7 66.2 L96.7 54.6 L123.3 54.6 L123.3 68.5 L150.0 68.5 L150.0 52.7 L176.7 52.7 L176.7 69.5 L203.3 69.5 L203.3 88.5 L230.0 88.5 L230.0 97.3 L256.7 97.3 L256.7 121.3 L283.3 121.3 L283.3 143.0 L310.0 143.0 L310.0 164.8 L336.7 164.8 L336.7 180.1 L363.3 180.1 L363.3 191.9 L390.0 191.9 L390.0 204.7 L416.7 204.7 L416.7 225.1 L443.3 225.1 L443.3 239.7 L470.0 239.7 L470.0 244.5 L496.7 244.5 L496.7 250.5 L523.3 250.5 L523.3 259.4 L550.0 259.4 L550.0 263.4 L576.7 263.4 L576.7 266.3 L603.3 266.3 L603.3 267.3 L630.0 267.3 L630.0 273.7 L656.7 273.7 L656.7 275.5 L683.3 275.5 L683.3 276.1 L710.0 276.1" fill="none" stroke="#1c1a17" stroke-width="1.8"/>
+<path d="M390.0 280.0 L390.0 40.0" fill="none" stroke="#1c1a17" stroke-width="1.2" stroke-dasharray="4 4"/>
+<text x="398.0" y="50.0" fill="#1c1a17" font-size="12" text-anchor="start">the promised end</text>
+<text x="422.0" y="132.6" fill="#7a2340" font-size="12" text-anchor="start">bars: when 'delivered' was tapped</text>
+<text x="422.0" y="150.6" fill="#1c1a17" font-size="12" text-anchor="start">line: when the courier left</text>
+</svg>

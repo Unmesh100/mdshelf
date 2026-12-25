@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="330" viewBox="0 0 740 330" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<rect width="740" height="330" fill="#f7f4ec"/>
+<path d="M70.0 270.0 L540.0 270.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<path d="M70.0 270.0 L70.0 30.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<path d="M70.0 270.0 L70.0 275.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="70.0" y="290.0" fill="#6b665c" font-size="12" text-anchor="middle">1</text>
+<path d="M137.1 270.0 L137.1 275.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="137.1" y="290.0" fill="#6b665c" font-size="12" text-anchor="middle">3</text>
+<path d="M204.3 270.0 L204.3 275.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="204.3" y="290.0" fill="#6b665c" font-size="12" text-anchor="middle">5</text>
+<path d="M271.4 270.0 L271.4 275.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="271.4" y="290.0" fill="#6b665c" font-size="12" text-anchor="middle">7</text>
+<path d="M338.6 270.0 L338.6 275.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="338.6" y="290.0" fill="#6b665c" font-size="12" text-anchor="middle">9</text>
+<path d="M405.7 270.0 L405.7 275.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="405.7" y="290.0" fill="#6b665c" font-size="12" text-anchor="middle">11</text>
+<path d="M472.9 270.0 L472.9 275.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="472.9" y="290.0" fill="#6b665c" font-size="12" text-anchor="middle">13</text>
+<path d="M540.0 270.0 L540.0 275.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="540.0" y="290.0" fill="#6b665c" font-size="12" text-anchor="middle">15</text>
+<path d="M65.0 270.0 L70.0 270.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="61.0" y="274.0" fill="#6b665c" font-size="12" text-anchor="end">60%</text>
+<path d="M65.0 201.4 L70.0 201.4" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="61.0" y="205.4" fill="#6b665c" font-size="12" text-anchor="end">70%</text>
+<path d="M65.0 132.9 L70.0 132.9" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="61.0" y="136.9" fill="#6b665c" font-size="12" text-anchor="end">80%</text>
+<path d="M65.0 64.3 L70.0 64.3" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="61.0" y="68.3" fill="#6b665c" font-size="12" text-anchor="end">90%</text>
+<text x="305.0" y="310.0" fill="#6b665c" font-size="12" text-anchor="middle">open shops in the list</text>
+<text x="26.0" y="16.0" fill="#6b665c" font-size="12" text-anchor="start">on time, at the shop chosen</text>
+<path d="M70.0 65.9 L137.1 70.1 L204.3 70.8 L271.4 71.7 L338.6 71.7 L405.7 75.3 L472.9 71.7 L540.0 72.2" fill="none" stroke="#c08a9a" stroke-width="2"/>
+<circle cx="70.0" cy="65.9" r="3" fill="#c08a9a"/>
+<circle cx="137.1" cy="70.1" r="3" fill="#c08a9a"/>
+<circle cx="204.3" cy="70.8" r="3" fill="#c08a9a"/>
+<circle cx="271.4" cy="71.7" r="3" fill="#c08a9a"/>
+<circle cx="338.6" cy="71.7" r="3" fill="#c08a9a"/>
+<circle cx="405.7" cy="75.3" r="3" fill="#c08a9a"/>
+<circle cx="472.9" cy="71.7" r="3" fill="#c08a9a"/>
+<circle cx="540.0" cy="72.2" r="3" fill="#c08a9a"/>
+<text x="552.0" y="76.2" fill="#c08a9a" font-size="12" text-anchor="start">error of 1 min</text>
+<path d="M70.0 64.4 L137.1 92.6 L204.3 106.9 L271.4 112.6 L338.6 119.8 L405.7 127.2 L472.9 128.9 L540.0 132.4" fill="none" stroke="#7a2340" stroke-width="2"/>
+<circle cx="70.0" cy="64.4" r="3" fill="#7a2340"/>
+<circle cx="137.1" cy="92.6" r="3" fill="#7a2340"/>
+<circle cx="204.3" cy="106.9" r="3" fill="#7a2340"/>
+<circle cx="271.4" cy="112.6" r="3" fill="#7a2340"/>
+<circle cx="338.6" cy="119.8" r="3" fill="#7a2340"/>
+<circle cx="405.7" cy="127.2" r="3" fill="#7a2340"/>
+<circle cx="472.9" cy="128.9" r="3" fill="#7a2340"/>
+<circle cx="540.0" cy="132.4" r="3" fill="#7a2340"/>
+<text x="552.0" y="136.4" fill="#7a2340" font-size="12" text-anchor="start">error of 3 min</text>
+<path d="M70.0 64.8 L137.1 118.9 L204.3 150.0 L271.4 166.3 L338.6 183.2 L405.7 196.7 L472.9 209.2 L540.0 216.4" fill="none" stroke="#1c1a17" stroke-width="2"/>
+<circle cx="70.0" cy="64.8" r="3" fill="#1c1a17"/>
+<circle cx="137.1" cy="118.9" r="3" fill="#1c1a17"/>
+<circle cx="204.3" cy="150.0" r="3" fill="#1c1a17"/>
+<circle cx="271.4" cy="166.3" r="3" fill="#1c1a17"/>
+<circle cx="338.6" cy="183.2" r="3" fill="#1c1a17"/>
+<circle cx="405.7" cy="196.7" r="3" fill="#1c1a17"/>
+<circle cx="472.9" cy="209.2" r="3" fill="#1c1a17"/>
+<circle cx="540.0" cy="216.4" r="3" fill="#1c1a17"/>
+<text x="552.0" y="220.4" fill="#1c1a17" font-size="12" text-anchor="start">error of 5 min</text>
+</svg>

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="340" viewBox="0 0 740 340" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<rect width="740" height="340" fill="#f7f4ec"/>
+<path d="M70.0 280.0 L560.0 280.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<path d="M70.0 280.0 L70.0 40.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<path d="M70.0 280.0 L70.0 285.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="70.0" y="300.0" fill="#6b665c" font-size="12" text-anchor="middle">8:00</text>
+<path d="M159.1 280.0 L159.1 285.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="159.1" y="300.0" fill="#6b665c" font-size="12" text-anchor="middle">10:00</text>
+<path d="M248.2 280.0 L248.2 285.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="248.2" y="300.0" fill="#6b665c" font-size="12" text-anchor="middle">12:00</text>
+<path d="M337.3 280.0 L337.3 285.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="337.3" y="300.0" fill="#6b665c" font-size="12" text-anchor="middle">14:00</text>
+<path d="M426.4 280.0 L426.4 285.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="426.4" y="300.0" fill="#6b665c" font-size="12" text-anchor="middle">16:00</text>
+<path d="M515.5 280.0 L515.5 285.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="515.5" y="300.0" fill="#6b665c" font-size="12" text-anchor="middle">18:00</text>
+<path d="M65.0 280.0 L70.0 280.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="61.0" y="284.0" fill="#6b665c" font-size="12" text-anchor="end">25</text>
+<path d="M65.0 240.0 L70.0 240.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="61.0" y="244.0" fill="#6b665c" font-size="12" text-anchor="end">30</text>
+<path d="M65.0 200.0 L70.0 200.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="61.0" y="204.0" fill="#6b665c" font-size="12" text-anchor="end">35</text>
+<path d="M65.0 160.0 L70.0 160.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="61.0" y="164.0" fill="#6b665c" font-size="12" text-anchor="end">40</text>
+<path d="M65.0 120.0 L70.0 120.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="61.0" y="124.0" fill="#6b665c" font-size="12" text-anchor="end">45</text>
+<path d="M65.0 80.0 L70.0 80.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="61.0" y="84.0" fill="#6b665c" font-size="12" text-anchor="end">50</text>
+<path d="M65.0 40.0 L70.0 40.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="61.0" y="44.0" fill="#6b665c" font-size="12" text-anchor="end">55</text>
+<text x="26.0" y="26.0" fill="#6b665c" font-size="12" text-anchor="start">average minutes to deliver</text>
+<path d="M70.0 212.7 L114.5 194.7 L159.1 207.5 L203.6 191.0 L248.2 142.2 L292.7 78.8 L337.3 96.0 L381.8 160.0 L426.4 203.7 L470.9 192.6 L515.5 182.4 L560.0 184.6" fill="none" stroke="#1c1a17" stroke-width="2"/>
+<circle cx="70.0" cy="212.7" r="3" fill="#1c1a17"/>
+<circle cx="114.5" cy="194.7" r="3" fill="#1c1a17"/>
+<circle cx="159.1" cy="207.5" r="3" fill="#1c1a17"/>
+<circle cx="203.6" cy="191.0" r="3" fill="#1c1a17"/>
+<circle cx="248.2" cy="142.2" r="3" fill="#1c1a17"/>
+<circle cx="292.7" cy="78.8" r="3" fill="#1c1a17"/>
+<circle cx="337.3" cy="96.0" r="3" fill="#1c1a17"/>
+<circle cx="381.8" cy="160.0" r="3" fill="#1c1a17"/>
+<circle cx="426.4" cy="203.7" r="3" fill="#1c1a17"/>
+<circle cx="470.9" cy="192.6" r="3" fill="#1c1a17"/>
+<circle cx="515.5" cy="182.4" r="3" fill="#1c1a17"/>
+<circle cx="560.0" cy="184.6" r="3" fill="#1c1a17"/>
+<path d="M70.0 234.8 L114.5 236.3 L159.1 236.8 L203.6 234.2 L248.2 212.1 L292.7 193.3 L337.3 210.4 L381.8 232.6 L426.4 238.5 L470.9 231.9 L515.5 235.2 L560.0 234.1" fill="none" stroke="#1c1a17" stroke-width="2" stroke-dasharray="5 4"/>
+<path d="M70.0 218.3 L114.5 206.2 L159.1 206.5 L203.6 200.0 L248.2 168.6 L292.7 146.8 L337.3 182.8 L381.8 211.5 L426.4 208.5 L470.9 204.9 L515.5 199.9 L560.0 200.1" fill="none" stroke="#7a2340" stroke-width="2"/>
+<circle cx="70.0" cy="218.3" r="3" fill="#7a2340"/>
+<circle cx="114.5" cy="206.2" r="3" fill="#7a2340"/>
+<circle cx="159.1" cy="206.5" r="3" fill="#7a2340"/>
+<circle cx="203.6" cy="200.0" r="3" fill="#7a2340"/>
+<circle cx="248.2" cy="168.6" r="3" fill="#7a2340"/>
+<circle cx="292.7" cy="146.8" r="3" fill="#7a2340"/>
+<circle cx="337.3" cy="182.8" r="3" fill="#7a2340"/>
+<circle cx="381.8" cy="211.5" r="3" fill="#7a2340"/>
+<circle cx="426.4" cy="208.5" r="3" fill="#7a2340"/>
+<circle cx="470.9" cy="204.9" r="3" fill="#7a2340"/>
+<circle cx="515.5" cy="199.9" r="3" fill="#7a2340"/>
+<circle cx="560.0" cy="200.1" r="3" fill="#7a2340"/>
+<path d="M70.0 239.1 L114.5 240.6 L159.1 241.1 L203.6 236.6 L248.2 207.1 L292.7 200.1 L337.3 225.3 L381.8 239.1 L426.4 240.5 L470.9 232.9 L515.5 237.9 L560.0 240.3" fill="none" stroke="#7a2340" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="570.0" y="164.8" fill="#1c1a17" font-size="12" text-anchor="start">wet hours,</text>
+<text x="570.0" y="180.8" fill="#1c1a17" font-size="12" text-anchor="start">fixed window</text>
+<text x="570.0" y="203.2" fill="#7a2340" font-size="12" text-anchor="start">wet hours,</text>
+<text x="570.0" y="219.2" fill="#7a2340" font-size="12" text-anchor="start">live table</text>
+<text x="570.0" y="254.0" fill="#6b665c" font-size="12" text-anchor="start">dry hours (dashed)</text>
+</svg>

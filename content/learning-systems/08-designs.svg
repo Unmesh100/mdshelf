@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="300" viewBox="0 0 740 300" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<rect width="740" height="300" fill="#f7f4ec"/>
+<path d="M325.0 50.0 L325.0 240.0" fill="none" stroke="#e4dfd2" stroke-width="1"/>
+<text x="325.0" y="260.0" fill="#6b665c" font-size="12" text-anchor="middle">0</text>
+<path d="M418.8 50.0 L418.8 240.0" fill="none" stroke="#e4dfd2" stroke-width="1"/>
+<text x="418.8" y="260.0" fill="#6b665c" font-size="12" text-anchor="middle">0.5</text>
+<path d="M512.5 50.0 L512.5 240.0" fill="none" stroke="#e4dfd2" stroke-width="1"/>
+<text x="512.5" y="260.0" fill="#6b665c" font-size="12" text-anchor="middle">1</text>
+<path d="M606.2 50.0 L606.2 240.0" fill="none" stroke="#e4dfd2" stroke-width="1"/>
+<text x="606.2" y="260.0" fill="#6b665c" font-size="12" text-anchor="middle">1.5</text>
+<path d="M700.0 50.0 L700.0 240.0" fill="none" stroke="#e4dfd2" stroke-width="1"/>
+<text x="700.0" y="260.0" fill="#6b665c" font-size="12" text-anchor="middle">2</text>
+<text x="475.0" y="282.0" fill="#6b665c" font-size="12" text-anchor="middle">measured change in delivery time, minutes</text>
+<rect x="470.3" y="50.0" width="51.4" height="190.0" fill="#f1e1e6"/>
+<path d="M496.0 44.0 L496.0 240.0" fill="none" stroke="#7a2340" stroke-width="1.8"/>
+<text x="496.0" y="36.0" fill="#7a2340" font-size="12" text-anchor="middle">after a full launch: +0.9</text>
+<text x="236.0" y="76.0" fill="#1c1a17" font-size="12" text-anchor="end">half of the customers</text>
+<path d="M314.3 72.0 L336.7 72.0" fill="none" stroke="#1c1a17" stroke-width="2"/>
+<circle cx="325.5" cy="72.0" r="5" fill="#1c1a17"/>
+<text x="236.0" y="112.0" fill="#1c1a17" font-size="12" text-anchor="end">alternate hours</text>
+<path d="M385.0 108.0 L501.2 108.0" fill="none" stroke="#1c1a17" stroke-width="2"/>
+<circle cx="443.1" cy="108.0" r="5" fill="#1c1a17"/>
+<text x="236.0" y="148.0" fill="#1c1a17" font-size="12" text-anchor="end">hours, first 20 min cut</text>
+<path d="M411.1 144.0 L538.9 144.0" fill="none" stroke="#1c1a17" stroke-width="2"/>
+<circle cx="475.0" cy="144.0" r="5" fill="#1c1a17"/>
+<text x="236.0" y="184.0" fill="#1c1a17" font-size="12" text-anchor="end">three shifts a day</text>
+<path d="M452.4 180.0 L632.6 180.0" fill="none" stroke="#1c1a17" stroke-width="2"/>
+<circle cx="542.5" cy="180.0" r="5" fill="#1c1a17"/>
+<text x="236.0" y="220.0" fill="#1c1a17" font-size="12" text-anchor="end">whole days</text>
+<path d="M425.7 216.0 L591.8 216.0" fill="none" stroke="#1c1a17" stroke-width="2"/>
+<circle cx="508.8" cy="216.0" r="5" fill="#1c1a17"/>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="390" viewBox="0 0 740 390" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<rect width="740" height="390" fill="#f7f4ec"/>
+<rect x="60.0" y="30.0" width="230.4" height="8.0" fill="#7a2340" stroke="#7a2340" stroke-width="1"/>
+<circle cx="290.4" cy="34.0" r="3.5" fill="#7a2340"/>
+<rect x="60.0" y="45.0" width="281.6" height="8.0" fill="#7a2340" stroke="#7a2340" stroke-width="1"/>
+<circle cx="341.6" cy="49.0" r="3.5" fill="#7a2340"/>
+<rect x="60.0" y="60.0" width="307.2" height="8.0" fill="#7a2340" stroke="#7a2340" stroke-width="1"/>
+<circle cx="367.2" cy="64.0" r="3.5" fill="#7a2340"/>
+<rect x="60.0" y="75.0" width="332.8" height="8.0" fill="#f7f4ec" stroke="#7a2340" stroke-width="1"/>
+<text x="398.8" y="83.0" fill="#1c1a17" font-size="12" text-anchor="start">cancelled: at least this long</text>
+<rect x="60.0" y="90.0" width="371.2" height="8.0" fill="#7a2340" stroke="#7a2340" stroke-width="1"/>
+<circle cx="431.2" cy="94.0" r="3.5" fill="#7a2340"/>
+<rect x="60.0" y="105.0" width="396.8" height="8.0" fill="#7a2340" stroke="#7a2340" stroke-width="1"/>
+<circle cx="456.8" cy="109.0" r="3.5" fill="#7a2340"/>
+<rect x="60.0" y="120.0" width="435.2" height="8.0" fill="#f7f4ec" stroke="#7a2340" stroke-width="1"/>
+<text x="501.2" y="128.0" fill="#1c1a17" font-size="12" text-anchor="start">cancelled: at least this long</text>
+<rect x="60.0" y="135.0" width="460.8" height="8.0" fill="#7a2340" stroke="#7a2340" stroke-width="1"/>
+<circle cx="520.8" cy="139.0" r="3.5" fill="#7a2340"/>
+<rect x="60.0" y="150.0" width="524.8" height="8.0" fill="#7a2340" stroke="#7a2340" stroke-width="1"/>
+<circle cx="584.8" cy="154.0" r="3.5" fill="#7a2340"/>
+<rect x="60.0" y="165.0" width="614.4" height="8.0" fill="#7a2340" stroke="#7a2340" stroke-width="1"/>
+<circle cx="674.4" cy="169.0" r="3.5" fill="#7a2340"/>
+<path d="M60.0 350.0 L700.0 350.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<path d="M60.0 350.0 L60.0 212.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<path d="M60.0 350.0 L60.0 355.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="60.0" y="370.0" fill="#6b665c" font-size="12" text-anchor="middle">0</text>
+<path d="M188.0 350.0 L188.0 355.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="188.0" y="370.0" fill="#6b665c" font-size="12" text-anchor="middle">10</text>
+<path d="M316.0 350.0 L316.0 355.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="316.0" y="370.0" fill="#6b665c" font-size="12" text-anchor="middle">20</text>
+<path d="M444.0 350.0 L444.0 355.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="444.0" y="370.0" fill="#6b665c" font-size="12" text-anchor="middle">30</text>
+<path d="M572.0 350.0 L572.0 355.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="572.0" y="370.0" fill="#6b665c" font-size="12" text-anchor="middle">40</text>
+<path d="M700.0 350.0 L700.0 355.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="700.0" y="370.0" fill="#6b665c" font-size="12" text-anchor="middle">50</text>
+<text x="51.0" y="354.0" fill="#6b665c" font-size="12" text-anchor="end">0</text>
+<text x="51.0" y="285.0" fill="#6b665c" font-size="12" text-anchor="end">0.5</text>
+<text x="51.0" y="216.0" fill="#6b665c" font-size="12" text-anchor="end">1</text>
+<path d="M60.0 212.0 L290.4 212.0 L290.4 225.8 L341.6 225.8 L341.6 239.6 L367.2 239.6 L367.2 253.4 L431.2 253.4 L431.2 269.5 L456.8 269.5 L456.8 285.6 L520.8 285.6 L520.8 307.1 L584.8 307.1 L584.8 328.5 L674.4 328.5 L674.4 350.0" fill="none" stroke="#7a2340" stroke-width="2"/>
+<path d="M60.0 212.0 L290.4 212.0 L290.4 229.2 L341.6 229.2 L341.6 246.5 L367.2 246.5 L367.2 263.8 L431.2 263.8 L431.2 281.0 L456.8 281.0 L456.8 298.2 L520.8 298.2 L520.8 315.5 L584.8 315.5 L584.8 332.8 L674.4 332.8 L674.4 350.0" fill="none" stroke="#1c1a17" stroke-width="1.4" stroke-dasharray="4 3"/>
+<text x="533.6" y="264.4" fill="#7a2340" font-size="12" text-anchor="start">share still waiting</text>
+<text x="533.6" y="281.4" fill="#1c1a17" font-size="12" text-anchor="start">without the cancelled two</text>
+<text x="700.0" y="386.0" fill="#6b665c" font-size="12" text-anchor="end">minutes after ordering</text>
+</svg>

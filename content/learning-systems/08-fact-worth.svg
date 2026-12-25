@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="310" viewBox="0 0 740 310" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<rect width="740" height="310" fill="#f7f4ec"/>
+<text x="306.0" y="45.0" fill="#1c1a17" font-size="12" text-anchor="end">distance</text>
+<rect x="330.0" y="32.0" width="231.0" height="16.0" fill="#c08a9a"/>
+<text x="569.0" y="45.0" fill="#1c1a17" font-size="12" text-anchor="start">+2.1</text>
+<text x="306.0" y="75.0" fill="#1c1a17" font-size="12" text-anchor="end">basket: items, fresh baking</text>
+<rect x="330.0" y="62.0" width="154.0" height="16.0" fill="#c08a9a"/>
+<text x="492.0" y="75.0" fill="#1c1a17" font-size="12" text-anchor="start">+1.4</text>
+<text x="306.0" y="105.0" fill="#1c1a17" font-size="12" text-anchor="end">rain</text>
+<rect x="330.0" y="92.0" width="121.0" height="16.0" fill="#c08a9a"/>
+<text x="459.0" y="105.0" fill="#1c1a17" font-size="12" text-anchor="start">+1.1</text>
+<text x="306.0" y="135.0" fill="#1c1a17" font-size="12" text-anchor="end">building's usual handover</text>
+<rect x="330.0" y="122.0" width="88.0" height="16.0" fill="#c08a9a"/>
+<text x="426.0" y="135.0" fill="#1c1a17" font-size="12" text-anchor="start">+0.8</text>
+<text x="306.0" y="165.0" fill="#1c1a17" font-size="12" text-anchor="end">kitchen queue</text>
+<rect x="330.0" y="152.0" width="77.0" height="16.0" fill="#c08a9a"/>
+<text x="415.0" y="165.0" fill="#1c1a17" font-size="12" text-anchor="start">+0.7</text>
+<text x="306.0" y="195.0" fill="#1c1a17" font-size="12" text-anchor="end">free couriers</text>
+<rect x="330.0" y="182.0" width="33.0" height="16.0" fill="#c08a9a"/>
+<text x="371.0" y="195.0" fill="#1c1a17" font-size="12" text-anchor="start">+0.3</text>
+<text x="306.0" y="225.0" fill="#1c1a17" font-size="12" text-anchor="end">hour and shop</text>
+<rect x="319.0" y="212.0" width="11.0" height="16.0" fill="#c08a9a"/>
+<text x="338.0" y="225.0" fill="#1c1a17" font-size="12" text-anchor="start">−0.1</text>
+<text x="306.0" y="269.0" fill="#7a2340" font-size="12" text-anchor="end">queue, couriers and rain together</text>
+<rect x="330.0" y="256.0" width="363.0" height="16.0" fill="#7a2340"/>
+<text x="701.0" y="269.0" fill="#1c1a17" font-size="12" text-anchor="start">+3.3</text>
+<path d="M330.0 22.0 L330.0 274.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="330.0" y="296.0" fill="#6b665c" font-size="12" text-anchor="middle">minutes later that the promise must end, without this fact</text>
+</svg>

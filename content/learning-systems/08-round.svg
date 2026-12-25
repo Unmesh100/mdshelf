@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="340" viewBox="0 0 740 340" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<rect width="740" height="340" fill="#f7f4ec"/>
+<path d="M70.0 280.0 L540.0 280.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<path d="M70.0 280.0 L70.0 40.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<path d="M70.0 280.0 L70.0 285.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="70.0" y="300.0" fill="#6b665c" font-size="12" text-anchor="middle">1</text>
+<path d="M128.8 280.0 L128.8 285.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="128.8" y="300.0" fill="#6b665c" font-size="12" text-anchor="middle">2</text>
+<path d="M187.5 280.0 L187.5 285.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="187.5" y="300.0" fill="#6b665c" font-size="12" text-anchor="middle">3</text>
+<path d="M246.2 280.0 L246.2 285.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="246.2" y="300.0" fill="#6b665c" font-size="12" text-anchor="middle">4</text>
+<path d="M305.0 280.0 L305.0 285.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="305.0" y="300.0" fill="#6b665c" font-size="12" text-anchor="middle">5</text>
+<path d="M363.8 280.0 L363.8 285.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="363.8" y="300.0" fill="#6b665c" font-size="12" text-anchor="middle">6</text>
+<path d="M422.5 280.0 L422.5 285.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="422.5" y="300.0" fill="#6b665c" font-size="12" text-anchor="middle">7</text>
+<path d="M481.2 280.0 L481.2 285.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="481.2" y="300.0" fill="#6b665c" font-size="12" text-anchor="middle">8</text>
+<path d="M540.0 280.0 L540.0 285.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="540.0" y="300.0" fill="#6b665c" font-size="12" text-anchor="middle">9</text>
+<path d="M65.0 280.0 L70.0 280.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="61.0" y="284.0" fill="#6b665c" font-size="12" text-anchor="end">0</text>
+<path d="M65.0 224.6 L70.0 224.6" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="61.0" y="228.6" fill="#6b665c" font-size="12" text-anchor="end">15</text>
+<path d="M65.0 169.2 L70.0 169.2" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="61.0" y="173.2" fill="#6b665c" font-size="12" text-anchor="end">30</text>
+<path d="M65.0 113.8 L70.0 113.8" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="61.0" y="117.8" fill="#6b665c" font-size="12" text-anchor="end">45</text>
+<path d="M65.0 58.5 L70.0 58.5" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="61.0" y="62.5" fill="#6b665c" font-size="12" text-anchor="end">60</text>
+<text x="305.0" y="320.0" fill="#6b665c" font-size="12" text-anchor="middle">visit of the day</text>
+<text x="26.0" y="26.0" fill="#6b665c" font-size="12" text-anchor="start">minutes late, one day in ten or more</text>
+<path d="M70.0 224.6 L540.0 224.6" fill="none" stroke="#8a8478" stroke-width="1.2" stroke-dasharray="4 4"/>
+<path d="M70.0 280.0 L128.8 223.3 L187.5 190.3 L246.2 163.4 L305.0 133.7 L363.8 113.8 L422.5 93.5 L481.2 73.0 L540.0 50.5" fill="none" stroke="#1c1a17" stroke-width="2"/>
+<circle cx="70.0" cy="280.0" r="3" fill="#1c1a17"/>
+<circle cx="128.8" cy="223.3" r="3" fill="#1c1a17"/>
+<circle cx="187.5" cy="190.3" r="3" fill="#1c1a17"/>
+<circle cx="246.2" cy="163.4" r="3" fill="#1c1a17"/>
+<circle cx="305.0" cy="133.7" r="3" fill="#1c1a17"/>
+<circle cx="363.8" cy="113.8" r="3" fill="#1c1a17"/>
+<circle cx="422.5" cy="93.5" r="3" fill="#1c1a17"/>
+<circle cx="481.2" cy="73.0" r="3" fill="#1c1a17"/>
+<circle cx="540.0" cy="50.5" r="3" fill="#1c1a17"/>
+<text x="552.0" y="54.5" fill="#1c1a17" font-size="12" text-anchor="start">no spare minutes</text>
+<path d="M70.0 280.0 L128.8 223.3 L187.5 190.3 L246.2 163.4 L305.0 133.7 L363.8 113.8 L422.5 93.5 L481.2 73.0 L540.0 139.2" fill="none" stroke="#6b665c" stroke-width="2" stroke-dasharray="6 4"/>
+<circle cx="70.0" cy="280.0" r="3" fill="#6b665c"/>
+<circle cx="128.8" cy="223.3" r="3" fill="#6b665c"/>
+<circle cx="187.5" cy="190.3" r="3" fill="#6b665c"/>
+<circle cx="246.2" cy="163.4" r="3" fill="#6b665c"/>
+<circle cx="305.0" cy="133.7" r="3" fill="#6b665c"/>
+<circle cx="363.8" cy="113.8" r="3" fill="#6b665c"/>
+<circle cx="422.5" cy="93.5" r="3" fill="#6b665c"/>
+<circle cx="481.2" cy="73.0" r="3" fill="#6b665c"/>
+<circle cx="540.0" cy="139.2" r="3" fill="#6b665c"/>
+<text x="552.0" y="155.2" fill="#6b665c" font-size="12" text-anchor="start">24 at the end</text>
+<path d="M70.0 280.0 L128.8 223.3 L187.5 190.3 L246.2 163.4 L305.0 222.3 L363.8 194.5 L422.5 171.6 L481.2 151.5 L540.0 126.0" fill="none" stroke="#c08a9a" stroke-width="2"/>
+<circle cx="70.0" cy="280.0" r="3" fill="#c08a9a"/>
+<circle cx="128.8" cy="223.3" r="3" fill="#c08a9a"/>
+<circle cx="187.5" cy="190.3" r="3" fill="#c08a9a"/>
+<circle cx="246.2" cy="163.4" r="3" fill="#c08a9a"/>
+<circle cx="305.0" cy="222.3" r="3" fill="#c08a9a"/>
+<circle cx="363.8" cy="194.5" r="3" fill="#c08a9a"/>
+<circle cx="422.5" cy="171.6" r="3" fill="#c08a9a"/>
+<circle cx="481.2" cy="151.5" r="3" fill="#c08a9a"/>
+<circle cx="540.0" cy="126.0" r="3" fill="#c08a9a"/>
+<text x="552.0" y="120.0" fill="#c08a9a" font-size="12" text-anchor="start">24 after visit 4</text>
+<path d="M70.0 280.0 L128.8 234.3 L187.5 212.5 L246.2 196.0 L305.0 177.7 L363.8 164.8 L422.5 155.5 L481.2 146.4 L540.0 131.3" fill="none" stroke="#7a2340" stroke-width="2"/>
+<circle cx="70.0" cy="280.0" r="3" fill="#7a2340"/>
+<circle cx="128.8" cy="234.3" r="3" fill="#7a2340"/>
+<circle cx="187.5" cy="212.5" r="3" fill="#7a2340"/>
+<circle cx="246.2" cy="196.0" r="3" fill="#7a2340"/>
+<circle cx="305.0" cy="177.7" r="3" fill="#7a2340"/>
+<circle cx="363.8" cy="164.8" r="3" fill="#7a2340"/>
+<circle cx="422.5" cy="155.5" r="3" fill="#7a2340"/>
+<circle cx="481.2" cy="146.4" r="3" fill="#7a2340"/>
+<circle cx="540.0" cy="131.3" r="3" fill="#7a2340"/>
+<text x="552.0" y="136.3" fill="#7a2340" font-size="12" text-anchor="start">3 before each visit</text>
+</svg>

@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="370" viewBox="0 0 740 370" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<rect width="740" height="370" fill="#f7f4ec"/>
+<path d="M70.0 310.0 L560.0 310.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<path d="M70.0 310.0 L70.0 40.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<path d="M70.0 310.0 L70.0 315.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="70.0" y="330.0" fill="#6b665c" font-size="12" text-anchor="middle">25</text>
+<path d="M124.4 310.0 L124.4 315.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="124.4" y="330.0" fill="#6b665c" font-size="12" text-anchor="middle">30</text>
+<path d="M178.9 310.0 L178.9 315.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="178.9" y="330.0" fill="#6b665c" font-size="12" text-anchor="middle">35</text>
+<path d="M233.3 310.0 L233.3 315.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="233.3" y="330.0" fill="#6b665c" font-size="12" text-anchor="middle">40</text>
+<path d="M287.8 310.0 L287.8 315.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="287.8" y="330.0" fill="#6b665c" font-size="12" text-anchor="middle">45</text>
+<path d="M342.2 310.0 L342.2 315.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="342.2" y="330.0" fill="#6b665c" font-size="12" text-anchor="middle">50</text>
+<path d="M396.7 310.0 L396.7 315.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="396.7" y="330.0" fill="#6b665c" font-size="12" text-anchor="middle">55</text>
+<path d="M451.1 310.0 L451.1 315.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="451.1" y="330.0" fill="#6b665c" font-size="12" text-anchor="middle">60</text>
+<path d="M505.6 310.0 L505.6 315.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="505.6" y="330.0" fill="#6b665c" font-size="12" text-anchor="middle">65</text>
+<path d="M560.0 310.0 L560.0 315.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="560.0" y="330.0" fill="#6b665c" font-size="12" text-anchor="middle">70</text>
+<path d="M65.0 310.0 L70.0 310.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="61.0" y="314.0" fill="#6b665c" font-size="12" text-anchor="end">35%</text>
+<path d="M65.0 256.0 L70.0 256.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="61.0" y="260.0" fill="#6b665c" font-size="12" text-anchor="end">45%</text>
+<path d="M65.0 202.0 L70.0 202.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="61.0" y="206.0" fill="#6b665c" font-size="12" text-anchor="end">55%</text>
+<path d="M65.0 148.0 L70.0 148.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="61.0" y="152.0" fill="#6b665c" font-size="12" text-anchor="end">65%</text>
+<path d="M65.0 94.0 L70.0 94.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="61.0" y="98.0" fill="#6b665c" font-size="12" text-anchor="end">75%</text>
+<path d="M65.0 40.0 L70.0 40.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="61.0" y="44.0" fill="#6b665c" font-size="12" text-anchor="end">85%</text>
+<text x="315.0" y="350.0" fill="#6b665c" font-size="12" text-anchor="middle">end of the window shown, minutes</text>
+<text x="26.0" y="26.0" fill="#6b665c" font-size="12" text-anchor="start">looks that became orders</text>
+<path d="M97.2 134.9 L151.7 147.5 L206.1 167.5 L260.6 189.8 L315.0 218.4 L369.4 232.0 L423.9 251.7" fill="none" stroke="#1c1a17" stroke-width="1.6"/>
+<circle cx="97.2" cy="134.9" r="3" fill="#1c1a17"/>
+<circle cx="151.7" cy="147.5" r="3" fill="#1c1a17"/>
+<circle cx="206.1" cy="167.5" r="3" fill="#1c1a17"/>
+<circle cx="260.6" cy="189.8" r="3" fill="#1c1a17"/>
+<circle cx="315.0" cy="218.4" r="3" fill="#1c1a17"/>
+<circle cx="369.4" cy="232.0" r="3" fill="#1c1a17"/>
+<circle cx="423.9" cy="251.7" r="3" fill="#1c1a17"/>
+<text x="431.9" y="271.7" fill="#1c1a17" font-size="12" text-anchor="start">dry, not lunch</text>
+<path d="M151.7 99.0 L206.1 112.6 L260.6 136.7 L315.0 162.5 L369.4 187.3 L423.9 194.3" fill="none" stroke="#6b665c" stroke-width="1.6"/>
+<circle cx="151.7" cy="99.0" r="3" fill="#6b665c"/>
+<circle cx="206.1" cy="112.6" r="3" fill="#6b665c"/>
+<circle cx="260.6" cy="136.7" r="3" fill="#6b665c"/>
+<circle cx="315.0" cy="162.5" r="3" fill="#6b665c"/>
+<circle cx="369.4" cy="187.3" r="3" fill="#6b665c"/>
+<circle cx="423.9" cy="194.3" r="3" fill="#6b665c"/>
+<text x="433.9" y="188.3" fill="#6b665c" font-size="12" text-anchor="start">dry lunch</text>
+<path d="M97.2 81.3 L151.7 90.9 L206.1 107.2 L260.6 139.5 L315.0 151.2 L369.4 186.2 L423.9 201.9 L478.3 216.4" fill="none" stroke="#c08a9a" stroke-width="1.6"/>
+<circle cx="97.2" cy="81.3" r="3" fill="#c08a9a"/>
+<circle cx="151.7" cy="90.9" r="3" fill="#c08a9a"/>
+<circle cx="206.1" cy="107.2" r="3" fill="#c08a9a"/>
+<circle cx="260.6" cy="139.5" r="3" fill="#c08a9a"/>
+<circle cx="315.0" cy="151.2" r="3" fill="#c08a9a"/>
+<circle cx="369.4" cy="186.2" r="3" fill="#c08a9a"/>
+<circle cx="423.9" cy="201.9" r="3" fill="#c08a9a"/>
+<circle cx="478.3" cy="216.4" r="3" fill="#c08a9a"/>
+<text x="486.3" y="245.4" fill="#c08a9a" font-size="12" text-anchor="start">rain, not lunch</text>
+<path d="M260.6 92.2 L315.0 108.2 L369.4 115.7 L423.9 162.6 L478.3 163.1 L532.8 188.3" fill="none" stroke="#7a2340" stroke-width="1.6"/>
+<circle cx="260.6" cy="92.2" r="3" fill="#7a2340"/>
+<circle cx="315.0" cy="108.2" r="3" fill="#7a2340"/>
+<circle cx="369.4" cy="115.7" r="3" fill="#7a2340"/>
+<circle cx="423.9" cy="162.6" r="3" fill="#7a2340"/>
+<circle cx="478.3" cy="163.1" r="3" fill="#7a2340"/>
+<circle cx="532.8" cy="188.3" r="3" fill="#7a2340"/>
+<text x="542.8" y="184.3" fill="#7a2340" font-size="12" text-anchor="start">wet lunch</text>
+<path d="M97.2 117.7 L151.7 133.6 L206.1 147.1 L260.6 167.0 L315.0 183.3 L369.4 193.2 L423.9 201.5 L478.3 196.4 L532.8 222.0" fill="none" stroke="#1c1a17" stroke-width="2.4" stroke-dasharray="7 5"/>
+<text x="542.8" y="226.0" fill="#1c1a17" font-size="12" text-anchor="start">all together</text>
+</svg>

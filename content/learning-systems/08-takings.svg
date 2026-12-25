@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="330" viewBox="0 0 740 330" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<rect width="740" height="330" fill="#f7f4ec"/>
+<path d="M80.0 270.0 L700.0 270.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<path d="M80.0 270.0 L80.0 40.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<path d="M80.0 270.0 L80.0 275.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="80.0" y="290.0" fill="#6b665c" font-size="12" text-anchor="middle">−8</text>
+<path d="M142.0 270.0 L142.0 275.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="142.0" y="290.0" fill="#6b665c" font-size="12" text-anchor="middle">−6</text>
+<path d="M204.0 270.0 L204.0 275.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="204.0" y="290.0" fill="#6b665c" font-size="12" text-anchor="middle">−4</text>
+<path d="M266.0 270.0 L266.0 275.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="266.0" y="290.0" fill="#6b665c" font-size="12" text-anchor="middle">−2</text>
+<path d="M328.0 270.0 L328.0 275.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="328.0" y="290.0" fill="#6b665c" font-size="12" text-anchor="middle">0</text>
+<path d="M390.0 270.0 L390.0 275.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="390.0" y="290.0" fill="#6b665c" font-size="12" text-anchor="middle">+2</text>
+<path d="M452.0 270.0 L452.0 275.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="452.0" y="290.0" fill="#6b665c" font-size="12" text-anchor="middle">+4</text>
+<path d="M514.0 270.0 L514.0 275.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="514.0" y="290.0" fill="#6b665c" font-size="12" text-anchor="middle">+6</text>
+<path d="M576.0 270.0 L576.0 275.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="576.0" y="290.0" fill="#6b665c" font-size="12" text-anchor="middle">+8</text>
+<path d="M638.0 270.0 L638.0 275.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="638.0" y="290.0" fill="#6b665c" font-size="12" text-anchor="middle">+10</text>
+<path d="M700.0 270.0 L700.0 275.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="700.0" y="290.0" fill="#6b665c" font-size="12" text-anchor="middle">+12</text>
+<path d="M75.0 270.0 L80.0 270.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="71.0" y="274.0" fill="#6b665c" font-size="12" text-anchor="end">£4,200</text>
+<path d="M75.0 193.3 L80.0 193.3" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="71.0" y="197.3" fill="#6b665c" font-size="12" text-anchor="end">£4,700</text>
+<path d="M75.0 116.7 L80.0 116.7" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="71.0" y="120.7" fill="#6b665c" font-size="12" text-anchor="end">£5,200</text>
+<path d="M75.0 40.0 L80.0 40.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="71.0" y="44.0" fill="#6b665c" font-size="12" text-anchor="end">£5,700</text>
+<text x="390.0" y="310.0" fill="#6b665c" font-size="12" text-anchor="middle">minutes added to the 90% time from the table</text>
+<text x="20.0" y="26.0" fill="#6b665c" font-size="12" text-anchor="start">takings of one zone, a day</text>
+<path d="M80.0 251.4 L142.0 178.5 L204.0 119.6 L266.0 92.7 L328.0 73.1 L390.0 64.8 L452.0 66.7 L514.0 75.4 L576.0 93.1 L700.0 119.3" fill="none" stroke="#7a2340" stroke-width="2"/>
+<circle cx="80.0" cy="251.4" r="3.5" fill="#7a2340"/>
+<text x="90.0" y="256.4" fill="#1c1a17" font-size="12" text-anchor="start">59%</text>
+<circle cx="142.0" cy="178.5" r="3.5" fill="#7a2340"/>
+<text x="152.0" y="183.5" fill="#1c1a17" font-size="12" text-anchor="start">70%</text>
+<circle cx="204.0" cy="119.6" r="3.5" fill="#7a2340"/>
+<text x="204.0" y="141.6" fill="#1c1a17" font-size="12" text-anchor="middle">79%</text>
+<circle cx="266.0" cy="92.7" r="3.5" fill="#7a2340"/>
+<text x="266.0" y="114.7" fill="#1c1a17" font-size="12" text-anchor="middle">85%</text>
+<circle cx="328.0" cy="73.1" r="3.5" fill="#7a2340"/>
+<text x="328.0" y="95.1" fill="#1c1a17" font-size="12" text-anchor="middle">90%</text>
+<circle cx="390.0" cy="64.8" r="3.5" fill="#7a2340"/>
+<text x="390.0" y="86.8" fill="#1c1a17" font-size="12" text-anchor="middle">94%</text>
+<circle cx="452.0" cy="66.7" r="3.5" fill="#7a2340"/>
+<text x="452.0" y="88.7" fill="#1c1a17" font-size="12" text-anchor="middle">96%</text>
+<circle cx="514.0" cy="75.4" r="3.5" fill="#7a2340"/>
+<text x="514.0" y="97.4" fill="#1c1a17" font-size="12" text-anchor="middle">97%</text>
+<circle cx="576.0" cy="93.1" r="3.5" fill="#7a2340"/>
+<text x="576.0" y="115.1" fill="#1c1a17" font-size="12" text-anchor="middle">98%</text>
+<circle cx="700.0" cy="119.3" r="3.5" fill="#7a2340"/>
+<text x="700.0" y="141.3" fill="#1c1a17" font-size="12" text-anchor="middle">99%</text>
+<path d="M80.0 152.4 L700.0 152.4" fill="none" stroke="#8a8478" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="700.0" y="168.4" fill="#6b665c" font-size="12" text-anchor="end">fixed 45-minute window</text>
+</svg>
