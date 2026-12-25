@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="340" viewBox="0 0 760 340" font-family="ui-monospace, Menlo, monospace" font-size="13" text-anchor="middle">
+  <rect width="760" height="340" fill="#f7f4ec"/>
+  <path d="M380 49L380 93" fill="none" stroke="#2a43c4" stroke-width="1.3"/>
+  <path d="M380 119L101 173" fill="none" stroke="#8a8478" stroke-width="1.3"/>
+  <path d="M101 199L54.5 263" fill="none" stroke="#8a8478" stroke-width="1.3"/>
+  <rect x="25.7" y="263" width="57.6" height="26" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2"/>
+  <text x="54.5" y="281" fill="#2a43c4" font-size="12" text-anchor="middle">FH  GI</text>
+  <path d="M101 199L147.5 263" fill="none" stroke="#2a43c4" stroke-width="1.3"/>
+  <rect x="111.1" y="263" width="72.8" height="26" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2"/>
+  <text x="147.5" y="281" fill="#2a43c4" font-size="12" text-anchor="middle">FH  G  I</text>
+  <rect x="76" y="173" width="50" height="26" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.2"/>
+  <text x="101" y="191" fill="#1c1a17" font-size="12" text-anchor="middle">FH  G</text>
+  <path d="M380 119L287 173" fill="none" stroke="#8a8478" stroke-width="1.3"/>
+  <path d="M287 199L240.5 263" fill="none" stroke="#8a8478" stroke-width="1.3"/>
+  <rect x="211.7" y="263" width="57.6" height="26" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2"/>
+  <text x="240.5" y="281" fill="#2a43c4" font-size="12" text-anchor="middle">FI  GH</text>
+  <path d="M287 199L333.5 263" fill="none" stroke="#2a43c4" stroke-width="1.3"/>
+  <rect x="297.1" y="263" width="72.8" height="26" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2"/>
+  <text x="333.5" y="281" fill="#2a43c4" font-size="12" text-anchor="middle">F  GH  I</text>
+  <rect x="262" y="173" width="50" height="26" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.2"/>
+  <text x="287" y="191" fill="#1c1a17" font-size="12" text-anchor="middle">F  GH</text>
+  <path d="M380 119L566 173" fill="none" stroke="#2a43c4" stroke-width="1.3"/>
+  <path d="M566 199L426.5 263" fill="none" stroke="#8a8478" stroke-width="1.3"/>
+  <rect x="390.1" y="263" width="72.8" height="26" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2"/>
+  <text x="426.5" y="281" fill="#2a43c4" font-size="12" text-anchor="middle">FI  G  H</text>
+  <path d="M566 199L519.5 263" fill="none" stroke="#8a8478" stroke-width="1.3"/>
+  <rect x="483.1" y="263" width="72.8" height="26" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2"/>
+  <text x="519.5" y="281" fill="#2a43c4" font-size="12" text-anchor="middle">F  GI  H</text>
+  <path d="M566 199L612.5 263" fill="none" stroke="#8a8478" stroke-width="1.3"/>
+  <rect x="576.1" y="263" width="72.8" height="26" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2"/>
+  <text x="612.5" y="281" fill="#2a43c4" font-size="12" text-anchor="middle">F  G  HI</text>
+  <path d="M566 199L705.5 263" fill="none" stroke="#2a43c4" stroke-width="1.3"/>
+  <rect x="661.5" y="263" width="88" height="26" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2"/>
+  <text x="705.5" y="281" fill="#2a43c4" font-size="12" text-anchor="middle">F  G  H  I</text>
+  <rect x="533.4" y="173" width="65.2" height="26" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.2"/>
+  <text x="566" y="191" fill="#1c1a17" font-size="12" text-anchor="middle">F  G  H</text>
+  <rect x="358.8" y="93" width="42.4" height="26" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.2"/>
+  <text x="380" y="111" fill="#1c1a17" font-size="12" text-anchor="middle">F  G</text>
+  <rect x="370.2" y="23" width="19.6" height="26" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.2"/>
+  <text x="380" y="41" fill="#1c1a17" font-size="12" text-anchor="middle">F</text>
+  <text x="14" y="24" fill="#6b665c" font-size="12" text-anchor="start">Fay</text>
+  <text x="14" y="94" fill="#6b665c" font-size="12" text-anchor="start">+ Gus</text>
+  <text x="14" y="166" fill="#6b665c" font-size="12" text-anchor="start">+ Hal</text>
+  <text x="14" y="250" fill="#6b665c" font-size="12" text-anchor="start">+ Ivy</text>
+  <path d="M150 318L186 318" fill="none" stroke="#2a43c4" stroke-width="1.3"/>
+  <text x="192" y="322" fill="#6b665c" font-size="12" text-anchor="start">opens a new cabin</text>
+  <path d="M390 318L426 318" fill="none" stroke="#8a8478" stroke-width="1.3"/>
+  <text x="432" y="322" fill="#6b665c" font-size="12" text-anchor="start">joins a cabin that has a bed</text>
+</svg>

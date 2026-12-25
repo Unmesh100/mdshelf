@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="392" viewBox="0 0 760 392" font-family="ui-monospace, Menlo, monospace" font-size="13" text-anchor="middle">
+  <rect width="760" height="392" fill="#f7f4ec"/>
+  <path d="M379.5 47L147 85" fill="none" stroke="#1c1a17" stroke-width="1.2"/>
+  <path d="M379.5 47L426 85" fill="none" stroke="#1c1a17" stroke-width="1.2"/>
+  <path d="M379.5 47L658.5 85" fill="none" stroke="#1c1a17" stroke-width="1.2"/>
+  <path d="M147 111L100.5 149" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <path d="M147 111L240 149" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <path d="M426 111L379.5 149" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <path d="M426 111L519 149" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <path d="M658.5 111L612 149" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <path d="M658.5 111L705 149" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <path d="M100.5 175L54 213" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <path d="M100.5 175L147 213" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <path d="M240 175L240 213" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <path d="M379.5 175L333 213" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <path d="M379.5 175L426 213" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <path d="M519 175L519 213" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <path d="M612 175L612 213" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <path d="M705 175L705 213" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <path d="M54 239L54 277" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <path d="M147 239L147 277" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <path d="M240 239L240 277" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <path d="M333 239L333 277" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <path d="M426 239L426 277" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <path d="M519 239L519 277" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <path d="M612 239L612 277" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <path d="M705 239L705 277" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <path d="M54 303L54 341" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <path d="M147 303L147 341" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <path d="M240 303L240 341" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <path d="M333 303L333 341" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <path d="M426 303L426 341" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <path d="M519 303L519 341" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <path d="M612 303L612 341" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <path d="M705 303L705 341" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+  <rect x="344.5" y="21" width="70" height="26" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.2"/>
+  <text x="379.5" y="39" fill="#1c1a17" font-size="12" text-anchor="middle">start</text>
+  <rect x="112" y="85" width="70" height="26" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.2"/>
+  <text x="147" y="103" fill="#1c1a17" font-size="12" text-anchor="middle">lamps</text>
+  <rect x="391" y="85" width="70" height="26" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.2"/>
+  <text x="426" y="103" fill="#1c1a17" font-size="12" text-anchor="middle">curtain</text>
+  <rect x="623.5" y="85" width="70" height="26" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.2"/>
+  <text x="658.5" y="103" fill="#1c1a17" font-size="12" text-anchor="middle">stairs</text>
+  <rect x="65.5" y="149" width="70" height="26" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.2"/>
+  <text x="100.5" y="167" fill="#1c1a17" font-size="12" text-anchor="middle">curtain</text>
+  <rect x="205" y="149" width="70" height="26" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.2"/>
+  <text x="240" y="167" fill="#1c1a17" font-size="12" text-anchor="middle">stairs</text>
+  <rect x="344.5" y="149" width="70" height="26" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.2"/>
+  <text x="379.5" y="167" fill="#1c1a17" font-size="12" text-anchor="middle">lamps</text>
+  <rect x="484" y="149" width="70" height="26" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.2"/>
+  <text x="519" y="167" fill="#1c1a17" font-size="12" text-anchor="middle">stairs</text>
+  <rect x="577" y="149" width="70" height="26" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.2"/>
+  <text x="612" y="167" fill="#1c1a17" font-size="12" text-anchor="middle">lamps</text>
+  <rect x="670" y="149" width="70" height="26" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.2"/>
+  <text x="705" y="167" fill="#1c1a17" font-size="12" text-anchor="middle">curtain</text>
+  <rect x="19" y="213" width="70" height="26" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.2"/>
+  <text x="54" y="231" fill="#1c1a17" font-size="12" text-anchor="middle">stairs</text>
+  <rect x="112" y="213" width="70" height="26" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.2"/>
+  <text x="147" y="231" fill="#1c1a17" font-size="12" text-anchor="middle">frame</text>
+  <rect x="205" y="213" width="70" height="26" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.2"/>
+  <text x="240" y="231" fill="#1c1a17" font-size="12" text-anchor="middle">curtain</text>
+  <rect x="298" y="213" width="70" height="26" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.2"/>
+  <text x="333" y="231" fill="#1c1a17" font-size="12" text-anchor="middle">stairs</text>
+  <rect x="391" y="213" width="70" height="26" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.2"/>
+  <text x="426" y="231" fill="#1c1a17" font-size="12" text-anchor="middle">frame</text>
+  <rect x="484" y="213" width="70" height="26" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.2"/>
+  <text x="519" y="231" fill="#1c1a17" font-size="12" text-anchor="middle">lamps</text>
+  <rect x="577" y="213" width="70" height="26" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.2"/>
+  <text x="612" y="231" fill="#1c1a17" font-size="12" text-anchor="middle">curtain</text>
+  <rect x="670" y="213" width="70" height="26" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.2"/>
+  <text x="705" y="231" fill="#1c1a17" font-size="12" text-anchor="middle">lamps</text>
+  <rect x="19" y="277" width="70" height="26" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.2"/>
+  <text x="54" y="295" fill="#1c1a17" font-size="12" text-anchor="middle">frame</text>
+  <rect x="112" y="277" width="70" height="26" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.2"/>
+  <text x="147" y="295" fill="#1c1a17" font-size="12" text-anchor="middle">stairs</text>
+  <rect x="205" y="277" width="70" height="26" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.2"/>
+  <text x="240" y="295" fill="#1c1a17" font-size="12" text-anchor="middle">frame</text>
+  <rect x="298" y="277" width="70" height="26" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.2"/>
+  <text x="333" y="295" fill="#1c1a17" font-size="12" text-anchor="middle">frame</text>
+  <rect x="391" y="277" width="70" height="26" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.2"/>
+  <text x="426" y="295" fill="#1c1a17" font-size="12" text-anchor="middle">stairs</text>
+  <rect x="484" y="277" width="70" height="26" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.2"/>
+  <text x="519" y="295" fill="#1c1a17" font-size="12" text-anchor="middle">frame</text>
+  <rect x="577" y="277" width="70" height="26" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.2"/>
+  <text x="612" y="295" fill="#1c1a17" font-size="12" text-anchor="middle">frame</text>
+  <rect x="670" y="277" width="70" height="26" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.2"/>
+  <text x="705" y="295" fill="#1c1a17" font-size="12" text-anchor="middle">frame</text>
+  <rect x="19" y="341" width="70" height="26" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2"/>
+  <text x="54" y="359" fill="#2a43c4" font-size="12" text-anchor="middle">floor</text>
+  <rect x="112" y="341" width="70" height="26" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2"/>
+  <text x="147" y="359" fill="#2a43c4" font-size="12" text-anchor="middle">floor</text>
+  <rect x="205" y="341" width="70" height="26" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2"/>
+  <text x="240" y="359" fill="#2a43c4" font-size="12" text-anchor="middle">floor</text>
+  <rect x="298" y="341" width="70" height="26" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2"/>
+  <text x="333" y="359" fill="#2a43c4" font-size="12" text-anchor="middle">floor</text>
+  <rect x="391" y="341" width="70" height="26" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2"/>
+  <text x="426" y="359" fill="#2a43c4" font-size="12" text-anchor="middle">floor</text>
+  <rect x="484" y="341" width="70" height="26" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2"/>
+  <text x="519" y="359" fill="#2a43c4" font-size="12" text-anchor="middle">floor</text>
+  <rect x="577" y="341" width="70" height="26" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2"/>
+  <text x="612" y="359" fill="#2a43c4" font-size="12" text-anchor="middle">floor</text>
+  <rect x="670" y="341" width="70" height="26" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.2"/>
+  <text x="705" y="359" fill="#2a43c4" font-size="12" text-anchor="middle">floor</text>
+</svg>

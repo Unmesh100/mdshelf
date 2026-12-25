@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="336" viewBox="0 0 760 336" font-family="ui-monospace, Menlo, monospace" font-size="13" text-anchor="middle">
+  <rect width="760" height="336" fill="#f7f4ec"/>
+  <rect x="28" y="22" width="464.2" height="20" fill="#f7f4ec" stroke="#f7f4ec" stroke-width="0"/>
+  <text x="30" y="36" fill="#1c1a17" font-size="13" text-anchor="start">place 1: 2,522,520 rows left, looking for number 1,000,000</text>
+  <rect x="30" y="48" width="100" height="40" fill="#ebe6da" stroke="#1c1a17" stroke-width="1"/>
+  <text x="80" y="65" fill="#1c1a17" font-size="13" text-anchor="middle">iris</text>
+  <text x="80" y="81" fill="#6b665c" font-size="12" text-anchor="middle">360,360</text>
+  <rect x="130" y="48" width="200" height="40" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.8"/>
+  <text x="230" y="65" fill="#2a43c4" font-size="13" text-anchor="middle" font-weight="bold">lily</text>
+  <text x="230" y="81" fill="#2a43c4" font-size="12" text-anchor="middle">720,720</text>
+  <rect x="330" y="48" width="250" height="40" fill="#ebe6da" stroke="#1c1a17" stroke-width="1"/>
+  <text x="455" y="65" fill="#1c1a17" font-size="13" text-anchor="middle">rose</text>
+  <text x="455" y="81" fill="#6b665c" font-size="12" text-anchor="middle">900,900</text>
+  <rect x="580" y="48" width="150" height="40" fill="#ebe6da" stroke="#1c1a17" stroke-width="1"/>
+  <text x="655" y="65" fill="#1c1a17" font-size="13" text-anchor="middle">tulip</text>
+  <text x="655" y="81" fill="#6b665c" font-size="12" text-anchor="middle">540,540</text>
+  <path d="M307.5 90l6 10l-12 0Z" fill="#2a43c4"/>
+  <path d="M130 88L30 148" fill="none" stroke="#2a43c4" stroke-width="1" stroke-dasharray="4 4"/>
+  <path d="M330 88L730 148" fill="none" stroke="#2a43c4" stroke-width="1" stroke-dasharray="4 4"/>
+  <rect x="28" y="122" width="432.6" height="20" fill="#f7f4ec" stroke="#f7f4ec" stroke-width="0"/>
+  <text x="30" y="136" fill="#1c1a17" font-size="13" text-anchor="start">place 2: 720,720 rows left, looking for number 639,640</text>
+  <rect x="30" y="148" width="107.692" height="40" fill="#ebe6da" stroke="#1c1a17" stroke-width="1"/>
+  <text x="83.8462" y="165" fill="#1c1a17" font-size="13" text-anchor="middle">iris</text>
+  <text x="83.8462" y="181" fill="#6b665c" font-size="12" text-anchor="middle">110,880</text>
+  <rect x="137.692" y="148" width="161.538" height="40" fill="#ebe6da" stroke="#1c1a17" stroke-width="1"/>
+  <text x="218.462" y="165" fill="#1c1a17" font-size="13" text-anchor="middle">lily</text>
+  <text x="218.462" y="181" fill="#6b665c" font-size="12" text-anchor="middle">166,320</text>
+  <rect x="299.231" y="148" width="269.231" height="40" fill="#ebe6da" stroke="#1c1a17" stroke-width="1"/>
+  <text x="433.846" y="165" fill="#1c1a17" font-size="13" text-anchor="middle">rose</text>
+  <text x="433.846" y="181" fill="#6b665c" font-size="12" text-anchor="middle">277,200</text>
+  <rect x="568.462" y="148" width="161.538" height="40" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.8"/>
+  <text x="649.231" y="165" fill="#2a43c4" font-size="13" text-anchor="middle" font-weight="bold">tulip</text>
+  <text x="649.231" y="181" fill="#2a43c4" font-size="12" text-anchor="middle">166,320</text>
+  <path d="M651.3 190l6 10l-12 0Z" fill="#2a43c4"/>
+  <path d="M568.462 188L30 248" fill="none" stroke="#2a43c4" stroke-width="1" stroke-dasharray="4 4"/>
+  <path d="M730 188L730 248" fill="none" stroke="#2a43c4" stroke-width="1" stroke-dasharray="4 4"/>
+  <rect x="28" y="222" width="424.7" height="20" fill="#f7f4ec" stroke="#f7f4ec" stroke-width="0"/>
+  <text x="30" y="236" fill="#1c1a17" font-size="13" text-anchor="start">place 3: 166,320 rows left, looking for number 85,240</text>
+  <rect x="30" y="248" width="116.667" height="40" fill="#ebe6da" stroke="#1c1a17" stroke-width="1"/>
+  <text x="88.3333" y="265" fill="#1c1a17" font-size="13" text-anchor="middle">iris</text>
+  <text x="88.3333" y="281" fill="#6b665c" font-size="12" text-anchor="middle">27,720</text>
+  <rect x="146.667" y="248" width="175" height="40" fill="#ebe6da" stroke="#1c1a17" stroke-width="1"/>
+  <text x="234.167" y="265" fill="#1c1a17" font-size="13" text-anchor="middle">lily</text>
+  <text x="234.167" y="281" fill="#6b665c" font-size="12" text-anchor="middle">41,580</text>
+  <rect x="321.667" y="248" width="291.667" height="40" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.8"/>
+  <text x="467.5" y="265" fill="#2a43c4" font-size="13" text-anchor="middle" font-weight="bold">rose</text>
+  <text x="467.5" y="281" fill="#2a43c4" font-size="12" text-anchor="middle">69,300</text>
+  <rect x="613.333" y="248" width="116.667" height="40" fill="#ebe6da" stroke="#1c1a17" stroke-width="1"/>
+  <text x="671.667" y="265" fill="#1c1a17" font-size="13" text-anchor="middle">tulip</text>
+  <text x="671.667" y="281" fill="#6b665c" font-size="12" text-anchor="middle">27,720</text>
+  <path d="M388.8 290l6 10l-12 0Z" fill="#2a43c4"/>
+  <text x="380" y="326" fill="#6b665c" font-size="12" text-anchor="middle">eleven more places, each inside the block just found</text>
+</svg>

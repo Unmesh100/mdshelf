@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="232" viewBox="0 0 760 232" font-family="ui-monospace, Menlo, monospace" font-size="13" text-anchor="middle">
+  <rect width="760" height="232" fill="#f7f4ec"/>
+  <path d="M44 166L152 166" fill="none" stroke="#8a8478" stroke-width="0.7" stroke-dasharray="2 4"/>
+  <path d="M44 134L152 134" fill="none" stroke="#8a8478" stroke-width="0.7" stroke-dasharray="2 4"/>
+  <path d="M44 102L152 102" fill="none" stroke="#2a43c4" stroke-width="1.4"/>
+  <path d="M44 70L152 70" fill="none" stroke="#8a8478" stroke-width="0.7" stroke-dasharray="2 4"/>
+  <path d="M44 166L62 134L80 102L98 134L116 102L134 134L152 166" fill="none" stroke="#1c1a17" stroke-width="2.2" stroke-linejoin="round"/>
+  <text x="53" y="190" fill="#1c1a17" font-size="14" text-anchor="middle">I</text>
+  <text x="71" y="190" fill="#1c1a17" font-size="14" text-anchor="middle">I</text>
+  <text x="89" y="190" fill="#1c1a17" font-size="14" text-anchor="middle">O</text>
+  <text x="107" y="190" fill="#1c1a17" font-size="14" text-anchor="middle">I</text>
+  <text x="125" y="190" fill="#1c1a17" font-size="14" text-anchor="middle">O</text>
+  <text x="143" y="190" fill="#1c1a17" font-size="14" text-anchor="middle">O</text>
+  <path d="M187 166L295 166" fill="none" stroke="#8a8478" stroke-width="0.7" stroke-dasharray="2 4"/>
+  <path d="M187 134L295 134" fill="none" stroke="#8a8478" stroke-width="0.7" stroke-dasharray="2 4"/>
+  <path d="M187 102L295 102" fill="none" stroke="#2a43c4" stroke-width="1.4"/>
+  <path d="M187 70L295 70" fill="none" stroke="#8a8478" stroke-width="0.7" stroke-dasharray="2 4"/>
+  <path d="M187 166L205 134L223 102L241 134L259 166L277 134L295 166" fill="none" stroke="#1c1a17" stroke-width="2.2" stroke-linejoin="round"/>
+  <text x="196" y="190" fill="#1c1a17" font-size="14" text-anchor="middle">I</text>
+  <text x="214" y="190" fill="#1c1a17" font-size="14" text-anchor="middle">I</text>
+  <text x="232" y="190" fill="#1c1a17" font-size="14" text-anchor="middle">O</text>
+  <text x="250" y="190" fill="#1c1a17" font-size="14" text-anchor="middle">O</text>
+  <text x="268" y="190" fill="#1c1a17" font-size="14" text-anchor="middle">I</text>
+  <text x="286" y="190" fill="#1c1a17" font-size="14" text-anchor="middle">O</text>
+  <path d="M330 166L438 166" fill="none" stroke="#8a8478" stroke-width="0.7" stroke-dasharray="2 4"/>
+  <path d="M330 134L438 134" fill="none" stroke="#8a8478" stroke-width="0.7" stroke-dasharray="2 4"/>
+  <path d="M330 102L438 102" fill="none" stroke="#2a43c4" stroke-width="1.4"/>
+  <path d="M330 70L438 70" fill="none" stroke="#8a8478" stroke-width="0.7" stroke-dasharray="2 4"/>
+  <path d="M330 166L348 134L366 166L384 134L402 102L420 134L438 166" fill="none" stroke="#1c1a17" stroke-width="2.2" stroke-linejoin="round"/>
+  <text x="339" y="190" fill="#1c1a17" font-size="14" text-anchor="middle">I</text>
+  <text x="357" y="190" fill="#1c1a17" font-size="14" text-anchor="middle">O</text>
+  <text x="375" y="190" fill="#1c1a17" font-size="14" text-anchor="middle">I</text>
+  <text x="393" y="190" fill="#1c1a17" font-size="14" text-anchor="middle">I</text>
+  <text x="411" y="190" fill="#1c1a17" font-size="14" text-anchor="middle">O</text>
+  <text x="429" y="190" fill="#1c1a17" font-size="14" text-anchor="middle">O</text>
+  <path d="M473 166L581 166" fill="none" stroke="#8a8478" stroke-width="0.7" stroke-dasharray="2 4"/>
+  <path d="M473 134L581 134" fill="none" stroke="#8a8478" stroke-width="0.7" stroke-dasharray="2 4"/>
+  <path d="M473 102L581 102" fill="none" stroke="#2a43c4" stroke-width="1.4"/>
+  <path d="M473 70L581 70" fill="none" stroke="#8a8478" stroke-width="0.7" stroke-dasharray="2 4"/>
+  <path d="M473 166L491 134L509 166L527 134L545 166L563 134L581 166" fill="none" stroke="#1c1a17" stroke-width="2.2" stroke-linejoin="round"/>
+  <text x="482" y="190" fill="#1c1a17" font-size="14" text-anchor="middle">I</text>
+  <text x="500" y="190" fill="#1c1a17" font-size="14" text-anchor="middle">O</text>
+  <text x="518" y="190" fill="#1c1a17" font-size="14" text-anchor="middle">I</text>
+  <text x="536" y="190" fill="#1c1a17" font-size="14" text-anchor="middle">O</text>
+  <text x="554" y="190" fill="#1c1a17" font-size="14" text-anchor="middle">I</text>
+  <text x="572" y="190" fill="#1c1a17" font-size="14" text-anchor="middle">O</text>
+  <path d="M616 166L724 166" fill="none" stroke="#8a8478" stroke-width="0.7" stroke-dasharray="2 4"/>
+  <path d="M616 134L724 134" fill="none" stroke="#8a8478" stroke-width="0.7" stroke-dasharray="2 4"/>
+  <path d="M616 102L724 102" fill="none" stroke="#2a43c4" stroke-width="1.4"/>
+  <path d="M616 70L724 70" fill="none" stroke="#8a8478" stroke-width="0.7" stroke-dasharray="2 4"/>
+  <path d="M616 166L634 134L652 102L670 70" fill="none" stroke="#2a43c4" stroke-width="2.6" stroke-linejoin="round"/>
+  <path d="M670 70L688 102L706 134L724 166" fill="none" stroke="#8a8478" stroke-width="1.4" stroke-linejoin="round" stroke-dasharray="4 4"/>
+  <circle cx="670" cy="70" r="5" fill="#2a43c4" stroke="none"/>
+  <text x="625" y="190" fill="#1c1a17" font-size="14" text-anchor="middle">I</text>
+  <text x="643" y="190" fill="#1c1a17" font-size="14" text-anchor="middle">I</text>
+  <text x="661" y="190" fill="#2a43c4" font-size="14" text-anchor="middle">I</text>
+  <text x="679" y="190" fill="#8a8478" font-size="14" text-anchor="middle">O</text>
+  <text x="697" y="190" fill="#8a8478" font-size="14" text-anchor="middle">O</text>
+  <text x="715" y="190" fill="#8a8478" font-size="14" text-anchor="middle">O</text>
+  <text x="26" y="170" fill="#6b665c" font-size="12" text-anchor="middle">0</text>
+  <text x="26" y="138" fill="#6b665c" font-size="12" text-anchor="middle">1</text>
+  <text x="26" y="106" fill="#2a43c4" font-size="12" text-anchor="middle">2</text>
+  <text x="26" y="74" fill="#6b665c" font-size="12" text-anchor="middle">3</text>
+  <text x="14" y="40" fill="#6b665c" font-size="12" text-anchor="start">boats in the dock after each entry</text>
+  <text x="312" y="216" fill="#1c1a17" font-size="13" text-anchor="middle">the four logs that keep to the limit of 2</text>
+  <text x="670" y="216" fill="#2a43c4" font-size="13" text-anchor="middle">cut at the third I</text>
+</svg>

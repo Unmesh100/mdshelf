@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="350" viewBox="0 0 760 350" font-family="ui-monospace, Menlo, monospace" font-size="13" text-anchor="middle">
+  <rect width="760" height="350" fill="#f7f4ec"/>
+  <path d="M80 290L520 290" fill="none" stroke="#8a8478" stroke-width="0.5" stroke-dasharray="2 4"/>
+  <text x="70" y="294" fill="#6b665c" font-size="12" text-anchor="end">1</text>
+  <path d="M80 239.2L520 239.2" fill="none" stroke="#8a8478" stroke-width="0.5" stroke-dasharray="2 4"/>
+  <text x="70" y="243.2" fill="#6b665c" font-size="12" text-anchor="end">10</text>
+  <path d="M80 188.4L520 188.4" fill="none" stroke="#8a8478" stroke-width="0.5" stroke-dasharray="2 4"/>
+  <text x="70" y="192.4" fill="#6b665c" font-size="12" text-anchor="end">100</text>
+  <path d="M80 137.6L520 137.6" fill="none" stroke="#8a8478" stroke-width="0.5" stroke-dasharray="2 4"/>
+  <text x="70" y="141.6" fill="#6b665c" font-size="12" text-anchor="end">1,000</text>
+  <path d="M80 86.8L520 86.8" fill="none" stroke="#8a8478" stroke-width="0.5" stroke-dasharray="2 4"/>
+  <text x="70" y="90.8" fill="#6b665c" font-size="12" text-anchor="end">10,000</text>
+  <path d="M80 36L520 36" fill="none" stroke="#8a8478" stroke-width="0.5" stroke-dasharray="2 4"/>
+  <text x="70" y="40" fill="#6b665c" font-size="12" text-anchor="end">100,000</text>
+  <text x="80" y="310" fill="#6b665c" font-size="12" text-anchor="middle">6</text>
+  <text x="142.857" y="310" fill="#6b665c" font-size="12" text-anchor="middle">7</text>
+  <text x="205.714" y="310" fill="#6b665c" font-size="12" text-anchor="middle">8</text>
+  <text x="268.571" y="310" fill="#6b665c" font-size="12" text-anchor="middle">9</text>
+  <text x="331.429" y="310" fill="#6b665c" font-size="12" text-anchor="middle">10</text>
+  <text x="394.286" y="310" fill="#6b665c" font-size="12" text-anchor="middle">11</text>
+  <text x="457.143" y="310" fill="#6b665c" font-size="12" text-anchor="middle">12</text>
+  <text x="520" y="310" fill="#6b665c" font-size="12" text-anchor="middle">13</text>
+  <path d="M80 199.036L142.857 174.485L205.714 154.234L268.571 133.493L331.429 109.173L394.286 83.6904L457.143 62.4851L520 44.9563" fill="none" stroke="#1c1a17" stroke-width="1.8" stroke-linejoin="round"/>
+  <circle cx="80" cy="199.036" r="3" fill="#1c1a17" stroke="none"/>
+  <circle cx="142.857" cy="174.485" r="3" fill="#1c1a17" stroke="none"/>
+  <circle cx="205.714" cy="154.234" r="3" fill="#1c1a17" stroke="none"/>
+  <circle cx="268.571" cy="133.493" r="3" fill="#1c1a17" stroke="none"/>
+  <circle cx="331.429" cy="109.173" r="3" fill="#1c1a17" stroke="none"/>
+  <circle cx="394.286" cy="83.6904" r="3" fill="#1c1a17" stroke="none"/>
+  <circle cx="457.143" cy="62.4851" r="3" fill="#1c1a17" stroke="none"/>
+  <circle cx="520" cy="44.9563" r="3" fill="#1c1a17" stroke="none"/>
+  <text x="532" y="48.9563" fill="#1c1a17" font-size="13" text-anchor="start">neither rule: 66,634</text>
+  <path d="M80 220.633L142.857 206.714L205.714 176.11L268.571 158.513L331.429 143.742L394.286 118.682L457.143 98.0977L520 81.712" fill="none" stroke="#1c1a17" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="6 4"/>
+  <circle cx="80" cy="220.633" r="3" fill="#1c1a17" stroke="none"/>
+  <circle cx="142.857" cy="206.714" r="3" fill="#1c1a17" stroke="none"/>
+  <circle cx="205.714" cy="176.11" r="3" fill="#1c1a17" stroke="none"/>
+  <circle cx="268.571" cy="158.513" r="3" fill="#1c1a17" stroke="none"/>
+  <circle cx="331.429" cy="143.742" r="3" fill="#1c1a17" stroke="none"/>
+  <circle cx="394.286" cy="118.682" r="3" fill="#1c1a17" stroke="none"/>
+  <circle cx="457.143" cy="98.0977" r="3" fill="#1c1a17" stroke="none"/>
+  <circle cx="520" cy="81.712" r="3" fill="#1c1a17" stroke="none"/>
+  <text x="532" y="80.712" fill="#1c1a17" font-size="13" text-anchor="start">heaviest first: 12,594</text>
+  <path d="M80 235.831L142.857 213.538L205.714 193.545L268.571 174.738L331.429 150.961L394.286 124.713L457.143 105.937L520 88.1764" fill="none" stroke="#8a8478" stroke-width="1.8" stroke-linejoin="round"/>
+  <circle cx="80" cy="235.831" r="3" fill="#8a8478" stroke="none"/>
+  <circle cx="142.857" cy="213.538" r="3" fill="#8a8478" stroke="none"/>
+  <circle cx="205.714" cy="193.545" r="3" fill="#8a8478" stroke="none"/>
+  <circle cx="268.571" cy="174.738" r="3" fill="#8a8478" stroke="none"/>
+  <circle cx="331.429" cy="150.961" r="3" fill="#8a8478" stroke="none"/>
+  <circle cx="394.286" cy="124.713" r="3" fill="#8a8478" stroke="none"/>
+  <circle cx="457.143" cy="105.937" r="3" fill="#8a8478" stroke="none"/>
+  <circle cx="520" cy="88.1764" r="3" fill="#8a8478" stroke="none"/>
+  <text x="532" y="100.176" fill="#1c1a17" font-size="13" text-anchor="start">skip equal vans: 9,395</text>
+  <path d="M80 253.627L142.857 242.786L205.714 217.205L268.571 201.67L331.429 186.018L394.286 161.771L457.143 146.066L520 130.054" fill="none" stroke="#2a43c4" stroke-width="2.6" stroke-linejoin="round"/>
+  <circle cx="80" cy="253.627" r="3" fill="#2a43c4" stroke="none"/>
+  <circle cx="142.857" cy="242.786" r="3" fill="#2a43c4" stroke="none"/>
+  <circle cx="205.714" cy="217.205" r="3" fill="#2a43c4" stroke="none"/>
+  <circle cx="268.571" cy="201.67" r="3" fill="#2a43c4" stroke="none"/>
+  <circle cx="331.429" cy="186.018" r="3" fill="#2a43c4" stroke="none"/>
+  <circle cx="394.286" cy="161.771" r="3" fill="#2a43c4" stroke="none"/>
+  <circle cx="457.143" cy="146.066" r="3" fill="#2a43c4" stroke="none"/>
+  <circle cx="520" cy="130.054" r="3" fill="#2a43c4" stroke="none"/>
+  <text x="532" y="134.054" fill="#2a43c4" font-size="13" text-anchor="start">both rules: 1,408</text>
+  <text x="20" y="20" fill="#6b665c" font-size="12" text-anchor="start">calls, average of 20 impossible loads (each step up is ten times more)</text>
+  <text x="300" y="336" fill="#6b665c" font-size="12" text-anchor="middle">parcels, for 3 vans</text>
+</svg>

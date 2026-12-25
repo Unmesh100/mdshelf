@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" viewBox="0 0 760 330" font-family="ui-monospace, Menlo, monospace" font-size="13" text-anchor="middle">
+  <rect width="760" height="330" fill="#f7f4ec"/>
+  <path d="M90 270L650 270" fill="none" stroke="#8a8478" stroke-width="0.5" stroke-dasharray="2 4"/>
+  <text x="80" y="274" fill="#6b665c" font-size="12" text-anchor="end">0.0</text>
+  <path d="M90 212.5L650 212.5" fill="none" stroke="#8a8478" stroke-width="0.5" stroke-dasharray="2 4"/>
+  <text x="80" y="216.5" fill="#6b665c" font-size="12" text-anchor="end">0.5</text>
+  <path d="M90 155L650 155" fill="none" stroke="#8a8478" stroke-width="0.5" stroke-dasharray="2 4"/>
+  <text x="80" y="159" fill="#6b665c" font-size="12" text-anchor="end">1.0</text>
+  <path d="M90 97.5L650 97.5" fill="none" stroke="#8a8478" stroke-width="0.5" stroke-dasharray="2 4"/>
+  <text x="80" y="101.5" fill="#6b665c" font-size="12" text-anchor="end">1.5</text>
+  <path d="M90 40L650 40" fill="none" stroke="#8a8478" stroke-width="0.5" stroke-dasharray="2 4"/>
+  <text x="80" y="44" fill="#6b665c" font-size="12" text-anchor="end">2.0</text>
+  <text x="90" y="292" fill="#6b665c" font-size="12" text-anchor="middle">1</text>
+  <text x="230" y="292" fill="#6b665c" font-size="12" text-anchor="middle">10</text>
+  <text x="370" y="292" fill="#6b665c" font-size="12" text-anchor="middle">100</text>
+  <text x="510" y="292" fill="#6b665c" font-size="12" text-anchor="middle">1,000</text>
+  <text x="650" y="292" fill="#6b665c" font-size="12" text-anchor="middle">10,000</text>
+  <path d="M90 189.914L132.144 191.02L156.797 162.048L187.856 189.4L208.314 166.011L230 169.256L250.458 173.102L272.144 184.247L296.797 186.058L327.856 185.483L348.314 177.932L370 175.379L390.458 175.816L412.144 173.628L436.797 174.44L467.856 173.07L488.314 172.31L510 171.325L530.458 170.953L552.144 170.519L576.797 171.305L607.856 173.226L628.314 172.654L650 172.586" fill="none" stroke="#1c1a17" stroke-width="1.8" stroke-linejoin="round"/>
+  <path d="M90 200.235L132.144 225.287L156.797 226.952L187.856 205.013L208.314 212.324L230 200.032L250.458 207.226L272.144 194.104L296.797 180.956L327.856 173.176L348.314 177.293L370 166.618L390.458 170.413L412.144 172.478L436.797 167.043L467.856 169.589L488.314 169.949L510 170.163L530.458 170.846L552.144 171.336L576.797 170.635L607.856 171.755L628.314 172.117L650 170.989" fill="none" stroke="#8a8478" stroke-width="1.8" stroke-linejoin="round"/>
+  <path d="M90 165.05L132.144 153.952L156.797 172.75L187.856 171.791L208.314 175.36L230 179.949L250.458 177.416L272.144 184.072L296.797 161.702L327.856 170.727L348.314 166.07L370 162.564L390.458 168.88L412.144 171.886L436.797 171.958L467.856 169.501L488.314 171.965L510 173.356L530.458 174.346L552.144 172.897L576.797 173.272L607.856 173.146L628.314 172.511L650 172.761" fill="none" stroke="#5a544a" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 3"/>
+  <path d="M90 171.538L650 171.538" fill="none" stroke="#2a43c4" stroke-width="2"/>
+  <text x="658" y="175.538" fill="#2a43c4" font-size="13" text-anchor="start">true size</text>
+  <text x="20" y="24" fill="#6b665c" font-size="12" text-anchor="start">estimated calls, millions</text>
+  <text x="370" y="316" fill="#6b665c" font-size="12" text-anchor="middle">probes averaged</text>
+</svg>

@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="366" viewBox="0 0 760 366" font-family="ui-monospace, Menlo, monospace" font-size="13" text-anchor="middle">
+  <rect width="760" height="366" fill="#f7f4ec"/>
+  <text x="20" y="64" fill="#6b665c" font-size="13" text-anchor="start">start</text>
+  <rect x="150" y="44" width="64" height="30" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.6"/>
+  <text x="182" y="65" fill="#2a43c4" font-size="15" text-anchor="middle" font-weight="bold">2</text>
+  <path d="M222 47L222 71" fill="none" stroke="#1c1a17" stroke-width="2.4"/>
+  <rect x="230" y="44" width="64" height="30" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.6"/>
+  <text x="262" y="65" fill="#2a43c4" font-size="15" text-anchor="middle" font-weight="bold">5</text>
+  <path d="M302 47L302 71" fill="none" stroke="#1c1a17" stroke-width="2.4"/>
+  <rect x="310" y="44" width="64" height="30" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.1"/>
+  <text x="342" y="65" fill="#1c1a17" font-size="15" text-anchor="middle" font-weight="bold">1</text>
+  <path d="M382 47L382 71" fill="none" stroke="#1c1a17" stroke-width="2.4"/>
+  <rect x="390" y="44" width="64" height="30" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.1"/>
+  <text x="422" y="65" fill="#1c1a17" font-size="15" text-anchor="middle" font-weight="bold">4</text>
+  <rect x="470" y="44" width="64" height="30" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.1"/>
+  <text x="502" y="65" fill="#1c1a17" font-size="15" text-anchor="middle" font-weight="bold">3</text>
+  <path d="M542 47L542 71" fill="none" stroke="#1c1a17" stroke-width="2.4"/>
+  <rect x="550" y="44" width="16" height="30" fill="#1c1a17" stroke="#1c1a17" stroke-width="1"/>
+  <text x="584" y="64" fill="#1c1a17" font-size="13" text-anchor="start">4 gaps</text>
+  <text x="650" y="64" fill="#2a43c4" font-size="13" text-anchor="start">turn 2</text>
+  <text x="20" y="116" fill="#6b665c" font-size="13" text-anchor="start">after 1</text>
+  <rect x="150" y="96" width="64" height="30" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.6"/>
+  <text x="182" y="117" fill="#2a43c4" font-size="15" text-anchor="middle" font-weight="bold">5</text>
+  <path d="M222 99L222 123" fill="none" stroke="#1c1a17" stroke-width="2.4"/>
+  <rect x="230" y="96" width="64" height="30" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.6"/>
+  <text x="262" y="117" fill="#2a43c4" font-size="15" text-anchor="middle" font-weight="bold">2</text>
+  <rect x="310" y="96" width="64" height="30" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.6"/>
+  <text x="342" y="117" fill="#2a43c4" font-size="15" text-anchor="middle" font-weight="bold">1</text>
+  <path d="M382 99L382 123" fill="none" stroke="#1c1a17" stroke-width="2.4"/>
+  <rect x="390" y="96" width="64" height="30" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.1"/>
+  <text x="422" y="117" fill="#1c1a17" font-size="15" text-anchor="middle" font-weight="bold">4</text>
+  <rect x="470" y="96" width="64" height="30" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.1"/>
+  <text x="502" y="117" fill="#1c1a17" font-size="15" text-anchor="middle" font-weight="bold">3</text>
+  <path d="M542 99L542 123" fill="none" stroke="#1c1a17" stroke-width="2.4"/>
+  <rect x="550" y="96" width="16" height="30" fill="#1c1a17" stroke="#1c1a17" stroke-width="1"/>
+  <text x="584" y="116" fill="#1c1a17" font-size="13" text-anchor="start">3 gaps</text>
+  <text x="650" y="116" fill="#2a43c4" font-size="13" text-anchor="start">turn 3</text>
+  <text x="20" y="168" fill="#6b665c" font-size="13" text-anchor="start">after 2</text>
+  <rect x="150" y="148" width="64" height="30" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.6"/>
+  <text x="182" y="169" fill="#2a43c4" font-size="15" text-anchor="middle" font-weight="bold">1</text>
+  <rect x="230" y="148" width="64" height="30" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.6"/>
+  <text x="262" y="169" fill="#2a43c4" font-size="15" text-anchor="middle" font-weight="bold">2</text>
+  <path d="M302 151L302 175" fill="none" stroke="#1c1a17" stroke-width="2.4"/>
+  <rect x="310" y="148" width="64" height="30" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.6"/>
+  <text x="342" y="169" fill="#2a43c4" font-size="15" text-anchor="middle" font-weight="bold">5</text>
+  <rect x="390" y="148" width="64" height="30" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.6"/>
+  <text x="422" y="169" fill="#2a43c4" font-size="15" text-anchor="middle" font-weight="bold">4</text>
+  <rect x="470" y="148" width="64" height="30" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.6"/>
+  <text x="502" y="169" fill="#2a43c4" font-size="15" text-anchor="middle" font-weight="bold">3</text>
+  <path d="M542 151L542 175" fill="none" stroke="#1c1a17" stroke-width="2.4"/>
+  <rect x="550" y="148" width="16" height="30" fill="#1c1a17" stroke="#1c1a17" stroke-width="1"/>
+  <text x="584" y="168" fill="#1c1a17" font-size="13" text-anchor="start">2 gaps</text>
+  <text x="650" y="168" fill="#2a43c4" font-size="13" text-anchor="start">turn 5</text>
+  <text x="20" y="220" fill="#6b665c" font-size="13" text-anchor="start">after 3</text>
+  <rect x="150" y="200" width="64" height="30" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.6"/>
+  <text x="182" y="221" fill="#2a43c4" font-size="15" text-anchor="middle" font-weight="bold">3</text>
+  <rect x="230" y="200" width="64" height="30" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.6"/>
+  <text x="262" y="221" fill="#2a43c4" font-size="15" text-anchor="middle" font-weight="bold">4</text>
+  <rect x="310" y="200" width="64" height="30" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.6"/>
+  <text x="342" y="221" fill="#2a43c4" font-size="15" text-anchor="middle" font-weight="bold">5</text>
+  <path d="M382 203L382 227" fill="none" stroke="#1c1a17" stroke-width="2.4"/>
+  <rect x="390" y="200" width="64" height="30" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.1"/>
+  <text x="422" y="221" fill="#1c1a17" font-size="15" text-anchor="middle" font-weight="bold">2</text>
+  <rect x="470" y="200" width="64" height="30" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.1"/>
+  <text x="502" y="221" fill="#1c1a17" font-size="15" text-anchor="middle" font-weight="bold">1</text>
+  <path d="M542 203L542 227" fill="none" stroke="#1c1a17" stroke-width="2.4"/>
+  <rect x="550" y="200" width="16" height="30" fill="#1c1a17" stroke="#1c1a17" stroke-width="1"/>
+  <text x="584" y="220" fill="#1c1a17" font-size="13" text-anchor="start">2 gaps</text>
+  <text x="650" y="220" fill="#2a43c4" font-size="13" text-anchor="start">turn 3</text>
+  <text x="20" y="272" fill="#6b665c" font-size="13" text-anchor="start">after 4</text>
+  <rect x="150" y="252" width="64" height="30" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.6"/>
+  <text x="182" y="273" fill="#2a43c4" font-size="15" text-anchor="middle" font-weight="bold">5</text>
+  <rect x="230" y="252" width="64" height="30" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.6"/>
+  <text x="262" y="273" fill="#2a43c4" font-size="15" text-anchor="middle" font-weight="bold">4</text>
+  <rect x="310" y="252" width="64" height="30" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.6"/>
+  <text x="342" y="273" fill="#2a43c4" font-size="15" text-anchor="middle" font-weight="bold">3</text>
+  <rect x="390" y="252" width="64" height="30" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.6"/>
+  <text x="422" y="273" fill="#2a43c4" font-size="15" text-anchor="middle" font-weight="bold">2</text>
+  <rect x="470" y="252" width="64" height="30" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.6"/>
+  <text x="502" y="273" fill="#2a43c4" font-size="15" text-anchor="middle" font-weight="bold">1</text>
+  <path d="M542 255L542 279" fill="none" stroke="#1c1a17" stroke-width="2.4"/>
+  <rect x="550" y="252" width="16" height="30" fill="#1c1a17" stroke="#1c1a17" stroke-width="1"/>
+  <text x="584" y="272" fill="#1c1a17" font-size="13" text-anchor="start">1 gap</text>
+  <text x="650" y="272" fill="#2a43c4" font-size="13" text-anchor="start">turn 5</text>
+  <text x="20" y="324" fill="#6b665c" font-size="13" text-anchor="start">after 5</text>
+  <rect x="150" y="304" width="64" height="30" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.1"/>
+  <text x="182" y="325" fill="#1c1a17" font-size="15" text-anchor="middle" font-weight="bold">1</text>
+  <rect x="230" y="304" width="64" height="30" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.1"/>
+  <text x="262" y="325" fill="#1c1a17" font-size="15" text-anchor="middle" font-weight="bold">2</text>
+  <rect x="310" y="304" width="64" height="30" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.1"/>
+  <text x="342" y="325" fill="#1c1a17" font-size="15" text-anchor="middle" font-weight="bold">3</text>
+  <rect x="390" y="304" width="64" height="30" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.1"/>
+  <text x="422" y="325" fill="#1c1a17" font-size="15" text-anchor="middle" font-weight="bold">4</text>
+  <rect x="470" y="304" width="64" height="30" fill="#f7f4ec" stroke="#1c1a17" stroke-width="1.1"/>
+  <text x="502" y="325" fill="#1c1a17" font-size="15" text-anchor="middle" font-weight="bold">5</text>
+  <rect x="550" y="304" width="16" height="30" fill="#1c1a17" stroke="#1c1a17" stroke-width="1"/>
+  <text x="584" y="324" fill="#1c1a17" font-size="13" text-anchor="start">0 gaps</text>
+  <text x="558" y="30" fill="#6b665c" font-size="12" text-anchor="middle">stop</text>
+</svg>

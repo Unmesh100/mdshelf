@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="306" viewBox="0 0 760 306" font-family="ui-monospace, Menlo, monospace" font-size="13" text-anchor="middle">
+  <rect width="760" height="306" fill="#f7f4ec"/>
+  <text x="30" y="40" fill="#1c1a17" font-size="13" text-anchor="start">cut off: give up now</text>
+  <rect x="30" y="56" width="44" height="44" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="74" y="56" width="44" height="44" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="118" y="56" width="44" height="44" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="162" y="56" width="44" height="44" fill="#ebe6da" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="206" y="56" width="44" height="44" fill="#ebe6da" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="30" y="100" width="44" height="44" fill="#c9d1f0" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="74" y="100" width="44" height="44" fill="#c9d1f0" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="118" y="100" width="44" height="44" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="162" y="100" width="44" height="44" fill="#ebe6da" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="206" y="100" width="44" height="44" fill="#ebe6da" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="30" y="144" width="44" height="44" fill="#c9d1f0" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="74" y="144" width="44" height="44" fill="#c9d1f0" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="118" y="144" width="44" height="44" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="162" y="144" width="44" height="44" fill="#ebe6da" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="206" y="144" width="44" height="44" fill="#ebe6da" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="30" y="188" width="44" height="44" fill="#c9d1f0" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="74" y="188" width="44" height="44" fill="#c9d1f0" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="118" y="188" width="44" height="44" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="162" y="188" width="44" height="44" fill="#ebe6da" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="206" y="188" width="44" height="44" fill="#ebe6da" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="30" y="232" width="44" height="44" fill="#c9d1f0" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="74" y="232" width="44" height="44" fill="#c9d1f0" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="118" y="232" width="44" height="44" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="162" y="232" width="44" height="44" fill="#ebe6da" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="206" y="232" width="44" height="44" fill="#ebe6da" stroke="#8a8478" stroke-width="0.8"/>
+  <path d="M52 78L96 78L140 78L140 122L140 166L140 210L140 254" fill="none" stroke="#1c1a17" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="52" cy="78" r="6" fill="#1c1a17" stroke="none"/>
+  <circle cx="140" cy="254" r="8" fill="#2a43c4" stroke="none"/>
+  <text x="228" y="260" fill="#1c1a17" font-size="12" text-anchor="middle">door</text>
+  <text x="52" y="173" fill="#2a43c4" font-size="20" text-anchor="middle" font-weight="bold">8</text>
+  <text x="184" y="173" fill="#1c1a17" font-size="20" text-anchor="middle" font-weight="bold">10</text>
+  <text x="300" y="40" fill="#1c1a17" font-size="13" text-anchor="start">still in one piece: go on</text>
+  <rect x="300" y="56" width="44" height="44" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="344" y="56" width="44" height="44" fill="#ebe6da" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="388" y="56" width="44" height="44" fill="#ebe6da" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="432" y="56" width="44" height="44" fill="#ebe6da" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="476" y="56" width="44" height="44" fill="#ebe6da" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="300" y="100" width="44" height="44" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="344" y="100" width="44" height="44" fill="#ebe6da" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="388" y="100" width="44" height="44" fill="#ebe6da" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="432" y="100" width="44" height="44" fill="#ebe6da" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="476" y="100" width="44" height="44" fill="#ebe6da" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="300" y="144" width="44" height="44" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="344" y="144" width="44" height="44" fill="#ebe6da" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="388" y="144" width="44" height="44" fill="#ebe6da" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="432" y="144" width="44" height="44" fill="#ebe6da" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="476" y="144" width="44" height="44" fill="#ebe6da" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="300" y="188" width="44" height="44" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="344" y="188" width="44" height="44" fill="#ebe6da" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="388" y="188" width="44" height="44" fill="#ebe6da" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="432" y="188" width="44" height="44" fill="#ebe6da" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="476" y="188" width="44" height="44" fill="#ebe6da" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="300" y="232" width="44" height="44" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="344" y="232" width="44" height="44" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="388" y="232" width="44" height="44" fill="#f7f4ec" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="432" y="232" width="44" height="44" fill="#ebe6da" stroke="#8a8478" stroke-width="0.8"/>
+  <rect x="476" y="232" width="44" height="44" fill="#ebe6da" stroke="#8a8478" stroke-width="0.8"/>
+  <path d="M322 78L322 122L322 166L322 210L322 254L366 254L410 254" fill="none" stroke="#1c1a17" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="322" cy="78" r="6" fill="#1c1a17" stroke="none"/>
+  <circle cx="410" cy="254" r="8" fill="#2a43c4" stroke="none"/>
+  <text x="498" y="260" fill="#1c1a17" font-size="12" text-anchor="middle">door</text>
+  <text x="454" y="173" fill="#1c1a17" font-size="20" text-anchor="middle" font-weight="bold">18</text>
+  <text x="552" y="72" fill="#2a43c4" font-size="13" text-anchor="start">the varnisher stands</text>
+  <text x="552" y="94" fill="#2a43c4" font-size="13" text-anchor="start">on the blue dot</text>
+  <text x="552" y="116" fill="#6b665c" font-size="13" text-anchor="start"></text>
+  <text x="552" y="138" fill="#6b665c" font-size="13" text-anchor="start">numbers: dry squares</text>
+  <text x="552" y="160" fill="#6b665c" font-size="13" text-anchor="start">in each part</text>
+  <text x="552" y="182" fill="#6b665c" font-size="13" text-anchor="start"></text>
+  <text x="552" y="204" fill="#6b665c" font-size="13" text-anchor="start">left: whichever side</text>
+  <text x="552" y="226" fill="#6b665c" font-size="13" text-anchor="start">she takes next, the</text>
+  <text x="552" y="248" fill="#6b665c" font-size="13" text-anchor="start">other stays bare</text>
+</svg>
