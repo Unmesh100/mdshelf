@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="420" viewBox="0 0 740 420" font-family="ui-monospace, Menlo, monospace">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1c1a17"/></marker></defs>
+<rect width="740" height="420" fill="#f7f4ec"/>
+<rect x="305" y="40" width="253.5" height="330" rx="0" fill="#e2dccd" stroke="none" stroke-width="0"/>
+<text x="431.75" y="32" text-anchor="middle" font-size="12" fill="#6b665c">tunnel: no readings</text>
+<path d="M500.0 44.0L500.0 368.0" fill="none" stroke="#1c1a17" stroke-width="1" stroke-dasharray="4 4"/>
+<path d="M71.0 80.0L90.5 80.0L110.0 80.0L129.5 80.0L149.0 79.9L168.5 79.9L188.0 79.8L207.5 79.6L227.0 77.4L246.5 62.4L266.0 50.1L285.5 71.6L305.0 79.4L324.5 80.0L344.0 80.0L363.5 80.0L383.0 80.0L402.5 80.0L422.0 80.0L441.5 80.0L461.0 80.0L480.5 80.0L500.0 80.0L519.5 80.0L539.0 80.0L558.5 80.0L578.0 80.0L597.5 80.0L617.0 80.0L636.5 80.0L656.0 80.0L675.5 80.0L695.0 80.0L695.0 80L71.0 80Z" fill="#e7cf94" stroke="#9c7420" stroke-width="1.5"/>
+<text x="60" y="80" text-anchor="end" font-size="12" fill="#1c1a17">90 m</text>
+<circle cx="285.5" cy="80" r="4" fill="#1c1a17" stroke="none" stroke-width="1"/>
+<path d="M71.0 126.0L90.5 126.0L110.0 125.9L129.5 125.9L149.0 125.8L168.5 125.8L188.0 125.6L207.5 125.5L227.0 125.3L246.5 124.8L266.0 120.9L285.5 109.6L305.0 103.1L324.5 115.9L344.0 124.1L363.5 125.8L383.0 126.0L402.5 126.0L422.0 126.0L441.5 126.0L461.0 126.0L480.5 126.0L500.0 126.0L519.5 126.0L539.0 126.0L558.5 126.0L578.0 126.0L597.5 126.0L617.0 126.0L636.5 126.0L656.0 126.0L675.5 126.0L695.0 126.0L695.0 126L71.0 126Z" fill="#e7cf94" stroke="#9c7420" stroke-width="1.5"/>
+<text x="60" y="126" text-anchor="end" font-size="12" fill="#1c1a17">115 m</text>
+<circle cx="334.25" cy="126" r="4" fill="#1c1a17" stroke="none" stroke-width="1"/>
+<path d="M71.0 172.0L90.5 171.9L110.0 171.8L129.5 171.8L149.0 171.6L168.5 171.5L188.0 171.5L207.5 171.5L227.0 171.4L246.5 171.4L266.0 171.2L285.5 170.1L305.0 165.8L324.5 157.1L344.0 153.3L363.5 161.7L383.0 169.0L402.5 171.5L422.0 171.9L441.5 172.0L461.0 172.0L480.5 172.0L500.0 172.0L519.5 172.0L539.0 172.0L558.5 172.0L578.0 172.0L597.5 172.0L617.0 172.0L636.5 172.0L656.0 172.0L675.5 172.0L695.0 172.0L695.0 172L71.0 172Z" fill="#e7cf94" stroke="#9c7420" stroke-width="1.5"/>
+<text x="60" y="172" text-anchor="end" font-size="12" fill="#1c1a17">140 m</text>
+<circle cx="383" cy="172" r="4" fill="#1c1a17" stroke="none" stroke-width="1"/>
+<path d="M71.0 217.9L90.5 217.8L110.0 217.6L129.5 217.5L149.0 217.5L168.5 217.5L188.0 217.5L207.5 217.5L227.0 217.5L246.5 217.5L266.0 217.4L285.5 217.4L305.0 217.3L324.5 216.9L344.0 215.3L363.5 211.1L383.0 205.2L402.5 203.4L422.0 208.3L441.5 214.0L461.0 216.9L480.5 217.8L500.0 218.0L519.5 218.0L539.0 218.0L558.5 218.0L578.0 218.0L597.5 218.0L617.0 218.0L636.5 218.0L656.0 218.0L675.5 218.0L695.0 218.0L695.0 218L71.0 218Z" fill="#e7cf94" stroke="#9c7420" stroke-width="1.5"/>
+<text x="60" y="218" text-anchor="end" font-size="12" fill="#1c1a17">165 m</text>
+<circle cx="431.75" cy="218" r="4" fill="#1c1a17" stroke="none" stroke-width="1"/>
+<path d="M71.0 263.8L90.5 263.8L110.0 263.5L129.5 263.5L149.0 263.5L168.5 263.5L188.0 263.5L207.5 263.5L227.0 263.5L246.5 263.5L266.0 263.5L285.5 263.5L305.0 263.5L324.5 263.4L344.0 263.4L363.5 263.2L383.0 262.6L402.5 260.8L422.0 257.1L441.5 253.0L461.0 251.9L480.5 255.2L500.0 259.6L519.5 262.5L539.0 263.6L558.5 263.9L578.0 264.0L597.5 264.0L617.0 264.0L636.5 264.0L656.0 264.0L675.5 264.0L695.0 264.0L695.0 264L71.0 264Z" fill="#e7cf94" stroke="#9c7420" stroke-width="1.5"/>
+<text x="60" y="264" text-anchor="end" font-size="12" fill="#1c1a17">190 m</text>
+<circle cx="480.5" cy="264" r="4" fill="#1c1a17" stroke="none" stroke-width="1"/>
+<path d="M71.0 309.8L90.5 309.8L110.0 309.5L129.5 309.5L149.0 309.5L168.5 309.5L188.0 309.5L207.5 309.5L227.0 309.5L246.5 309.5L266.0 309.5L285.5 309.5L305.0 309.5L324.5 309.5L344.0 309.5L363.5 309.4L383.0 309.4L402.5 309.2L422.0 308.4L441.5 306.5L461.0 303.3L480.5 300.0L500.0 299.2L519.5 301.8L539.0 305.6L558.5 308.3L578.0 309.5L597.5 309.9L617.0 310.0L636.5 310.0L656.0 310.0L675.5 310.0L695.0 310.0L695.0 310L71.0 310Z" fill="#e7cf94" stroke="#9c7420" stroke-width="1.5"/>
+<text x="60" y="310" text-anchor="end" font-size="12" fill="#1c1a17">215 m</text>
+<circle cx="529.25" cy="310" r="4" fill="#1c1a17" stroke="none" stroke-width="1"/>
+<path d="M71.0 356.0L90.5 356.0L110.0 356.0L129.5 356.0L149.0 356.0L168.5 356.0L188.0 356.0L207.5 356.0L227.0 356.0L246.5 356.0L266.0 356.0L285.5 356.0L305.0 356.0L324.5 356.0L344.0 356.0L363.5 356.0L383.0 356.0L402.5 356.0L422.0 356.0L441.5 356.0L461.0 356.0L480.5 356.0L500.0 355.8L519.5 354.0L539.0 344.0L558.5 330.9L578.0 339.2L597.5 352.3L617.0 355.7L636.5 356.0L656.0 356.0L675.5 356.0L695.0 356.0L695.0 356L71.0 356Z" fill="#e7cf94" stroke="#9c7420" stroke-width="1.5"/>
+<text x="60" y="356" text-anchor="end" font-size="12" fill="#1c1a17">240 m</text>
+<circle cx="578" cy="356" r="4" fill="#1c1a17" stroke="none" stroke-width="1"/>
+<text x="110" y="392" text-anchor="middle" font-size="12" fill="#6b665c">0</text>
+<text x="305" y="392" text-anchor="middle" font-size="12" fill="#6b665c">100</text>
+<text x="500" y="392" text-anchor="middle" font-size="12" fill="#6b665c">mill, 200</text>
+<text x="675.5" y="392" text-anchor="middle" font-size="12" fill="#6b665c">290 m</text>
+<text x="370" y="412" text-anchor="middle" font-size="11" fill="#6b665c">each row: the belief along the lane when the walker is at the dot</text>
+</svg>

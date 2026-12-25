@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="400" viewBox="0 0 740 400" font-family="ui-monospace, Menlo, monospace">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1c1a17"/></marker></defs>
+<rect width="740" height="400" fill="#f7f4ec"/>
+<path d="M80.0 330.0L260.0 250.0" fill="none" stroke="#8a8478" stroke-width="2.5"/>
+<path d="M260.0 250.0L620.0 90.0" fill="none" stroke="#8a8478" stroke-width="2.5"/>
+<path d="M260.0 250.0L470.0 240.0" fill="none" stroke="#8a8478" stroke-width="2.5" stroke-dasharray="3 5"/>
+<path d="M470.0 240.0L620.0 90.0" fill="none" stroke="#8a8478" stroke-width="2.5"/>
+<path d="M250.0 345.0L620.0 90.0" fill="none" stroke="#8a8478" stroke-width="2.5"/>
+<path d="M80.0 330.0L250.0 345.0" fill="none" stroke="#9c7420" stroke-width="6"/>
+<path d="M250.0 345.0L620.0 320.0" fill="none" stroke="#9c7420" stroke-width="6"/>
+<path d="M620.0 320.0L620.0 90.0" fill="none" stroke="#9c7420" stroke-width="6"/>
+<path d="M432 162L448 178M448 162L432 178" fill="none" stroke="#1c1a17" stroke-width="3"/>
+<path d="M471 179L487 195M487 179L471 195" fill="none" stroke="#1c1a17" stroke-width="3"/>
+<circle cx="80" cy="330" r="9" fill="#f7f4ec" stroke="#1c1a17" stroke-width="2"/>
+<circle cx="260" cy="250" r="9" fill="#f7f4ec" stroke="#1c1a17" stroke-width="2"/>
+<circle cx="470" cy="240" r="9" fill="#f7f4ec" stroke="#1c1a17" stroke-width="2"/>
+<circle cx="620" cy="90" r="9" fill="#f7f4ec" stroke="#1c1a17" stroke-width="2"/>
+<circle cx="250" cy="345" r="9" fill="#f7f4ec" stroke="#1c1a17" stroke-width="2"/>
+<circle cx="620" cy="320" r="9" fill="#f7f4ec" stroke="#1c1a17" stroke-width="2"/>
+<text x="80" y="364" text-anchor="middle" font-size="13" fill="#1c1a17">pharmacy</text>
+<text x="236" y="230" text-anchor="middle" font-size="13" fill="#1c1a17">steps</text>
+<text x="484" y="262" text-anchor="start" font-size="13" fill="#1c1a17">school gate</text>
+<text x="620" y="68" text-anchor="middle" font-size="13" fill="#1c1a17" font-weight="600">lookout</text>
+<text x="250" y="376" text-anchor="middle" font-size="13" fill="#1c1a17">tram stop</text>
+<text x="634" y="340" text-anchor="start" font-size="12" fill="#1c1a17">Cemetery Lane</text>
+<text x="450" y="150" text-anchor="end" font-size="12" fill="#1c1a17">64 steps, 120 m</text>
+<text x="342" y="237" text-anchor="middle" font-size="11" fill="#6b665c">not checked</text>
+<text x="320" y="264" text-anchor="middle" font-size="11" fill="#6b665c">90 m</text>
+<text x="530" y="196" text-anchor="start" font-size="11" fill="#6b665c">160 m, 4%</text>
+<text x="330" y="312" text-anchor="start" font-size="12" fill="#1c1a17">210 m, 11%</text>
+<text x="150" y="284" text-anchor="end" font-size="12" fill="#6b665c">250 m</text>
+<text x="155" y="358" text-anchor="middle" font-size="12" fill="#6b665c">180 m</text>
+<text x="450" y="358" text-anchor="middle" font-size="12" fill="#6b665c">220 m, 5%</text>
+<text x="634" y="222" text-anchor="start" font-size="12" fill="#6b665c">190 m, 4.5%</text>
+<rect x="300" y="356" width="16" height="5" rx="0" fill="#1c1a17" stroke="#1c1a17" stroke-width="0"/>
+<path d="M302 361V368M314 361V368" fill="none" stroke="#1c1a17" stroke-width="2"/>
+<rect x="612" y="344" width="16" height="5" rx="0" fill="#1c1a17" stroke="#1c1a17" stroke-width="0"/>
+<path d="M614 349V356M626 349V356" fill="none" stroke="#1c1a17" stroke-width="2"/>
+<rect x="648" y="84" width="16" height="5" rx="0" fill="#1c1a17" stroke="#1c1a17" stroke-width="0"/>
+<path d="M650 89V96M662 89V96" fill="none" stroke="#1c1a17" stroke-width="2"/>
+<rect x="14" y="14" width="16" height="5" rx="0" fill="#1c1a17" stroke="#1c1a17" stroke-width="0"/>
+<path d="M16 19V26M28 19V26" fill="none" stroke="#1c1a17" stroke-width="2"/>
+<text x="38" y="25" text-anchor="start" font-size="12" fill="#6b665c">a seat</text>
+<path d="M14.0 44.0L34.0 44.0" fill="none" stroke="#9c7420" stroke-width="6"/>
+<text x="40" y="48" text-anchor="start" font-size="12" fill="#6b665c">the way that can be promised, 590 m</text>
+</svg>

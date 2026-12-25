@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="340" viewBox="0 0 740 340" font-family="ui-monospace, Menlo, monospace">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1c1a17"/></marker></defs>
+<rect width="740" height="340" fill="#f7f4ec"/>
+<rect x="40" y="44.76" width="471.24" height="150.48" rx="0" fill="#efe4c8" stroke="none" stroke-width="0"/>
+<rect x="360.76" y="120" width="150.48" height="190" rx="0" fill="#efe4c8" stroke="none" stroke-width="0"/>
+<path d="M40.0 120.0L436.0 120.0L436.0 310.0" fill="none" stroke="#9c7420" stroke-width="4"/>
+<path d="M436.0 120.0L660.4 120.0" fill="none" stroke="#1c1a17" stroke-width="2" stroke-dasharray="6 4"/>
+<circle cx="40" cy="120" r="3" fill="#1c1a17" stroke="none" stroke-width="1"/>
+<circle cx="58.48" cy="120" r="3" fill="#1c1a17" stroke="none" stroke-width="1"/>
+<circle cx="76.96" cy="120" r="3" fill="#1c1a17" stroke="none" stroke-width="1"/>
+<circle cx="95.44" cy="120" r="3" fill="#1c1a17" stroke="none" stroke-width="1"/>
+<circle cx="113.92" cy="120" r="3" fill="#1c1a17" stroke="none" stroke-width="1"/>
+<circle cx="132.4" cy="120" r="3" fill="#1c1a17" stroke="none" stroke-width="1"/>
+<circle cx="150.88" cy="120" r="3" fill="#1c1a17" stroke="none" stroke-width="1"/>
+<circle cx="169.36" cy="120" r="3" fill="#1c1a17" stroke="none" stroke-width="1"/>
+<circle cx="187.84" cy="120" r="3" fill="#1c1a17" stroke="none" stroke-width="1"/>
+<circle cx="206.32" cy="120" r="3" fill="#1c1a17" stroke="none" stroke-width="1"/>
+<circle cx="224.8" cy="120" r="3" fill="#1c1a17" stroke="none" stroke-width="1"/>
+<circle cx="243.28" cy="120" r="3" fill="#1c1a17" stroke="none" stroke-width="1"/>
+<circle cx="261.76" cy="120" r="3" fill="#1c1a17" stroke="none" stroke-width="1"/>
+<circle cx="280.24" cy="120" r="3" fill="#1c1a17" stroke="none" stroke-width="1"/>
+<circle cx="298.72" cy="120" r="3" fill="#1c1a17" stroke="none" stroke-width="1"/>
+<circle cx="317.2" cy="120" r="3" fill="#1c1a17" stroke="none" stroke-width="1"/>
+<circle cx="335.68" cy="120" r="3" fill="#1c1a17" stroke="none" stroke-width="1"/>
+<circle cx="354.16" cy="120" r="3" fill="#1c1a17" stroke="none" stroke-width="1"/>
+<circle cx="372.64" cy="120" r="3" fill="#1c1a17" stroke="none" stroke-width="1"/>
+<circle cx="391.12" cy="120" r="3" fill="#1c1a17" stroke="none" stroke-width="1"/>
+<circle cx="409.6" cy="120" r="3" fill="#1c1a17" stroke="none" stroke-width="1"/>
+<circle cx="428.08" cy="120" r="3" fill="#1c1a17" stroke="none" stroke-width="1"/>
+<circle cx="446.56" cy="120" r="3" fill="#1c1a17" stroke="none" stroke-width="1"/>
+<circle cx="465.04" cy="120" r="3" fill="#1c1a17" stroke="none" stroke-width="1"/>
+<circle cx="483.52" cy="120" r="3" fill="#1c1a17" stroke="none" stroke-width="1"/>
+<circle cx="502" cy="120" r="3" fill="#1c1a17" stroke="none" stroke-width="1"/>
+<circle cx="520.48" cy="120" r="3" fill="#1c1a17" stroke="none" stroke-width="1"/>
+<circle cx="538.96" cy="120" r="3" fill="#1c1a17" stroke="none" stroke-width="1"/>
+<circle cx="557.44" cy="120" r="3" fill="#1c1a17" stroke="none" stroke-width="1"/>
+<circle cx="575.92" cy="120" r="3" fill="#1c1a17" stroke="none" stroke-width="1"/>
+<circle cx="594.4" cy="120" r="3" fill="#1c1a17" stroke="none" stroke-width="1"/>
+<circle cx="612.88" cy="120" r="3" fill="#1c1a17" stroke="none" stroke-width="1"/>
+<circle cx="631.36" cy="120" r="3" fill="#1c1a17" stroke="none" stroke-width="1"/>
+<circle cx="649.84" cy="120" r="3" fill="#1c1a17" stroke="none" stroke-width="1"/>
+<circle cx="436" cy="280" r="8" fill="#f7f4ec" stroke="#9c7420" stroke-width="3"/>
+<text x="420" y="284" text-anchor="end" font-size="13" fill="#1c1a17" font-weight="600">market</text>
+<path d="M586.5 120.0L586.5 160.0" fill="none" stroke="#1c1a17" stroke-width="1.5"/>
+<circle cx="586.48" cy="120" r="6" fill="#9c7420" stroke="none" stroke-width="1"/>
+<rect x="524.44" y="160" width="204" height="74" rx="8" fill="#fffdf7" stroke="#9c7420" stroke-width="1.5"/>
+<text x="536.44" y="182" text-anchor="start" font-size="12" fill="#1c1a17">The route turned right</text>
+<text x="536.44" y="200" text-anchor="start" font-size="12" fill="#1c1a17">a little way back. The</text>
+<text x="536.44" y="218" text-anchor="start" font-size="12" fill="#1c1a17">market is behind you.</text>
+<text x="45.28" y="62.76" text-anchor="start" font-size="12" fill="#6b665c">band: 35 m, and 22 m of claimed accuracy</text>
+<text x="586.48" y="106" text-anchor="middle" font-size="12" fill="#1c1a17">114 m</text>
+<text x="436" y="106" text-anchor="middle" font-size="12" fill="#1c1a17">corner</text>
+<text x="185.2" y="142" text-anchor="middle" font-size="12" fill="#6b665c">the route</text>
+<text x="277.6" y="106" text-anchor="middle" font-size="12" fill="#6b665c">walking</text>
+<text x="370" y="330" text-anchor="middle" font-size="11" fill="#6b665c">one dot for every ten seconds; the remark comes forty seconds after the band</text>
+</svg>

@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="340" viewBox="0 0 740 340" font-family="ui-monospace, Menlo, monospace">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1c1a17"/></marker></defs>
+<rect width="740" height="340" fill="#f7f4ec"/>
+<path d="M62.0 286.0L62.0 60.0" fill="none" stroke="#d8d0bd" stroke-width="12"/>
+<path d="M62.0 250.0L146.0 250.0L146.0 60.0" fill="none" stroke="#d8d0bd" stroke-width="12"/>
+<rect x="56.0865" y="272.587" width="11.8269" height="11.8269" rx="0" fill="#9c7420" stroke="#9c7420" stroke-width="0"/>
+<rect x="52.1459" y="240.146" width="19.7083" height="19.7083" rx="0" fill="#9c7420" stroke="#9c7420" stroke-width="0"/>
+<rect x="56.7054" y="216.205" width="10.5892" height="10.5892" rx="0" fill="#9c7420" stroke="#9c7420" stroke-width="0"/>
+<rect x="58.7745" y="189.774" width="6.45105" height="6.45105" rx="0" fill="#9c7420" stroke="#9c7420" stroke-width="0"/>
+<rect x="60.5" y="163" width="3" height="3" rx="0" fill="#9c7420" stroke="#9c7420" stroke-width="0"/>
+<rect x="78.4546" y="242.455" width="15.0908" height="15.0908" rx="0" fill="#9c7420" stroke="#9c7420" stroke-width="0"/>
+<rect x="103.527" y="243.527" width="12.9468" height="12.9468" rx="0" fill="#9c7420" stroke="#9c7420" stroke-width="0"/>
+<rect x="132.387" y="248.387" width="3.22552" height="3.22552" rx="0" fill="#9c7420" stroke="#9c7420" stroke-width="0"/>
+<circle cx="92.6615" cy="256.781" r="6" fill="none" stroke="#1c1a17" stroke-width="2"/>
+<text x="104" y="34" text-anchor="middle" font-size="13" fill="#1c1a17">after 10 m</text>
+<text x="104" y="314" text-anchor="middle" font-size="12" fill="#6b665c">65% left</text>
+<path d="M244.0 286.0L244.0 60.0" fill="none" stroke="#d8d0bd" stroke-width="12"/>
+<path d="M244.0 250.0L328.0 250.0L328.0 60.0" fill="none" stroke="#d8d0bd" stroke-width="12"/>
+<rect x="241.312" y="275.812" width="5.37587" height="5.37587" rx="0" fill="#9c7420" stroke="#9c7420" stroke-width="0"/>
+<rect x="240.73" y="246.73" width="6.54003" height="6.54003" rx="0" fill="#9c7420" stroke="#9c7420" stroke-width="0"/>
+<rect x="239.313" y="216.813" width="9.37315" height="9.37315" rx="0" fill="#9c7420" stroke="#9c7420" stroke-width="0"/>
+<rect x="239.941" y="188.941" width="8.11739" height="8.11739" rx="0" fill="#9c7420" stroke="#9c7420" stroke-width="0"/>
+<rect x="241.918" y="162.418" width="4.16413" height="4.16413" rx="0" fill="#9c7420" stroke="#9c7420" stroke-width="0"/>
+<rect x="242.5" y="134.5" width="3" height="3" rx="0" fill="#9c7420" stroke="#9c7420" stroke-width="0"/>
+<rect x="261.549" y="243.549" width="12.9021" height="12.9021" rx="0" fill="#9c7420" stroke="#9c7420" stroke-width="0"/>
+<rect x="282.219" y="240.219" width="19.5611" height="19.5611" rx="0" fill="#9c7420" stroke="#9c7420" stroke-width="0"/>
+<rect x="307.365" y="241.365" width="17.2699" height="17.2699" rx="0" fill="#9c7420" stroke="#9c7420" stroke-width="0"/>
+<rect x="324.434" y="232.184" width="7.1319" height="7.1319" rx="0" fill="#9c7420" stroke="#9c7420" stroke-width="0"/>
+<rect x="326.5" y="205.75" width="3" height="3" rx="0" fill="#9c7420" stroke="#9c7420" stroke-width="0"/>
+<circle cx="303.346" cy="212.955" r="6" fill="none" stroke="#1c1a17" stroke-width="2"/>
+<text x="286" y="34" text-anchor="middle" font-size="13" fill="#1c1a17">after 20 m</text>
+<text x="286" y="314" text-anchor="middle" font-size="12" fill="#6b665c">22% left</text>
+<path d="M426.0 286.0L426.0 60.0" fill="none" stroke="#d8d0bd" stroke-width="12"/>
+<path d="M426.0 250.0L510.0 250.0L510.0 60.0" fill="none" stroke="#d8d0bd" stroke-width="12"/>
+<rect x="424.5" y="277" width="3" height="3" rx="0" fill="#9c7420" stroke="#9c7420" stroke-width="0"/>
+<rect x="423.918" y="247.918" width="4.16413" height="4.16413" rx="0" fill="#9c7420" stroke="#9c7420" stroke-width="0"/>
+<rect x="421.977" y="217.477" width="8.04587" height="8.04587" rx="0" fill="#9c7420" stroke="#9c7420" stroke-width="0"/>
+<rect x="416.279" y="183.279" width="19.4425" height="19.4425" rx="0" fill="#9c7420" stroke="#9c7420" stroke-width="0"/>
+<rect x="416.845" y="155.345" width="18.3096" height="18.3096" rx="0" fill="#9c7420" stroke="#9c7420" stroke-width="0"/>
+<rect x="421.699" y="131.699" width="8.6014" height="8.6014" rx="0" fill="#9c7420" stroke="#9c7420" stroke-width="0"/>
+<rect x="424.5" y="106" width="3" height="3" rx="0" fill="#9c7420" stroke="#9c7420" stroke-width="0"/>
+<rect x="447.155" y="247.155" width="5.68929" height="5.68929" rx="0" fill="#9c7420" stroke="#9c7420" stroke-width="0"/>
+<rect x="469.283" y="245.283" width="9.43462" height="9.43462" rx="0" fill="#9c7420" stroke="#9c7420" stroke-width="0"/>
+<rect x="493.699" y="245.699" width="8.6014" height="8.6014" rx="0" fill="#9c7420" stroke="#9c7420" stroke-width="0"/>
+<rect x="506.354" y="232.104" width="7.29219" height="7.29219" rx="0" fill="#9c7420" stroke="#9c7420" stroke-width="0"/>
+<rect x="507.536" y="204.786" width="4.92707" height="4.92707" rx="0" fill="#9c7420" stroke="#9c7420" stroke-width="0"/>
+<rect x="508.5" y="177.25" width="3" height="3" rx="0" fill="#9c7420" stroke="#9c7420" stroke-width="0"/>
+<circle cx="430.756" cy="173.326" r="6" fill="none" stroke="#1c1a17" stroke-width="2"/>
+<text x="468" y="34" text-anchor="middle" font-size="13" fill="#1c1a17">after 30 m</text>
+<text x="468" y="314" text-anchor="middle" font-size="12" fill="#6b665c">76% left</text>
+<path d="M608.0 286.0L608.0 60.0" fill="none" stroke="#d8d0bd" stroke-width="12"/>
+<path d="M608.0 250.0L692.0 250.0L692.0 60.0" fill="none" stroke="#d8d0bd" stroke-width="12"/>
+<rect x="606.5" y="248.5" width="3" height="3" rx="0" fill="#9c7420" stroke="#9c7420" stroke-width="0"/>
+<rect x="606.5" y="220" width="3" height="3" rx="0" fill="#9c7420" stroke="#9c7420" stroke-width="0"/>
+<rect x="604.161" y="189.161" width="7.67828" height="7.67828" rx="0" fill="#9c7420" stroke="#9c7420" stroke-width="0"/>
+<rect x="597.604" y="154.104" width="20.7929" height="20.7929" rx="0" fill="#9c7420" stroke="#9c7420" stroke-width="0"/>
+<rect x="596.749" y="124.749" width="22.5017" height="22.5017" rx="0" fill="#9c7420" stroke="#9c7420" stroke-width="0"/>
+<rect x="602.518" y="102.018" width="10.9647" height="10.9647" rx="0" fill="#9c7420" stroke="#9c7420" stroke-width="0"/>
+<rect x="606.5" y="77.5" width="3" height="3" rx="0" fill="#9c7420" stroke="#9c7420" stroke-width="0"/>
+<rect x="630.5" y="248.5" width="3" height="3" rx="0" fill="#9c7420" stroke="#9c7420" stroke-width="0"/>
+<rect x="654.5" y="248.5" width="3" height="3" rx="0" fill="#9c7420" stroke="#9c7420" stroke-width="0"/>
+<rect x="678.5" y="248.5" width="3" height="3" rx="0" fill="#9c7420" stroke="#9c7420" stroke-width="0"/>
+<rect x="690.5" y="234.25" width="3" height="3" rx="0" fill="#9c7420" stroke="#9c7420" stroke-width="0"/>
+<rect x="690.5" y="205.75" width="3" height="3" rx="0" fill="#9c7420" stroke="#9c7420" stroke-width="0"/>
+<rect x="690.5" y="177.25" width="3" height="3" rx="0" fill="#9c7420" stroke="#9c7420" stroke-width="0"/>
+<rect x="690.5" y="148.75" width="3" height="3" rx="0" fill="#9c7420" stroke="#9c7420" stroke-width="0"/>
+<circle cx="632.821" cy="134.917" r="6" fill="none" stroke="#1c1a17" stroke-width="2"/>
+<text x="650" y="34" text-anchor="middle" font-size="13" fill="#1c1a17">after 40 m</text>
+<text x="650" y="314" text-anchor="middle" font-size="12" fill="#6b665c">98% left</text>
+<text x="370" y="334" text-anchor="middle" font-size="11" fill="#6b665c">squares: share of belief in a cell; circle: the reading</text>
+</svg>

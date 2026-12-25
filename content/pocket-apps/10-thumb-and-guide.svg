@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="370" viewBox="0 0 740 370" font-family="ui-monospace, Menlo, monospace">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1c1a17"/></marker></defs>
+<rect width="740" height="370" fill="#f7f4ec"/>
+<text x="14" y="26" text-anchor="start" font-size="13" fill="#1c1a17" font-weight="600">two roads to the player</text>
+<text x="14" y="64" text-anchor="start" font-size="12" fill="#6b665c">thumb</text>
+<path d="M90.0 60.0L720.0 60.0" fill="none" stroke="#d8d0bd" stroke-width="1.5"/>
+<text x="14" y="104" text-anchor="start" font-size="12" fill="#6b665c">guide</text>
+<path d="M90.0 100.0L720.0 100.0" fill="none" stroke="#d8d0bd" stroke-width="1.5"/>
+<text x="14" y="144" text-anchor="start" font-size="12" fill="#6b665c">heard</text>
+<path d="M90.0 140.0L720.0 140.0" fill="none" stroke="#d8d0bd" stroke-width="1.5"/>
+<circle cx="200" cy="60" r="6" fill="#9c7420" stroke="none" stroke-width="1"/>
+<text x="212" y="52" text-anchor="start" font-size="12" fill="#1c1a17">plays guildhall</text>
+<circle cx="260" cy="100" r="6" fill="#1c1a17" stroke="none" stroke-width="1"/>
+<text x="272" y="92" text-anchor="start" font-size="12" fill="#1c1a17">has reached the well</text>
+<rect x="200" y="126" width="60" height="28" rx="0" fill="#e7cf94" stroke="#9c7420" stroke-width="1.5"/>
+<rect x="260" y="126" width="460" height="28" rx="0" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5"/>
+<text x="490" y="145" text-anchor="middle" font-size="13" fill="#1c1a17">well</text>
+<text x="230" y="172" text-anchor="middle" font-size="12" fill="#6b665c">guildhall</text>
+<path d="M200.0 66.0L200.0 124.0" fill="none" stroke="#1c1a17" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M260.0 106.0L260.0 124.0" fill="none" stroke="#1c1a17" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="14" y="214" text-anchor="start" font-size="13" fill="#1c1a17" font-weight="600">one door</text>
+<text x="14" y="248" text-anchor="start" font-size="12" fill="#6b665c">thumb</text>
+<path d="M90.0 244.0L720.0 244.0" fill="none" stroke="#d8d0bd" stroke-width="1.5"/>
+<text x="14" y="288" text-anchor="start" font-size="12" fill="#6b665c">guide</text>
+<path d="M90.0 284.0L720.0 284.0" fill="none" stroke="#d8d0bd" stroke-width="1.5"/>
+<text x="14" y="336" text-anchor="start" font-size="12" fill="#6b665c">heard</text>
+<path d="M90.0 332.0L720.0 332.0" fill="none" stroke="#d8d0bd" stroke-width="1.5"/>
+<rect x="300" y="232" width="96" height="66" rx="8" fill="#fffdf7" stroke="#9c7420" stroke-width="2"/>
+<text x="348" y="262" text-anchor="middle" font-size="12" fill="#1c1a17">one at</text>
+<text x="348" y="278" text-anchor="middle" font-size="12" fill="#1c1a17">a time</text>
+<circle cx="200" cy="244" r="6" fill="#9c7420" stroke="none" stroke-width="1"/>
+<path d="M206.0 244.0L298.0 250.0" fill="none" stroke="#1c1a17" stroke-width="1.5" marker-end="url(#a)"/>
+<circle cx="260" cy="284" r="6" fill="#1c1a17" stroke="none" stroke-width="1"/>
+<path d="M266.0 284.0L298.0 280.0" fill="none" stroke="#1c1a17" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="360" y="318" width="200" height="28" rx="0" fill="#e7cf94" stroke="#9c7420" stroke-width="1.5"/>
+<text x="460" y="337" text-anchor="middle" font-size="13" fill="#1c1a17">guildhall</text>
+<rect x="590" y="318" width="130" height="28" rx="0" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5" stroke-dasharray="5 3"/>
+<text x="655" y="337" text-anchor="middle" font-size="11" fill="#1c1a17">well, if near</text>
+<path d="M374.0 298.0L374.0 316.0" fill="none" stroke="#1c1a17" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="410" y="268" text-anchor="start" font-size="12" fill="#6b665c">the person first, the well on the list</text>
+</svg>

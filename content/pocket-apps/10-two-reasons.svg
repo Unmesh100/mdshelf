@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="360" viewBox="0 0 740 360" font-family="ui-monospace, Menlo, monospace">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1c1a17"/></marker></defs>
+<rect width="740" height="360" fill="#f7f4ec"/>
+<path d="M150.0 44.0L150.0 318.0" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<text x="150" y="36" text-anchor="middle" font-size="12" fill="#6b665c">0 s</text>
+<path d="M206.0 44.0L206.0 318.0" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<text x="206" y="36" text-anchor="middle" font-size="12" fill="#6b665c">1 s</text>
+<path d="M262.0 44.0L262.0 318.0" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<text x="262" y="36" text-anchor="middle" font-size="12" fill="#6b665c">2 s</text>
+<path d="M318.0 44.0L318.0 318.0" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<text x="318" y="36" text-anchor="middle" font-size="12" fill="#6b665c">3 s</text>
+<path d="M374.0 44.0L374.0 318.0" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<text x="374" y="36" text-anchor="middle" font-size="12" fill="#6b665c">4 s</text>
+<path d="M430.0 44.0L430.0 318.0" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<text x="430" y="36" text-anchor="middle" font-size="12" fill="#6b665c">5 s</text>
+<path d="M486.0 44.0L486.0 318.0" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<text x="486" y="36" text-anchor="middle" font-size="12" fill="#6b665c">6 s</text>
+<path d="M542.0 44.0L542.0 318.0" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<text x="542" y="36" text-anchor="middle" font-size="12" fill="#6b665c">7 s</text>
+<path d="M598.0 44.0L598.0 318.0" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<text x="598" y="36" text-anchor="middle" font-size="12" fill="#6b665c">8 s</text>
+<path d="M654.0 44.0L654.0 318.0" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<text x="654" y="36" text-anchor="middle" font-size="12" fill="#6b665c">9 s</text>
+<path d="M710.0 44.0L710.0 318.0" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<text x="710" y="36" text-anchor="middle" font-size="12" fill="#6b665c">10 s</text>
+<text x="14" y="75" text-anchor="start" font-size="13" fill="#1c1a17">prompt</text>
+<rect x="262" y="56" width="336" height="28" rx="0" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5"/>
+<text x="430" y="75" text-anchor="middle" font-size="12" fill="#1c1a17">in 200 metres, keep left</text>
+<text x="14" y="117" text-anchor="start" font-size="13" fill="#1c1a17">call</text>
+<rect x="374" y="98" width="112" height="28" rx="0" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5"/>
+<text x="430" y="117" text-anchor="middle" font-size="12" fill="#1c1a17">rings</text>
+<text x="14" y="170" text-anchor="start" font-size="13" fill="#1c1a17">one reason</text>
+<text x="14" y="187" text-anchor="start" font-size="12" fill="#6b665c">remembered</text>
+<rect x="150" y="156" width="112" height="28" rx="0" fill="#e7cf94" stroke="#9c7420" stroke-width="1.5"/>
+<text x="206" y="175" text-anchor="middle" font-size="12" fill="#1c1a17">story</text>
+<rect x="486" y="156" width="224" height="28" rx="0" fill="#e7cf94" stroke="#9c7420" stroke-width="1.5"/>
+<text x="598" y="175" text-anchor="middle" font-size="12" fill="#1c1a17"></text>
+<text x="654" y="175" text-anchor="middle" font-size="12" fill="#1c1a17">story</text>
+<rect x="486" y="152" width="112" height="36" rx="0" fill="none" stroke="#1c1a17" stroke-width="2.5" stroke-dasharray="5 3"/>
+<text x="542" y="206" text-anchor="middle" font-size="12" fill="#1c1a17">two voices</text>
+<text x="14" y="254" text-anchor="start" font-size="13" fill="#1c1a17">all reasons</text>
+<text x="14" y="271" text-anchor="start" font-size="12" fill="#6b665c">remembered</text>
+<rect x="150" y="240" width="112" height="28" rx="0" fill="#e7cf94" stroke="#9c7420" stroke-width="1.5"/>
+<text x="206" y="259" text-anchor="middle" font-size="12" fill="#1c1a17">story</text>
+<rect x="598" y="240" width="112" height="28" rx="0" fill="#e7cf94" stroke="#9c7420" stroke-width="1.5"/>
+<text x="654" y="259" text-anchor="middle" font-size="12" fill="#1c1a17">story</text>
+<text x="318" y="290" text-anchor="middle" font-size="12" fill="#6b665c">{prompt}</text>
+<text x="430" y="290" text-anchor="middle" font-size="12" fill="#6b665c">{prompt, call}</text>
+<text x="542" y="290" text-anchor="middle" font-size="12" fill="#6b665c">{prompt}</text>
+<text x="654" y="290" text-anchor="middle" font-size="12" fill="#6b665c">{ }</text>
+<text x="370" y="346" text-anchor="middle" font-size="12" fill="#6b665c">the story may go on when the set is empty</text>
+</svg>

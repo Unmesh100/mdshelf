@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="360" viewBox="0 0 740 360" font-family="ui-monospace, Menlo, monospace">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1c1a17"/></marker></defs>
+<rect width="740" height="360" fill="#f7f4ec"/>
+<text x="92" y="24" text-anchor="middle" font-size="13" fill="#6b665c">before</text>
+<rect x="20" y="36" width="145" height="280" rx="16" fill="#fffdf7" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="277" y="24" text-anchor="middle" font-size="13" fill="#6b665c">during</text>
+<rect x="205" y="36" width="145" height="280" rx="16" fill="#fffdf7" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="462" y="24" text-anchor="middle" font-size="13" fill="#6b665c">lock screen</text>
+<rect x="390" y="36" width="145" height="280" rx="16" fill="#fffdf7" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="647" y="24" text-anchor="middle" font-size="13" fill="#6b665c">in the pocket</text>
+<rect x="575" y="36" width="145" height="280" rx="16" fill="none" stroke="#8a8478" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="32" y="62" text-anchor="start" font-size="13" fill="#1c1a17" font-weight="600">River Quarter</text>
+<text x="32" y="88" text-anchor="start" font-size="12" fill="#1c1a17">5.1 km, 20 stops</text>
+<text x="32" y="107" text-anchor="start" font-size="12" fill="#1c1a17">about 3 h for you</text>
+<text x="32" y="126" text-anchor="start" font-size="12" fill="#1c1a17">64 steps, or a</text>
+<text x="32" y="145" text-anchor="start" font-size="12" fill="#1c1a17">way without them</text>
+<text x="32" y="164" text-anchor="start" font-size="12" fill="#1c1a17">9 benches</text>
+<rect x="32" y="184" width="121" height="10" rx="0" fill="#efe4c8" stroke="#9c7420" stroke-width="1"/>
+<rect x="32" y="184" width="121" height="10" rx="0" fill="#9c7420" stroke="#9c7420" stroke-width="1"/>
+<text x="32" y="212" text-anchor="start" font-size="11" fill="#6b665c">all 20 stops ready</text>
+<rect x="32" y="230" width="121" height="40" rx="8" fill="#e7cf94" stroke="#9c7420" stroke-width="1.5"/>
+<text x="92" y="255" text-anchor="middle" font-size="14" fill="#1c1a17">Start</text>
+<text x="32" y="292" text-anchor="start" font-size="11" fill="#6b665c">it speaks by itself</text>
+<text x="217" y="62" text-anchor="start" font-size="14" fill="#1c1a17" font-weight="600">The bridge</text>
+<text x="217" y="84" text-anchor="start" font-size="11" fill="#6b665c">Next: the market,</text>
+<text x="217" y="99" text-anchor="start" font-size="11" fill="#6b665c">about 600 metres</text>
+<rect x="217" y="112" width="121" height="92" rx="6" fill="#efe4c8" stroke="#8a8478" stroke-width="1"/>
+<path d="M235.0 190.0L253.0 165.0L250.0 140.0L289.0 132.0L293.0 156.0L323.0 150.0" fill="none" stroke="#9c7420" stroke-width="2.5"/>
+<circle cx="235" cy="190" r="5" fill="#1c1a17" stroke="none" stroke-width="1"/>
+<circle cx="289" cy="132" r="4" fill="#f7f4ec" stroke="#9c7420" stroke-width="2"/>
+<circle cx="323" cy="150" r="4" fill="#f7f4ec" stroke="#9c7420" stroke-width="2"/>
+<rect x="217" y="216" width="121" height="86" rx="10" fill="#e7cf94" stroke="#9c7420" stroke-width="1.5"/>
+<text x="277" y="265" text-anchor="middle" font-size="18" fill="#1c1a17">Pause</text>
+<text x="462" y="92" text-anchor="middle" font-size="26" fill="#1c1a17">10:42</text>
+<text x="462" y="114" text-anchor="middle" font-size="11" fill="#6b665c">Saturday</text>
+<rect x="398" y="170" width="129" height="112" rx="10" fill="#efe4c8" stroke="#9c7420" stroke-width="1.5"/>
+<text x="408" y="194" text-anchor="start" font-size="13" fill="#1c1a17" font-weight="600">The bridge</text>
+<text x="408" y="212" text-anchor="start" font-size="11" fill="#6b665c">Next: the market,</text>
+<text x="408" y="226" text-anchor="start" font-size="11" fill="#6b665c">about 600 metres</text>
+<rect x="408" y="238" width="109" height="34" rx="8" fill="#e7cf94" stroke="#9c7420" stroke-width="1.5"/>
+<text x="462" y="260" text-anchor="middle" font-size="14" fill="#1c1a17">Pause</text>
+<text x="647" y="72" text-anchor="middle" font-size="13" fill="#1c1a17" font-weight="600">one press</text>
+<text x="647" y="89" text-anchor="middle" font-size="12" fill="#6b665c">pause, go on</text>
+<text x="647" y="120" text-anchor="middle" font-size="13" fill="#1c1a17" font-weight="600">two presses</text>
+<text x="647" y="137" text-anchor="middle" font-size="12" fill="#6b665c">skip the story</text>
+<text x="647" y="168" text-anchor="middle" font-size="13" fill="#1c1a17" font-weight="600">soft tone</text>
+<text x="647" y="185" text-anchor="middle" font-size="12" fill="#6b665c">all is well</text>
+<text x="647" y="216" text-anchor="middle" font-size="13" fill="#1c1a17" font-weight="600">two up</text>
+<text x="647" y="233" text-anchor="middle" font-size="12" fill="#6b665c">a story begins</text>
+<text x="647" y="264" text-anchor="middle" font-size="13" fill="#1c1a17" font-weight="600">two down</text>
+<text x="647" y="281" text-anchor="middle" font-size="12" fill="#6b665c">off the route</text>
+<text x="370" y="346" text-anchor="middle" font-size="12" fill="#6b665c">the same sentence and the same button, from one function</text>
+</svg>

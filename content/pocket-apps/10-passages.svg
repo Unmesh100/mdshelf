@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="300" viewBox="0 0 740 300" font-family="ui-monospace, Menlo, monospace">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1c1a17"/></marker></defs>
+<rect width="740" height="300" fill="#f7f4ec"/>
+<text x="14" y="80" text-anchor="start" font-size="13" fill="#1c1a17">German</text>
+<rect x="80" y="60" width="85.4" height="30" rx="0" fill="#efe4c8" stroke="#9c7420" stroke-width="1"/>
+<text x="122.7" y="80" text-anchor="middle" font-size="13" fill="#1c1a17">1</text>
+<rect x="165.4" y="60" width="94.55" height="30" rx="0" fill="#efe4c8" stroke="#9c7420" stroke-width="1"/>
+<text x="212.675" y="80" text-anchor="middle" font-size="13" fill="#1c1a17">2</text>
+<rect x="259.95" y="60" width="100.65" height="30" rx="0" fill="#efe4c8" stroke="#9c7420" stroke-width="1"/>
+<text x="310.275" y="80" text-anchor="middle" font-size="13" fill="#1c1a17">3</text>
+<rect x="360.6" y="60" width="109.8" height="30" rx="0" fill="#e7cf94" stroke="#9c7420" stroke-width="1"/>
+<text x="415.5" y="80" text-anchor="middle" font-size="13" fill="#1c1a17">4</text>
+<rect x="470.4" y="60" width="85.4" height="30" rx="0" fill="#efe4c8" stroke="#9c7420" stroke-width="1"/>
+<text x="513.1" y="80" text-anchor="middle" font-size="13" fill="#1c1a17">5</text>
+<rect x="555.8" y="60" width="79.3" height="30" rx="0" fill="#efe4c8" stroke="#9c7420" stroke-width="1"/>
+<text x="595.45" y="80" text-anchor="middle" font-size="13" fill="#1c1a17">6</text>
+<rect x="635.1" y="60" width="67.1" height="30" rx="0" fill="#efe4c8" stroke="#9c7420" stroke-width="1"/>
+<text x="668.65" y="80" text-anchor="middle" font-size="13" fill="#1c1a17">7</text>
+<text x="702.2" y="106" text-anchor="end" font-size="12" fill="#6b665c">204 s</text>
+<text x="14" y="160" text-anchor="start" font-size="13" fill="#1c1a17">English</text>
+<rect x="80" y="140" width="73.2" height="30" rx="0" fill="#efe4c8" stroke="#9c7420" stroke-width="1"/>
+<text x="116.6" y="160" text-anchor="middle" font-size="13" fill="#1c1a17">1</text>
+<rect x="153.2" y="140" width="73.2" height="30" rx="0" fill="#efe4c8" stroke="#9c7420" stroke-width="1"/>
+<text x="189.8" y="160" text-anchor="middle" font-size="13" fill="#1c1a17">2</text>
+<rect x="226.4" y="140" width="79.3" height="30" rx="0" fill="#efe4c8" stroke="#9c7420" stroke-width="1"/>
+<text x="266.05" y="160" text-anchor="middle" font-size="13" fill="#1c1a17">3</text>
+<rect x="305.7" y="140" width="91.5" height="30" rx="0" fill="#e7cf94" stroke="#9c7420" stroke-width="1"/>
+<text x="351.45" y="160" text-anchor="middle" font-size="13" fill="#1c1a17">4</text>
+<rect x="397.2" y="140" width="73.2" height="30" rx="0" fill="#efe4c8" stroke="#9c7420" stroke-width="1"/>
+<text x="433.8" y="160" text-anchor="middle" font-size="13" fill="#1c1a17">5</text>
+<rect x="470.4" y="140" width="67.1" height="30" rx="0" fill="#efe4c8" stroke="#9c7420" stroke-width="1"/>
+<text x="503.95" y="160" text-anchor="middle" font-size="13" fill="#1c1a17">6</text>
+<rect x="537.5" y="140" width="64.05" height="30" rx="0" fill="#efe4c8" stroke="#9c7420" stroke-width="1"/>
+<text x="569.525" y="160" text-anchor="middle" font-size="13" fill="#1c1a17">7</text>
+<text x="607.55" y="160" text-anchor="start" font-size="12" fill="#6b665c">171 s</text>
+<text x="14" y="240" text-anchor="start" font-size="13" fill="#1c1a17">French</text>
+<rect x="80" y="220" width="79.3" height="30" rx="0" fill="#efe4c8" stroke="#9c7420" stroke-width="1"/>
+<text x="119.65" y="240" text-anchor="middle" font-size="13" fill="#1c1a17">1</text>
+<rect x="159.3" y="220" width="85.4" height="30" rx="0" fill="#efe4c8" stroke="#9c7420" stroke-width="1"/>
+<text x="202" y="240" text-anchor="middle" font-size="13" fill="#1c1a17">2</text>
+<rect x="244.7" y="220" width="88.45" height="30" rx="0" fill="#efe4c8" stroke="#9c7420" stroke-width="1"/>
+<text x="288.925" y="240" text-anchor="middle" font-size="13" fill="#1c1a17">3</text>
+<rect x="333.15" y="220" width="100.65" height="30" rx="0" fill="#e7cf94" stroke="#9c7420" stroke-width="1"/>
+<text x="383.475" y="240" text-anchor="middle" font-size="13" fill="#1c1a17">4</text>
+<rect x="433.8" y="220" width="79.3" height="30" rx="0" fill="#efe4c8" stroke="#9c7420" stroke-width="1"/>
+<text x="473.45" y="240" text-anchor="middle" font-size="13" fill="#1c1a17">5</text>
+<rect x="513.1" y="220" width="73.2" height="30" rx="0" fill="#efe4c8" stroke="#9c7420" stroke-width="1"/>
+<text x="549.7" y="240" text-anchor="middle" font-size="13" fill="#1c1a17">6</text>
+<rect x="586.3" y="220" width="67.1" height="30" rx="0" fill="#efe4c8" stroke="#9c7420" stroke-width="1"/>
+<text x="619.85" y="240" text-anchor="middle" font-size="13" fill="#1c1a17">7</text>
+<text x="659.4" y="240" text-anchor="start" font-size="12" fill="#6b665c">188 s</text>
+<path d="M369.8 40.0L369.8 98.0" fill="none" stroke="#1c1a17" stroke-width="2.5"/>
+<text x="375.75" y="46" text-anchor="start" font-size="12" fill="#1c1a17">second 95, she asks for English</text>
+<path d="M369.8 100C369.8 122 305.7 112 305.7 136" fill="none" stroke="#1c1a17" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="295.7" y="122" text-anchor="end" font-size="12" fill="#6b665c">74 s, the same passage</text>
+<text x="370" y="284" text-anchor="middle" font-size="12" fill="#6b665c">seven passages; the numbers mean the same in every language</text>
+</svg>
