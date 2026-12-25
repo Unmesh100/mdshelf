@@ -17,6 +17,8 @@
   --xy-minimap-node-background-color: var(--fg-subtle);
   --xy-attribution-background-color: transparent;
 }
+/* On phones the canvas reaches the corner of the window, where the host may pin its badge. */
+@media (max-width: 1023.98px) { .board .react-flow__attribution { margin-bottom: var(--badge); } }
 .board .react-flow__attribution, .board .react-flow__attribution a { color: var(--fg-subtle); }
 .board .react-flow__minimap { border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
 

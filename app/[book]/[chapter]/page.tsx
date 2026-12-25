@@ -47,7 +47,7 @@ export default async function ChapterPage({ params }: Props) {
     <>
       <ReadingProgress />
       <div className="flex">
-        <article className="min-w-0 flex-1 px-5 pb-20 pt-9 sm:px-10 sm:pt-14 lg:px-12">
+        <article className="min-w-0 flex-1 px-5 pb-[calc(5rem+var(--badge))] pt-9 sm:px-10 sm:pt-14 lg:px-12">
           <header className="mx-auto mb-10 max-w-[52rem] sm:mb-14">
             <h1 className="display text-[clamp(2.5rem,5.6vw,4.5rem)] leading-[0.98]">{meta.title}</h1>
             <p className="mt-5 max-w-[40rem] text-lg leading-relaxed text-fg-muted">
@@ -95,7 +95,7 @@ export default async function ChapterPage({ params }: Props) {
         </article>
 
         <div className="sticky top-[var(--header-h)] hidden h-[calc(100dvh-var(--header-h))] w-[17rem] shrink-0 xl:block print:hidden">
-          <div className="h-full pb-6 pr-8 pt-14">{toc.length > 0 && <Toc toc={toc} />}</div>
+          <div className="h-full pb-[calc(1.5rem+var(--badge))] pr-8 pt-14">{toc.length > 0 && <Toc toc={toc} />}</div>
         </div>
       </div>
     </>

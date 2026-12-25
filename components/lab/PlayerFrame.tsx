@@ -38,13 +38,13 @@ export function PlayerFrame({
         {stage}
       </section>
       <section className="flex min-h-0 flex-col lg:w-[25rem] lg:shrink-0 xl:w-[27rem]" aria-label={label}>
-        <div ref={guideRef} className={cn("scroll-thin min-h-0 flex-1 px-5 pt-4 sm:px-8 lg:pt-6 lg:overflow-y-auto lg:overscroll-contain lg:pb-8", footer ? "pb-28" : "pb-10")}>
+        <div ref={guideRef} className={cn("scroll-thin min-h-0 flex-1 px-5 pt-4 sm:px-8 lg:pt-6 lg:overflow-y-auto lg:overscroll-contain", footer ? "pb-[calc(7rem+var(--badge))] lg:pb-8" : "pb-[calc(2.5rem+var(--badge))]")}>
           {children}
         </div>
         {footer && (
           <div
             className={cn(
-              "flex shrink-0 items-center gap-2 border-t border-line bg-bg px-5 py-3 sm:px-8 max-lg:bottom-0 max-lg:z-30 max-lg:pb-[max(0.75rem,env(safe-area-inset-bottom))] print:hidden",
+              "flex shrink-0 items-center gap-2 border-t border-line bg-bg px-5 pt-3 pb-[calc(max(0.75rem,env(safe-area-inset-bottom))+var(--badge))] sm:px-8 max-lg:bottom-0 max-lg:z-30 print:hidden",
               full ? "max-lg:sticky" : "max-lg:fixed max-lg:inset-x-0",
             )}
           >

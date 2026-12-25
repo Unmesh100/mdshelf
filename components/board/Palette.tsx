@@ -26,7 +26,7 @@ export function Palette({ onAdd, disabled }: { onAdd: (part: PartId) => void; di
           className="field h-11 px-3.5"
         />
       </div>
-      <div className="scroll-thin min-h-0 flex-1 overflow-y-auto p-4" tabIndex={0} role="group" aria-label="Component list" data-lenis-prevent>
+      <div className="scroll-thin min-h-0 flex-1 overflow-y-auto p-4 pb-[calc(1rem+var(--badge))]" tabIndex={0} role="group" aria-label="Component list" data-lenis-prevent>
         {groups.map((group) => (
           <section key={group.name} className="mb-6 last:mb-0" aria-label={group.name}>
             <h3 className="head text-base">{group.name}</h3>

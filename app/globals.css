@@ -450,6 +450,11 @@
   .fig-light, [data-theme="dark"] .fig-light { display: inline-block !important; }
 }
 
+/* Netlify's free plan pins a badge to the bottom right corner. Where it is present,
+   whatever we keep down there leaves room for it. */
+:root { --badge: 0px; }
+:root:has(#nl-badge-frame) { --badge: 3.5rem; }
+
 /* Words in a book's colour use its ink, which is dark (or light) enough to read.
    Doubled selectors, to beat the utility Tailwind makes from --color-book. */
 @layer utilities {
