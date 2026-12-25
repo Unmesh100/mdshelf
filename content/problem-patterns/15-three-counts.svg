@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="230" viewBox="0 0 760 230" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="middle">
+  <rect width="760" height="230" fill="#f7f4ec"/>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2a43c4"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8a8478"/></marker></defs>
+  <rect x="60.0" y="80.0" width="160.0" height="80.0" fill="#fffdf7" stroke="#8a8478" stroke-width="1.6" rx="8"/>
+  <text x="140.0" y="104.0" fill="#1c1a17" font-size="14" text-anchor="middle">none so far</text>
+  <text x="140.0" y="128.0" fill="#6b665c" font-size="13" text-anchor="middle">twice 0</text>
+  <text x="140.0" y="146.0" fill="#6b665c" font-size="13" text-anchor="middle">once  0</text>
+  <line x1="224.0" y1="120.0" x2="294.0" y2="120.0" stroke="#2a43c4" stroke-width="1.6" marker-end="url(#a)"/>
+  <text x="259.0" y="110.0" fill="#2a43c4" font-size="13" text-anchor="middle">a 1</text>
+  <path d="M120 78C115 40 165 40 160 76" fill="none" stroke="#8a8478" stroke-width="1.4" marker-end="url(#m)"/>
+  <text x="140.0" y="38.0" fill="#6b665c" font-size="13" text-anchor="middle">a 0</text>
+  <rect x="300.0" y="80.0" width="160.0" height="80.0" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.6" rx="8"/>
+  <text x="380.0" y="104.0" fill="#1c1a17" font-size="14" text-anchor="middle">one</text>
+  <text x="380.0" y="128.0" fill="#6b665c" font-size="13" text-anchor="middle">twice 0</text>
+  <text x="380.0" y="146.0" fill="#2a43c4" font-size="13" text-anchor="middle">once  1</text>
+  <line x1="464.0" y1="120.0" x2="534.0" y2="120.0" stroke="#2a43c4" stroke-width="1.6" marker-end="url(#a)"/>
+  <text x="499.0" y="110.0" fill="#2a43c4" font-size="13" text-anchor="middle">a 1</text>
+  <path d="M360 78C355 40 405 40 400 76" fill="none" stroke="#8a8478" stroke-width="1.4" marker-end="url(#m)"/>
+  <text x="380.0" y="38.0" fill="#6b665c" font-size="13" text-anchor="middle">a 0</text>
+  <rect x="540.0" y="80.0" width="160.0" height="80.0" fill="#dfe3f7" stroke="#2a43c4" stroke-width="1.6" rx="8"/>
+  <text x="620.0" y="104.0" fill="#1c1a17" font-size="14" text-anchor="middle">two</text>
+  <text x="620.0" y="128.0" fill="#2a43c4" font-size="13" text-anchor="middle">twice 1</text>
+  <text x="620.0" y="146.0" fill="#6b665c" font-size="13" text-anchor="middle">once  0</text>
+  <path d="M600 78C595 40 645 40 640 76" fill="none" stroke="#8a8478" stroke-width="1.4" marker-end="url(#m)"/>
+  <text x="620.0" y="38.0" fill="#6b665c" font-size="13" text-anchor="middle">a 0</text>
+  <path d="M620 164C620 215 140 215 140 166" fill="none" stroke="#2a43c4" stroke-width="1.6" marker-end="url(#a)"/>
+  <text x="380.0" y="194.0" fill="#2a43c4" font-size="13" text-anchor="middle">a 1: three seen, start again</text>
+</svg>

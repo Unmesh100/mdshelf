@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="400" viewBox="0 0 760 400" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="middle">
+  <rect width="760" height="400" fill="#f7f4ec"/>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2a43c4"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8a8478"/></marker></defs>
+  <line x1="80.0" y1="340.0" x2="550.0" y2="340.0" stroke="#e3dccb" stroke-width="1"/>
+  <text x="70.0" y="345.0" fill="#6b665c" font-size="12" text-anchor="end">0</text>
+  <line x1="80.0" y1="290.0" x2="550.0" y2="290.0" stroke="#e3dccb" stroke-width="1"/>
+  <text x="70.0" y="295.0" fill="#6b665c" font-size="12" text-anchor="end">15</text>
+  <line x1="80.0" y1="240.0" x2="550.0" y2="240.0" stroke="#e3dccb" stroke-width="1"/>
+  <text x="70.0" y="245.0" fill="#6b665c" font-size="12" text-anchor="end">30</text>
+  <line x1="80.0" y1="190.0" x2="550.0" y2="190.0" stroke="#e3dccb" stroke-width="1"/>
+  <text x="70.0" y="195.0" fill="#6b665c" font-size="12" text-anchor="end">45</text>
+  <line x1="80.0" y1="140.0" x2="550.0" y2="140.0" stroke="#e3dccb" stroke-width="1"/>
+  <text x="70.0" y="145.0" fill="#6b665c" font-size="12" text-anchor="end">60</text>
+  <line x1="80.0" y1="90.0" x2="550.0" y2="90.0" stroke="#e3dccb" stroke-width="1"/>
+  <text x="70.0" y="95.0" fill="#6b665c" font-size="12" text-anchor="end">75</text>
+  <line x1="80.0" y1="40.0" x2="550.0" y2="40.0" stroke="#e3dccb" stroke-width="1"/>
+  <text x="70.0" y="45.0" fill="#6b665c" font-size="12" text-anchor="end">90</text>
+  <text x="132.2" y="360.0" fill="#6b665c" font-size="12" text-anchor="middle">2</text>
+  <text x="184.4" y="360.0" fill="#6b665c" font-size="12" text-anchor="middle">4</text>
+  <text x="236.7" y="360.0" fill="#6b665c" font-size="12" text-anchor="middle">6</text>
+  <text x="315.0" y="360.0" fill="#6b665c" font-size="12" text-anchor="middle">9</text>
+  <text x="393.3" y="360.0" fill="#6b665c" font-size="12" text-anchor="middle">12</text>
+  <text x="471.7" y="360.0" fill="#6b665c" font-size="12" text-anchor="middle">15</text>
+  <text x="550.0" y="360.0" fill="#6b665c" font-size="12" text-anchor="middle">18</text>
+  <line x1="80.0" y1="340.0" x2="550.0" y2="340.0" stroke="#1c1a17" stroke-width="1.2"/>
+  <line x1="80.0" y1="340.0" x2="550.0" y2="40.0" stroke="#8a8478" stroke-width="1.4" stroke-dasharray="5 4"/>
+  <path d="M132.2 310.0L184.4 280.0L236.7 246.7L315.0 200.0L393.3 150.0L471.7 103.3L550.0 56.7" fill="none" stroke="#1c1a17" stroke-width="1.8"/>
+  <circle cx="132.2" cy="310.0" r="4" fill="#1c1a17" stroke="#1c1a17" stroke-width="1"/>
+  <circle cx="184.4" cy="280.0" r="4" fill="#1c1a17" stroke="#1c1a17" stroke-width="1"/>
+  <circle cx="236.7" cy="246.7" r="4" fill="#1c1a17" stroke="#1c1a17" stroke-width="1"/>
+  <circle cx="315.0" cy="200.0" r="4" fill="#1c1a17" stroke="#1c1a17" stroke-width="1"/>
+  <circle cx="393.3" cy="150.0" r="4" fill="#1c1a17" stroke="#1c1a17" stroke-width="1"/>
+  <circle cx="471.7" cy="103.3" r="4" fill="#1c1a17" stroke="#1c1a17" stroke-width="1"/>
+  <circle cx="550.0" cy="56.7" r="4" fill="#1c1a17" stroke="#1c1a17" stroke-width="1"/>
+  <text x="564.0" y="68.7" fill="#1c1a17" font-size="12" text-anchor="start">worst possible</text>
+  <path d="M132.2 310.0L184.4 286.7L236.7 266.7L315.0 243.3L393.3 216.7L471.7 186.7L550.0 160.0" fill="none" stroke="#8a8478" stroke-width="1.8"/>
+  <circle cx="132.2" cy="310.0" r="4" fill="#8a8478" stroke="#8a8478" stroke-width="1"/>
+  <circle cx="184.4" cy="286.7" r="4" fill="#8a8478" stroke="#8a8478" stroke-width="1"/>
+  <circle cx="236.7" cy="266.7" r="4" fill="#8a8478" stroke="#8a8478" stroke-width="1"/>
+  <circle cx="315.0" cy="243.3" r="4" fill="#8a8478" stroke="#8a8478" stroke-width="1"/>
+  <circle cx="393.3" cy="216.7" r="4" fill="#8a8478" stroke="#8a8478" stroke-width="1"/>
+  <circle cx="471.7" cy="186.7" r="4" fill="#8a8478" stroke="#8a8478" stroke-width="1"/>
+  <circle cx="550.0" cy="160.0" r="4" fill="#8a8478" stroke="#8a8478" stroke-width="1"/>
+  <text x="564.0" y="165.0" fill="#6b665c" font-size="12" text-anchor="start">most of 20,000 pairs</text>
+  <path d="M132.2 327.5L184.4 314.5L236.7 301.5L315.0 282.0L393.3 262.7L471.7 243.2L550.0 223.6" fill="none" stroke="#2a43c4" stroke-width="2.4"/>
+  <circle cx="132.2" cy="327.5" r="4" fill="#2a43c4" stroke="#2a43c4" stroke-width="1"/>
+  <circle cx="184.4" cy="314.5" r="4" fill="#2a43c4" stroke="#2a43c4" stroke-width="1"/>
+  <circle cx="236.7" cy="301.5" r="4" fill="#2a43c4" stroke="#2a43c4" stroke-width="1"/>
+  <circle cx="315.0" cy="282.0" r="4" fill="#2a43c4" stroke="#2a43c4" stroke-width="1"/>
+  <circle cx="393.3" cy="262.7" r="4" fill="#2a43c4" stroke="#2a43c4" stroke-width="1"/>
+  <circle cx="471.7" cy="243.2" r="4" fill="#2a43c4" stroke="#2a43c4" stroke-width="1"/>
+  <circle cx="550.0" cy="223.6" r="4" fill="#2a43c4" stroke="#2a43c4" stroke-width="1"/>
+  <text x="564.0" y="228.6" fill="#2a43c4" font-size="12" text-anchor="start">average</text>
+  <text x="564.0" y="38.0" fill="#6b665c" font-size="12" text-anchor="start">Lamé: 5 a digit</text>
+  <text x="315.0" y="384.0" fill="#6b665c" font-size="13" text-anchor="middle">decimal digits of the two numbers</text>
+  <text x="80.0" y="24.0" fill="#6b665c" font-size="12" text-anchor="middle">divisions</text>
+</svg>

@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="290" viewBox="0 0 760 290" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="middle">
+  <rect width="760" height="290" fill="#f7f4ec"/>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2a43c4"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8a8478"/></marker></defs>
+  <text x="190.0" y="34.0" fill="#1c1a17" font-size="14" text-anchor="middle">your turn</text>
+  <text x="130.0" y="62.0" fill="#6b665c" font-size="12" text-anchor="middle">8</text>
+  <text x="176.0" y="62.0" fill="#6b665c" font-size="12" text-anchor="middle">4</text>
+  <text x="222.0" y="62.0" fill="#6b665c" font-size="12" text-anchor="middle">2</text>
+  <text x="268.0" y="62.0" fill="#6b665c" font-size="12" text-anchor="middle">1</text>
+  <text x="98.0" y="96.0" fill="#1c1a17" font-size="15" text-anchor="end">5</text>
+  <rect x="110.0" y="72.0" width="40.0" height="36.0" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="130.0" y="95.0" fill="#6b665c" font-size="14" text-anchor="middle">0</text>
+  <rect x="156.0" y="72.0" width="40.0" height="36.0" fill="#dfe3f7" stroke="#8a8478" stroke-width="1"/>
+  <text x="176.0" y="95.0" fill="#1c1a17" font-size="14" text-anchor="middle">1</text>
+  <rect x="202.0" y="72.0" width="40.0" height="36.0" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="222.0" y="95.0" fill="#6b665c" font-size="14" text-anchor="middle">0</text>
+  <rect x="248.0" y="72.0" width="40.0" height="36.0" fill="#dfe3f7" stroke="#8a8478" stroke-width="1"/>
+  <text x="268.0" y="95.0" fill="#1c1a17" font-size="14" text-anchor="middle">1</text>
+  <text x="98.0" y="138.0" fill="#1c1a17" font-size="15" text-anchor="end">9</text>
+  <rect x="110.0" y="114.0" width="40.0" height="36.0" fill="#dfe3f7" stroke="#8a8478" stroke-width="1"/>
+  <text x="130.0" y="137.0" fill="#1c1a17" font-size="14" text-anchor="middle">1</text>
+  <rect x="156.0" y="114.0" width="40.0" height="36.0" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="176.0" y="137.0" fill="#6b665c" font-size="14" text-anchor="middle">0</text>
+  <rect x="202.0" y="114.0" width="40.0" height="36.0" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="222.0" y="137.0" fill="#6b665c" font-size="14" text-anchor="middle">0</text>
+  <rect x="248.0" y="114.0" width="40.0" height="36.0" fill="#dfe3f7" stroke="#8a8478" stroke-width="1"/>
+  <text x="268.0" y="137.0" fill="#1c1a17" font-size="14" text-anchor="middle">1</text>
+  <text x="98.0" y="180.0" fill="#1c1a17" font-size="15" text-anchor="end">14</text>
+  <rect x="110.0" y="156.0" width="40.0" height="36.0" fill="#dfe3f7" stroke="#8a8478" stroke-width="1"/>
+  <text x="130.0" y="179.0" fill="#1c1a17" font-size="14" text-anchor="middle">1</text>
+  <rect x="156.0" y="156.0" width="40.0" height="36.0" fill="#dfe3f7" stroke="#8a8478" stroke-width="1"/>
+  <text x="176.0" y="179.0" fill="#1c1a17" font-size="14" text-anchor="middle">1</text>
+  <rect x="202.0" y="156.0" width="40.0" height="36.0" fill="#dfe3f7" stroke="#2a43c4" stroke-width="2"/>
+  <text x="222.0" y="179.0" fill="#1c1a17" font-size="14" text-anchor="middle">1</text>
+  <rect x="248.0" y="156.0" width="40.0" height="36.0" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="268.0" y="179.0" fill="#6b665c" font-size="14" text-anchor="middle">0</text>
+  <text x="130.0" y="226.0" fill="#6b665c" font-size="15" text-anchor="middle">2</text>
+  <text x="176.0" y="226.0" fill="#6b665c" font-size="15" text-anchor="middle">2</text>
+  <text x="222.0" y="226.0" fill="#2a43c4" font-size="15" text-anchor="middle" font-weight="bold">1</text>
+  <text x="268.0" y="226.0" fill="#6b665c" font-size="15" text-anchor="middle">2</text>
+  <text x="98.0" y="226.0" fill="#6b665c" font-size="12" text-anchor="end">1s</text>
+  <text x="200.0" y="262.0" fill="#2a43c4" font-size="14" text-anchor="middle">clue 0010 = 2</text>
+  <text x="580.0" y="34.0" fill="#1c1a17" font-size="14" text-anchor="middle">after your move</text>
+  <text x="520.0" y="62.0" fill="#6b665c" font-size="12" text-anchor="middle">8</text>
+  <text x="566.0" y="62.0" fill="#6b665c" font-size="12" text-anchor="middle">4</text>
+  <text x="612.0" y="62.0" fill="#6b665c" font-size="12" text-anchor="middle">2</text>
+  <text x="658.0" y="62.0" fill="#6b665c" font-size="12" text-anchor="middle">1</text>
+  <text x="488.0" y="96.0" fill="#1c1a17" font-size="15" text-anchor="end">5</text>
+  <rect x="500.0" y="72.0" width="40.0" height="36.0" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="520.0" y="95.0" fill="#6b665c" font-size="14" text-anchor="middle">0</text>
+  <rect x="546.0" y="72.0" width="40.0" height="36.0" fill="#dfe3f7" stroke="#8a8478" stroke-width="1"/>
+  <text x="566.0" y="95.0" fill="#1c1a17" font-size="14" text-anchor="middle">1</text>
+  <rect x="592.0" y="72.0" width="40.0" height="36.0" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="612.0" y="95.0" fill="#6b665c" font-size="14" text-anchor="middle">0</text>
+  <rect x="638.0" y="72.0" width="40.0" height="36.0" fill="#dfe3f7" stroke="#8a8478" stroke-width="1"/>
+  <text x="658.0" y="95.0" fill="#1c1a17" font-size="14" text-anchor="middle">1</text>
+  <text x="488.0" y="138.0" fill="#1c1a17" font-size="15" text-anchor="end">9</text>
+  <rect x="500.0" y="114.0" width="40.0" height="36.0" fill="#dfe3f7" stroke="#8a8478" stroke-width="1"/>
+  <text x="520.0" y="137.0" fill="#1c1a17" font-size="14" text-anchor="middle">1</text>
+  <rect x="546.0" y="114.0" width="40.0" height="36.0" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="566.0" y="137.0" fill="#6b665c" font-size="14" text-anchor="middle">0</text>
+  <rect x="592.0" y="114.0" width="40.0" height="36.0" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="612.0" y="137.0" fill="#6b665c" font-size="14" text-anchor="middle">0</text>
+  <rect x="638.0" y="114.0" width="40.0" height="36.0" fill="#dfe3f7" stroke="#8a8478" stroke-width="1"/>
+  <text x="658.0" y="137.0" fill="#1c1a17" font-size="14" text-anchor="middle">1</text>
+  <text x="488.0" y="180.0" fill="#1c1a17" font-size="15" text-anchor="end">12</text>
+  <rect x="500.0" y="156.0" width="40.0" height="36.0" fill="#dfe3f7" stroke="#8a8478" stroke-width="1"/>
+  <text x="520.0" y="179.0" fill="#1c1a17" font-size="14" text-anchor="middle">1</text>
+  <rect x="546.0" y="156.0" width="40.0" height="36.0" fill="#dfe3f7" stroke="#8a8478" stroke-width="1"/>
+  <text x="566.0" y="179.0" fill="#1c1a17" font-size="14" text-anchor="middle">1</text>
+  <rect x="592.0" y="156.0" width="40.0" height="36.0" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="612.0" y="179.0" fill="#6b665c" font-size="14" text-anchor="middle">0</text>
+  <rect x="638.0" y="156.0" width="40.0" height="36.0" fill="none" stroke="#8a8478" stroke-width="1"/>
+  <text x="658.0" y="179.0" fill="#6b665c" font-size="14" text-anchor="middle">0</text>
+  <text x="520.0" y="226.0" fill="#6b665c" font-size="15" text-anchor="middle">2</text>
+  <text x="566.0" y="226.0" fill="#6b665c" font-size="15" text-anchor="middle">2</text>
+  <text x="612.0" y="226.0" fill="#6b665c" font-size="15" text-anchor="middle">0</text>
+  <text x="658.0" y="226.0" fill="#6b665c" font-size="15" text-anchor="middle">2</text>
+  <text x="488.0" y="226.0" fill="#6b665c" font-size="12" text-anchor="end">1s</text>
+  <text x="590.0" y="262.0" fill="#6b665c" font-size="14" text-anchor="middle">clue 0000 = 0</text>
+  <line x1="330.0" y1="170.0" x2="420.0" y2="170.0" stroke="#2a43c4" stroke-width="1.8" marker-end="url(#a)"/>
+  <text x="375.0" y="156.0" fill="#2a43c4" font-size="13" text-anchor="middle">take 2</text>
+</svg>
