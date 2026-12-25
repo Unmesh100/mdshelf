@@ -23,6 +23,10 @@ export type MeTotals = {
   patterns: { slug: string; problems: string[] }[];
   chapterTitles: Record<string, { title: string; href: string }>;
   interviewKinds: Record<string, string>;
+  lessons: number;
+  dataLabs: number;
+  /** The problems of each paper track. */
+  papers: string[][];
 };
 
 type Badge = { id: string; name: string; how: string; got: (p: WorkshopProgress, t: MeTotals, best: number) => boolean };
@@ -42,6 +46,11 @@ const BADGES: Badge[] = [
   { id: "sharp", name: "Sharp", how: "Score 90% or more in a quiz.", got: (p) => Object.values(p.quizzes).some((q) => q.of > 0 && q.best / q.of >= 0.9) },
   { id: "calm", name: "Calm under the clock", how: "Finish a mock interview.", got: (p) => Object.keys(p.interviews).length >= 1 },
   { id: "all-rounder", name: "All-rounder", how: "Finish one interview of each kind.", got: (p, t) => ["coding", "review", "lld", "design"].every((k) => Object.keys(p.interviews).some((id) => t.interviewKinds[id] === k)) },
+  { id: "hands-on", name: "Hands on", how: "Finish ten lessons on the Bench.", got: (p) => Object.keys(p.lessons).length >= 10 },
+  { id: "rebuilt", name: "Rebuilt", how: "Solve every problem of a paper.", got: (p, t) => t.papers.some((ids) => ids.every((id) => p.problems[id]?.solved)) },
+  { id: "gold", name: "Struck gold", how: "Win a gold medal in a data lab.", got: (p) => Object.values(p.data).some((d) => d.medal === 3) },
+  { id: "dream", name: "Out-dreamed", how: "Beat the Dreamer in the arena.", got: (p) => (p.arena.dreamer?.won ?? 0) > 0 },
+  { id: "on-time", name: "On time", how: "Earn 80% of the points in a timed set.", got: (p) => Object.values(p.sets).some((s) => s.points / s.of >= 0.8) },
   { id: "week", name: "A week running", how: "Practise seven days in a row.", got: (_p, _t, best) => best >= 7 },
   { id: "month", name: "A month running", how: "Practise thirty days in a row.", got: (_p, _t, best) => best >= 30 },
 ];
@@ -93,6 +102,8 @@ export function MePage({ totals, paths }: { totals: MeTotals; paths: Path[] }) {
     ["Chapters read", Object.keys(p.reads).length, totals.chapters],
     ["Quizzes taken", totals.quizzes.filter((id) => p.quizzes[id]).length, totals.quizzes.length],
     ["Interviews finished", Object.keys(p.interviews).length, totals.interviews],
+    ["Bench lessons done", Object.keys(p.lessons).length, totals.lessons],
+    ["Data labs with a medal", Object.values(p.data).filter((d) => d.medal > 0).length, totals.dataLabs],
   ];
 
   // 26 weeks of days, ending this week, Monday first.
@@ -194,14 +205,14 @@ export function MePage({ totals, paths }: { totals: MeTotals; paths: Path[] }) {
         </ul>
       </SplitSection>
 
-      <SplitSection id="paths" title="Paths" about="Finish every step of a path and it gives you a certificate.">
+      <SplitSection id="paths" title="Paths and plans" about="Finish every step of one and it gives you a certificate.">
         <ul className="border-t border-line">
           {paths.map((path) => {
             const { done, total } = pathProgress(path, p);
             const finished = done === total && total > 0;
             return (
               <li key={path.id} className="flex items-baseline gap-4 border-b border-line py-4 sm:px-2">
-                <Link href={`/workshop/paths/${path.id}/`} className="link head min-w-0 flex-1 text-lg">
+                <Link href={path.href} className="link head min-w-0 flex-1 text-lg">
                   {path.title}
                 </Link>
                 {finished && (

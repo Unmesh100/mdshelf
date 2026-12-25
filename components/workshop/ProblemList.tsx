@@ -10,7 +10,8 @@ export type ProblemCard = { id: string; title: string; summary: string; difficul
 
 const DIFF_TONE: Record<Difficulty, string> = { Easy: "text-good", Medium: "text-warn", Hard: "text-bad" };
 
-export function ProblemList({ cards }: { cards: ProblemCard[] }) {
+/** A list of problems that can be searched and filtered. `group` is what `pattern` stands for in this list. */
+export function ProblemList({ cards, base = "/workshop/problems/", group = "pattern" }: { cards: ProblemCard[]; base?: string; group?: "pattern" | "subject" }) {
   const progress = useWorkshop();
   const [q, setQ] = useState("");
   const [pattern, setPattern] = useState("all");
@@ -41,8 +42,8 @@ export function ProblemList({ cards }: { cards: ProblemCard[] }) {
           aria-label="Search problems"
           className="field h-11 min-w-[14rem] flex-1 px-4 max-sm:basis-full"
         />
-        <select aria-label="Pattern" value={pattern} onChange={(e) => setPattern(e.target.value)} className={select}>
-          <option value="all">All patterns</option>
+        <select aria-label={group === "pattern" ? "Pattern" : "Subject"} value={pattern} onChange={(e) => setPattern(e.target.value)} className={select}>
+          <option value="all">All {group}s</option>
           {patterns.map((p) => (
             <option key={p.pattern} value={p.pattern}>
               {p.patternNumber}. {p.patternTitle}
@@ -70,7 +71,7 @@ export function ProblemList({ cards }: { cards: ProblemCard[] }) {
           const tried = !!progress.problems[c.id];
           return (
             <li key={c.id} className="border-b border-line">
-              <Link href={`/workshop/problems/${c.id}/`} className="row-link grid grid-cols-[1.25rem_minmax(0,1fr)_auto] items-baseline gap-x-3 gap-y-1 px-2 py-4 lg:grid-cols-[1.25rem_minmax(0,4fr)_minmax(0,6fr)_minmax(0,2.5fr)_5rem] lg:gap-x-6">
+              <Link href={`${base}${c.id}/`} className="row-link grid grid-cols-[1.25rem_minmax(0,1fr)_auto] items-baseline gap-x-3 gap-y-1 px-2 py-4 lg:grid-cols-[1.25rem_minmax(0,4fr)_minmax(0,6fr)_minmax(0,2.5fr)_5rem] lg:gap-x-6">
                 <span className={cn("size-2.5 rounded-full", solved ? "bg-good" : "shadow-[inset_0_0_0_1.5px_var(--line-strong)]", tried && !solved && "shadow-[inset_0_0_0_2px_var(--warn)]")}>
                   <span className="sr-only">{solved ? "Solved" : tried ? "Tried" : "Not tried"}</span>
                 </span>

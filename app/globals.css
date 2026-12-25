@@ -296,7 +296,7 @@
   .prose > * { max-width: var(--measure); margin-inline: auto; }
   .prose > :is(.code-block, .table-wrap, figure) { max-width: var(--wide); }
   .prose > * + * { margin-top: 1.15em; }
-  .prose-tight > * { margin-inline: 0; }
+  :is(.prose-tight, .prose-left) > * { margin-inline: 0; }
 
   .prose :is(h2, h3, h4, h5, h6) { position: relative; font-family: var(--font-sans); text-wrap: balance; }
   .prose h2 {
@@ -385,7 +385,7 @@
 
   /* Maths */
   .prose .katex { font-size: 1.08em; }
-  .prose .katex-display { overflow-x: auto; overflow-y: hidden; padding: 0.4em 0; }
+  .prose .katex-display { position: relative; overflow-x: auto; overflow-y: hidden; padding: 0.4em 0; }
 
   /* Wide formulas and tables fade at the edge that has more to show (set by ArticleEnhancer). */
   .prose [data-overflow="start"] { mask-image: linear-gradient(to right, #000 calc(100% - 3rem), transparent); }

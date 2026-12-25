@@ -4,7 +4,7 @@ import { useEffect, useState, useSyncExternalStore } from "react";
 import { clearRound } from "@/lib/workshop/progress";
 import { decodeJson, encodeJson } from "@/lib/workshop/share";
 import type { ProblemView } from "@/lib/workshop/types";
-import { ProblemRoom, type RoomResult } from "./ProblemRoom";
+import { ProblemRoom, type RoomLink, type RoomResult } from "./ProblemRoom";
 import { LANG_NAMES } from "@/lib/workshop/langs";
 import { Btn } from "./ui";
 
@@ -39,7 +39,7 @@ function readDuel(hash: string): Duel | null {
  * the same problem on their own clock, and each result is added to the link
  * they send back. Hints and the solution stay hidden while the clock runs.
  */
-export function ProblemPage({ problem, chapter }: { problem: ProblemView; chapter?: { title: string; number: number; href: string } }) {
+export function ProblemPage({ problem, chapter, links }: { problem: ProblemView; chapter?: { title: string; href: string }; links?: RoomLink[] }) {
   const hash = useSyncExternalStore(subscribeHash, () => location.hash, () => "");
   const duel = readDuel(hash);
   const [started, setStarted] = useState<number | null>(null);
@@ -79,7 +79,7 @@ export function ProblemPage({ problem, chapter }: { problem: ProblemView; chapte
     setNow(Date.now());
   };
 
-  const link = (d: Duel) => `${location.origin}/workshop/problems/${problem.id}/#duel=${encodeJson(d)}`;
+  const link = (d: Duel) => `${location.origin}${problem.home?.page ?? `/workshop/problems/${problem.id}/`}#duel=${encodeJson(d)}`;
   const copy = async (d: Duel) => {
     const url = link(d);
     try {
@@ -146,7 +146,7 @@ export function ProblemPage({ problem, chapter }: { problem: ProblemView; chapte
           </div>
         </div>
       )}
-      <ProblemRoom key={started ?? "free"} problem={problem} chapter={chapter} round={duel !== null && started !== null ? "duel" : undefined} over={!!mine} onResult={onResult} />
+      <ProblemRoom key={started ?? "free"} problem={problem} chapter={chapter} links={links} round={duel !== null && started !== null ? "duel" : undefined} over={!!mine} onResult={onResult} />
     </>
   );
 }

@@ -9,6 +9,7 @@ import { count } from "@/lib/format";
 import { labForChapter } from "@/lib/lab/catalog";
 import { renderMarkdown } from "@/lib/markdown";
 import { ChapterEnd } from "@/components/workshop/ChapterEnd";
+import { benchFor } from "@/lib/bench/for-chapter";
 import { practiceFor } from "@/lib/workshop/for-chapter";
 
 type Props = { params: Promise<{ book: string; chapter: string }> };
@@ -42,6 +43,7 @@ export default async function ChapterPage({ params }: Props) {
   const sections = toc.filter((t) => t.depth === 2).length;
   const lab = labForChapter(book.slug, meta.slug);
   const practice = practiceFor(book.slug, meta.slug);
+  const bench = benchFor(book.slug, meta.slug);
 
   return (
     <>
@@ -57,10 +59,11 @@ export default async function ChapterPage({ params }: Props) {
               </Link>
               . {count(meta.readingMinutes, "minute")}, {count(sections, "section")}, {count(meta.figures, "figure")}.
             </p>
-            {(lab.length > 0 || practice.length > 0) && (
+            {(lab.length > 0 || practice.length > 0 || bench.length > 0) && (
               <div className="mt-7 grid gap-x-10 gap-y-6 rounded-lg bg-surface p-5 sm:grid-cols-2 sm:p-6 print:hidden">
                 {lab.length > 0 && <Related title="Watch it in the Lab" items={lab} />}
                 {practice.length > 0 && <Related title="Practise it in the Workshop" items={practice} />}
+                {bench.length > 0 && <Related title="Build it on the Bench" items={bench} />}
               </div>
             )}
           </header>

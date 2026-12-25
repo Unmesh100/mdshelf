@@ -5,9 +5,10 @@ import { followPath, tickStep, useWorkshop, type WorkshopProgress } from "@/lib/
 import type { Path, PathStep } from "@/lib/workshop/paths";
 import { cn } from "@/lib/utils";
 import { CheckIcon } from "@/components/icons";
+import { Pace } from "./Pace";
 import { Btn, Meter } from "./ui";
 
-const LABEL = { chapter: "Read", animation: "Watch", problem: "Solve", lab: "Build", quiz: "Quiz", interview: "Interview", board: "Sketch" } as const;
+const LABEL: Record<PathStep["kind"], string> = { chapter: "Read", animation: "Watch", problem: "Solve", lab: "Build", quiz: "Quiz", interview: "Interview", board: "Sketch", lesson: "Learn", data: "Model", paper: "Rebuild", set: "Timed" };
 
 /** Whether a step is done, from saved progress, or ticked by hand where progress cannot tell. */
 export function stepDone(path: string, k: number, s: PathStep, p: WorkshopProgress): boolean {
@@ -27,9 +28,39 @@ export function stepDone(path: string, k: number, s: PathStep, p: WorkshopProgre
     }
     case "interview":
       return !!p.interviews[s.ref];
+    case "lesson":
+      return !!p.lessons[s.ref];
+    case "data":
+      return (p.data[s.ref]?.medal ?? 0) > 0;
+    case "paper":
+      return !!s.needs?.length && s.needs.every((id) => p.problems[id]?.solved);
+    case "set": {
+      const best = p.sets[s.ref];
+      return !!best && best.points / best.of >= 0.5;
+    }
     default:
       return false;
   }
+}
+
+const TICKS: [PathStep["kind"], string][] = [
+  ["chapter", "read to the end of a chapter"],
+  ["animation", "watch an animation to its last step"],
+  ["lesson", "answer the questions of a lesson"],
+  ["problem", "solve a problem"],
+  ["paper", "solve every problem of a paper"],
+  ["lab", "pass every task you build"],
+  ["data", "win a medal in a data lab"],
+  ["quiz", "score 70% in a quiz"],
+  ["interview", "finish an interview"],
+  ["set", "earn half the points of a timed set"],
+];
+
+/** "as you solve a problem, … or finish an interview", for the kinds of step this path has. */
+function tickedBy(path: Path): string {
+  const has = new Set(path.milestones.flatMap((m) => m.steps.map((s) => s.kind)));
+  const parts = TICKS.filter(([k]) => has.has(k)).map(([, how]) => how);
+  return `as you ${parts.length > 1 ? `${parts.slice(0, -1).join(", ")} or ${parts[parts.length - 1]}` : parts[0]}`;
 }
 
 export function pathProgress(path: Path, p: WorkshopProgress) {
@@ -48,6 +79,7 @@ export function PathBar({ path }: { path: Path }) {
 export function PathView({ path }: { path: Path }) {
   const p = useWorkshop();
   const following = p.paths.includes(path.id);
+  const noun = path.href.startsWith("/bench/") ? "plan" : "path";
   const { done, total } = pathProgress(path, p);
   let k = 0;
   return (
@@ -94,15 +126,15 @@ export function PathView({ path }: { path: Path }) {
           );
         })}
       </ol>
-      <aside className="space-y-6 lg:sticky lg:top-[calc(var(--header-h)+5rem)] lg:self-start">
+      <aside className="space-y-4 lg:sticky lg:top-[calc(var(--header-h)+5rem)] lg:self-start">
         <div className="rounded-xl bg-surface p-6">
           <h2 className="head text-xl">Your progress</h2>
           <div className="mt-2">
             <PathBar path={path} />
           </div>
-          <p className="mt-4 text-[0.9375rem] text-fg-muted">Steps tick themselves as you read to the end of a chapter, watch an animation to its last step, solve a problem, pass a lab&rsquo;s tasks, score 70% in a quiz or finish an interview. Tick a step by hand if you did it elsewhere.</p>
+          <p className="mt-4 text-[0.9375rem] text-fg-muted">Steps tick themselves {tickedBy(path)}. Tick a step by hand if you did it elsewhere.</p>
           <Btn className="mt-5 w-full" tone={following ? "line" : "ink"} onClick={() => followPath(path.id, !following)}>
-            {following ? "Stop following" : "Follow this path"}
+            {following ? "Stop following" : `Follow this ${noun}`}
           </Btn>
           {done === total && total > 0 && (
             <Link href={`/me/certificate/#${path.id}`} className="btn-ink mt-3 w-full justify-center">
@@ -110,6 +142,7 @@ export function PathView({ path }: { path: Path }) {
             </Link>
           )}
         </div>
+        <Pace path={path} />
       </aside>
     </div>
   );

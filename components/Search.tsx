@@ -102,7 +102,7 @@ export function Search() {
   const results = useMemo(() => {
     if (terms.length) return search(index, terms);
     // Nothing typed yet: unfinished lessons (or the first one), then the books.
-    const lessons = index.filter((e) => e.kind === "lesson");
+    const lessons = index.filter((e) => e.kind === "lesson" && e.book === "lab");
     const open = lessons
       .map((e) => ({ e, p: progress[e.href.split("/")[3]] }))
       .filter((l) => l.p && !l.p.done)

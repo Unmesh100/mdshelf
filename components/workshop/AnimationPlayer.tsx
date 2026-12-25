@@ -227,17 +227,17 @@ export function AnimationPlayer({ id }: { id: string }) {
       </div>
 
       {/* Code and variables */}
-      <aside className="flex flex-col bg-bg">
+      <aside className="flex min-w-0 flex-col bg-bg">
         <div className="border-b border-line px-5 py-3">
           <h2 className="head text-lg">{current.label}</h2>
           <p className="mt-0.5 text-fg-muted">{current.cost}</p>
         </div>
-        <ol className="m-0 list-none bg-[var(--code-bg)] py-3 font-mono text-[0.8125rem] leading-[1.7]" aria-label="Pseudocode">
+        <ol className="m-0 list-none overflow-x-auto bg-[var(--code-bg)] py-3 font-mono text-[0.8125rem] leading-[1.7]" aria-label="Pseudocode">
           {current.code.map((line, k) => (
             <li
               key={k}
               aria-current={frame.line === k + 1 ? "step" : undefined}
-              className={cn("flex gap-3 px-4", frame.line === k + 1 && "bg-accent text-bg")}
+              className={cn("flex w-max min-w-full gap-3 px-4", frame.line === k + 1 && "bg-accent text-bg")}
             >
               <span className={cn("w-4 shrink-0 select-none text-right", frame.line !== k + 1 && "text-fg-subtle")}>{k + 1}</span>
               <span className="whitespace-pre">{line}</span>

@@ -18,6 +18,13 @@ export type Case = { args: unknown[]; expected: unknown };
 
 export type CodeLang = Extract<Lang, "python" | "javascript">;
 
+/**
+ * How an argument reaches a Python function that works on arrays. JSON cannot
+ * tell 1 from 1.0, so the type is written down: a float array, an integer
+ * array, a float, or the plain JSON value.
+ */
+export type ArgKind = "array" | "ints" | "float" | "plain";
+
 export type Problem = {
   id: string;
   title: string;
@@ -53,9 +60,16 @@ export type Problem = {
    */
   growth?: string;
   tags?: string[];
+  /** Languages it can be solved in. Both, unless it says otherwise. */
+  langs?: CodeLang[];
+  /** Python packages to load before running, such as "numpy". */
+  packages?: string[];
+  /** One for each parameter, when the function takes arrays. */
+  kinds?: ArgKind[];
+  /** Where its page and its hidden tests live, when that is not the Workshop. */
+  home?: { page: string; tests: string };
 };
 
-/** A problem as the browser receives it: the statement and explanation already rendered. */
 /** A problem as the browser receives it: text rendered, and the hidden tests left out (they are fetched on Submit). */
 export type ProblemView = Omit<Problem, "statement" | "explanation" | "tests"> & { statementHtml: string; explanationHtml: string; testCount: number };
 
@@ -142,6 +156,10 @@ export type Lab = {
   chapters?: string[];
   /** SQL only: the schema and rows every check starts from. */
   setup?: string;
+  /** Python packages to load before running, such as "numpy". */
+  packages?: string[];
+  /** Where its pages are, when not under /workshop/labs/. */
+  home?: string;
   steps: LabStep[];
 };
 

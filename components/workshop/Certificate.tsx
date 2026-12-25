@@ -20,6 +20,10 @@ const COUNTED: [PathStep["kind"], string, string][] = [
   ["quiz", "quiz", "quizzes"],
   ["interview", "interview round", "interview rounds"],
   ["board", "design puzzle", "design puzzles"],
+  ["lesson", "lesson", "lessons"],
+  ["data", "data lab", "data labs"],
+  ["paper", "paper", "papers"],
+  ["set", "timed set", "timed sets"],
 ];
 
 /** What the path was made of, such as "10 chapters, 1 quiz and 1 design puzzle". */
@@ -56,7 +60,7 @@ export function Certificate({ paths }: { paths: Path[] }) {
   if (done < total) {
     return (
       <Waiting>
-        This certificate appears when every step of <Link href={`/workshop/paths/${path.id}/`} className="link">{path.title}</Link> is done. You have done {done} of {total}.
+        This certificate appears when every step of <Link href={path.href} className="link">{path.title}</Link> is done. You have done {done} of {total}.
       </Waiting>
     );
   }

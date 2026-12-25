@@ -5,7 +5,7 @@ import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import { CheckIcon } from "@/components/icons";
 import { clearCode, loadCode, recordTasks, saveCode, useWorkshop } from "@/lib/workshop/progress";
-import { request, stop, type Table, type TaskResult } from "@/lib/workshop/runner";
+import { loadPackages, request, stop, type Table, type TaskResult } from "@/lib/workshop/runner";
 import type { Lab, LabStepView } from "@/lib/workshop/types";
 import { cn } from "@/lib/utils";
 import { AskAI } from "./AskAI";
@@ -13,13 +13,14 @@ import { CodeEditor } from "./CodeEditor";
 import { LANG_NAMES } from "@/lib/workshop/langs";
 import { Btn, Inline, Kbd, RuntimeBadge, Tabs, useModKey } from "./ui";
 
-type LabInfo = Pick<Lab, "id" | "title" | "kind" | "lang" | "setup"> & { steps: { id: string; title: string }[] };
+type LabInfo = Pick<Lab, "id" | "title" | "kind" | "lang" | "setup" | "packages" | "home"> & { steps: { id: string; title: string }[] };
 
 const KIND_LABEL = { lab: "Lab", bug: "Bug hunt", project: "Project" } as const;
 
 /** One step of a lab: read, edit several files, run, and check the tasks. */
 export function LabRoom({ lab, step, index }: { lab: LabInfo; step: LabStepView; index: number }) {
   const mod = useModKey();
+  const home = `${lab.home ?? "/workshop/labs/"}${lab.id}/`;
   const names = Object.keys(step.files);
   const scope = (file: string) => `lab:${lab.id}:${step.id}:${file}`;
   const [files, setFiles] = useState<Record<string, string>>(step.files);
@@ -53,7 +54,8 @@ export function LabRoom({ lab, step, index }: { lab: LabInfo; step: LabStepView;
     if (busy) return;
     setBusy("run");
     setPanel("output");
-    const r = await request(lab.lang, { kind: "run", files, main: step.main, setup: lab.setup }, { timeoutMs: limit });
+    const loaded = await loadPackages(lab.packages);
+    const r = loaded.ok ? await request(lab.lang, { kind: "run", files, main: step.main, setup: lab.setup, packages: lab.packages }, { timeoutMs: limit }) : loaded;
     setOutput({ stdout: r.stdout ?? [], error: r.ok ? undefined : r.timedOut ? "Stopped: it ran for too long. Is there a loop that never ends?" : r.error, tables: r.tables });
     setBusy(null);
   }
@@ -62,7 +64,8 @@ export function LabRoom({ lab, step, index }: { lab: LabInfo; step: LabStepView;
     if (busy) return;
     setBusy("check");
     setPanel("checks");
-    const r = await request(lab.lang, { kind: "script", files, tests, setup: lab.setup }, { timeoutMs: limit * 2 });
+    const loaded = await loadPackages(lab.packages);
+    const r = loaded.ok ? await request(lab.lang, { kind: "script", files, tests, setup: lab.setup, packages: lab.packages }, { timeoutMs: limit * 2 }) : loaded;
     if (!r.ok || !r.results) {
       setResults({ __all: { id: "__all", passed: false, error: r.timedOut ? "Stopped: the checks ran for too long. Is there a loop that never ends?" : r.error } });
     } else {
@@ -118,7 +121,7 @@ export function LabRoom({ lab, step, index }: { lab: LabInfo; step: LabStepView;
       {/* Guide */}
       <section aria-label="Guide" className="flex min-h-0 min-w-0 flex-col border-line lg:border-r">
         <div className="flex items-center justify-between gap-3 border-b border-line px-5 py-3 sm:px-8">
-          <Link href={`/workshop/labs/${lab.id}/`} className="link truncate">
+          <Link href={home} className="link truncate">
             {KIND_LABEL[lab.kind]}, {lab.title}
           </Link>
           <span className="shrink-0 text-fg-subtle">
@@ -182,14 +185,14 @@ export function LabRoom({ lab, step, index }: { lab: LabInfo; step: LabStepView;
           />
           <nav className="mt-10 flex items-center justify-between gap-4 border-t border-line pt-6" aria-label="Steps">
             {prev ? (
-              <Link href={`/workshop/labs/${lab.id}/${prev.id}/`} className="link">
+              <Link href={`${home}${prev.id}/`} className="link">
                 {prev.title}
               </Link>
             ) : (
               <span />
             )}
             {next && (
-              <Link href={`/workshop/labs/${lab.id}/${next.id}/`} className="link text-right">
+              <Link href={`${home}${next.id}/`} className="link text-right">
                 {next.title}
               </Link>
             )}
@@ -351,7 +354,7 @@ function ResultTable({ table }: { table: Table }) {
 function readme(lab: LabInfo, step: LabStepView): string {
   const run = lab.lang === "python" ? "python3 check.py" : lab.lang === "javascript" ? "node check.js" : "sqlite3 lab.db < setup.sql, then run each .sql file against lab.db";
   const tasks = step.tasks.map((t, k) => `${k + 1}. ${t.title}`).join("\n");
-  return `# ${lab.title}: ${step.title}\n\nFrom the mdshelf Workshop.\n\n## Tasks\n\n${tasks}\n\n## Check your work\n\n    ${run}\n`;
+  return `# ${lab.title}: ${step.title}\n\nFrom the mdshelf Workshop.\n\n## Tasks\n\n${tasks}\n\n## Check your work${lab.packages?.length ? `\n\nIt needs ${lab.packages.join(" and ")}: pip install ${lab.packages.join(" ")}` : ""}\n\n    ${run}\n`;
 }
 
 function pythonChecker(step: LabStepView): string {

@@ -14,12 +14,32 @@ import io, json, math, os, sys, time, traceback, contextlib
 def _jsonable(o):
     if isinstance(o, (set, frozenset)):
         return sorted(o, key=repr)
+    if hasattr(o, "tolist"):  # NumPy arrays and numbers
+        return o.tolist()
     if hasattr(o, "__dict__"):
         return o.__dict__
     return repr(o)
 
+def _finite(x):
+    """JSON has no NaN or infinity, so they travel as words."""
+    if isinstance(x, float) and not math.isfinite(x):
+        return "nan" if x != x else "inf" if x > 0 else "-inf"
+    if isinstance(x, list):
+        return [_finite(v) for v in x]
+    if isinstance(x, dict):
+        return {k: _finite(v) for k, v in x.items()}
+    return x
+
 def _normal(x):
-    return json.loads(json.dumps(x, default=_jsonable))
+    return _finite(json.loads(json.dumps(x, default=_jsonable)))
+
+def _typed(args, kinds):
+    """Turn JSON arguments into the arrays and floats a function expects."""
+    if not kinds:
+        return args
+    import numpy as np
+    make = {"array": lambda v: np.array(v, dtype=float), "ints": lambda v: np.array(v, dtype=int), "float": float, "plain": lambda v: v}
+    return [v if v is None else make[k](v) for v, k in zip(args, kinds)]
 
 def _canon(x):
     return json.dumps(x, sort_keys=True, separators=(",", ":"), ensure_ascii=False)
@@ -70,7 +90,7 @@ def _load(code, entry):
         raise NameError(f"No function called {entry} was found.")
     return fn
 
-def judge(code, entry, cases_json, compare, in_place):
+def judge(code, entry, cases_json, compare, in_place, kinds_json="null"):
     out = _Capture()
     with contextlib.redirect_stdout(out):
         try:
@@ -78,9 +98,10 @@ def judge(code, entry, cases_json, compare, in_place):
         except BaseException as e:
             return json.dumps({"ok": False, "error": _describe(e), "stdout": out.lines()})
     results = []
+    kinds = json.loads(kinds_json)
     for case in json.loads(cases_json):
         mark = len(out.lines())
-        args = json.loads(json.dumps(case["args"]))
+        args = _typed(json.loads(json.dumps(case["args"])), kinds)
         t0 = time.perf_counter()
         try:
             with contextlib.redirect_stdout(out):
@@ -150,6 +171,16 @@ def script(files_json, tests_json):
             results.append({"id": t["id"], "passed": False, "error": _describe(e, ()), "stdout": out.lines()})
     return json.dumps({"ok": True, "results": results}, default=_jsonable)
 
+def call(code, entry, args_json):
+    """Run a helper program of the site's own and return what one of its functions gives back."""
+    out = _Capture()
+    try:
+        with contextlib.redirect_stdout(out):
+            value = _load(code, entry)(*json.loads(args_json))
+        return json.dumps({"ok": True, "value": _normal(value), "stdout": out.lines()})
+    except BaseException as e:
+        return json.dumps({"ok": False, "error": _describe(e), "stdout": out.lines()})
+
 def run(files_json, main):
     _write(json.loads(files_json))
     out = _Capture()
@@ -185,7 +216,10 @@ onmessage = async ({ data }) => {
   try {
     const py = await ready;
     const json = (x) => JSON.stringify(x);
-    if (data.kind === "judge") reply = call(py, "judge", data.code, data.entry, json(data.cases), data.compare || "exact", data.inPlace ?? -1);
+    if (data.packages?.length) await py.loadPackage(data.packages, { messageCallback: () => {} });
+    if (data.kind === "judge") reply = call(py, "judge", data.code, data.entry, json(data.cases), data.compare || "exact", data.inPlace ?? -1, json(data.kinds ?? null));
+    else if (data.kind === "load") reply = { ok: true };
+    else if (data.kind === "call") reply = call(py, "call", data.code, data.entry, json(data.args));
     else if (data.kind === "time") reply = call(py, "timing", data.code, data.entry, json(data.inputs), data.repeat || 3, (n, ms) => postMessage({ progress: true, n, ms }));
     else if (data.kind === "script") reply = call(py, "script", json(data.files), json(data.tests));
     else if (data.kind === "run") reply = call(py, "run", json(data.files), data.main);

@@ -1,11 +1,12 @@
 # mdshelf
 
-Six original books for software engineers, with lessons that move, a board where you draw systems, and a workshop where you write and run code. Free, open source, and all in one website.
+Six original books for software engineers, with lessons that move, a board where you draw systems, a workshop where you write and run code, and a bench where you build machine learning from its parts. Free, open source, and all in one website.
 
 - **Read.** 67 in-depth chapters, each 100 minutes or more to read, on coding problems, system design, object-oriented design, machine learning, generative AI and mobile apps. They hold more than 1,100 drawn figures, and the code in them has been run and tested.
 - **Watch.** 42 interactive lessons in the Lab, where a diagram of a real system changes one step at a time, with 23 exercises, 6 blueprints and 12 cheatsheets.
-- **Draw.** 7 system design puzzles on a drag-and-drop board, each with a worked answer to compare with.
-- **Code.** 45 problems judged in your browser, 15 step-by-step animations, 10 multi-file labs, 134 quiz questions and 14 timed mock interviews in the Workshop.
+- **Draw.** 11 system design puzzles on a drag-and-drop board, each with a worked answer to compare with.
+- **Code.** 45 problems judged in your browser, 15 step-by-step animations, 10 multi-file labs, 134 quiz questions and 18 timed mock interviews in the Workshop.
+- **Build.** 75 machine learning problems in NumPy, 37 lessons with figures you can move, 6 famous papers to rebuild, 5 data labs with medals, 4 projects, an arena for programs that play, timed sets and study plans on the Bench.
 
 ## The books
 
@@ -136,15 +137,15 @@ Lessons link to the book chapters on the same subject, and those chapters link b
 
 Pick a puzzle, read the brief, and build your answer:
 
-- Drag components onto the canvas, or tap **+** on a phone. There are 21, in eight groups, with a search box.
+- Drag components onto the canvas, or tap **+** on a phone. There are 26, in nine groups, with a search box.
 - Connect them, label the connections, rename and move things around. Right-click or press Delete to remove a component.
 - Zoom, pan and use the small map to find your way around a large design.
 - Reveal a worked answer with an explanation, then go back to your own design.
-- Each day of the week has its own question, and there is a blank board for your own ideas.
+- Each day brings another puzzle to the front, and there is a blank board for your own ideas.
 
 Your designs are saved in your browser. Nothing is sent anywhere.
 
-The puzzles: Spread the Load (easy), Short Links (easy), File Drop (easy), Chat for Millions (medium), Pictures Everywhere (medium), A Growing Cache (hard), Live Support Chat (hard).
+The puzzles: Spread the Load (easy), Short Links (easy), File Drop (easy), Chat for Millions (medium), Pictures Everywhere (medium), A Growing Cache (hard), Live Support Chat (hard). Four are about machine learning: A Payment in a Blink (medium), Answers with Sources (medium), What to Play Next (hard), One Model, Many Voices (hard).
 
 ## The Workshop
 
@@ -156,12 +157,39 @@ Write code and run it, without installing anything or signing up. Python runs th
 | `/workshop/patterns/` | 15 animations that play a brute force beside the better way: the line running, the pointers moving, the variables changing. Try your own input. |
 | `/workshop/labs/` | 10 labs with several files, a guide and hidden checks for every task: build a cache, a rate limiter or a job queue, hunt bugs, or fix a report in SQL. Any step downloads as a zip with a script that runs the checks on your machine. |
 | `/workshop/quizzes/` | Two questions for every chapter, with the reason for each answer. Practise, sit a timed exam, draw a mock exam across books, or review your mistakes. |
-| `/workshop/interviews/` | 14 timed rounds: coding, code review, object design and system design, each ending in a debrief. |
+| `/workshop/interviews/` | 18 timed rounds: coding, code review, object design and system design, each ending in a debrief. Four of them are for machine learning jobs. |
 | `/workshop/paths/`, `/workshop/sheets/` | 5 study paths whose steps tick themselves, and lists of problems you can make and share as a link. |
 | `/workshop/duel/` | Race a friend on the same problem. Both results travel in the link. |
 | `/me/` | Streak, badges, chapter notes, certificates for finished paths, and export and import of your progress. |
 
 Progress, code and notes are saved in your browser and nowhere else. An AI helper is off until you add your own Anthropic API key on `/me/`; the key stays in your browser and is sent only to Anthropic.
+
+## The Bench
+
+Learn machine learning by building it. You get a formula and a blank function, write it in Python with NumPy, and hidden tests check it. Everything runs in your browser.
+
+| Page | What it is |
+| --- | --- |
+| `/bench/problems/` | 75 problems in 8 topics, from distances between points to a transformer block, a cache of keys and values, adapters and diffusion steps. One is picked for each day. |
+| `/bench/lessons/` | 37 short lessons, each with a figure you can take hold of: vectors, gradients, chance, information, optimisers, graphs, and the inside of a language model. |
+| `/bench/papers/` | 6 papers in plain words, each with the problems that rebuild it: the transformer, residual networks, diffusion, word vectors, low-rank adapters and fast serving. |
+| `/bench/data/` | 5 data labs. Clean real data, fit a model with pandas and scikit-learn, and earn bronze, silver or gold on rows you cannot see. |
+| `/bench/projects/` | 4 projects of four steps each: a tool that finds gradients by itself, a small storyteller, a search over your notes and an engine that serves a model. |
+| `/bench/arena/` | Write a program that gathers nuts in a garden and play it against four others, or against your own older versions. Every match can be replayed. |
+| `/bench/sets/` | A timed set that changes every Monday and is the same for everyone, assessments for four roles, and a report by topic. A link gives a friend the same paper. |
+| `/bench/plans/` | Study plans for a machine learning engineer, a data scientist, a research engineer and an inference engineer. Choose your hours a week and see when you will finish. |
+
+The data labs use these tables, which keep their own licences:
+
+| Data | From | Licence |
+| --- | --- | --- |
+| Penguins | [Palmer Penguins](https://allisonhorst.github.io/palmerpenguins/) by Allison Horst, Alison Hill and Kristen Gorman | CC0 1.0 |
+| Cars | [Auto MPG](https://doi.org/10.24432/C5859H), UCI Machine Learning Repository | CC BY 4.0 |
+| Bikes | [Bike Sharing](https://doi.org/10.24432/C5W894) by Hadi Fanaee-T, UCI Machine Learning Repository | CC BY 4.0 |
+| Digits | [Optical Recognition of Handwritten Digits](https://doi.org/10.24432/C50P49) by E. Alpaydin and C. Kaynak, UCI Machine Learning Repository | CC BY 4.0 |
+| Authors | Sentences from three novels at [Project Gutenberg](https://www.gutenberg.org/) | Public domain |
+
+Each lab's page says what was changed.
 
 ## The site
 
@@ -169,7 +197,7 @@ Progress, code and notes are saved in your browser and nowhere else. An AI helpe
 - A cover drawing, colour and chapter list for every book
 - Maths (KaTeX), syntax highlighting (Shiki) and language tabs that remember your choice
 - Zoomable figures, interview-style conversations and an "On this page" outline
-- Search across chapters, lessons, puzzles and the Workshop with ⌘K, with synonyms and typo tolerance
+- Search across chapters, lessons, puzzles, the Workshop and the Bench with ⌘K, with synonyms and typo tolerance
 - Light and dark themes, with every figure drawn for both, and support for `prefers-reduced-motion`
 - Works on phones, and exports to plain static files that can be hosted anywhere
 
@@ -193,14 +221,16 @@ npm start        # serve out/
 | `lib/lab/`, `components/lab/` | The Lab: lessons, exercises, blueprints and sheets as typed data, and the animated diagrams. |
 | `lib/board/` | The board's components, puzzles and saved designs. |
 | `lib/workshop/`, `components/workshop/` | The Workshop: problems, animations, labs, quizzes and interviews as typed data, and the rooms that run them. |
+| `lib/bench/`, `components/bench/` | The Bench: problems, lessons, data labs and projects as Markdown files in `lib/bench/content/`, papers, sets and plans as typed data, and the figures. |
 | `public/workshop/` | The workers that run Python, JavaScript and SQL. |
+| `public/bench/` | The data labs' tables and scoring, and the rules of the arena. |
 | `lib/site.ts` | Site name, home page copy and repository link. |
 | `lib/content.ts`, `lib/markdown.ts` | Read the chapters and turn them into pages. |
 | `app/`, `components/` | Pages and interface. |
-| `scripts/` | Run before `dev` and `build`: recolour the figures for the light and dark pages, copy them to `public/content/`, and list the Workshop's content files. |
+| `scripts/` | Run before `dev` and `build`: recolour the figures for the light and dark pages, copy them to `public/content/`, and list the Workshop's content files. The `bench-*.py` scripts are run by hand when the Bench changes. |
 
 <details>
-<summary>Adding a chapter, a book, a puzzle or a problem</summary>
+<summary>Adding a chapter, a book, a puzzle, a problem or something for the Bench</summary>
 
 **A chapter** is a file called `NN_Title.md` in a book's folder, starting with `# 01. Title`. Keep figures beside it. A few conventions:
 
@@ -214,6 +244,14 @@ npm start        # serve out/
 
 **A problem, animation, lab, quiz or interview** is a file in `lib/workshop/content/<kind>/`. The shapes are described in `lib/workshop/types.ts`, and the files already there are the best guide. Give a problem a reference solution in both languages; expected results are computed from its `solve` function.
 
+**A Bench problem** is a Markdown file in `lib/bench/content/problems/` with a statement, a starter, a solution and its cases. Run `python3 scripts/bench-cases.py <name>` to work out the expected answers and check the solution. It needs NumPy.
+
+**A Bench lesson** is a Markdown file in `lib/bench/content/lessons/` that names one figure. Figures are in `components/bench/figures/`.
+
+**A data lab** is a Markdown file in `lib/bench/content/data/` and two tables in `public/bench/data/`, which `scripts/bench-data.py` prepares. Use data that may be shared, and say where it comes from and what you changed.
+
+**A project** is a Markdown file in `lib/bench/content/projects/`. The format is described in `lib/bench/projects.ts`. Run `python3 scripts/bench-projects.py <name>`: every solution must pass its checks, and no starting file may.
+
 </details>
 
 ## Contributing
@@ -222,4 +260,4 @@ Corrections, new chapters, puzzles and problems are welcome. Text, code and figu
 
 ## License
 
-[MIT](LICENSE), covering the code, the books, the lessons, the puzzles and the Workshop.
+[MIT](LICENSE), covering the code, the books, the lessons, the puzzles, the Workshop and the Bench. The tables in `public/bench/data/` keep the licences listed under [The Bench](#the-bench).

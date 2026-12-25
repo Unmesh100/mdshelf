@@ -61,6 +61,16 @@ export const PART_GROUPS = [
       { id: "dns", name: "DNS", hint: "Turns names into addresses" },
     ],
   },
+  {
+    name: "Machine learning",
+    parts: [
+      { id: "model-server", name: "Model server", hint: "Holds a model and answers with it" },
+      { id: "feature-store", name: "Feature store", hint: "Facts for the model, ready to read" },
+      { id: "vector-index", name: "Vector index", hint: "Finds what is closest in meaning" },
+      { id: "training-job", name: "Training job", hint: "Makes a model from past data" },
+      { id: "model-registry", name: "Model registry", hint: "Every version, and which is live" },
+    ],
+  },
 ] as const;
 
 export type PartId = (typeof PART_GROUPS)[number]["parts"][number]["id"];

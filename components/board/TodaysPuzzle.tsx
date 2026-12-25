@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useState } from "react";
+import { dayNumber } from "@/lib/bench/draw";
 import type { Puzzle } from "@/lib/board/puzzles";
 
 type Teaser = Pick<Puzzle, "id" | "title" | "difficulty" | "description">;
@@ -9,7 +10,7 @@ type Teaser = Pick<Puzzle, "id" | "title" | "difficulty" | "description">;
 /** The site is built once and served for months, so the reader's browser decides which day it is. */
 export function TodaysPuzzle({ puzzles }: { puzzles: Teaser[] }) {
   const [day, setDay] = useState<number | null>(null);
-  useEffect(() => setDay(new Date().getDay()), []);
+  useEffect(() => setDay(dayNumber()), []);
   const puzzle = puzzles[(day ?? 0) % puzzles.length];
 
   return (

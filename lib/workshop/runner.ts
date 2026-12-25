@@ -17,10 +17,14 @@ export type Reply = {
   ok: boolean;
   error?: string;
   timedOut?: boolean;
+  /** The language or a package could not be fetched, so the learner's code never ran. */
+  offline?: boolean;
   stdout?: string[];
   results?: (CaseResult & TaskResult)[];
   points?: { n: number; ms: number }[];
   tables?: Table[];
+  /** What a `call` request's function returned. */
+  value?: unknown;
 };
 
 const SCRIPT: Record<Lang, string> = {
@@ -36,6 +40,8 @@ type Slot = {
   ready: Promise<void>;
   pending: Map<number, { resolve: (r: Reply) => void; progress?: (p: { n: number; ms: number }) => void }>;
 };
+
+const CRASH = /Maximum call stack size exceeded|too much recursion|fatally failed|memory access out of bounds/;
 
 const slots = new Map<Lang, Slot>();
 const listeners = new Set<() => void>();
@@ -63,6 +69,12 @@ function start(lang: Lang): Slot {
     const waiting = slot.pending.get(data.id);
     if (waiting) {
       slot.pending.delete(data.id);
+      // Python itself can crash, for example when very deep recursion overflows the browser's stack. It is of no use after that.
+      if (lang === "python" && !data.ok && CRASH.test(data.error ?? "")) {
+        waiting.resolve({ ok: false, error: "Python crashed and had to start again. This usually means that something calls itself, or is nested, thousands of levels deep. A loop with a list of what is left to do avoids that." });
+        if (slots.get(lang) === slot) restart(lang);
+        return;
+      }
       waiting.resolve(data as Reply);
     }
   };
@@ -87,6 +99,16 @@ const slot = (lang: Lang) => {
 /** Start loading a language before the learner presses anything. */
 export function warm(lang: Lang) {
   slot(lang);
+}
+
+/**
+ * Fetch Python packages ahead of a run, with a generous limit of their own, so
+ * that a slow connection is never mistaken for slow code. Repeats cost nothing.
+ */
+export async function loadPackages(packages: string[] | undefined): Promise<Reply> {
+  if (!packages?.length) return { ok: true };
+  const r = await request("python", { kind: "load", packages }, { timeoutMs: 90000 });
+  return r.ok ? r : { ok: false, offline: true, error: "Part of Python could not be fetched. Check your connection and try again." };
 }
 
 export function status(lang: Lang): { status: Status; error?: string } {
@@ -117,7 +139,7 @@ export async function request(
 ): Promise<Reply> {
   const s = slot(lang);
   await s.ready;
-  if (s.status === "failed") return { ok: false, error: s.error ?? "The runner could not start." };
+  if (s.status === "failed") return { ok: false, offline: true, error: s.error ?? "The runner could not start." };
   const id = nextId++;
   return new Promise<Reply>((resolve) => {
     const timer = setTimeout(() => restart(lang), timeoutMs);

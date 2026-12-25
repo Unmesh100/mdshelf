@@ -5,8 +5,9 @@ import { CheckIcon } from "@/components/icons";
 import { useEffect, useRef, useState } from "react";
 import { classOf, CLASSES, measure, type Growth, type Point } from "@/lib/workshop/fit";
 import { addSubmission, clearCode, loadCode, loadSubmissions, recordProblem, saveCode, useWorkshop, type Submission } from "@/lib/workshop/progress";
-import { request, stop, warm, type CaseResult } from "@/lib/workshop/runner";
+import { loadPackages, request, stop, warm, type CaseResult } from "@/lib/workshop/runner";
 import type { Case, CodeLang, ProblemView, Verdict } from "@/lib/workshop/types";
+import { REPO } from "@/lib/site";
 import { cn } from "@/lib/utils";
 import { AskAI } from "./AskAI";
 import { CodeEditor } from "./CodeEditor";
@@ -14,13 +15,16 @@ import { LANG_NAMES } from "@/lib/workshop/langs";
 import { Btn, Inline, Kbd, RuntimeBadge, show, sizeOf, Tabs, useModKey } from "./ui";
 
 type Failing = { index: number; hidden: boolean; args: unknown[]; expected: unknown; got?: unknown; error?: string; stdout?: string[] };
-type Outcome = { kind: Verdict; passed: number; total: number; ms: number; failing?: Failing; error?: string };
+type Outcome = { kind: Verdict; passed: number; total: number; ms: number; failing?: Failing; error?: string; /** Nothing was judged: the tests or the language could not be fetched. */ offline?: boolean };
 type GrowthState = { points: Point[]; result?: Growth | null; note?: string; done: boolean };
 
 const LANGS: CodeLang[] = ["python", "javascript"];
 /** Python in the browser runs several times slower than JavaScript, so it gets longer limits. */
 const PY_FACTOR = 6;
 const VERDICT_TEXT: Record<Verdict, string> = { accepted: "Accepted", wrong: "Wrong answer", error: "Runtime error", slow: "Time limit exceeded" };
+
+/** Something that goes with a problem: what it is, its name and where it is. */
+export type RoomLink = { kind: string; title: string; href: string };
 
 export type RoomResult = { verdict: Verdict; passed: number; total: number; lang: CodeLang; growth?: string; growthClass?: number; bestClass?: number; /** Set on the report that follows a finished growth measurement, whether or not it gave a clear reading. */ measured?: boolean };
 
@@ -33,18 +37,22 @@ export type RoomResult = { verdict: Verdict; passed: number; total: number; lang
 export function ProblemRoom({
   problem,
   chapter,
+  links = [],
   round,
   over = false,
   onResult,
 }: {
   problem: ProblemView;
-  chapter?: { title: string; number: number; href: string };
-  round?: "interview" | "duel";
+  chapter?: { title: string; href: string };
+  /** What goes with the problem, listed under its examples. */
+  links?: RoomLink[];
+  round?: "interview" | "duel" | "set";
   over?: boolean;
   onResult?: (r: RoomResult) => void;
 }) {
   const mod = useModKey();
-  const [lang, setLang] = useState<CodeLang>("python");
+  const langs = problem.langs ?? LANGS;
+  const [lang, setLang] = useState<CodeLang>(langs[0]);
   const [code, setCode] = useState<Record<CodeLang, string>>(problem.starter);
   const [left, setLeft] = useState<"problem" | "hints" | "solution" | "history" | "ai">("problem");
   const [bottom, setBottom] = useState<"examples" | "result" | "growth">("examples");
@@ -64,7 +72,7 @@ export function ProblemRoom({
   // Saved work lives in this browser; read it after hydration so the server-built page matches.
   useEffect(() => {
     const saved = localStorage.getItem("workshop-lang");
-    const l: CodeLang = saved === "javascript" ? "javascript" : "python";
+    const l: CodeLang = langs.find((x) => x === saved) ?? langs[0];
     /* eslint-disable react-hooks/set-state-in-effect -- loading browser-only state once after hydration */
     setLang(l);
     setCode({ python: loadCode(scope("python")) ?? problem.starter.python, javascript: loadCode(scope("javascript")) ?? problem.starter.javascript });
@@ -90,8 +98,13 @@ export function ProblemRoom({
     setCode((c) => ({ ...c, [lang]: problem.starter[lang] }));
   };
 
-  const judge = (cases: Case[], timeoutMs: number) =>
-    request(lang, { kind: "judge", code: code[lang], entry: problem.entry[lang], cases, compare: problem.compare ?? "exact", inPlace: problem.inPlace }, { timeoutMs });
+  const judge = async (cases: Case[], timeoutMs: number) => {
+    if (lang === "python") {
+      const loaded = await loadPackages(problem.packages);
+      if (!loaded.ok) return loaded;
+    }
+    return request(lang, { kind: "judge", code: code[lang], entry: problem.entry[lang], cases, compare: problem.compare ?? "exact", inPlace: problem.inPlace, kinds: problem.kinds }, { timeoutMs });
+  };
 
   async function onRun() {
     if (busy) return;
@@ -109,11 +122,11 @@ export function ProblemRoom({
     setGrowth(null);
     if (!tests.current) {
       try {
-        const res = await fetch(`/workshop/tests/${problem.id}.json`);
+        const res = await fetch(problem.home?.tests ?? `/workshop/tests/${problem.id}.json`);
         if (!res.ok) throw new Error(String(res.status));
         tests.current = (await res.json()) as Case[];
       } catch {
-        setOutcome({ kind: "error", passed: 0, total: 0, ms: 0, error: "Could not fetch the tests. Check your connection and submit again." });
+        setOutcome({ kind: "error", passed: 0, total: 0, ms: 0, error: "The tests could not be fetched. Check your connection and submit again.", offline: true });
         setBusy(null);
         return;
       }
@@ -122,6 +135,12 @@ export function ProblemRoom({
     const t0 = performance.now();
     const r = await judge(cases, limit(problem.limitMs ?? 4000));
     const wall = performance.now() - t0;
+    // The code never ran, so this is no attempt.
+    if (r.offline) {
+      setOutcome({ kind: "error", passed: 0, total: 0, ms: 0, error: r.error, offline: true });
+      setBusy(null);
+      return;
+    }
     let o: Outcome;
     if (r.timedOut) o = { kind: "slow", passed: 0, total: cases.length, ms: wall };
     else if (!r.ok || !r.results) o = { kind: "error", passed: 0, total: cases.length, ms: wall, error: r.error };
@@ -245,7 +264,26 @@ export function ProblemRoom({
                 ))}
               </ol>
               <p className="mt-6 text-fg-subtle">
-                Submit runs your code on the examples and {problem.testCount} hidden tests, some with very large inputs.
+                Submit runs your code on the examples and {problem.testCount} hidden tests{problem.packages ? ". Small rounding differences are allowed." : ", some with very large inputs."}
+              </p>
+              {!round && links.length > 0 && (
+                <dl className="mt-6 divide-y divide-line border-y border-line">
+                  {links.map((l) => (
+                    <div key={l.href} className="grid grid-cols-[7rem_minmax(0,1fr)] gap-x-4 py-2.5">
+                      <dt className="text-fg-subtle">{l.kind}</dt>
+                      <dd>
+                        <Link href={l.href} className="link">
+                          {l.title}
+                        </Link>
+                      </dd>
+                    </div>
+                  ))}
+                </dl>
+              )}
+              <p className="mt-6">
+                <a href={`${REPO.url}/issues/new?title=${encodeURIComponent(problem.title)}`} target="_blank" rel="noopener noreferrer" className="link text-fg-muted">
+                  Ask about it or report a mistake on GitHub
+                </a>
               </p>
             </>
           )}
@@ -288,7 +326,7 @@ export function ProblemRoom({
             ) : (
               <div className="max-w-md">
                 <p className="text-fg-muted">
-                  The explanation and a solution in Python and JavaScript are here. You will learn more if you try first, use the hints, and submit at least once.
+                  The explanation and a solution in {langs.map((l) => LANG_NAMES[l]).join(" and ")} are here. You will learn more if you try first, use the hints, and submit at least once.
                 </p>
                 <Btn className="mt-6" onClick={() => setReveal(true)}>
                   Show the solution
@@ -319,10 +357,10 @@ export function ProblemRoom({
             <AskAI
               title="Ask AI about this problem"
               startOpen
-              system="You are a patient programming tutor helping a learner with one coding problem. Guide them toward the idea with questions and small hints before giving any full solution, unless they ask for the solution outright. When their code fails, point at the line and the input that breaks it. Keep replies short, use the learner's language (Python or JavaScript), and never claim code passes tests you have not seen."
+              system="You are a patient programming tutor helping a learner with one coding problem. Guide them toward the idea with questions and small hints before giving any full solution, unless they ask for the solution outright. When their code fails, point at the line and the input that breaks it. Keep replies short, use the learner's language, and never claim code passes tests you have not seen."
               context={() => {
                 const text = (html: string) => html.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
-                const result = outcome ? `Last submission: ${VERDICT_TEXT[outcome.kind]}, ${outcome.passed}/${outcome.total} tests${outcome.failing ? `; first failure: input ${show(outcome.failing.args, 400)}, expected ${show(outcome.failing.expected, 200)}, ${outcome.failing.error ? `error ${outcome.failing.error}` : `got ${show(outcome.failing.got, 200)}`}` : ""}` : "Not submitted yet.";
+                const result = outcome && !outcome.offline ? `Last submission: ${VERDICT_TEXT[outcome.kind]}, ${outcome.passed}/${outcome.total} tests${outcome.failing ? `; first failure: input ${show(outcome.failing.args, 400)}, expected ${show(outcome.failing.expected, 200)}, ${outcome.failing.error ? `error ${outcome.failing.error}` : `got ${show(outcome.failing.got, 200)}`}` : ""}` : "Not submitted yet.";
                 return `Problem: ${problem.title}\n${text(problem.statementHtml)}\n\nThe learner's ${LANG_NAMES[lang]} code:\n${code[lang]}\n\n${result}`;
               }}
               starter="I'm stuck. Can you give me a hint without the full answer?"
@@ -334,8 +372,8 @@ export function ProblemRoom({
       {/* Right: the editor and its console. */}
       <section aria-label="Your code" className="flex min-h-0 min-w-0 flex-col border-t border-line lg:border-t-0">
         <div className="flex flex-wrap items-center gap-3 border-b border-line px-4 py-2.5 sm:px-5">
-          <div role="radiogroup" aria-label="Language" className="flex rounded-[7px] bg-sunken p-1">
-            {LANGS.map((l) => (
+          <div role="radiogroup" aria-label="Language" className="flex rounded-[7px] bg-sunken p-1" hidden={langs.length < 2}>
+            {langs.map((l) => (
               <button
                 key={l}
                 type="button"
@@ -459,7 +497,7 @@ function ResultPanel({ problem, outcome, busy, growth, onShowGrowth }: { problem
   const big = f && JSON.stringify(f.args).length > 600;
   return (
     <div>
-      <p className={cn("head text-xl", outcome.kind === "accepted" ? "text-good" : "text-bad")}>{VERDICT_TEXT[outcome.kind]}</p>
+      <p className={cn("head text-xl", outcome.kind === "accepted" ? "text-good" : "text-bad")}>{outcome.offline ? "Not judged" : VERDICT_TEXT[outcome.kind]}</p>
       {outcome.total > 0 && (
         <p className="mt-1 text-[0.9375rem] text-fg-muted">
           {outcome.kind === "slow"

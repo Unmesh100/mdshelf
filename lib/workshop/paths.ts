@@ -12,43 +12,55 @@ import { labs } from "./labs";
 import { problems } from "./problems";
 import { quizzes } from "./quizzes";
 
-export type StepKind = "chapter" | "animation" | "problem" | "lab" | "quiz" | "interview" | "board";
-/** A step resolved for the page. `total` is the number of lab tasks, for working out when a lab is done. */
-export type PathStep = { kind: StepKind; ref: string; title: string; href: string; detail: string; total?: number };
+export type StepKind = "chapter" | "animation" | "problem" | "lab" | "quiz" | "interview" | "board" | "lesson" | "data" | "paper" | "set";
+/**
+ * A step resolved for the page. `minutes` is a rough guess for the pace planner.
+ * `total` is the number of lab tasks and `needs` the problems of a paper, for
+ * working out when those are done.
+ */
+export type PathStep = { kind: StepKind; ref: string; title: string; href: string; detail: string; minutes: number; total?: number; needs?: string[] };
 export type Milestone = { title: string; steps: PathStep[] };
-export type Path = { id: string; title: string; about: string; weeks: number; accent: string; milestones: Milestone[] };
+/** `href` is the path's own page: some live in the Workshop, some on the Bench. */
+export type Path = { id: string; href: string; title: string; about: string; weeks: number; accent: string; milestones: Milestone[] };
 
 const LEVEL = { Easy: 0, Medium: 1, Hard: 2 } as const;
-const KIND_LABEL: Record<StepKind, string> = { chapter: "Read", animation: "Watch", problem: "Solve", lab: "Build", quiz: "Quiz", interview: "Interview", board: "Sketch" };
+const KIND_LABEL: Record<StepKind, string> = { chapter: "Read", animation: "Watch", problem: "Solve", lab: "Build", quiz: "Quiz", interview: "Interview", board: "Sketch", lesson: "Learn", data: "Model", paper: "Rebuild", set: "Timed" };
 export const stepLabel = (k: StepKind) => KIND_LABEL[k];
 
-function chapterStep(book: string, slug: string): PathStep | null {
+/** Minutes a problem or a puzzle takes, roughly. */
+export const SOLVE = { Easy: 15, Medium: 30, Hard: 45 } as const;
+
+export function chapterStep(book: string, slug: string): PathStep | null {
   const b = getBook(book);
   const c = getChapters(book).find((x) => x.slug === slug);
-  return b && c ? { kind: "chapter", ref: `${book}/${slug}`, title: c.title, href: `/${book}/${slug}/`, detail: `${b.short} ${c.number}, ${c.readingMinutes} min` } : null;
+  return b && c ? { kind: "chapter", ref: `${book}/${slug}`, title: c.title, href: `/${book}/${slug}/`, detail: `${b.short} ${c.number}, ${c.readingMinutes} min`, minutes: c.readingMinutes } : null;
 }
 
-const labStep = (id: string): PathStep | null => {
+export const labStep = (id: string): PathStep | null => {
   const l = labs.find((x) => x.id === id);
-  return l ? { kind: "lab", ref: l.id, title: l.title, href: `/workshop/labs/${l.id}/`, detail: count(l.steps.length, "step"), total: l.steps.reduce((n, s) => n + s.tasks.length, 0) } : null;
+  return l ? { kind: "lab", ref: l.id, title: l.title, href: `/workshop/labs/${l.id}/`, detail: count(l.steps.length, "step"), minutes: 30 * l.steps.length, total: l.steps.reduce((n, s) => n + s.tasks.length, 0) } : null;
 };
 
-const interviewStep = (id: string): PathStep | null => {
+export const interviewStep = (id: string): PathStep | null => {
   const i = interviews.find((x) => x.id === id);
-  return i ? { kind: "interview", ref: i.id, title: i.title, href: `/workshop/interviews/${i.id}/`, detail: `${KIND_NAMES[i.kind]}, ${i.minutes} min` } : null;
+  return i ? { kind: "interview", ref: i.id, title: i.title, href: `/workshop/interviews/${i.id}/`, detail: `${KIND_NAMES[i.kind]}, ${i.minutes} min`, minutes: i.minutes } : null;
 };
 
-const quizStep = (book: string): PathStep | null => {
+export const quizStep = (book: string): PathStep | null => {
   const q = quizzes.find((x) => x.book === book);
-  return q ? { kind: "quiz", ref: q.id, title: q.title, href: `/workshop/quizzes/${q.id}/`, detail: `${q.questions.length} questions` } : null;
+  return q ? { kind: "quiz", ref: q.id, title: q.title, href: `/workshop/quizzes/${q.id}/`, detail: `${q.questions.length} questions`, minutes: q.questions.length } : null;
 };
 
-const boardStep = (id: string): PathStep | null => {
+export const boardStep = (id: string): PathStep | null => {
   const p = getPuzzle(id);
-  return p ? { kind: "board", ref: p.id, title: p.title, href: `/board/${p.id}/`, detail: `Board puzzle, ${p.difficulty.toLowerCase()}` } : null;
+  return p ? { kind: "board", ref: p.id, title: p.title, href: `/board/${p.id}/`, detail: `Board puzzle, ${p.difficulty.toLowerCase()}`, minutes: SOLVE[p.difficulty] } : null;
 };
 
-const keep = (xs: (PathStep | null | undefined)[]) => xs.filter((x): x is PathStep => !!x);
+export const keep = (xs: (PathStep | null | undefined)[]) => xs.filter((x): x is PathStep => !!x);
+
+/** Rounds about machine learning belong to that path and to the Bench's plans, so the general paths leave them out. */
+const aboutLearning = (i: (typeof interviews)[number]) => i.chapters.some((c) => /^(learning|generative)-systems\//.test(c));
+const general = interviews.filter((i) => !aboutLearning(i));
 
 /** Chapters in groups, each followed by the labs and interviews that practise them. */
 function bookMilestones(book: string, groups: { title: string; chapters: number[]; extra?: (PathStep | null)[] }[]): Milestone[] {
@@ -58,7 +70,7 @@ function bookMilestones(book: string, groups: { title: string; chapters: number[
     const refs = g.chapters.map((n) => chapters.find((c) => c.number === n)).filter((c) => !!c).map((c) => `${book}/${c!.slug}`);
     const practice = [
       ...labs.filter((l) => l.chapters?.some((c) => refs.includes(c))).map((l) => labStep(l.id)),
-      ...interviews.filter((i) => i.chapters.some((c) => refs.includes(c))).map((i) => interviewStep(i.id)),
+      ...general.filter((i) => i.chapters.some((c) => refs.includes(c))).map((i) => interviewStep(i.id)),
     ].filter((s) => s && !used.has(`${s.kind}:${s.ref}`) && used.add(`${s.kind}:${s.ref}`));
     return { title: g.title, steps: keep([...refs.map((r) => chapterStep(book, r.split("/")[1])), ...practice, ...(g.extra ?? [])]) };
   });
@@ -83,14 +95,14 @@ function codingPath(): Path {
         const probs = problems.filter((p) => p.pattern === c.slug).sort((a, b) => LEVEL[a.difficulty] - LEVEL[b.difficulty]).slice(0, 2);
         return [
           chapterStep("problem-patterns", c.slug),
-          anim && { kind: "animation" as const, ref: anim.id, title: anim.title, href: `/workshop/patterns/${anim.id}/`, detail: `${anim.approaches.length} approaches, step by step` },
-          ...probs.map((p) => ({ kind: "problem" as const, ref: p.id, title: p.title, href: `/workshop/problems/${p.id}/`, detail: p.difficulty })),
+          anim && { kind: "animation" as const, ref: anim.id, title: anim.title, href: `/workshop/patterns/${anim.id}/`, detail: `${anim.approaches.length} approaches, step by step`, minutes: 10 },
+          ...probs.map((p) => ({ kind: "problem" as const, ref: p.id, title: p.title, href: `/workshop/problems/${p.id}/`, detail: p.difficulty, minutes: SOLVE[p.difficulty] })),
         ];
       }),
     ),
   }));
-  milestones.push({ title: "Week 6: under interview conditions", steps: keep([quizStep("problem-patterns"), ...interviews.filter((i) => i.kind === "coding" || i.kind === "review").map((i) => interviewStep(i.id))]) });
-  return { id: "coding-interviews", title: "Coding interviews in six weeks", about: "Fifteen patterns, three a week: read the chapter, watch the idea move, then solve problems with it. The last week is timed rounds.", weeks: 6, accent: getBook("problem-patterns")?.accent ?? "", milestones };
+  milestones.push({ title: "Week 6: under interview conditions", steps: keep([quizStep("problem-patterns"), ...general.filter((i) => i.kind === "coding" || i.kind === "review").map((i) => interviewStep(i.id))]) });
+  return { id: "coding-interviews", href: "/workshop/paths/coding-interviews/", title: "Coding interviews in six weeks", about: "Fifteen patterns, three a week: read the chapter, watch the idea move, then solve problems with it. The last week is timed rounds.", weeks: 6, accent: getBook("problem-patterns")?.accent ?? "", milestones };
 }
 
 export function allPaths(): Path[] {
@@ -112,7 +124,7 @@ export function allPaths(): Path[] {
         { title: "Speed and scale", chapters: [4, 5, 6], extra: [boardStep("a-growing-cache")] },
         { title: "When things go wrong", chapters: [7, 8] },
         { title: "Whole designs", chapters: [9, 10, 11, 12], extra: [boardStep("short-links"), boardStep("chat-for-millions"), boardStep("file-drop")] },
-        { title: "Check yourself", chapters: [], extra: [quizStep("systems-at-scale"), ...interviews.filter((i) => i.kind === "design").map((i) => interviewStep(i.id))] },
+        { title: "Check yourself", chapters: [], extra: [quizStep("systems-at-scale"), ...general.filter((i) => i.kind === "design").map((i) => interviewStep(i.id))] },
       ]),
     },
     {
@@ -125,7 +137,7 @@ export function allPaths(): Path[] {
         { title: "Shape", chapters: [1, 2, 3] },
         { title: "Change", chapters: [4, 5, 6] },
         { title: "Whole systems", chapters: [7, 8, 9, 10] },
-        { title: "Check yourself", chapters: [], extra: [quizStep("objects-with-purpose"), ...interviews.filter((i) => i.kind === "lld").map((i) => interviewStep(i.id))] },
+        { title: "Check yourself", chapters: [], extra: [quizStep("objects-with-purpose"), ...general.filter((i) => i.kind === "lld").map((i) => interviewStep(i.id))] },
       ]),
     },
     {
@@ -145,7 +157,11 @@ export function allPaths(): Path[] {
           { title: "Building on them", chapters: [5, 6, 7] },
           { title: "Shipping them safely", chapters: [8, 9, 10], extra: [quizStep("generative-systems")] },
         ]),
-      ].map((m) => ({ ...m, title: m.title })),
+        {
+          title: "Whole designs, against the clock",
+          steps: keep([boardStep("a-payment-in-a-blink"), boardStep("answers-with-sources"), boardStep("what-to-play-next"), boardStep("one-model-many-voices"), ...interviews.filter(aboutLearning).map((i) => interviewStep(i.id))]),
+        },
+      ],
     },
     {
       id: "phone-apps",
@@ -159,7 +175,7 @@ export function allPaths(): Path[] {
         { title: "Shipping", chapters: [8, 9, 10], extra: [quizStep("pocket-apps")] },
       ]),
     },
-  ].map((p) => ({ ...p, milestones: p.milestones.filter((m) => m.steps.length > 0) }));
+  ].map((p) => ({ ...p, href: `/workshop/paths/${p.id}/`, milestones: p.milestones.filter((m) => m.steps.length > 0) }));
 }
 
 export const getPath = (id: string) => allPaths().find((p) => p.id === id);

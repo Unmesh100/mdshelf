@@ -25,6 +25,10 @@ async function inline(md: string, book: string): Promise<string> {
   return one && !one[1].includes("<p>") ? one[1] : html;
 }
 
+/** The questions of a Bench lesson, with their markdown rendered. */
+export const questionsView = (qs: { id: string; q: string; options: string[]; answer: number; explain: string }[]) =>
+  Promise.all(qs.map(async (x) => ({ ...x, q: await inline(x.q, BOOK), options: await Promise.all(x.options.map((o) => inline(o, BOOK))), explain: await inline(x.explain, BOOK) })));
+
 /** Render a quiz's markdown on the server and attach chapter titles and links. */
 export async function quizView(q: Quiz): Promise<QuizView> {
   const chapters = getChapters(q.book);
@@ -57,7 +61,7 @@ export async function labStepView(step: LabStep): Promise<LabStepView> {
   return { ...rest, bodyHtml, tasks: tasks.map(({ body: _x, ...t }) => t) };
 }
 
-export const labHref = (lab: Lab, step?: LabStep) => (step ? `/workshop/labs/${lab.id}/${step.id}/` : `/workshop/labs/${lab.id}/`);
+export const labHref = (lab: Pick<Lab, "id" | "home">, step?: { id: string }) => `${lab.home ?? "/workshop/labs/"}${lab.id}/${step ? `${step.id}/` : ""}`;
 
 /** A chapter named as "book/chapter", with its title and link. */
 export function chapterLink(ref: string): { title: string; href: string } | undefined {

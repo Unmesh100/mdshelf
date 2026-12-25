@@ -5,6 +5,10 @@ import { Footer } from "@/components/Footer";
 import { HeroStage } from "@/components/lab/HeroStage";
 import { QuietStretch } from "@/components/QuietStretch";
 import { Shelf } from "@/components/Shelf";
+import { Figure } from "@/components/bench/figures";
+import { benchProblems, dataLabs, lessons as benchLessons } from "@/lib/bench/content";
+import { papers } from "@/lib/bench/papers";
+import { projects } from "@/lib/bench/projects";
 import { puzzles } from "@/lib/board/puzzles";
 import { books, getChapters } from "@/lib/content";
 import { bookStyle, count, hours } from "@/lib/format";
@@ -15,6 +19,7 @@ import { labs as workshopLabs } from "@/lib/workshop/labs";
 import { problems } from "@/lib/workshop/problems";
 import { quizzes } from "@/lib/workshop/quizzes";
 import "./lab/lab.css";
+import "./workshop/workshop.css";
 
 const WRAP = "mx-auto max-w-[96rem] px-5 sm:px-8";
 const TITLE = "display text-[clamp(2rem,4.2vw,3.5rem)]";
@@ -33,7 +38,7 @@ export default function HomePage() {
             <h1 className="display max-w-[13ch] text-[clamp(2.75rem,6vw,5.25rem)] leading-[0.97]">Six books on building software</h1>
             <div>
               <p className={LEAD}>
-                {chapters} long chapters with tested code and drawn figures, and three places to practise what they teach. Free and open source.
+                {chapters} long chapters with tested code and drawn figures, and four places to practise what they teach. Free and open source.
               </p>
               <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-3">
                 <Link href={`/${books[0].slug}/${shelf[0].chapters[0].slug}/`} className="btn-ink">
@@ -106,11 +111,30 @@ export default function HomePage() {
               Draw your own design on the Board
             </h2>
             <p className={`${LEAD} mt-5 max-w-[34rem]`}>
-              {count(puzzles.length, "puzzle")}, from a pair of web servers to a live chat. Place the parts, connect them, then compare your drawing with a worked answer.
+              {count(puzzles.length, "puzzle")}, from a pair of web servers to a language model with six impatient teams. Place the parts, connect them, then compare your drawing with a worked answer.
             </p>
             <Link href="/board/" className="btn-ink mt-7">
               Open the Board
             </Link>
+          </div>
+        </section>
+
+        <section className="bg-surface py-16 sm:py-24" aria-labelledby="bench">
+          <div className={`${WRAP} grid items-center gap-x-14 gap-y-10 lg:grid-cols-[minmax(0,4fr)_minmax(0,7fr)]`}>
+            <div>
+              <h2 id="bench" className={TITLE}>
+                Build machine learning on the Bench
+              </h2>
+              <p className={`${LEAD} mt-5 max-w-[34rem]`}>
+                Take hold of an idea, then write it yourself in Python. {benchLessons().length} lessons with figures like this one, {benchProblems().length} problems, {papers.length} famous papers to rebuild, {dataLabs().length} data labs and {projects().length} projects.
+              </p>
+              <Link href="/bench/" className="btn-ink mt-7">
+                Open the Bench
+              </Link>
+            </div>
+            <div className="min-w-0">
+              <Figure id="way-down" />
+            </div>
           </div>
         </section>
 

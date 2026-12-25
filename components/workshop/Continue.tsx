@@ -5,9 +5,18 @@ import { count } from "@/lib/format";
 import { streak, useWorkshop } from "@/lib/workshop/progress";
 
 type Named = Record<string, { title: string; href: string }>;
+type Start = { text: string; links: { href: string; label: string }[] };
 
-/** The most recent thing touched, and a few numbers, for the overview. */
-export function Continue({ names }: { names: Named }) {
+const START: Start = {
+  text: "Watch an idea move, then solve a problem that uses it. Everything you do is saved in this browser.",
+  links: [
+    { href: "/workshop/patterns/", label: "Watch an animation" },
+    { href: "/workshop/problems/", label: "Pick a problem" },
+  ],
+};
+
+/** The most recent things touched among those named, and a few numbers, for an overview. `start` is what to do first. */
+export function Continue({ names, start = START }: { names: Named; start?: Start }) {
   const p = useWorkshop();
   const recent: { when: number; key: string; verb: string }[] = [
     ...Object.entries(p.problems).map(([id, x]) => ({ when: x.when, key: `problem:${id}`, verb: x.solved ? "Solved" : "Working on" })),
@@ -15,11 +24,15 @@ export function Continue({ names }: { names: Named }) {
     ...Object.entries(p.quizzes).map(([id, x]) => ({ when: x.when, key: `quiz:${id}`, verb: `Scored ${x.best}/${x.of} in` })),
     ...Object.entries(p.interviews).map(([id, x]) => ({ when: x.when, key: `interview:${id}`, verb: "Practised" })),
     ...Object.entries(p.animations).map(([id, x]) => ({ when: x.when, key: `animation:${id}`, verb: "Watched" })),
+    ...Object.entries(p.lessons).map(([id, x]) => ({ when: x.when, key: `lesson:${id}`, verb: "Learnt" })),
+    ...Object.entries(p.data).map(([id, x]) => ({ when: x.when, key: `data:${id}`, verb: ["Modelling", "Bronze in", "Silver in", "Gold in"][x.medal] })),
+    ...Object.entries(p.arena).map(([id, x]) => ({ when: x.when, key: `arena:${id}`, verb: x.won ? "Beat" : "Played" })),
+    ...Object.entries(p.sets).map(([id, x]) => ({ when: x.when, key: `set:${id.startsWith("week-") ? "week" : id}`, verb: `Scored ${x.points} of ${x.of} in` })),
   ]
     .filter((r) => names[r.key])
     .sort((a, b) => b.when - a.when)
     .slice(0, 4);
-  const solved = Object.values(p.problems).filter((x) => x.solved).length;
+  const solved = Object.entries(p.problems).filter(([id, x]) => x.solved && names[`problem:${id}`]).length;
   const days = streak(p.days);
   return (
     <div className="rounded-xl bg-surface p-6 sm:p-8">
@@ -37,14 +50,13 @@ export function Continue({ names }: { names: Named }) {
         </ul>
       ) : (
         <>
-          <p className="mt-3 text-lg text-fg-muted">Watch an idea move, then solve a problem that uses it. Everything you do is saved in this browser.</p>
+          <p className="mt-3 text-lg text-fg-muted">{start.text}</p>
           <p className="mt-6 flex flex-wrap gap-3">
-            <Link href="/workshop/patterns/" className="btn-ink">
-              Watch an animation
-            </Link>
-            <Link href="/workshop/problems/" className="btn">
-              Pick a problem
-            </Link>
+            {start.links.map((l, k) => (
+              <Link key={l.href} href={l.href} className={k ? "btn" : "btn-ink"}>
+                {l.label}
+              </Link>
+            ))}
           </p>
         </>
       )}

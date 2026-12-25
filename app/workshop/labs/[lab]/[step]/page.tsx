@@ -1,8 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { LabRoom } from "@/components/workshop/LabRoom";
+import { LabStepRoom } from "@/components/workshop/LabPages";
 import { getLab, labs } from "@/lib/workshop/labs";
-import { labStepView } from "@/lib/workshop/view";
 
 type Props = { params: Promise<{ lab: string; step: string }> };
 
@@ -24,6 +23,5 @@ export default async function LabStepPage({ params }: Props) {
   const l = getLab(lab);
   const index = l?.steps.findIndex((x) => x.id === step) ?? -1;
   if (!l || index < 0) notFound();
-  const info = { id: l.id, title: l.title, kind: l.kind, lang: l.lang, setup: l.setup, steps: l.steps.map((s) => ({ id: s.id, title: s.title })) };
-  return <LabRoom lab={info} step={await labStepView(l.steps[index])} index={index} />;
+  return <LabStepRoom lab={l} index={index} />;
 }

@@ -10,6 +10,14 @@ export type WorkshopProgress = {
   animations: Record<string, { seen: boolean; when: number }>;
   quizzes: Record<string, { best: number; of: number; attempts: number; when: number; timed?: boolean }>;
   interviews: Record<string, { score: number; of: number; when: number }>;
+  /** Bench lessons whose check questions were answered. */
+  lessons: Record<string, { right: number; of: number; when: number }>;
+  /** Best score on each data lab's hidden rows, with the medal it earned: 0 for none, up to 3. */
+  data: Record<string, { best: number; medal: number; tries: number; when: number }>;
+  /** Arena record against each house bot. */
+  arena: Record<string, { won: number; lost: number; drawn: number; when: number }>;
+  /** Timed sets finished, by set id. */
+  sets: Record<string, { points: number; of: number; seconds: number; when: number }>;
   /** Chapters read to the end, as "book/chapter" → when. */
   reads: Record<string, number>;
   /** Path steps marked done by hand, as "path:index". */
@@ -22,7 +30,7 @@ export type WorkshopProgress = {
 
 const KEY = "workshop-progress";
 const CODE = "workshop-code:";
-const EMPTY: WorkshopProgress = { problems: {}, labs: {}, animations: {}, quizzes: {}, interviews: {}, reads: {}, ticks: [], paths: [], days: [] };
+const EMPTY: WorkshopProgress = { problems: {}, labs: {}, animations: {}, quizzes: {}, interviews: {}, lessons: {}, data: {}, arena: {}, sets: {}, reads: {}, ticks: [], paths: [], days: [] };
 
 let state: WorkshopProgress | null = null;
 const listeners = new Set<() => void>();
@@ -148,6 +156,32 @@ export function recordInterview(id: string, score: number, of: number) {
   commit({ ...s, interviews: { ...s.interviews, [id]: { score: Math.max(score, was?.score ?? 0), of, when: Date.now() } } });
 }
 
+export function recordLesson(id: string, right: number, of: number) {
+  const s = current();
+  commit({ ...s, lessons: { ...s.lessons, [id]: { right: Math.max(right, s.lessons[id]?.right ?? 0), of, when: Date.now() } } });
+}
+
+export function recordData(id: string, score: number, medal: number, higherIsBetter: boolean) {
+  const s = current();
+  const was = s.data[id];
+  const best = !was ? score : higherIsBetter ? Math.max(was.best, score) : Math.min(was.best, score);
+  commit({ ...s, data: { ...s.data, [id]: { best, medal: Math.max(medal, was?.medal ?? 0), tries: (was?.tries ?? 0) + 1, when: Date.now() } } });
+}
+
+export function recordArena(bot: string, won: number, lost: number, drawn: number) {
+  const s = current();
+  const was = s.arena[bot] ?? { won: 0, lost: 0, drawn: 0 };
+  commit({ ...s, arena: { ...s.arena, [bot]: { won: was.won + won, lost: was.lost + lost, drawn: was.drawn + drawn, when: Date.now() } } });
+}
+
+/** Keep the best result of a timed set: more points, then less time. */
+export function recordSet(id: string, points: number, of: number, seconds: number) {
+  const s = current();
+  const was = s.sets[id];
+  if (was && (was.points > points || (was.points === points && was.seconds <= seconds))) return commit({ ...s });
+  commit({ ...s, sets: { ...s.sets, [id]: { points, of, seconds, when: Date.now() } } });
+}
+
 export function followPath(id: string, on: boolean) {
   const s = current();
   const paths = on ? [...new Set([...s.paths, id])] : s.paths.filter((p) => p !== id);
@@ -172,7 +206,7 @@ export function saveCode(scope: string, text: string) {
 }
 
 /** Forget the code of an interview or duel, so the next round starts from the blank starter. */
-export function clearRound(round: "interview" | "duel", problem: string) {
+export function clearRound(round: "interview" | "duel" | "set", problem: string) {
   for (const lang of ["python", "javascript"]) clearCode(`${round}:${problem}:${lang}`);
 }
 
@@ -223,7 +257,7 @@ export function streak(days: string[]): number {
 
 /** Keys that belong to the learner and travel in an export. */
 const saveable = (k: string) =>
-  k === KEY || k === "lab-progress" || k === "workshop-lang" || k === MISTAKES || k === "workshop-sheets" || k === "workshop-ai" || [CODE, SUBS, "board:", "notes:"].some((p) => k.startsWith(p));
+  k === KEY || k === "lab-progress" || k === "workshop-lang" || k === MISTAKES || k === "workshop-sheets" || k === "workshop-pace" || k === "workshop-ai" || [CODE, SUBS, "board:", "notes:"].some((p) => k.startsWith(p));
 
 /** Everything the learner has saved, for export. The AI key is left out on purpose. */
 export function exportAll(): string {

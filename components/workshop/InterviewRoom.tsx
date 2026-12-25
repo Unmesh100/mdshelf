@@ -173,11 +173,11 @@ export function InterviewRoom({ interview, problem }: { interview: InterviewView
           <Debrief
             id={interview.id}
             score={total}
-            of={8 + rubric.length}
+            of={(problem.growth ? 8 : 6) + rubric.length}
             took={took}
             rows={[
               ["Hidden tests", accepted ? "All passed" : best ? `${best.passed} of ${best.total}` : "Not submitted"],
-              ["Growth", growth?.growth ? `${growth.growth}${growth.bestClass !== undefined && growth.growthClass !== undefined && growth.growthClass > growth.bestClass ? ", slower than the best known" : ", as good as the best known"}` : "Not measured"],
+              ...(problem.growth ? [["Growth", growth?.growth ? `${growth.growth}${growth.bestClass !== undefined && growth.growthClass !== undefined && growth.growthClass > growth.bestClass ? ", slower than the best known" : ", as good as the best known"}` : "Not measured"] as [string, string]] : []),
               ["Questions asked", `${asked.length} of ${c.clarify.length}`],
             ]}
             rubric={rubric}
@@ -300,7 +300,7 @@ export function InterviewRoom({ interview, problem }: { interview: InterviewView
             {beats.map((b) => (
               <section key={b.id} className="border-t border-line pt-8">
                 <h3 className="head text-2xl">{b.title}</h3>
-                <div className="mt-5 grid gap-6 lg:grid-cols-2">
+                <div className="mt-5 grid gap-6 lg:grid-cols-2 [&>div]:min-w-0">
                   <div>
                     <h4 className="font-semibold">Your answer</h4>
                     <pre className="mt-2 whitespace-pre-wrap rounded-xl bg-surface p-4 font-sans text-[0.9375rem]">{notes[b.id]?.trim() || "Nothing written."}</pre>
