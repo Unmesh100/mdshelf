@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="350" viewBox="0 0 720 350" font-family="ui-monospace, Menlo, monospace">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#46337f" stroke-width="1.6"/></marker><linearGradient id="f" x1="0" x2="1"><stop offset="0" stop-color="#46337f" stop-opacity="0"/><stop offset="1" stop-color="#46337f" stop-opacity="0.75"/></linearGradient></defs>
+<rect width="720" height="350" fill="#f7f4ec"/>
+<path d="M70.0 300.0L500.0 300.0" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<text x="62.0" y="304.0" font-size="12" fill="#6b665c" text-anchor="end">0%</text>
+<path d="M70.0 237.5L500.0 237.5" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<text x="62.0" y="241.5" font-size="12" fill="#6b665c" text-anchor="end">25%</text>
+<path d="M70.0 175.0L500.0 175.0" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<text x="62.0" y="179.0" font-size="12" fill="#6b665c" text-anchor="end">50%</text>
+<path d="M70.0 112.5L500.0 112.5" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<text x="62.0" y="116.5" font-size="12" fill="#6b665c" text-anchor="end">75%</text>
+<path d="M70.0 50.0L500.0 50.0" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<text x="62.0" y="54.0" font-size="12" fill="#6b665c" text-anchor="end">100%</text>
+<text x="70.0" y="320.0" font-size="12" fill="#6b665c" text-anchor="middle">0</text>
+<text x="177.5" y="320.0" font-size="12" fill="#6b665c" text-anchor="middle">30</text>
+<text x="285.0" y="320.0" font-size="12" fill="#6b665c" text-anchor="middle">60</text>
+<text x="392.5" y="320.0" font-size="12" fill="#6b665c" text-anchor="middle">90</text>
+<text x="500.0" y="320.0" font-size="12" fill="#6b665c" text-anchor="middle">120</text>
+<text x="285.0" y="342.0" font-size="12" fill="#6b665c" text-anchor="middle">minutes after the correction</text>
+<path d="M70.0 50.0L73.6 50.0L77.2 50.0L80.8 50.0L87.9 50.0L95.1 50.0L105.8 50.0L113.0 50.0L123.8 50.0L141.7 50.0L159.6 50.0L177.5 50.0L202.6 50.0L231.2 50.0L256.3 50.0L285.0 50.0L338.8 50.0L392.5 50.0L446.2 50.0L496.4 50.0" fill="none" stroke="#8a8478" stroke-width="2.4" stroke-dasharray="6 4"/>
+<path d="M70.0 50.0L73.6 51.7L77.2 54.1L80.8 56.9L87.9 60.8L95.1 64.7L105.8 71.8L113.0 76.9L123.8 82.6L141.7 93.2L159.6 104.0L177.5 115.0L202.6 129.1L231.2 146.2L256.3 160.4L285.0 175.7L338.8 206.5L392.5 237.1L446.2 270.7L496.4 297.7" fill="none" stroke="#1c1a17" stroke-width="2.4"/>
+<path d="M70.0 50.0L73.6 77.0L77.2 101.1L80.8 122.5L87.9 158.2L95.1 186.9L105.8 216.7L113.0 231.8L123.8 248.3L141.7 266.3L159.6 278.2L177.5 285.9L202.6 293.8L231.2 297.2L256.3 299.3L285.0 299.8L338.8 300.0L392.5 300.0L446.2 300.0L496.4 300.0" fill="none" stroke="#46337f" stroke-width="2.4"/>
+<circle cx="123.8" cy="248.3" r="4.5" fill="#46337f" stroke="none"/>
+<text x="135.8" y="250.3" font-size="13" fill="#46337f" text-anchor="start">21% after 15 minutes</text>
+<text x="510.0" y="54.0" font-size="13" fill="#6b665c" text-anchor="start">pack built overnight</text>
+<text x="292.2" y="165.0" font-size="13" fill="#1c1a17" text-anchor="start">new pack, fetched on arrival</text>
+<text x="213.3" y="282.5" font-size="13" fill="#46337f" text-anchor="start">list of withdrawn answers</text>
+<text x="70.0" y="26.0" font-size="12" fill="#6b665c" text-anchor="start">phones that still hold the old answer</text>
+</svg>

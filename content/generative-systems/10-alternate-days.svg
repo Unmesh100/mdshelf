@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="240" viewBox="0 0 720 240" font-family="ui-monospace, Menlo, monospace">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#46337f" stroke-width="1.6"/></marker><linearGradient id="f" x1="0" x2="1"><stop offset="0" stop-color="#46337f" stop-opacity="0"/><stop offset="1" stop-color="#46337f" stop-opacity="0.75"/></linearGradient></defs>
+<rect width="720" height="240" fill="#f7f4ec"/>
+<path d="M150.0 40.0L150.0 180.0" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<text x="150.0" y="200.0" font-size="12" fill="#6b665c" text-anchor="middle">20%</text>
+<path d="M258.0 40.0L258.0 180.0" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<text x="258.0" y="200.0" font-size="12" fill="#6b665c" text-anchor="middle">30%</text>
+<path d="M366.0 40.0L366.0 180.0" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<text x="366.0" y="200.0" font-size="12" fill="#6b665c" text-anchor="middle">40%</text>
+<path d="M474.0 40.0L474.0 180.0" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<text x="474.0" y="200.0" font-size="12" fill="#6b665c" text-anchor="middle">50%</text>
+<path d="M582.0 40.0L582.0 180.0" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<text x="582.0" y="200.0" font-size="12" fill="#6b665c" text-anchor="middle">60%</text>
+<path d="M690.0 40.0L690.0 180.0" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<text x="690.0" y="200.0" font-size="12" fill="#6b665c" text-anchor="middle">70%</text>
+<text x="20.0" y="84.0" font-size="14" fill="#1c1a17" text-anchor="start">with</text>
+<circle cx="222.0" cy="80.0" r="5" fill="#46337f" stroke="none"/>
+<circle cx="312.0" cy="80.0" r="5" fill="#46337f" stroke="none"/>
+<circle cx="294.0" cy="80.0" r="5" fill="#46337f" stroke="none"/>
+<circle cx="492.0" cy="80.0" r="5" fill="#46337f" stroke="none"/>
+<circle cx="348.0" cy="80.0" r="5" fill="#46337f" stroke="none"/>
+<circle cx="474.0" cy="80.0" r="5" fill="#46337f" stroke="none"/>
+<circle cx="456.0" cy="80.0" r="5" fill="#46337f" stroke="none"/>
+<circle cx="456.0" cy="69.0" r="5" fill="#46337f" stroke="none"/>
+<circle cx="420.0" cy="80.0" r="5" fill="#46337f" stroke="none"/>
+<circle cx="528.0" cy="80.0" r="5" fill="#46337f" stroke="none"/>
+<circle cx="366.0" cy="80.0" r="5" fill="#46337f" stroke="none"/>
+<circle cx="240.0" cy="80.0" r="5" fill="#46337f" stroke="none"/>
+<circle cx="510.0" cy="80.0" r="5" fill="#46337f" stroke="none"/>
+<circle cx="348.0" cy="69.0" r="5" fill="#46337f" stroke="none"/>
+<path d="M390.4 54.0L390.4 96.0" fill="none" stroke="#1c1a17" stroke-width="2"/>
+<text x="390.4" y="110.0" font-size="12" fill="#1c1a17" text-anchor="middle">average 42.3%</text>
+<text x="20.0" y="144.0" font-size="14" fill="#1c1a17" text-anchor="start">without</text>
+<circle cx="186.0" cy="140.0" r="5" fill="#8a8478" stroke="none"/>
+<circle cx="330.0" cy="140.0" r="5" fill="#8a8478" stroke="none"/>
+<circle cx="438.0" cy="140.0" r="5" fill="#8a8478" stroke="none"/>
+<circle cx="276.0" cy="140.0" r="5" fill="#8a8478" stroke="none"/>
+<circle cx="636.0" cy="140.0" r="5" fill="#8a8478" stroke="none"/>
+<circle cx="366.0" cy="140.0" r="5" fill="#8a8478" stroke="none"/>
+<circle cx="366.0" cy="129.0" r="5" fill="#8a8478" stroke="none"/>
+<circle cx="222.0" cy="140.0" r="5" fill="#8a8478" stroke="none"/>
+<circle cx="204.0" cy="140.0" r="5" fill="#8a8478" stroke="none"/>
+<circle cx="564.0" cy="140.0" r="5" fill="#8a8478" stroke="none"/>
+<circle cx="240.0" cy="140.0" r="5" fill="#8a8478" stroke="none"/>
+<circle cx="276.0" cy="129.0" r="5" fill="#8a8478" stroke="none"/>
+<circle cx="330.0" cy="129.0" r="5" fill="#8a8478" stroke="none"/>
+<circle cx="294.0" cy="140.0" r="5" fill="#8a8478" stroke="none"/>
+<path d="M337.7 114.0L337.7 156.0" fill="none" stroke="#1c1a17" stroke-width="2"/>
+<text x="337.7" y="170.0" font-size="12" fill="#1c1a17" text-anchor="middle">average 37.4%</text>
+<text x="420.0" y="226.0" font-size="12" fill="#6b665c" text-anchor="middle">visitors who could describe an object next day, one dot per day</text>
+</svg>

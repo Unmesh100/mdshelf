@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="440" viewBox="0 0 720 440" font-family="ui-monospace, Menlo, monospace">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#46337f" stroke-width="1.6"/></marker><linearGradient id="f" x1="0" x2="1"><stop offset="0" stop-color="#46337f" stop-opacity="0"/><stop offset="1" stop-color="#46337f" stop-opacity="0.75"/></linearGradient></defs>
+<rect width="720" height="440" fill="#f7f4ec"/>
+<rect x="270.0" y="185.0" width="180.0" height="64.0" rx="6" fill="#46337f" stroke="#46337f" stroke-width="1"/>
+<text x="360.0" y="212.0" font-size="14" fill="#fff" text-anchor="middle">the clock&#x27;s date</text>
+<text x="360.0" y="232.0" font-size="13" fill="#fff" text-anchor="middle">1735, now 1744</text>
+<rect x="20.0" y="30.0" width="190.0" height="56.0" rx="4" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/>
+<text x="115.0" y="54.0" font-size="13" fill="#1c1a17" text-anchor="middle">collections system</text>
+<text x="115.0" y="72.0" font-size="12" fill="#6b665c" text-anchor="middle">the registrar</text>
+<rect x="265.0" y="30.0" width="190.0" height="56.0" rx="4" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/>
+<text x="360.0" y="54.0" font-size="13" fill="#1c1a17" text-anchor="middle">label note</text>
+<text x="360.0" y="72.0" font-size="12" fill="#6b665c" text-anchor="middle">version 3, now 4</text>
+<rect x="510.0" y="30.0" width="190.0" height="56.0" rx="4" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/>
+<text x="605.0" y="54.0" font-size="13" fill="#1c1a17" text-anchor="middle">clock&#x27;s answers</text>
+<text x="605.0" y="72.0" font-size="12" fill="#6b665c" text-anchor="middle">8 languages</text>
+<rect x="510.0" y="190.0" width="190.0" height="56.0" rx="4" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/>
+<text x="605.0" y="214.0" font-size="13" fill="#1c1a17" text-anchor="middle">sugar box answer</text>
+<text x="605.0" y="232.0" font-size="12" fill="#6b665c" text-anchor="middle">cites both notes</text>
+<rect x="510.0" y="350.0" width="190.0" height="56.0" rx="4" fill="#e4dff0" stroke="#46337f" stroke-width="1.5"/>
+<text x="605.0" y="374.0" font-size="13" fill="#1c1a17" text-anchor="middle">packs and phones</text>
+<text x="605.0" y="392.0" font-size="12" fill="#6b665c" text-anchor="middle">the withdrawal list</text>
+<rect x="20.0" y="190.0" width="190.0" height="56.0" rx="4" fill="none" stroke="#8a8478" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="115.0" y="214.0" font-size="13" fill="#1c1a17" text-anchor="middle">note on Harrow</text>
+<text x="115.0" y="232.0" font-size="12" fill="#6b665c" text-anchor="middle">a different sentence</text>
+<rect x="20.0" y="350.0" width="190.0" height="56.0" rx="4" fill="none" stroke="#8a8478" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="115.0" y="374.0" font-size="13" fill="#1c1a17" text-anchor="middle">room 12 panel</text>
+<text x="115.0" y="392.0" font-size="12" fill="#6b665c" text-anchor="middle">says 1735 too</text>
+<rect x="265.0" y="350.0" width="190.0" height="56.0" rx="4" fill="none" stroke="#8a8478" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="360.0" y="374.0" font-size="13" fill="#1c1a17" text-anchor="middle">printed label</text>
+<text x="360.0" y="392.0" font-size="12" fill="#6b665c" text-anchor="middle">the print shop</text>
+<path d="M280.0 185.0L180.0 90.0" fill="none" stroke="#46337f" stroke-width="1.7" marker-end="url(#a)"/>
+<path d="M360.0 185.0L360.0 90.0" fill="none" stroke="#46337f" stroke-width="1.7" marker-end="url(#a)"/>
+<path d="M455.0 58.0L506.0 58.0" fill="none" stroke="#46337f" stroke-width="1.7" marker-end="url(#a)"/>
+<path d="M450.0 200.0L506.0 205.0" fill="none" stroke="#46337f" stroke-width="1.7" marker-end="url(#a)"/>
+<path d="M605.0 246.0L605.0 346.0" fill="none" stroke="#46337f" stroke-width="1.7" marker-end="url(#a)"/>
+<path d="M700.0 58.0L712.0 58.0L712.0 378.0L704.0 378.0" fill="none" stroke="#46337f" stroke-width="1.7" marker-end="url(#a)"/>
+<path d="M270.0 217.0L214.0 217.0" fill="none" stroke="#8a8478" stroke-width="1.7" marker-end="url(#a)" stroke-dasharray="5 4"/>
+<path d="M280.0 249.0L180.0 346.0" fill="none" stroke="#8a8478" stroke-width="1.7" marker-end="url(#a)" stroke-dasharray="5 4"/>
+<path d="M360.0 249.0L360.0 346.0" fill="none" stroke="#8a8478" stroke-width="1.7" marker-end="url(#a)" stroke-dasharray="5 4"/>
+<text x="20.0" y="432.0" font-size="12" fill="#46337f" text-anchor="start">solid: followed by code</text>
+<text x="265.0" y="432.0" font-size="12" fill="#6b665c" text-anchor="start">dashed: searched for, or done by hand</text>
+</svg>

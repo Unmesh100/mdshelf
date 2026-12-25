@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="300" viewBox="0 0 720 300" font-family="ui-monospace, Menlo, monospace">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#46337f" stroke-width="1.6"/></marker><linearGradient id="f" x1="0" x2="1"><stop offset="0" stop-color="#46337f" stop-opacity="0"/><stop offset="1" stop-color="#46337f" stop-opacity="0.75"/></linearGradient></defs>
+<rect width="720" height="300" fill="#f7f4ec"/>
+<text x="30.0" y="30.0" font-size="14" fill="#1c1a17" text-anchor="start">Sugar box: one fact is always told</text>
+<text x="400.0" y="30.0" font-size="14" fill="#1c1a17" text-anchor="start">Drum: two accounts, always both</text>
+<rect x="30.0" y="60.0" width="130.0" height="58.0" rx="4" fill="none" stroke="#46337f" stroke-width="1.5"/>
+<text x="95.0" y="84.0" font-size="13" fill="#1c1a17" text-anchor="middle">label</text>
+<text x="95.0" y="102.0" font-size="12" fill="#6b665c" text-anchor="middle">made for Carne</text>
+<rect x="200.0" y="60.0" width="130.0" height="58.0" rx="4" fill="none" stroke="#46337f" stroke-width="1.5"/>
+<text x="265.0" y="84.0" font-size="13" fill="#1c1a17" text-anchor="middle">S2</text>
+<text x="265.0" y="102.0" font-size="12" fill="#6b665c" text-anchor="middle">what it held</text>
+<rect x="85.0" y="200.0" width="190.0" height="58.0" rx="4" fill="#e4dff0" stroke="#46337f" stroke-width="3"/>
+<text x="180.0" y="224.0" font-size="13" fill="#1c1a17" text-anchor="middle">S1</text>
+<text x="180.0" y="242.0" font-size="12" fill="#6b665c" text-anchor="middle">where the money is from</text>
+<path d="M95.0 118.0L145.0 196.0" fill="none" stroke="#46337f" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M265.0 118.0L215.0 196.0" fill="none" stroke="#46337f" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="180.0" y="160.0" font-size="12" fill="#6b665c" text-anchor="middle">not without</text>
+<rect x="400.0" y="120.0" width="130.0" height="58.0" rx="4" fill="none" stroke="#46337f" stroke-width="1.5"/>
+<text x="465.0" y="144.0" font-size="13" fill="#1c1a17" text-anchor="middle">D1</text>
+<text x="465.0" y="162.0" font-size="12" fill="#6b665c" text-anchor="middle">the register</text>
+<rect x="570.0" y="120.0" width="130.0" height="58.0" rx="4" fill="none" stroke="#46337f" stroke-width="1.5"/>
+<text x="635.0" y="144.0" font-size="13" fill="#1c1a17" text-anchor="middle">D2</text>
+<text x="635.0" y="162.0" font-size="12" fill="#6b665c" text-anchor="middle">the river town</text>
+<path d="M465.0 120.0L465.0 84.0L635.0 84.0L635.0 116.0" fill="none" stroke="#46337f" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M635.0 178.0L635.0 214.0L465.0 214.0L465.0 182.0" fill="none" stroke="#46337f" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="550.0" y="76.0" font-size="12" fill="#6b665c" text-anchor="middle">not without</text>
+<text x="550.0" y="233.0" font-size="12" fill="#6b665c" text-anchor="middle">not without</text>
+<path d="M365.0 20.0L365.0 280.0" fill="none" stroke="#8a8478" stroke-width="1" stroke-dasharray="5 4"/>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="330" viewBox="0 0 720 330" font-family="ui-monospace, Menlo, monospace">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#46337f" stroke-width="1.6"/></marker><linearGradient id="f" x1="0" x2="1"><stop offset="0" stop-color="#46337f" stop-opacity="0"/><stop offset="1" stop-color="#46337f" stop-opacity="0.75"/></linearGradient></defs>
+<rect width="720" height="330" fill="#f7f4ec"/>
+<rect x="476.7" y="30.0" width="5.3" height="250.0" rx="0" fill="#e4dff0" stroke="none" stroke-width="0"/>
+<text x="20.0" y="53.0" font-size="14" fill="#1c1a17" text-anchor="start">Portrait</text>
+<text x="20.0" y="68.0" font-size="12" fill="#6b665c" text-anchor="start">1650s</text>
+<rect x="236.7" y="43.0" width="24.0" height="16.0" rx="0" fill="#46337f" stroke="none" stroke-width="0"/>
+<text x="20.0" y="93.0" font-size="14" fill="#1c1a17" text-anchor="start">Chair</text>
+<text x="20.0" y="108.0" font-size="12" fill="#6b665c" text-anchor="start">c. 1690</text>
+<rect x="330.0" y="83.0" width="26.7" height="16.0" rx="0" fill="#46337f" stroke="none" stroke-width="0"/>
+<text x="20.0" y="133.0" font-size="14" fill="#1c1a17" text-anchor="start">Clock</text>
+<text x="20.0" y="148.0" font-size="12" fill="#6b665c" text-anchor="start">about 1735</text>
+<rect x="450.0" y="123.0" width="26.7" height="16.0" rx="0" fill="#46337f" stroke="none" stroke-width="0"/>
+<text x="20.0" y="173.0" font-size="14" fill="#1c1a17" text-anchor="start">Sugar box</text>
+<text x="20.0" y="188.0" font-size="12" fill="#6b665c" text-anchor="start">1742</text>
+<path d="M482.0 159.0L482.0 183.0" fill="none" stroke="#46337f" stroke-width="3.5"/>
+<text x="20.0" y="213.0" font-size="14" fill="#1c1a17" text-anchor="start">Armchair</text>
+<text x="20.0" y="228.0" font-size="12" fill="#6b665c" text-anchor="start">18th century</text>
+<rect x="370.0" y="203.0" width="264.0" height="16.0" rx="0" fill="#46337f" stroke="none" stroke-width="0"/>
+<text x="20.0" y="253.0" font-size="14" fill="#1c1a17" text-anchor="start">Table</text>
+<text x="20.0" y="268.0" font-size="12" fill="#6b665c" text-anchor="start">before 1802</text>
+<rect x="370.0" y="243.0" width="272.0" height="16.0" rx="0" fill="url(#f)" stroke="none" stroke-width="0"/>
+<path d="M642.0 240.0L642.0 262.0" fill="none" stroke="#46337f" stroke-width="2.5"/>
+<text x="364.7" y="256.0" font-size="12" fill="#6b665c" text-anchor="end">open</text>
+<path d="M210.0 285.0L690.0 285.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<path d="M210.0 285.0L210.0 290.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="210.0" y="306.0" font-size="12" fill="#6b665c" text-anchor="middle">1640</text>
+<path d="M263.3 285.0L263.3 290.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<path d="M316.7 285.0L316.7 290.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="316.7" y="306.0" font-size="12" fill="#6b665c" text-anchor="middle">1680</text>
+<path d="M370.0 285.0L370.0 290.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<path d="M423.3 285.0L423.3 290.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="423.3" y="306.0" font-size="12" fill="#6b665c" text-anchor="middle">1720</text>
+<path d="M476.7 285.0L476.7 290.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<path d="M530.0 285.0L530.0 290.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="530.0" y="306.0" font-size="12" fill="#6b665c" text-anchor="middle">1760</text>
+<path d="M583.3 285.0L583.3 290.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<path d="M636.7 285.0L636.7 290.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="636.7" y="306.0" font-size="12" fill="#6b665c" text-anchor="middle">1800</text>
+<path d="M690.0 285.0L690.0 290.0" fill="none" stroke="#8a8478" stroke-width="1.2"/>
+<text x="492.0" y="175.0" font-size="12" fill="#6b665c" text-anchor="start">1742: just after the clock</text>
+</svg>

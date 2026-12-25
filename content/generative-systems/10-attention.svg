@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="340" viewBox="0 0 720 340" font-family="ui-monospace, Menlo, monospace">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#46337f" stroke-width="1.6"/></marker><linearGradient id="f" x1="0" x2="1"><stop offset="0" stop-color="#46337f" stop-opacity="0"/><stop offset="1" stop-color="#46337f" stop-opacity="0.75"/></linearGradient></defs>
+<rect width="720" height="340" fill="#f7f4ec"/>
+<path d="M80.0 290.0L680.0 290.0" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<text x="72.0" y="294.0" font-size="12" fill="#6b665c" text-anchor="end">0%</text>
+<path d="M80.0 227.5L680.0 227.5" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<text x="72.0" y="231.5" font-size="12" fill="#6b665c" text-anchor="end">25%</text>
+<path d="M80.0 165.0L680.0 165.0" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<text x="72.0" y="169.0" font-size="12" fill="#6b665c" text-anchor="end">50%</text>
+<path d="M80.0 102.5L680.0 102.5" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<text x="72.0" y="106.5" font-size="12" fill="#6b665c" text-anchor="end">75%</text>
+<path d="M80.0 40.0L680.0 40.0" fill="none" stroke="#ddd6c6" stroke-width="1"/>
+<text x="72.0" y="44.0" font-size="12" fill="#6b665c" text-anchor="end">100%</text>
+<text x="80.0" y="310.0" font-size="12" fill="#6b665c" text-anchor="middle">0</text>
+<text x="230.0" y="310.0" font-size="12" fill="#6b665c" text-anchor="middle">2,000</text>
+<text x="380.0" y="310.0" font-size="12" fill="#6b665c" text-anchor="middle">4,000</text>
+<text x="530.0" y="310.0" font-size="12" fill="#6b665c" text-anchor="middle">6,000</text>
+<text x="680.0" y="310.0" font-size="12" fill="#6b665c" text-anchor="middle">8,000</text>
+<path d="M80.0 290.0L80.1 273.5L80.3 253.7L80.5 243.7L80.8 236.8L81.0 231.5L81.2 227.1L81.4 223.5L81.7 220.2L81.9 217.4L82.1 214.9L82.3 212.5L82.5 210.4L82.8 208.4L83.0 206.6L83.2 204.9L83.5 203.3L83.7 201.7L83.9 200.3L84.1 198.9L84.3 197.6L84.5 196.8L87.5 183.8L90.5 174.9L93.5 168.0L96.5 162.4L99.5 157.7L102.5 153.5L105.5 149.8L108.5 146.5L111.5 143.5L114.5 140.8L117.5 138.2L120.5 135.9L123.5 133.6L126.5 131.5L129.5 129.6L132.5 127.7L135.5 125.9L138.5 124.3L141.5 122.6L144.5 121.1L147.5 119.6L150.5 118.2L153.5 116.8L156.5 115.5L159.5 114.2L162.5 113.0L165.5 111.8L168.5 110.7L171.5 109.6L174.5 108.5L177.5 107.4L180.5 106.4L183.5 105.4L186.5 104.4L189.5 103.5L192.5 102.5L195.5 101.6L198.5 100.7L201.5 99.9L204.5 99.0L207.5 98.2L210.5 97.4L213.5 96.6L216.5 95.8L219.5 95.1L222.5 94.3L225.5 93.6L228.5 92.9L231.5 92.2L234.5 91.5L237.5 90.8L240.5 90.1L243.5 89.5L246.5 88.8L249.5 88.2L252.5 87.5L255.5 86.9L258.5 86.3L261.5 85.7L264.5 85.1L267.5 84.6L270.5 84.0L273.5 83.4L276.5 82.9L279.5 82.3L282.5 81.8L285.5 81.2L288.5 80.7L291.5 80.2L294.5 79.7L297.5 79.2L300.5 78.6L303.5 78.2L306.5 77.7L309.5 77.2L312.5 76.7L315.5 76.2L318.5 75.8L321.5 75.3L324.5 74.8L327.5 74.4L330.5 73.9L333.5 73.5L336.5 73.1L339.5 72.6L342.5 72.2L345.5 71.8L348.5 71.3L351.5 70.9L354.5 70.5L357.5 70.1L360.5 69.7L363.5 69.3L366.5 68.9L369.5 68.5L372.5 68.1L375.5 67.7L378.5 67.4L381.5 67.0L384.5 66.6L387.5 66.2L390.5 65.9L393.5 65.5L396.5 65.1L399.5 64.8L402.5 64.4L405.5 64.1L408.5 63.7L411.5 63.4L414.5 63.0L417.5 62.7L420.5 62.3L423.5 62.0L426.5 61.7L429.5 61.3L432.5 61.0L435.5 60.7L438.5 60.4L441.5 60.0L444.5 59.7L447.5 59.4L450.5 59.1L453.5 58.8L456.5 58.5L459.5 58.2L462.5 57.9L465.5 57.6L468.5 57.3L471.5 57.0L474.5 56.7L477.5 56.4L480.5 56.1L483.5 55.8L486.5 55.5L489.5 55.2L492.5 54.9L495.5 54.6L498.5 54.4L501.5 54.1L504.5 53.8L507.5 53.5L510.5 53.2L513.5 53.0L516.5 52.7L519.5 52.4L522.5 52.2L525.5 51.9L528.5 51.6L531.5 51.4L534.5 51.1L537.5 50.9L540.5 50.6L543.5 50.3L546.5 50.1L549.5 49.8L552.5 49.6L555.5 49.3L558.5 49.1L561.5 48.8L564.5 48.6L567.5 48.3L570.5 48.1L573.5 47.9L576.5 47.6L579.5 47.4L582.5 47.1L585.5 46.9L588.5 46.7L591.5 46.4L594.5 46.2L597.5 46.0L600.5 45.7L603.5 45.5L606.5 45.3L609.5 45.0L612.5 44.8L615.5 44.6L618.5 44.4L621.5 44.1L624.5 43.9L627.5 43.7L630.5 43.5L633.5 43.3L636.5 43.0L639.5 42.8L642.5 42.6L645.5 42.4L648.5 42.2L651.5 42.0L654.5 41.8L657.5 41.5L660.5 41.3L663.5 41.1L666.5 40.9L669.5 40.7L672.5 40.5L675.5 40.3L678.5 40.1L680.0 40.0" fill="none" stroke="#46337f" stroke-width="2"/>
+<circle cx="95.0" cy="165.1" r="5" fill="#46337f" stroke="none"/>
+<text x="109.0" y="181.1" font-size="13" fill="#1c1a17" text-anchor="start">200 objects: 50% of questions, 17 hours to read</text>
+<circle cx="155.0" cy="116.2" r="5" fill="#46337f" stroke="none"/>
+<text x="169.0" y="136.2" font-size="13" fill="#1c1a17" text-anchor="start">1,000 objects: 70%, 83 hours</text>
+<text x="380.0" y="331.0" font-size="12" fill="#6b665c" text-anchor="middle">objects, busiest first</text>
+<text x="80.0" y="26.0" font-size="12" fill="#6b665c" text-anchor="start">share of all questions covered</text>
+</svg>
