@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="300" viewBox="0 0 760 300" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#0f5c73" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+<rect width="760" height="300" fill="#f7f4ec"/>
+<path d="M20 130L745 130" fill="none" stroke="#1c1a17" stroke-width="1.5"/>
+<rect x="478" y="122" width="78" height="16" rx="0" fill="#0f5c73" stroke="#0f5c73" stroke-width="1"/>
+<circle cx="50" cy="130" r="5" fill="#0f5c73" stroke="none"/>
+<path d="M50 124L50 108" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="50" y="52" fill="#0f5c73" font-size="13" text-anchor="middle">14 days</text>
+<text x="50" y="70" fill="#1c1a17" font-size="12" text-anchor="middle">load test:</text>
+<text x="50" y="86" fill="#1c1a17" font-size="12" text-anchor="middle">the crowd</text>
+<circle cx="137" cy="130" r="5" fill="#0f5c73" stroke="none"/>
+<path d="M137 136L137 158" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="137" y="172" fill="#0f5c73" font-size="13" text-anchor="middle">7 days</text>
+<text x="137" y="190" fill="#1c1a17" font-size="12" text-anchor="middle">failover</text>
+<text x="137" y="206" fill="#1c1a17" font-size="12" text-anchor="middle">rehearsal</text>
+<circle cx="222" cy="130" r="5" fill="#0f5c73" stroke="none"/>
+<path d="M222 124L222 108" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="222" y="52" fill="#0f5c73" font-size="13" text-anchor="middle">3 days</text>
+<text x="222" y="70" fill="#1c1a17" font-size="12" text-anchor="middle">no more</text>
+<text x="222" y="86" fill="#1c1a17" font-size="12" text-anchor="middle">releases</text>
+<circle cx="312" cy="130" r="5" fill="#0f5c73" stroke="none"/>
+<path d="M312 136L312 158" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="312" y="172" fill="#0f5c73" font-size="13" text-anchor="middle">1 day</text>
+<text x="312" y="190" fill="#1c1a17" font-size="12" text-anchor="middle">people sign in,</text>
+<text x="312" y="206" fill="#1c1a17" font-size="12" text-anchor="middle">enter details</text>
+<circle cx="402" cy="130" r="5" fill="#0f5c73" stroke="none"/>
+<path d="M402 124L402 108" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="402" y="52" fill="#0f5c73" font-size="13" text-anchor="middle">11:00</text>
+<text x="402" y="70" fill="#1c1a17" font-size="12" text-anchor="middle">line opens,</text>
+<text x="402" y="86" fill="#1c1a17" font-size="12" text-anchor="middle">servers added</text>
+<circle cx="478" cy="130" r="5" fill="#1c1a17" stroke="none"/>
+<path d="M478 136L478 158" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="478" y="172" fill="#0f5c73" font-size="13" text-anchor="middle">12:00</text>
+<text x="478" y="190" fill="#1c1a17" font-size="12" text-anchor="middle">sale</text>
+<circle cx="556" cy="130" r="5" fill="#0f5c73" stroke="none"/>
+<path d="M556 124L556 108" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="556" y="52" fill="#0f5c73" font-size="13" text-anchor="middle">12:30</text>
+<text x="556" y="70" fill="#1c1a17" font-size="12" text-anchor="middle">tail; returned</text>
+<text x="556" y="86" fill="#1c1a17" font-size="12" text-anchor="middle">seats</text>
+<circle cx="644" cy="130" r="5" fill="#0f5c73" stroke="none"/>
+<path d="M644 136L644 158" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="644" y="172" fill="#0f5c73" font-size="13" text-anchor="middle">13:00</text>
+<text x="644" y="190" fill="#1c1a17" font-size="12" text-anchor="middle">audit and</text>
+<text x="644" y="206" fill="#1c1a17" font-size="12" text-anchor="middle">reconcile</text>
+<circle cx="716" cy="130" r="5" fill="#0f5c73" stroke="none"/>
+<path d="M716 124L716 108" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="716" y="52" fill="#0f5c73" font-size="13" text-anchor="middle">next day</text>
+<text x="716" y="70" fill="#1c1a17" font-size="12" text-anchor="middle">provider's</text>
+<text x="716" y="86" fill="#1c1a17" font-size="12" text-anchor="middle">report</text>
+<text x="181" y="28" fill="#6b665c" font-size="12" text-anchor="middle">before</text>
+<text x="478" y="28" fill="#6b665c" font-size="12" text-anchor="middle">the day</text>
+<text x="716" y="28" fill="#6b665c" font-size="12" text-anchor="middle">after</text>
+<text x="20" y="250" fill="#6b665c" font-size="12" text-anchor="start">The scale is not even: the filled bar is thirty minutes long, the stretch to its left is two weeks.</text>
+<text x="20" y="270" fill="#6b665c" font-size="12" text-anchor="start">Every point on the line has a name beside it in the plan: who does it, and who may call it off.</text>
+</svg>

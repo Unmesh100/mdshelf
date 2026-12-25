@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="440" viewBox="0 0 760 440" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#0f5c73" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+<rect width="760" height="440" fill="#f7f4ec"/>
+<text x="30" y="30" fill="#0f5c73" font-size="13" text-anchor="start">the best row with room</text>
+<rect x="30" y="66" width="334.6" height="318.6" fill="#7fb0bf"/>
+<path d="M37.7 66v318.6M46.1 66v318.6M54.5 66v318.6M62.9 66v318.6M71.3 66v318.6M79.7 66v318.6M88.1 66v318.6M96.5 66v318.6M104.9 66v318.6M113.3 66v318.6M121.7 66v318.6M130.1 66v318.6M138.5 66v318.6M146.9 66v318.6M155.3 66v318.6M163.7 66v318.6M172.1 66v318.6M180.5 66v318.6M188.9 66v318.6M197.3 66v318.6M205.7 66v318.6M214.1 66v318.6M222.5 66v318.6M230.9 66v318.6M239.3 66v318.6M247.7 66v318.6M256.1 66v318.6M264.5 66v318.6M272.9 66v318.6M281.3 66v318.6M289.7 66v318.6M298.1 66v318.6M306.5 66v318.6M314.9 66v318.6M323.3 66v318.6M331.7 66v318.6M340.1 66v318.6M348.5 66v318.6M356.9 66v318.6M30 71.7h334.6M30 78.1h334.6M30 84.5h334.6M30 90.9h334.6M30 97.3h334.6M30 103.7h334.6M30 110.1h334.6M30 116.5h334.6M30 122.9h334.6M30 129.3h334.6M30 135.7h334.6M30 142.1h334.6M30 148.5h334.6M30 154.9h334.6M30 161.3h334.6M30 167.7h334.6M30 174.1h334.6M30 180.5h334.6M30 186.9h334.6M30 193.3h334.6M30 199.7h334.6M30 206.1h334.6M30 212.5h334.6M30 218.9h334.6M30 225.3h334.6M30 231.7h334.6M30 238.1h334.6M30 244.5h334.6M30 250.9h334.6M30 257.3h334.6M30 263.7h334.6M30 270.1h334.6M30 276.5h334.6M30 282.9h334.6M30 289.3h334.6M30 295.7h334.6M30 302.1h334.6M30 308.5h334.6M30 314.9h334.6M30 321.3h334.6M30 327.7h334.6M30 334.1h334.6M30 340.5h334.6M30 346.9h334.6M30 353.3h334.6M30 359.7h334.6M30 366.1h334.6M30 372.5h334.6M30 378.9h334.6" stroke="#f7f4ec" stroke-width="1.4"/>
+<circle cx="361.1" cy="202.9" r="5" fill="#ffffff" stroke="#0f5c73"/>
+<circle cx="361.1" cy="202.9" r="2.4" fill="#0f5c73" stroke="none"/>
+<circle cx="285.5" cy="266.9" r="5" fill="#ffffff" stroke="#0f5c73"/>
+<circle cx="285.5" cy="266.9" r="2.4" fill="#0f5c73" stroke="none"/>
+<circle cx="361.1" cy="311.7" r="5" fill="#ffffff" stroke="#0f5c73"/>
+<circle cx="361.1" cy="311.7" r="2.4" fill="#0f5c73" stroke="none"/>
+<circle cx="33.5" cy="318.1" r="5" fill="#ffffff" stroke="#0f5c73"/>
+<circle cx="33.5" cy="318.1" r="2.4" fill="#0f5c73" stroke="none"/>
+<circle cx="361.1" cy="318.1" r="5" fill="#ffffff" stroke="#0f5c73"/>
+<circle cx="361.1" cy="318.1" r="2.4" fill="#0f5c73" stroke="none"/>
+<circle cx="83.9" cy="324.5" r="5" fill="#ffffff" stroke="#0f5c73"/>
+<circle cx="83.9" cy="324.5" r="2.4" fill="#0f5c73" stroke="none"/>
+<circle cx="33.5" cy="330.9" r="5" fill="#ffffff" stroke="#0f5c73"/>
+<circle cx="33.5" cy="330.9" r="2.4" fill="#0f5c73" stroke="none"/>
+<circle cx="159.5" cy="330.9" r="5" fill="#ffffff" stroke="#0f5c73"/>
+<circle cx="159.5" cy="330.9" r="2.4" fill="#0f5c73" stroke="none"/>
+<circle cx="361.1" cy="330.9" r="5" fill="#ffffff" stroke="#0f5c73"/>
+<circle cx="361.1" cy="330.9" r="2.4" fill="#0f5c73" stroke="none"/>
+<circle cx="361.1" cy="337.3" r="5" fill="#ffffff" stroke="#0f5c73"/>
+<circle cx="361.1" cy="337.3" r="2.4" fill="#0f5c73" stroke="none"/>
+<circle cx="293.9" cy="350.1" r="5" fill="#ffffff" stroke="#0f5c73"/>
+<circle cx="293.9" cy="350.1" r="2.4" fill="#0f5c73" stroke="none"/>
+<circle cx="33.5" cy="356.5" r="5" fill="#ffffff" stroke="#0f5c73"/>
+<circle cx="33.5" cy="356.5" r="2.4" fill="#0f5c73" stroke="none"/>
+<circle cx="260.3" cy="356.5" r="5" fill="#ffffff" stroke="#0f5c73"/>
+<circle cx="260.3" cy="356.5" r="2.4" fill="#0f5c73" stroke="none"/>
+<circle cx="361.1" cy="356.5" r="5" fill="#ffffff" stroke="#0f5c73"/>
+<circle cx="361.1" cy="356.5" r="2.4" fill="#0f5c73" stroke="none"/>
+<circle cx="235.1" cy="375.7" r="5" fill="#ffffff" stroke="#0f5c73"/>
+<circle cx="235.1" cy="375.7" r="2.4" fill="#0f5c73" stroke="none"/>
+<text x="30" y="50" fill="#6b665c" font-size="12" text-anchor="start">15 lone seats, 15 free in all</text>
+<text x="395" y="30" fill="#0f5c73" font-size="13" text-anchor="start">the best of three rows with room</text>
+<rect x="395" y="66" width="334.6" height="318.6" fill="#7fb0bf"/>
+<path d="M402.7 66v318.6M411.1 66v318.6M419.5 66v318.6M427.9 66v318.6M436.3 66v318.6M444.7 66v318.6M453.1 66v318.6M461.5 66v318.6M469.9 66v318.6M478.3 66v318.6M486.7 66v318.6M495.1 66v318.6M503.5 66v318.6M511.9 66v318.6M520.3 66v318.6M528.7 66v318.6M537.1 66v318.6M545.5 66v318.6M553.9 66v318.6M562.3 66v318.6M570.7 66v318.6M579.1 66v318.6M587.5 66v318.6M595.9 66v318.6M604.3 66v318.6M612.7 66v318.6M621.1 66v318.6M629.5 66v318.6M637.9 66v318.6M646.3 66v318.6M654.7 66v318.6M663.1 66v318.6M671.5 66v318.6M679.9 66v318.6M688.3 66v318.6M696.7 66v318.6M705.1 66v318.6M713.5 66v318.6M721.9 66v318.6M395 71.7h334.6M395 78.1h334.6M395 84.5h334.6M395 90.9h334.6M395 97.3h334.6M395 103.7h334.6M395 110.1h334.6M395 116.5h334.6M395 122.9h334.6M395 129.3h334.6M395 135.7h334.6M395 142.1h334.6M395 148.5h334.6M395 154.9h334.6M395 161.3h334.6M395 167.7h334.6M395 174.1h334.6M395 180.5h334.6M395 186.9h334.6M395 193.3h334.6M395 199.7h334.6M395 206.1h334.6M395 212.5h334.6M395 218.9h334.6M395 225.3h334.6M395 231.7h334.6M395 238.1h334.6M395 244.5h334.6M395 250.9h334.6M395 257.3h334.6M395 263.7h334.6M395 270.1h334.6M395 276.5h334.6M395 282.9h334.6M395 289.3h334.6M395 295.7h334.6M395 302.1h334.6M395 308.5h334.6M395 314.9h334.6M395 321.3h334.6M395 327.7h334.6M395 334.1h334.6M395 340.5h334.6M395 346.9h334.6M395 353.3h334.6M395 359.7h334.6M395 366.1h334.6M395 372.5h334.6M395 378.9h334.6" stroke="#f7f4ec" stroke-width="1.4"/>
+<circle cx="448.9" cy="318.1" r="5" fill="#ffffff" stroke="#0f5c73"/>
+<circle cx="448.9" cy="318.1" r="2.4" fill="#0f5c73" stroke="none"/>
+<circle cx="432.1" cy="382.1" r="5" fill="#ffffff" stroke="#0f5c73"/>
+<circle cx="432.1" cy="382.1" r="2.4" fill="#0f5c73" stroke="none"/>
+<text x="395" y="50" fill="#6b665c" font-size="12" text-anchor="start">2 lone seats, 2 free in all</text>
+<text x="30" y="410" fill="#6b665c" font-size="12" text-anchor="start">front of the house at the top; blue squares are taken,</text>
+<circle cx="476" cy="406" r="5" fill="#ffffff" stroke="#0f5c73"/>
+<circle cx="476" cy="406" r="2.4" fill="#0f5c73" stroke="none"/>
+<text x="488" y="410" fill="#6b665c" font-size="12" text-anchor="start">= free with no free neighbour</text>
+</svg>

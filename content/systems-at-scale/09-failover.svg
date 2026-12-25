@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="320" viewBox="0 0 760 320" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#0f5c73" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+<rect width="760" height="320" fill="#f7f4ec"/>
+<rect x="161.667" y="40" width="44.7778" height="220" rx="0" fill="#e6e0d2" stroke="none" stroke-width="0"/>
+<text x="184.056" y="30" fill="#1c1a17" font-size="12" text-anchor="middle">nothing is sold for 26 s</text>
+<text x="20" y="82" fill="#1c1a17" font-size="13" text-anchor="start">hold A</text>
+<rect x="110" y="66" width="86.1111" height="24" rx="3" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.5"/>
+<rect x="196.111" y="66" width="44.7778" height="24" rx="3" fill="none" stroke="#0f5c73" stroke-width="1.5" stroke-dasharray="5 3"/>
+<text x="248.889" y="82" fill="#1c1a17" font-size="12" text-anchor="start">12:04:20 becomes 12:04:46</text>
+<text x="20" y="142" fill="#1c1a17" font-size="13" text-anchor="start">hold B</text>
+<rect x="110" y="126" width="482.222" height="24" rx="3" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.5"/>
+<rect x="592.222" y="126" width="44.7778" height="24" rx="3" fill="none" stroke="#0f5c73" stroke-width="1.5" stroke-dasharray="5 3"/>
+<text x="582.222" y="142" fill="#1c1a17" font-size="12" text-anchor="end">12:08:10 becomes 12:08:36</text>
+<text x="20" y="202" fill="#1c1a17" font-size="13" text-anchor="start">hold C</text>
+<rect x="110" y="186" width="34.4444" height="24" rx="3" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.5"/>
+<text x="214.444" y="202" fill="#1c1a17" font-size="12" text-anchor="start">ended 12:03:50, before the gap: no change</text>
+<path d="M110 260L730 260" fill="none" stroke="#8a8478" stroke-width="1"/>
+<path d="M161.667 260L161.667 266" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="161.667" y="282" fill="#6b665c" font-size="12" text-anchor="middle">12:04</text>
+<path d="M265 260L265 266" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="265" y="282" fill="#6b665c" font-size="12" text-anchor="middle">12:05</text>
+<path d="M368.333 260L368.333 266" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="368.333" y="282" fill="#6b665c" font-size="12" text-anchor="middle">12:06</text>
+<path d="M471.667 260L471.667 266" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="471.667" y="282" fill="#6b665c" font-size="12" text-anchor="middle">12:07</text>
+<path d="M575 260L575 266" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="575" y="282" fill="#6b665c" font-size="12" text-anchor="middle">12:08</text>
+<path d="M678.333 260L678.333 266" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="678.333" y="282" fill="#6b665c" font-size="12" text-anchor="middle">12:09</text>
+<text x="20" y="308" fill="#6b665c" font-size="12" text-anchor="start">dashed: the 26 seconds that extend_holds gives back</text>
+</svg>

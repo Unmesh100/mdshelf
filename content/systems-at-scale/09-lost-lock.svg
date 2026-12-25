@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="400" viewBox="0 0 760 400" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#0f5c73" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+<rect width="760" height="400" fill="#f7f4ec"/>
+<rect x="15" y="16" width="150" height="30" rx="4" fill="none" stroke="#0f5c73" stroke-width="1.5"/>
+<text x="90" y="36" fill="#1c1a17" font-size="13" text-anchor="middle">Ann</text>
+<rect x="195" y="16" width="150" height="30" rx="4" fill="none" stroke="#0f5c73" stroke-width="1.5"/>
+<text x="270" y="36" fill="#1c1a17" font-size="13" text-anchor="middle">main lock server</text>
+<rect x="405" y="16" width="150" height="30" rx="4" fill="none" stroke="#0f5c73" stroke-width="1.5"/>
+<text x="480" y="36" fill="#1c1a17" font-size="13" text-anchor="middle">its copy</text>
+<rect x="605" y="16" width="150" height="30" rx="4" fill="none" stroke="#0f5c73" stroke-width="1.5"/>
+<text x="680" y="36" fill="#1c1a17" font-size="13" text-anchor="middle">Ben</text>
+<path d="M90 46L90 380" fill="none" stroke="#8a8478" stroke-width="1" stroke-dasharray="3 4"/>
+<path d="M270 46L270 176" fill="none" stroke="#8a8478" stroke-width="1" stroke-dasharray="3 4"/>
+<path d="M480 46L480 380" fill="none" stroke="#8a8478" stroke-width="1" stroke-dasharray="3 4"/>
+<path d="M680 46L680 380" fill="none" stroke="#8a8478" stroke-width="1" stroke-dasharray="3 4"/>
+<path d="M90 76L266 76" fill="none" stroke="#0f5c73" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="178" y="69" fill="#1c1a17" font-size="12" text-anchor="middle">hold seat 10413</text>
+<path d="M270 106L94 106" fill="none" stroke="#0f5c73" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="178" y="99" fill="#0f5c73" font-size="12" text-anchor="middle">yes, for 300 s</text>
+<path d="M270 136L380 136" fill="none" stroke="#8a8478" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="390" y="140" fill="#1c1a17" font-size="18" text-anchor="middle">&#215;</text>
+<text x="400" y="126" fill="#6b665c" font-size="12" text-anchor="middle">never arrives</text>
+<path d="M258 166L282 190" fill="none" stroke="#1c1a17" stroke-width="2.4"/>
+<path d="M282 166L258 190" fill="none" stroke="#1c1a17" stroke-width="2.4"/>
+<text x="292" y="184" fill="#1c1a17" font-size="12" text-anchor="start">power fails</text>
+<rect x="400" y="206" width="160" height="30" rx="4" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.5"/>
+<text x="480" y="226" fill="#1c1a17" font-size="12" text-anchor="middle">becomes the main</text>
+<path d="M680 262L484 262" fill="none" stroke="#0f5c73" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="580" y="255" fill="#1c1a17" font-size="12" text-anchor="middle">hold seat 10413</text>
+<path d="M480 292L676 292" fill="none" stroke="#0f5c73" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="580" y="285" fill="#0f5c73" font-size="12" text-anchor="middle">yes, for 300 s</text>
+<rect x="15" y="316" width="150" height="46" rx="4" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.5"/>
+<text x="90" y="336" fill="#1c1a17" font-size="12" text-anchor="middle">&quot;the seat</text>
+<text x="90" y="352" fill="#1c1a17" font-size="12" text-anchor="middle">is mine&quot;</text>
+<rect x="605" y="316" width="150" height="46" rx="4" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.5"/>
+<text x="680" y="336" fill="#1c1a17" font-size="12" text-anchor="middle">&quot;the seat</text>
+<text x="680" y="352" fill="#1c1a17" font-size="12" text-anchor="middle">is mine&quot;</text>
+<text x="272" y="336" fill="#6b665c" font-size="12" text-anchor="middle">nobody has ever told</text>
+<text x="272" y="352" fill="#6b665c" font-size="12" text-anchor="middle">the copy about Ann</text>
+</svg>

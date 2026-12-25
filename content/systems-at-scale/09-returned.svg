@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="200" viewBox="0 0 760 200" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#0f5c73" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+<rect width="760" height="200" fill="#f7f4ec"/>
+<rect x="20" y="70" width="116" height="44" rx="22" fill="none" stroke="#0f5c73" stroke-width="1.5"/>
+<text x="78" y="97" fill="#1c1a17" font-size="14" text-anchor="middle">authorised</text>
+<rect x="168" y="70" width="116" height="44" rx="22" fill="none" stroke="#0f5c73" stroke-width="1.5"/>
+<text x="226" y="97" fill="#1c1a17" font-size="14" text-anchor="middle">sold</text>
+<rect x="316" y="70" width="116" height="44" rx="22" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.5"/>
+<text x="374" y="97" fill="#1c1a17" font-size="14" text-anchor="middle">captured</text>
+<rect x="464" y="70" width="116" height="44" rx="22" fill="none" stroke="#0f5c73" stroke-width="1.5"/>
+<text x="522" y="97" fill="#1c1a17" font-size="14" text-anchor="middle">returned</text>
+<rect x="612" y="70" width="116" height="44" rx="22" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.5"/>
+<text x="670" y="97" fill="#1c1a17" font-size="14" text-anchor="middle">refunded</text>
+<path d="M136 92L165 92" fill="none" stroke="#0f5c73" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M284 92L313 92" fill="none" stroke="#0f5c73" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M432 92L461 92" fill="none" stroke="#0f5c73" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M580 92L609 92" fill="none" stroke="#0f5c73" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="152" y="58" fill="#0f5c73" font-size="12" text-anchor="middle">seats taken</text>
+<text x="300" y="58" fill="#0f5c73" font-size="12" text-anchor="middle">money taken</text>
+<text x="448" y="58" fill="#0f5c73" font-size="12" text-anchor="middle">seats freed</text>
+<text x="596" y="58" fill="#0f5c73" font-size="12" text-anchor="middle">money returned</text>
+<text x="152" y="36" fill="#6b665c" font-size="12" text-anchor="middle">ours</text>
+<text x="300" y="36" fill="#6b665c" font-size="12" text-anchor="middle">provider's</text>
+<text x="448" y="36" fill="#6b665c" font-size="12" text-anchor="middle">ours</text>
+<text x="596" y="36" fill="#6b665c" font-size="12" text-anchor="middle">provider's</text>
+<text x="226" y="140" fill="#6b665c" font-size="12" text-anchor="middle">seats sold, money due</text>
+<text x="522" y="140" fill="#6b665c" font-size="12" text-anchor="middle">seats free, money owed</text>
+<path d="M226 116L226 126" fill="none" stroke="#8a8478" stroke-width="1"/>
+<path d="M522 116L522 126" fill="none" stroke="#8a8478" stroke-width="1"/>
+<text x="380" y="178" fill="#6b665c" font-size="12" text-anchor="middle">In both directions our own step comes first, and the state between says what is still to be done.</text>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="270" viewBox="0 0 760 270" font-family="ui-monospace, Menlo, monospace" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#0f5c73" stroke-width="1.6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l8 4-8 4" fill="none" stroke="#8a8478" stroke-width="1.6"/></marker></defs>
+<rect width="760" height="270" fill="#f7f4ec"/>
+<text x="210" y="34" fill="#6b665c" font-size="13" text-anchor="middle">Mon</text>
+<text x="330" y="34" fill="#6b665c" font-size="13" text-anchor="middle">Tue</text>
+<text x="450" y="34" fill="#6b665c" font-size="13" text-anchor="middle">Wed</text>
+<text x="570" y="34" fill="#6b665c" font-size="13" text-anchor="middle">Thu</text>
+<text x="30" y="72" fill="#1c1a17" font-size="13" text-anchor="start">pitch 17</text>
+<rect x="153" y="48" width="114" height="36" rx="3" fill="#ffffff" stroke="#0f5c73" stroke-width="1.2"/>
+<text x="210" y="71" fill="#0f5c73" font-size="12" text-anchor="middle">free</text>
+<rect x="273" y="48" width="114" height="36" rx="3" fill="#ffffff" stroke="#0f5c73" stroke-width="1.2"/>
+<text x="330" y="71" fill="#0f5c73" font-size="12" text-anchor="middle">free</text>
+<rect x="393" y="48" width="114" height="36" rx="3" fill="#7fb0bf" stroke="#0f5c73" stroke-width="1.2"/>
+<text x="450" y="71" fill="#1c1a17" font-size="12" text-anchor="middle">taken</text>
+<rect x="513" y="48" width="114" height="36" rx="3" fill="#7fb0bf" stroke="#0f5c73" stroke-width="1.2"/>
+<text x="570" y="71" fill="#1c1a17" font-size="12" text-anchor="middle">taken</text>
+<text x="30" y="118" fill="#1c1a17" font-size="13" text-anchor="start">pitch 18</text>
+<rect x="153" y="94" width="114" height="36" rx="3" fill="#7fb0bf" stroke="#0f5c73" stroke-width="1.2"/>
+<text x="210" y="117" fill="#1c1a17" font-size="12" text-anchor="middle">taken</text>
+<rect x="273" y="94" width="114" height="36" rx="3" fill="#7fb0bf" stroke="#0f5c73" stroke-width="1.2"/>
+<text x="330" y="117" fill="#1c1a17" font-size="12" text-anchor="middle">taken</text>
+<rect x="393" y="94" width="114" height="36" rx="3" fill="#ffffff" stroke="#0f5c73" stroke-width="1.2"/>
+<text x="450" y="117" fill="#0f5c73" font-size="12" text-anchor="middle">free</text>
+<rect x="513" y="94" width="114" height="36" rx="3" fill="#ffffff" stroke="#0f5c73" stroke-width="1.2"/>
+<text x="570" y="117" fill="#0f5c73" font-size="12" text-anchor="middle">free</text>
+<text x="30" y="170" fill="#1c1a17" font-size="13" text-anchor="start">free pitches</text>
+<text x="210" y="170" fill="#0f5c73" font-size="15" text-anchor="middle">1</text>
+<text x="330" y="170" fill="#0f5c73" font-size="15" text-anchor="middle">1</text>
+<text x="450" y="170" fill="#0f5c73" font-size="15" text-anchor="middle">1</text>
+<text x="570" y="170" fill="#0f5c73" font-size="15" text-anchor="middle">1</text>
+<rect x="153" y="192" width="474" height="36" rx="3" fill="#d6e7ec" stroke="#0f5c73" stroke-width="1.5" stroke-dasharray="5 3"/>
+<text x="390" y="215" fill="#1c1a17" font-size="13" text-anchor="middle">wanted: four nights</text>
+<text x="30" y="215" fill="#1c1a17" font-size="13" text-anchor="start">the family</text>
+<text x="30" y="254" fill="#6b665c" font-size="12" text-anchor="start">By pitch: refused. By count: accepted, since every night has one to give.</text>
+</svg>
