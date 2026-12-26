@@ -6,8 +6,6 @@ export const count = (n: number, noun: string) => `${n} ${noun}${n === 1 ? "" : 
 /** Whole hours of reading, never less than one. */
 export const hours = (minutes: number) => Math.max(1, Math.round(minutes / 60));
 
-/** Reading time in words: 45 -> "45 minutes", 300 -> "5 hours". */
-export const duration = (minutes: number) => (minutes < 60 ? count(minutes, "minute") : count(hours(minutes), "hour"));
 
 export type BookStyle = React.CSSProperties & Record<`--${string}`, string | number>;
 

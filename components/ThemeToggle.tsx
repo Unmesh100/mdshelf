@@ -11,7 +11,11 @@ export function ThemeToggle() {
   const toggle = () => {
     const root = document.documentElement;
     const next = root.dataset.theme === "dark" ? "light" : "dark";
+    // Every colour on the page changes at once, not each at its own transition's pace;
+    // only the switch's own sun and moon keep their motion.
+    root.dataset.themeSwap = "";
     root.dataset.theme = next;
+    requestAnimationFrame(() => requestAnimationFrame(() => delete root.dataset.themeSwap));
     try {
       localStorage.setItem("theme", next);
     } catch {
@@ -19,9 +23,11 @@ export function ThemeToggle() {
     }
   };
   return (
-    <button type="button" onClick={toggle} aria-label="Toggle dark mode" className="icon-btn">
-      <MoonIcon className="dark:hidden" />
-      <SunIcon className="hidden dark:block" />
+    <button type="button" onClick={toggle} data-sound="switch" aria-label="Toggle dark mode" className="icon-btn theme-toggle">
+      <span className="theme-glyph" aria-hidden>
+        <MoonIcon className="theme-moon" />
+        <SunIcon className="theme-sun" />
+      </span>
     </button>
   );
 }

@@ -44,7 +44,7 @@ export default async function LessonPage({ params }: Props) {
   });
   return (
     <>
-      <DetailHead title={l.title} facts={`${getSubject(l.subject)?.name}, ${l.minutes} minutes`}>
+      <DetailHead title={l.title} facts={getSubject(l.subject)?.name}>
         {l.summary}
       </DetailHead>
       <DetailBody>

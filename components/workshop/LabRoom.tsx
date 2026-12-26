@@ -213,7 +213,7 @@ export function LabRoom({ lab, step, index }: { lab: LabInfo; step: LabStepView;
                 Stop
               </Btn>
             ) : (
-              <Btn size="sm" onClick={onRun} title={`Run ${step.main} (${mod}+Enter)`}>
+              <Btn size="sm" data-sound="run" onClick={onRun} title={`Run ${step.main} (${mod}+Enter)`}>
                 Run
               </Btn>
             )}

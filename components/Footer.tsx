@@ -1,14 +1,13 @@
 import Link from "next/link";
 import { REPO, SITE } from "@/lib/site";
+import { StretchWord } from "./StretchWord";
 
 /** The colophon: how the books are made, and where their source lives. */
 export function Footer() {
   return (
     <footer className="border-t border-line print:hidden">
       <div className="mx-auto grid max-w-[96rem] grid-cols-12 gap-x-[var(--gutter)] gap-y-10 px-[var(--gutter)] pb-[calc(2.5rem+var(--badge))] pt-14 sm:pt-20">
-        <p className="spine col-span-12 -ml-[0.04em] text-[clamp(5rem,2rem+13vw,15rem)] leading-[0.78] tracking-[-0.03em] lg:col-span-6" aria-hidden>
-          {SITE.name}
-        </p>
+        <StretchWord text={SITE.name} className="spine col-span-12 -ml-[0.04em] whitespace-nowrap text-[clamp(5rem,2rem+13vw,15rem)] leading-[0.78] tracking-[-0.03em] lg:col-span-6" />
         <div className="col-span-12 sm:col-span-7 lg:col-span-4 lg:col-start-7">
           <h2 className="text-[0.9375rem] font-semibold">Colophon</h2>
           <p className="mt-3 font-read text-[1.0625rem] leading-relaxed text-fg-muted">

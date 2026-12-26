@@ -64,6 +64,7 @@ export function MenuOverlay({
               <li key={b.slug} className="bk-in" style={{ ["--i" as string]: i }}>
                 <Link
                   href={`/${b.slug}/`}
+                  transitionTypes={["open-book"]}
                   onClick={onClose}
                   aria-current={b.slug === place ? "true" : undefined}
                   className="bk"

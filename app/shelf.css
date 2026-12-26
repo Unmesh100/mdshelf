@@ -186,10 +186,7 @@
 
 @layer components {
   /* The mark: pointed at, its spines rise one after another, as if lifted off the shelf in turn. */
-  .mark-spine { transition: translate 420ms var(--ease); transition-delay: calc(var(--i) * 28ms); }
-  @media (hover: hover) { .mark:hover .mark-spine { translate: 0 -3px; } }
-  .mark:focus-visible .mark-spine { translate: 0 -3px; }
-  .mark svg { overflow: visible; }
+
 }
 
 @layer components {

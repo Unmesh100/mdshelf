@@ -19,7 +19,7 @@ export function ExerciseHead({ exercise, right }: { exercise: Exercise; right?: 
       <h1 className="head text-[1.625rem] leading-tight tracking-tight text-balance">{exercise.title}</h1>
       <p className="mt-1.5 flex justify-between gap-4 text-[0.9375rem] text-fg-subtle">
         <span className="font-semibold text-book">{KIND[exercise.kind]}</span>
-        {right ?? <span>{exercise.minutes} min</span>}
+        {right}
       </p>
     </>
   );

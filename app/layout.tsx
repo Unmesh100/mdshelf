@@ -4,6 +4,7 @@ import { Header } from "@/components/Header";
 import { SmoothScroll } from "@/components/SmoothScroll";
 import { getNavigation } from "@/lib/content";
 import { SITE } from "@/lib/site";
+import { SoundBoard } from "@/components/SoundBoard";
 import "./globals.css";
 
 // Archivo letters the spines, headings and controls; Literata is the reading face; Geist Mono is for code.
@@ -43,7 +44,7 @@ export const viewport: Viewport = {
 };
 
 // Runs before paint so the saved / system theme is applied without a flash.
-const themeScript = `(function(){try{var t=localStorage.getItem('theme');if(t!=='light'&&t!=='dark'){t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}document.documentElement.dataset.theme=t}catch(e){}})()`;
+const themeScript = `(function(){try{var t=localStorage.getItem('theme');if(t!=='light'&&t!=='dark'){t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}document.documentElement.dataset.theme=t;document.documentElement.dataset.audio=localStorage.getItem('sound')==='off'?'off':'on'}catch(e){}})()`;
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   const nav = getNavigation();
@@ -61,6 +62,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd }} />
         <SmoothScroll />
+        <SoundBoard />
         <a
           href="#main"
           className="btn-ink skip-link"

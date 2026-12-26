@@ -44,7 +44,7 @@ export function HeroStage() {
               }}
               className="group grid h-8 w-7 place-items-center"
             >
-              <span className={cn("h-[3px] w-full rounded-[2px] transition-colors duration-200", i === at ? "bg-accent" : "bg-line-strong group-hover:bg-fg-subtle")} />
+              <span className={cn("h-[3px] w-full origin-bottom rounded-[2px] transition-[background-color,scale] duration-200 group-hover:scale-y-[1.8] group-focus-visible:scale-y-[1.8]", i === at ? "bg-accent" : "bg-line-strong group-hover:bg-accent/60")} />
             </button>
           ))}
         </div>

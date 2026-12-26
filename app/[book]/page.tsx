@@ -5,8 +5,8 @@ import { ViewTransition } from "react";
 import { CoverArt } from "@/components/CoverArt";
 import { Footer } from "@/components/Footer";
 import { ArrowRight } from "@/components/icons";
-import { getBook, getChapters } from "@/lib/content";
-import { count, duration } from "@/lib/format";
+import { getBook, getChapter, getChapters, openingLine } from "@/lib/content";
+import { count } from "@/lib/format";
 
 type Props = { params: Promise<{ book: string }> };
 
@@ -20,17 +20,17 @@ export default async function BookPage({ params }: Props) {
   const book = getBook((await params).book);
   if (!book) notFound();
   const chapters = getChapters(book.slug);
-  const minutes = chapters.reduce((sum, c) => sum + c.readingMinutes, 0);
   const figures = chapters.reduce((sum, c) => sum + c.figures, 0);
+  const summary = Object.fromEntries(chapters.map((c) => [c.slug, openingLine(getChapter(book.slug, c.slug)?.source ?? "", 130)]));
 
   return (
     <>
-      <ViewTransition name={`cloth-${book.slug}`} share="cloth" default="none">
+      <ViewTransition name={`cloth-${book.slug}`} share={{ "open-book": "cloth", default: "cloth-back" }} default="none">
         <section className="cloth relative grid overflow-hidden text-on-book md:h-[min(42rem,calc(100svh-var(--header-h)-3rem))] md:min-h-[30rem] md:grid-cols-[minmax(0,1fr)_auto]">
           {/* The hinge: where the cover meets the spine. */}
           <span className="pointer-events-none absolute inset-y-0 left-0 w-6 bg-gradient-to-r from-black/25 to-transparent" aria-hidden />
           <div className="flex flex-col justify-between gap-10 px-[var(--gutter)] py-8 sm:py-10">
-            <h1 className="spine text-[clamp(3.75rem,1rem+9.5vw,10.5rem)] leading-[0.84]">
+            <h1 className="spine text-[clamp(3.75rem,1rem+9.5vw,10.5rem)] leading-[0.92]">
               {book.lines.map((line) => (
                 <span key={line} className="block">
                   {line}{" "}
@@ -41,7 +41,7 @@ export default async function BookPage({ params }: Props) {
               <p className="font-read text-lg leading-relaxed sm:text-xl sm:leading-relaxed">{book.description}</p>
               <div>
                 <p className="mb-4 text-[0.9375rem] font-medium tabular-nums opacity-85">
-                  {count(chapters.length, "chapter")}, {figures} figures, about {duration(minutes)}
+                  {count(chapters.length, "chapter")}, {figures} figures
                 </p>
                 <Link
                   href={`/${book.slug}/${chapters[0].slug}/`}
@@ -72,16 +72,15 @@ export default async function BookPage({ params }: Props) {
               <Link
                 href={`/${book.slug}/${ch.slug}/`}
                 transitionTypes={["turn-forward"]}
-                className="row-link grid grid-cols-[2.25rem_minmax(0,1fr)_auto] items-baseline gap-x-2 px-2 py-4 tabular-nums sm:grid-cols-[3rem_minmax(0,1fr)_auto] sm:px-3 sm:py-5"
+                className="row-link grid grid-cols-[2.25rem_minmax(0,1fr)] items-baseline gap-x-2 px-2 py-4 tabular-nums sm:grid-cols-[3rem_minmax(0,1fr)] sm:px-3 sm:py-5"
               >
-                <span className="text-lg text-fg-subtle">{ch.number}</span>
-                <span className="leader">
-                  <span className="head text-lg sm:text-[1.375rem]">{ch.title}</span>
+                <span className="num-flip text-lg text-fg-subtle">
+                  <span>{ch.number}</span>
+                  <span aria-hidden>→</span>
                 </span>
-                <span className="text-right text-fg-muted">
-                  {ch.readingMinutes}
-                  <span className="sr-only"> minutes</span>
-                  <span aria-hidden> min</span>
+                <span className="min-w-0">
+                  <span className="head block text-lg sm:text-[1.375rem]">{ch.title}</span>
+                  {summary[ch.slug] && <span className="mt-1 block max-w-[44rem] text-fg-muted">{summary[ch.slug]}</span>}
                 </span>
               </Link>
             </li>

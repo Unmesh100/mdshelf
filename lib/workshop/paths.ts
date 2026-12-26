@@ -33,7 +33,7 @@ export const SOLVE = { Easy: 15, Medium: 30, Hard: 45 } as const;
 export function chapterStep(book: string, slug: string): PathStep | null {
   const b = getBook(book);
   const c = getChapters(book).find((x) => x.slug === slug);
-  return b && c ? { kind: "chapter", ref: `${book}/${slug}`, title: c.title, href: `/${book}/${slug}/`, detail: `${b.short} ${c.number}, ${c.readingMinutes} min`, minutes: c.readingMinutes } : null;
+  return b && c ? { kind: "chapter", ref: `${book}/${slug}`, title: c.title, href: `/${book}/${slug}/`, detail: `${b.short} ${c.number}`, minutes: c.readingMinutes } : null;
 }
 
 export const labStep = (id: string): PathStep | null => {

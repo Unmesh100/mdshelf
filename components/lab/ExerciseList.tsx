@@ -28,7 +28,7 @@ export function ExerciseList({ cards }: { cards: ExerciseCard[] }) {
               <span className="head text-lg">{card.title}</span>
               <span className="text-fg-muted">{card.blurb}</span>
               <span className="text-[0.9375rem] text-fg-subtle sm:text-right">
-                {status ? <span className={cn("font-semibold", result?.solved || result?.best !== undefined ? "text-good" : "text-warn")}>{status}</span> : `${card.level[0].toUpperCase()}${card.level.slice(1)}, ${card.minutes} min`}
+                {status ? <span className={cn("font-semibold", result?.solved || result?.best !== undefined ? "text-good" : "text-warn")}>{status}</span> : `${card.level[0].toUpperCase()}${card.level.slice(1)}`}
               </span>
             </Link>
           </li>

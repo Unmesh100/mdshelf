@@ -31,7 +31,6 @@ type Room = { slug: string; name: string; title: string; lead: string; facts: st
 export default function HomePage() {
   const shelf = books.map((book) => ({ book, chapters: getChapters(book.slug) }));
   const chapters = shelf.reduce((n, s) => n + s.chapters.length, 0);
-  const minutes = shelf.flatMap((s) => s.chapters.map((c) => c.readingMinutes));
   const questions = quizzes.reduce((n, q) => n + q.questions.length, 0);
   const first = shelf[0];
 
@@ -161,14 +160,14 @@ export default function HomePage() {
                 Contents
               </h2>
               <p className="lead col-span-12 max-w-[32rem] lg:col-span-4 lg:col-start-9">
-                {chapters} chapters, each a long sitting of {Math.min(...minutes)} to {Math.max(...minutes)} minutes, with the code and figures to go with it.
+                {chapters} chapters, each one long sitting, with the code and figures to go with it.
               </p>
             </div>
             <div className="mt-12 grid gap-x-[var(--gutter)] gap-y-16 sm:mt-16 md:grid-cols-2 xl:grid-cols-3">
               {shelf.map(({ book, chapters: list }) => (
                 <div key={book.slug} style={bookStyle(book.accent)}>
                   <h3>
-                    <Link href={`/${book.slug}/`} className="contents-tab cloth spine flex min-h-[4.75rem] items-end justify-between gap-4 px-4 pb-3 pt-4 text-[2.125rem] text-on-book">
+                    <Link href={`/${book.slug}/`} transitionTypes={["open-book"]} className="contents-tab cloth spine flex min-h-[4.75rem] items-end justify-between gap-4 px-4 pb-3 pt-4 text-[2.125rem] text-on-book">
                       <span>{book.title}</span>
                       <span className="whitespace-nowrap pb-1 font-sans text-[0.875rem] font-semibold tracking-normal [font-stretch:100%] tabular-nums">{count(list.length, "chapter")}</span>
                     </Link>
@@ -176,15 +175,12 @@ export default function HomePage() {
                   <ol className="mt-3">
                     {list.map((ch) => (
                       <li key={ch.slug}>
-                        <Link href={`/${book.slug}/${ch.slug}/`} className="row-link grid grid-cols-[1.75rem_minmax(0,1fr)_auto] items-baseline gap-x-1 px-3 py-[0.4375rem] tabular-nums">
-                          <span className="text-fg-subtle">{ch.number}</span>
-                          <span className="leader">
-                            <span>{ch.title}</span>
+                        <Link href={`/${book.slug}/${ch.slug}/`} className="row-link grid grid-cols-[1.75rem_minmax(0,1fr)] items-baseline gap-x-1 px-3 py-[0.4375rem] tabular-nums">
+                          <span className="num-flip text-fg-subtle">
+                            <span>{ch.number}</span>
+                            <span aria-hidden>→</span>
                           </span>
-                          <span className="text-[0.9375rem] text-fg-subtle">
-                            {ch.readingMinutes}
-                            <span className="sr-only"> minutes</span>
-                          </span>
+                          <span className="min-w-0">{ch.title}</span>
                         </Link>
                       </li>
                     ))}

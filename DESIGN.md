@@ -24,8 +24,10 @@ Three candidates, from different territories:
 | C. Formal | **One minute, one length.** Reading time is the single unit of space on every page | the reading minutes of every chapter | the whole library laid end to end as one strip | 4 / 3 / 4 / 2 |
 
 **Picked A.** It is the only one that fits every page (shelf, book, chapter, room, 404) and it
-grows from a true fact the site already shows. From C it keeps one detail: a book's thickness,
-and the length of the bar in its contents, both come from real minutes.
+grows from a true fact the site already shows. From C it keeps one detail: a book's thickness
+on the shelf comes from its real length. The figure itself is never printed: the site shows
+no reading times anywhere (the owner's call), only chapter numbers and counts. Timed sets and
+mock interviews keep their length, because that is a time limit, not a reading time.
 
 ```
 Idea:        Six books bound in cloth, on a shelf under a reading lamp; take one down and open it.
@@ -87,6 +89,19 @@ cloth through `bookStyle()`.
 - Each room's front page follows the Lab: words on the left (5 of 12 columns) and the room's
   own live figure on the right (the same piece the home page shows for that room).
 
+## Mark
+
+Two books stand on a shelf and a third leans against them: the moment just before a shelf is
+full. Drawn on a 32-unit grid from rectangles only, with square corners like the rest of the
+site. Each upright spine carries one band (the line stamped across a real cloth spine), and
+the leaning book is set at 20° in marigold on the favicon. The favicon sits on an ink tile so
+it reads on light and dark tabs alike; at 16 px the bands become a soft tick, and the lean,
+the thing that identifies it, survives. In the header the tile goes, the books take the ink
+of the page and the leaning book takes the cloth of the book you are reading.
+
+Files: `app/icon.svg` (the source), `app/favicon.ico` (16, 32 and 48), `app/apple-icon.png`
+(180, full-bleed tile).
+
 ## Motion
 
 - One ease: `cubic-bezier(0.22, 1, 0.36, 1)` for everything that settles; `cubic-bezier(0.65, 0, 0.35, 1)` for page turns.
@@ -107,18 +122,64 @@ cloth through `bookStyle()`.
   turned over from the right (a clip from the right edge on the turn ease) while the old one
   sinks away; the leaf carries the paper colour, so nothing shows through it. While a book
   opens, only its cloth moves: the small spine is dropped at once (a blown-up raster of it
-  would blur) and the pages around it just fade. The header never moves.
+  would blur) and the pages around it just fade. Every link into a book (shelf, contents
+  tab, menu) is marked as opening one. On the way back to the shelf the order reverses:
+  the cover stays on while it shrinks and the spine fades in only at the end, when it is
+  nearly its own size (`cloth-back`). The header never moves.
 - Idle: the lamp drifts slowly over the shelf when the pointer is still. Off under reduced
   motion, where the shelf is still and fully legible.
-- Reduced motion: no smooth scroll, no page turns, no sway in the lamp (it hangs still over the
-  book that faces you), and books swap covers instantly instead of turning. All content visible.
+- Springs: `--spring` (a lively damped spring, about 23% overshoot) only for things that are
+  thrown or dropped, which today is the leaning book in the mark; `--spring-soft` (about 8%)
+  for icons that change shape. Never on colour or opacity. Both are sampled into CSS
+  `linear()`, with a cubic fallback.
+- Micro-interactions (each on a transform, each with a focus equivalent):
+  - *Mark*: the leaning book swings upright beside the others and falls back; the wordmark
+    widens a little on Archivo's width axis. The leaning book is bound in the cloth of the
+    book you are in (cobalt elsewhere).
+  - *Menu*: three lines fold into a cross. *Lamp switch*: the moon sets as the sun rises.
+    *Speaker*: its waves draw out when sound is on, a cross replaces them when off.
+  - *Contents rows*: the chapter number slides up and away and an arrow takes its place.
+  - *Presses*: buttons settle to 0.97, icons to 0.9, the mark to 0.94.
+  - *Colophon*: the big "mdshelf" lets one wave of width run through it when it comes into
+    view, then rests; under a mouse its letters widen where the pointer passes. Nothing on
+    the site moves on its own for more than a few seconds, except the lamp's slow drift.
+- Theme switch: every colour changes in the same frame (transitions are held for two frames),
+  so the page never repaints at a dozen different speeds; only the sun and moon move.
+- Reduced motion means fewer animations, not none: nothing travels, turns or grows (no smooth
+  scroll, no page turns, no lamp sway, covers swap instead of turning), but colour and opacity
+  still answer in 150 ms. All content visible.
+
+## Sound
+
+Every sound is made on the spot with the Web Audio API (`lib/sound.ts`): no files, about
+3 KB of code, nothing loaded until the first press. All of it is paper, cloth and small
+mechanisms, short (under a third of a second) and quiet, through a gentle low-pass.
+
+| Cue | Sounds like | On |
+|---|---|---|
+| tap | a fingertip on paper | links that stay on the page or leave the site |
+| page | a leaf riffled over | links to another page of the site |
+| open | cloth sliding, then a cover landing | a book taken off the shelf |
+| press | a soft knock on board | any other button |
+| switch | a pull-chain lamp switch | light and dark |
+| fold | a sheet folding open | the menu |
+| run | a typewriter key | Run in the Workshop |
+| copy | two small bells | Copy on a code block |
+| on | two rising notes | sound turned back on |
+
+Rules: sound answers a press, never a hover or a key (someone moving through the page by
+keyboard hears nothing), and with a mouse it fires on the way down, in the same frame as the
+press it belongs to. It is never the only feedback: every cue has a visual twin. The speaker
+in the header turns it all off, and the choice is kept (`localStorage.sound`, applied before
+first paint). It is on by default because the owner asked for it; the audio context only
+starts inside a press, as browsers require.
 
 ## Pages
 
 ```
 HOME
 ┌──────────────────────────────────────────────────────────────┐
-│ ▮▮▮ mdshelf   Chapters Lab Board Workshop Bench   ⌕  ◐  Menu │
+│ ▮▮╱ mdshelf   Chapters Lab Board Workshop Bench  ⌕ ♪ ◐  Menu │
 ├──────────────────────────────────────────────────────────────┤
 │ Six books on building software           67 chapters, 105 h  │  statement row, Literata lead right
 │                                                              │
@@ -133,7 +194,9 @@ HOME
 │ │ Bench     │                                                 │
 ├──────────────────────────────────────────────────────────────┤
 │ Contents                                                     │  six columns of contents,
-│ [cloth tab] 1 Two Indices ………………… 108                       │  dot leaders, tabular minutes
+│ [cloth tab] 1 Two Indices                                     │  number flips to an arrow;
+│                                                              │  book pages add each chapter's
+│                                                              │  own first line beneath its title
 ├──────────────────────────────────────────────────────────────┤
 │ COLOPHON: mdshelf (large)  set in…, bound in…, licence, links │  footer as finale
 └──────────────────────────────────────────────────────────────┘

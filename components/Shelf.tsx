@@ -141,10 +141,11 @@ export function Shelf({ books }: { books: ShelfBook[] }) {
             const before = books.slice(0, i).reduce((n, x, j) => n + (j === out ? 0 : x.hours), 0);
             return (
               <li key={b.slug}>
-                <ViewTransition name={`cloth-${b.slug}`} share="cloth" default="none">
+                <ViewTransition name={`cloth-${b.slug}`} share={{ "open-book": "cloth", default: "cloth-back" }} default="none">
                   <Link
                     href={`/${b.slug}/`}
                     transitionTypes={["open-book"]}
+                    data-sound="open"
                     data-book={i}
                     data-out={i === out ? "" : undefined}
                     onFocus={(e) => e.currentTarget.matches(":focus-visible") && turn(i)}
@@ -154,10 +155,7 @@ export function Shelf({ books }: { books: ShelfBook[] }) {
                     <span className="bk-box">
                       <span className="bk-spine">
                         <Title lines={b.lines} />
-                        <span className="bk-note">
-                          {count(b.hours, "hour")}
-                          <span className="sr-only">, {count(b.chapters, "chapter")}</span>
-                        </span>
+                        <span className="bk-note">{count(b.chapters, "chapter")}</span>
                       </span>
                       <span className="bk-cover" aria-hidden>
                         {b.cover}
@@ -187,8 +185,6 @@ export function Shelf({ books }: { books: ShelfBook[] }) {
         </p>
         <p className="col-span-2 text-fg-muted tabular-nums">
           {count(shown.chapters, "chapter")}
-          <br />
-          {count(shown.hours, "hour")} of reading
         </p>
         <div className="col-span-2 flex justify-end">
           <Link href={`/${shown.slug}/${shown.first}/`} className="btn-ink whitespace-nowrap">

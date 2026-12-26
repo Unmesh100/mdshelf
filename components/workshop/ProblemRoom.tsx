@@ -396,7 +396,7 @@ export function ProblemRoom({
                 Stop
               </Btn>
             ) : (
-              <Btn size="sm" onClick={onRun} title={`Run on the examples (${mod}+Enter)`}>
+              <Btn size="sm" data-sound="run" onClick={onRun} title={`Run on the examples (${mod}+Enter)`}>
                 Run
               </Btn>
             )}

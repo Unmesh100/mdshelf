@@ -65,7 +65,7 @@ export default async function ChapterPage({ params }: Props) {
               <Link href={`/${book.slug}/`} className="link text-fg">
                 {book.title}
               </Link>
-              . {count(meta.readingMinutes, "minute")}, {count(sections, "section")}, {count(meta.figures, "figure")}.
+              . {count(sections, "section")}, {count(meta.figures, "figure")}.
             </p>
             {(lab.length > 0 || practice.length > 0 || bench.length > 0) && (
               <div className="mt-9 grid gap-x-10 gap-y-6 border-y border-line py-6 sm:grid-cols-2 print:hidden">

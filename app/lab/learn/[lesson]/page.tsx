@@ -72,7 +72,7 @@ export default async function LessonPage({ params }: Props) {
                         <span>
                           <span className="head link-of-group text-lg">{c.title}</span>
                           <span className="mt-0.5 block text-fg-subtle">
-                            {c.book}, {c.minutes} min
+                            {c.book}
                           </span>
                         </span>
                       </Link>

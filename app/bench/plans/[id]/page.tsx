@@ -2,8 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { DetailBody, DetailHead } from "@/components/workshop/DetailHead";
 import { PathView } from "@/components/workshop/PathView";
-import { getPlan, minutesOf, plans } from "@/lib/bench/plans";
-import { hours } from "@/lib/format";
+import { getPlan, plans } from "@/lib/bench/plans";
 import { stepCount } from "@/lib/workshop/paths";
 
 type Props = { params: Promise<{ id: string }> };
@@ -24,7 +23,7 @@ export default async function PlanPage({ params }: Props) {
   if (!p) notFound();
   return (
     <>
-      <DetailHead title={p.title} facts={`${stepCount(p)} steps, about ${hours(minutesOf(p))} hours`}>
+      <DetailHead title={p.title} facts={`${stepCount(p)} steps`}>
         {p.about}
       </DetailHead>
       <DetailBody>

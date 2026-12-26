@@ -51,6 +51,10 @@
   --header-h: 4rem;
   --gutter: clamp(1.25rem, 2.5vw, 2rem);
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  /* Springs, sampled from a damped spring: a lively one for things that are thrown or
+     dropped, a soft one for icons and presses. Fallback curves come first. */
+  --spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --spring-soft: cubic-bezier(0.34, 1.3, 0.64, 1);
   --ease-turn: cubic-bezier(0.65, 0, 0.35, 1);
 
   --t-mega: clamp(3.25rem, 1rem + 9vw, 10.5rem);
@@ -119,6 +123,13 @@
   --radius-lg: 3px;
   --radius-xl: 4px;
   --radius-2xl: 5px;
+}
+
+@supports (transition-timing-function: linear(0, 1)) {
+  :root {
+    --spring: linear(0, 0.051, 0.182, 0.361, 0.558, 0.749, 0.918, 1.054, 1.15, 1.209, 1.232, 1.228, 1.202, 1.163, 1.117, 1.072, 1.03, 0.996, 0.971, 0.954, 0.947, 0.946, 0.951, 0.959, 0.969, 0.98, 0.99, 0.999, 1.005, 1.01, 1.012, 1.013, 1.012, 1.01, 1);
+    --spring-soft: linear(0, 0.024, 0.085, 0.173, 0.276, 0.387, 0.497, 0.604, 0.702, 0.789, 0.864, 0.927, 0.978, 1.017, 1.046, 1.065, 1.077, 1.083, 1.083, 1.08, 1.074, 1.066, 1.057, 1.047, 1.038, 1.03, 1.022, 1.015, 1.009, 1.004, 1, 0.997, 0.995, 0.994, 1);
+  }
 }
 
 @property --fade-l { syntax: "<length>"; inherits: false; initial-value: 0px; }
@@ -282,7 +293,10 @@
   }
   .btn-ink { background: var(--ink); color: var(--on-ink); }
   .btn { box-shadow: inset 0 0 0 1px var(--line-strong); color: var(--fg); --flood: var(--ink); --on-flood: var(--on-ink); }
-  .btn-ink:active, .btn:active { scale: 0.97; }
+  .btn-ink:not(:disabled):active, .btn:not(:disabled):active { scale: 0.97; }
+  :is(.btn, .btn-ink, .icon-btn, .mark, .row-link, .bk) { -webkit-tap-highlight-color: transparent; }
+  .icon-btn:not(:disabled):active svg { scale: 0.9; }
+  .mark-word { font-synthesis: none; }
   @media (hover: hover) {
     :is(.btn, .btn-ink):hover { color: var(--on-flood); }
     :is(.btn, .btn-ink):hover::before { translate: 0 0; }
@@ -309,6 +323,56 @@
     .icon-btn:hover { background: var(--sunken); color: var(--fg); }
     .icon-btn:hover svg { scale: 1.12; }
   }
+
+  /* The mark: two books stand on a shelf and a third leans on them. Under the pointer the
+     leaning book is set upright beside the others (a thrown spring); let go and it falls
+     back. The wordmark widens a little, as spine lettering does on a cover. */
+  .mark-glyph .mark-book { fill: var(--fg); }
+  .mark-glyph .mark-band { fill: var(--bg); }
+  .mark-glyph .mark-lean { fill: var(--book); }
+  [data-theme="dark"] .mark-glyph .mark-lean { fill: var(--book-ink-dark); }
+  .mark-glyph .mark-lean {
+    transform-box: fill-box;
+    transform-origin: 0% 100%;
+    rotate: -20deg;
+    transition: rotate 380ms var(--ease-turn), translate 380ms var(--ease-turn), fill 400ms ease;
+  }
+  .mark-glyph .mark-book-2 { transition: translate 300ms var(--ease); }
+  .mark-word { transition: font-stretch 520ms var(--ease), letter-spacing 520ms var(--ease); }
+  @media (hover: hover) {
+    .mark:hover .mark-lean { rotate: 0deg; translate: -4.69px -0.6px; transition-timing-function: var(--spring); transition-duration: 640ms; }
+    .mark:hover .mark-book-2 { translate: 0 -0.6px; }
+    .mark:hover .mark-word { font-stretch: 112%; letter-spacing: -0.05em; }
+  }
+  .mark:focus-visible .mark-lean { rotate: 0deg; translate: -4.69px -0.6px; }
+  .mark:active .mark-glyph { scale: 0.94; }
+  .mark-glyph { transition: scale 300ms var(--spring-soft); }
+
+  /* The speaker: its waves draw out when sound is on and a cross takes their place when off. */
+  .sound-toggle svg path { transition: opacity 220ms ease, scale 320ms var(--spring-soft), translate 320ms var(--ease); transform-box: fill-box; transform-origin: 0% 50%; }
+  .sound-wave-2 { transition-delay: 40ms; }
+  :root[data-audio="off"] .sound-wave { opacity: 0; scale: 0.4 1; }
+  :root:not([data-audio="off"]) .sound-off { opacity: 0; scale: 0.4; translate: -2px 0; }
+  :root[data-audio="off"] .sound-toggle { color: var(--fg-subtle); }
+
+  /* The lamp switch: the moon sets as the sun rises, turning on its centre. */
+  .theme-glyph { position: relative; display: grid; width: 20px; height: 20px; }
+  .theme-glyph > svg { grid-area: 1 / 1; transition: rotate 520ms var(--spring-soft), scale 420ms var(--spring-soft), opacity 200ms ease; }
+  .theme-sun { opacity: 0; rotate: -90deg; scale: 0.4; }
+  [data-theme="dark"] .theme-sun { opacity: 1; rotate: 0deg; scale: 1; }
+  [data-theme="dark"] .theme-moon { opacity: 0; rotate: 90deg; scale: 0.4; }
+  @media (hover: hover) { .theme-toggle:hover .theme-glyph > svg { rotate: -12deg; } [data-theme="dark"] .theme-toggle:hover .theme-sun { rotate: 45deg; } }
+
+  [data-theme-swap] *:not(.theme-glyph > svg),
+  [data-theme-swap] *::before,
+  [data-theme-swap] *::after { transition: none !important; }
+
+  /* The menu: three lines fold into a cross. */
+  .menu-line { transform-box: view-box; transform-origin: 12px 12px; transition: transform 380ms var(--spring-soft), opacity 160ms ease; }
+  [aria-expanded="true"] .menu-line-1 { transform: rotate(45deg) translateY(5px); }
+  [aria-expanded="true"] .menu-line-2 { opacity: 0; transform: scaleX(0.2); }
+  [aria-expanded="true"] .menu-line-3 { transform: rotate(-45deg) translateY(-5px); }
+  @media (hover: hover) { [aria-expanded="false"]:hover .menu-line-2 { transform: translateX(2.4px) scaleX(0.7); } }
 
   /* The search button: the lens leans in to look. */
   .search-trigger svg { transition: rotate 420ms var(--ease), scale 420ms var(--ease); }
@@ -400,6 +464,17 @@
     .row-link:hover::before { scale: 1 1; }
   }
   .row-link:focus-visible::before { scale: 1 1; }
+  /* A chapter number gives way to an arrow when its row is pulled out. */
+  .num-flip { display: inline-grid; overflow: clip; height: 1lh; align-self: baseline; }
+  .num-flip > span { grid-area: 1 / 1; transition: translate 280ms var(--ease), opacity 180ms ease; }
+  .num-flip > span:last-child { translate: 0 100%; opacity: 0; color: var(--book-ink, var(--fg)); }
+  @media (hover: hover) {
+    .row-link:hover .num-flip > span:first-child { translate: 0 -100%; opacity: 0; }
+    .row-link:hover .num-flip > span:last-child { translate: 0 0; opacity: 1; }
+  }
+  .row-link:focus-visible .num-flip > span:first-child { translate: 0 -100%; opacity: 0; }
+  .row-link:focus-visible .num-flip > span:last-child { translate: 0 0; opacity: 1; }
+
   /* A row with no inner padding hangs its tab in the gutter, clear of the first letter. */
   .row-flush::before { left: -0.75rem; }
 
@@ -680,6 +755,14 @@
 /* The small spine is gone before it is blown up; the large cover, crisp when shrunk, carries the move. */
 ::view-transition-old(.cloth) { animation: 110ms linear both vt-fade-out; }
 ::view-transition-new(.cloth) { animation: 160ms ease-out both vt-fade-in; }
+/* Back to the shelf the cover shrinks into its spine: the cover stays on while it shrinks
+   (scaled down, so it stays sharp) and the spine only fades in at the end, when it is
+   nearly its own size, so its lettering is never blown up. */
+::view-transition-group(.cloth-back) { animation-duration: 620ms; animation-timing-function: var(--ease-turn); z-index: 50; }
+::view-transition-image-pair(.cloth-back) { overflow: clip; }
+::view-transition-old(.cloth-back), ::view-transition-new(.cloth-back) { height: 100%; object-fit: cover; object-position: left top; }
+::view-transition-old(.cloth-back) { animation: 140ms linear 440ms both vt-fade-out; }
+::view-transition-new(.cloth-back) { animation: 160ms ease-out 420ms both vt-fade-in; }
 
 @keyframes vt-fade-out { to { opacity: 0; } }
 @keyframes vt-fade-in { from { opacity: 0; } }
@@ -690,8 +773,17 @@
 @keyframes vt-leave-right { to { opacity: 0; translate: 64px 0; } }
 @keyframes vt-arrive-left { from { opacity: 0; translate: -64px 0; } }
 
+/* Reduced motion means fewer animations, not none: nothing travels, turns or grows, but
+   colour and opacity still answer briefly, so every change of state is still seen. */
 @media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after { animation-duration: 0.01ms !important; animation-delay: 0ms !important; transition: none !important; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-delay: 0ms !important;
+    transition-property: color, background-color, border-color, opacity, fill, box-shadow !important;
+    transition-duration: 150ms !important;
+    transition-delay: 0ms !important;
+    transition-timing-function: ease !important;
+  }
   ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; }
 }
 
