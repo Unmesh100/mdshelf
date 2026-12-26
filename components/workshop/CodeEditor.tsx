@@ -5,7 +5,7 @@ import { javascript } from "@codemirror/lang-javascript";
 import { python } from "@codemirror/lang-python";
 import { sql, SQLite } from "@codemirror/lang-sql";
 import { HighlightStyle, indentUnit, syntaxHighlighting } from "@codemirror/language";
-import { Compartment, EditorState, type Extension, StateEffect, StateField } from "@codemirror/state";
+import { Annotation, Compartment, EditorState, type Extension, StateEffect, StateField } from "@codemirror/state";
 import { Decoration, type DecorationSet, EditorView, keymap } from "@codemirror/view";
 import { tags as t } from "@lezer/highlight";
 import { basicSetup } from "codemirror";
@@ -44,6 +44,26 @@ const theme = EditorView.theme({
   ".cm-line.cm-step-line": { backgroundColor: tint(22), boxShadow: "inset 3px 0 0 var(--accent)" },
   ".cm-line.cm-error-line": { backgroundColor: "color-mix(in oklab, var(--bad) 14%, transparent)", boxShadow: "inset 3px 0 0 var(--bad)" },
 });
+
+/** Marks a change that came from outside (a new `value`), so it is not reported as typing. */
+const outside = Annotation.define<boolean>();
+
+/**
+ * Enter after a line that opens a block (it ends with a colon, `then`, `do` or `{`) indents the next line one
+ * step further. Python does this already; pseudocode the Python grammar cannot read
+ * (`for each x in prices:`) needs it said.
+ */
+function enterAfterColon(view: EditorView) {
+  const { state } = view;
+  const sel = state.selection.main;
+  if (!sel.empty) return false;
+  const line = state.doc.lineAt(sel.head);
+  const before = line.text.slice(0, sel.head - line.from).replace(/#.*$/, "").trimEnd();
+  if (!/(?::|\bthen|\bdo|\{)$/.test(before)) return false;
+  const indent = /^\s*/.exec(line.text)![0];
+  view.dispatch(state.update(state.replaceSelection("\n" + indent + state.facet(indentUnit)), { scrollIntoView: true, userEvent: "input" }));
+  return true;
+}
 
 /** The line a dry run is on, and a line that failed: drawn as bands across the editor. */
 const setMarks = StateEffect.define<{ step: number; error: number }>();
@@ -98,13 +118,14 @@ export function CodeEditor({ value, onChange, lang, readOnly = false, onRun, onS
   const view = useRef<EditorView | null>(null);
   const langSlot = useRef(new Compartment());
   const readSlot = useRef(new Compartment());
-  const handlers = useRef({ onChange, onRun, onSubmit });
-  handlers.current = { onChange, onRun, onSubmit };
+  const handlers = useRef({ onChange, onRun, onSubmit, lang });
+  handlers.current = { onChange, onRun, onSubmit, lang };
 
   useEffect(() => {
     const keys = keymap.of([
       { key: "Mod-Enter", run: () => (handlers.current.onRun?.(), true) },
       { key: "Mod-Shift-Enter", run: () => (handlers.current.onSubmit?.(), true) },
+      { key: "Enter", run: (v) => handlers.current.lang === "python" && enterAfterColon(v) },
       indentWithTab,
     ]);
     const v = new EditorView({
@@ -121,7 +142,7 @@ export function CodeEditor({ value, onChange, lang, readOnly = false, onRun, onS
           readSlot.current.of([EditorState.readOnly.of(readOnly), EditorView.editable.of(!readOnly)]),
           EditorView.contentAttributes.of({ "aria-label": label, tabindex: "0" }),
           EditorView.updateListener.of((u) => {
-            if (u.docChanged) handlers.current.onChange?.(u.state.doc.toString());
+            if (u.docChanged && !u.transactions.some((tr) => tr.annotation(outside))) handlers.current.onChange?.(u.state.doc.toString());
           }),
         ],
       }),
@@ -137,7 +158,7 @@ export function CodeEditor({ value, onChange, lang, readOnly = false, onRun, onS
 
   useEffect(() => {
     const v = view.current;
-    if (v && v.state.doc.toString() !== value) v.dispatch({ changes: { from: 0, to: v.state.doc.length, insert: value } });
+    if (v && v.state.doc.toString() !== value) v.dispatch({ changes: { from: 0, to: v.state.doc.length, insert: value }, annotations: outside.of(true) });
   }, [value]);
 
   useEffect(() => {

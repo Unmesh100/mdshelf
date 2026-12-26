@@ -1,4 +1,5 @@
 import type { ReactNode, Ref } from "react";
+import { Gutter } from "@/components/Gutter";
 import { bookStyle } from "@/lib/format";
 import { cn } from "@/lib/utils";
 
@@ -31,13 +32,14 @@ export function PlayerFrame({
     <div
       ref={ref}
       style={bookStyle(accent)}
-      className={cn("flex flex-col bg-bg lg:flex-row", full ? "lab-full overflow-y-auto lg:overflow-hidden" : "lg:h-[calc(100dvh-var(--header-h)-3rem-1px)] lg:min-h-[35rem]")}
+      className={cn("relative flex flex-col bg-bg lg:flex-row", full ? "lab-full overflow-y-auto lg:overflow-hidden" : "lg:h-[calc(100dvh-var(--header-h)-3rem-1px)] lg:min-h-[35rem]")}
     >
       {!full && aside}
       <section className="flex min-w-0 flex-col border-line max-lg:h-[clamp(21rem,51svh,32rem)] max-lg:shrink-0 max-lg:border-b lg:flex-1 lg:border-r" aria-label="Diagram">
         {stage}
       </section>
-      <section className="flex min-h-0 flex-col lg:w-[25rem] lg:shrink-0 xl:w-[27rem]" aria-label={label}>
+      <Gutter axis="x" resizes="next" name="--guide" unit="px" initial={416} min={300} max={(total) => total - 420} id="lab-guide" label="Resize the diagram and the guide" />
+      <section className="flex min-h-0 flex-col lg:w-[var(--guide,26rem)] lg:shrink-0" aria-label={label}>
         <div ref={guideRef} className={cn("scroll-thin min-h-0 flex-1 px-5 pt-4 sm:px-8 lg:pt-6 lg:overflow-y-auto lg:overscroll-contain", footer ? "pb-[calc(7rem+var(--badge))] lg:pb-8" : "pb-[calc(2.5rem+var(--badge))]")}>
           {children}
         </div>

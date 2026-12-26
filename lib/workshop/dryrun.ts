@@ -131,8 +131,25 @@ export function lineToPython(line: string) {
   return indent + out + (comment ? (out ? "  " : "") + comment : "");
 }
 
+/** Lines that only close a block in some pseudocode (`end if`, `endwhile`, `done`, `}`). */
+const CLOSER = /^\s*(?:end(?:\s*(?:if|for|while|loop|function|procedure|def|repeat))?|endif|endfor|endwhile|done|fi|})\s*;?\s*$/i;
+/** Lines that open a block, whatever their syntax. */
+const OPENER = /^\s*(?:for|while|if|elif|else if|elsif|elseif|else|otherwise|repeat|def|function|procedure|try|except|with)\b/;
+
 export function toPython(text: string) {
-  return text.split("\n").map(lineToPython).join("\n");
+  const lines = text.split("\n");
+  const indentOf = (l: string) => /^\s*/.exec(l)![0].length;
+  return lines
+    .map((line, k) => {
+      if (CLOSER.test(line)) return "";
+      // A block opener with no colon, followed by an indented line, wants one.
+      const next = lines.slice(k + 1).find((l) => l.trim() && !CLOSER.test(l));
+      const bare = line.replace(/\s*#.*$/, "").trimEnd();
+      const opens = OPENER.test(line) && !bare.endsWith(":") && next !== undefined && indentOf(next) > indentOf(line);
+      const fixed = opens ? bare.replace(/\s*(?:then|do|\{)$/i, "") + ":" + line.slice(bare.length) : line;
+      return lineToPython(fixed);
+    })
+    .join("\n");
 }
 
 /* ------------------------------------------------------------------ running */

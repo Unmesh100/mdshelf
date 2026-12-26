@@ -69,18 +69,32 @@ export function AnimationPlayer({ id }: { id: string }) {
 
   const named = useMemo(() => namedInput(input, anim.dry as never, mine), [input, anim, mine]);
   const changed = !!dry && dry.code !== mine;
-  const runMine = useCallback(async () => {
-    setRunning(true);
-    setPlaying(false);
-    const code = mine;
-    const result = await dryRun(code, named);
-    // A run that went well plays from its first step.
-    setDry({ ...result, code, input, id: Date.now(), autoplay: result.frames.length > 2 && !result.error });
-    setRunning(false);
-  }, [mine, named, input]);
-  // A new input runs your code again, if it has run before.
+  const keep = useCallback(
+    (code: string) => {
+      setMine(code);
+      localStorage.setItem(`dry:${anim.id}`, code);
+    },
+    [anim.id],
+  );
+  /** Run code (yours, or an approach's as it stands) line by line on the current input. */
+  const runMine = useCallback(
+    async (code: string = mine) => {
+      if (code !== mine) keep(code);
+      setApproach(OWN);
+      setRunning(true);
+      setPlaying(false);
+      const result = await dryRun(code, namedInput(input, anim.dry as never, code));
+      // A run that went well plays from its first step.
+      setDry({ ...result, code, input, id: Date.now(), autoplay: result.frames.length > 2 && !result.error });
+      setRunning(false);
+    },
+    [mine, input, anim, keep],
+  );
+  // A new input runs your code again, if it has run before; typing waits for a pause.
   useEffect(() => {
-    if (own && dry && dry.input !== input && !running) void runMine();
+    if (!own || !dry || dry.input === input || running) return;
+    const t = setTimeout(() => void runMine(dry.code), 350);
+    return () => clearTimeout(t);
   }, [own, dry, input, running, runMine]);
 
   const current = own ? null : anim.approaches[Number(approach)];
@@ -91,7 +105,7 @@ export function AnimationPlayer({ id }: { id: string }) {
 
   // A new input or approach starts from the first frame. Resetting during render avoids a stale frame flash.
   const [key, setKey] = useState("");
-  const nextKey = `${approach}|${useCustom ? custom.text : preset}|${fresh?.id ?? ""}`;
+  const nextKey = `${approach}|${JSON.stringify(input)}|${fresh?.id ?? ""}`;
   if (key !== nextKey) {
     setKey(nextKey);
     setI(0);
@@ -148,7 +162,7 @@ export function AnimationPlayer({ id }: { id: string }) {
   return (
     <div className="relative grid gap-px border-y border-line bg-line lg:grid-cols-[minmax(0,1fr)_minmax(0,var(--aside,24rem))]">
       {/* Stage */}
-      <div className="flex min-w-0 flex-col bg-bg">
+      <div className="player-stage-col flex min-w-0 flex-col bg-bg">
         <div className="flex flex-wrap items-center gap-x-6 gap-y-3 border-b border-line px-5 py-3 sm:px-8">
           <Tabs
             label="Approach"
@@ -194,7 +208,17 @@ export function AnimationPlayer({ id }: { id: string }) {
         >
           <input
             value={custom.text}
-            onChange={(e) => setCustom({ text: e.target.value })}
+            onChange={(e) => {
+              // A valid input is drawn as you type; a half-typed one keeps the last good one.
+              const typed = e.target.value;
+              try {
+                const value = anim.parse(typed);
+                setCustom({ text: typed, input: value });
+                setUseCustom(true);
+              } catch {
+                setCustom((c) => ({ text: typed, input: c.input }));
+              }
+            }}
             aria-label={`Your own input: ${anim.inputHint}`}
             placeholder={anim.inputHint}
             spellCheck={false}
@@ -216,7 +240,7 @@ export function AnimationPlayer({ id }: { id: string }) {
           </Btn>
           {custom.error && <p className="w-full text-[0.875rem] text-bad">{custom.error}</p>}
         </form>
-        <div className="flex min-h-[20rem] flex-1 flex-col justify-center gap-8 overflow-x-auto px-5 py-10 sm:px-8" tabIndex={0} role="group" aria-label="This step, drawn" aria-live="polite">
+        <div className="player-stage flex flex-col justify-center gap-8 overflow-auto px-5 py-10 sm:px-8" tabIndex={0} role="group" aria-label="This step, drawn" aria-live="polite">
           {frame.arrays?.map((a) => <ArrayRow key={a.name} view={a} />)}
           {frame.grid && <GridTable view={frame.grid} />}
           {frame.graph && <GraphPicture view={frame.graph} />}
@@ -228,7 +252,8 @@ export function AnimationPlayer({ id }: { id: string }) {
             </div>
           )}
         </div>
-        <div className="border-t border-line px-5 py-4 sm:px-8">
+        <Gutter axis="y" resizes="prev" name="--stage" unit="px" initial={320} min={200} max={1100} id="pattern-stage" label="Resize the drawing and its caption" />
+        <div className="player-note border-t border-line px-5 py-4 sm:px-8">
           <p className="min-h-[3.5rem] max-w-[60rem] text-lg leading-snug">
             {own && !fresh ? (running ? "Running your code…" : "Write your idea in the editor, in pseudocode or Python, then press Dry run. Every line it runs is drawn here.") : frame.note}
           </p>
@@ -276,51 +301,40 @@ export function AnimationPlayer({ id }: { id: string }) {
 
       {/* Code and variables */}
       <aside className="flex min-w-0 flex-col bg-bg">
-        {current ? (
-          <>
-            <div className="border-b border-line px-5 py-3">
-              <h2 className="head text-lg">{current.label}</h2>
-              <p className="mt-0.5 text-fg-muted">{current.cost}</p>
-            </div>
-            <ol className="m-0 h-[var(--code,auto)] list-none overflow-auto bg-[var(--code-bg)] py-3 font-mono text-[0.8125rem] leading-[1.7]" aria-label="Pseudocode">
-              {current.code.map((line, k) => (
-                <li
-                  key={k}
-                  aria-current={frame.line === k + 1 ? "step" : undefined}
-                  className={cn("flex w-max min-w-full gap-3 px-4", frame.line === k + 1 && "bg-accent text-bg")}
-                >
-                  <span className={cn("w-4 shrink-0 select-none text-right", frame.line !== k + 1 && "text-fg-subtle")}>{k + 1}</span>
-                  <span className="whitespace-pre">{line}</span>
-                </li>
-              ))}
-            </ol>
-          </>
-        ) : (
-          <>
-            <div className="flex flex-wrap items-center gap-x-3 gap-y-2 border-b border-line px-5 py-3">
-              <div className="mr-auto">
-                <h2 className="head text-lg">Your own</h2>
-                <p className="mt-0.5 text-fg-muted">Pseudocode or Python, on the input on the left</p>
-              </div>
-              <Btn size="sm" tone="ink" data-sound="run" onClick={() => void runMine()} disabled={running} title="Dry run (Ctrl+Enter)" className="min-w-[6.5rem]">
-                {running ? "Running…" : "Dry run"}
-              </Btn>
-            </div>
-            <CodeEditor
-              className="h-[var(--code,20rem)] min-h-[7rem] overflow-hidden"
-              value={mine}
-              onChange={(code) => {
-                setMine(code);
-                localStorage.setItem(`dry:${anim.id}`, code);
-              }}
-              lang="python"
-              onRun={() => void runMine()}
-              label="Your own pseudocode or Python"
-              activeLine={fresh && !changed ? frame.line : 0}
-              errorLine={fresh && !changed ? (fresh.error?.line ?? 0) : 0}
-            />
-          </>
-        )}
+        <div className="flex flex-wrap items-center gap-x-3 gap-y-2 border-b border-line px-5 py-3">
+          <div className="mr-auto min-w-0">
+            <h2 className="head text-lg">{current ? current.label : "Your own"}</h2>
+            <p className="mt-0.5 text-fg-muted">{current ? current.cost : "Pseudocode or Python, on the input on the left"}</p>
+          </div>
+          <Btn
+            size="sm"
+            tone="ink"
+            data-sound="run"
+            onClick={() => void runMine(current ? current.code.join("\n") : mine)}
+            disabled={running}
+            title="Dry run this code on the input (Ctrl or ⌘ with Enter)"
+            className="min-w-[6.5rem]"
+          >
+            {running ? "Running…" : "Dry run"}
+          </Btn>
+        </div>
+        <p className="flex items-center gap-2 border-b border-line bg-[var(--code-bg)] px-5 py-2 text-[0.875rem] text-fg-muted">
+          <span className="size-1.5 shrink-0 rounded-full bg-good" aria-hidden />
+          {current ? "Live editor: change any line, and it becomes your own version to dry-run." : changed && !running ? "Changed since it last ran: dry-run it again." : "Live editor: type, then dry-run line by line."}
+        </p>
+        <CodeEditor
+          className="h-[var(--code,20rem)] min-h-[7rem] overflow-hidden"
+          value={current ? current.code.join("\n") : mine}
+          onChange={(code) => {
+            if (current) setApproach(OWN);
+            keep(code);
+          }}
+          lang="python"
+          onRun={() => void runMine(current ? current.code.join("\n") : mine)}
+          label={current ? `${current.label}, as pseudocode you can edit` : "Your own pseudocode or Python"}
+          activeLine={current ? frame.line : fresh && !changed ? frame.line : 0}
+          errorLine={fresh && !changed ? (fresh.error?.line ?? 0) : 0}
+        />
         <Gutter axis="y" resizes="prev" name="--code" unit="px" initial={320} min={112} max={720} id="pattern-code" label="Resize the code and the variables" />
         <div className="flex-1 border-t border-line px-5 py-4">
           {own && (
@@ -353,11 +367,7 @@ export function AnimationPlayer({ id }: { id: string }) {
                     key={a.label}
                     size="sm"
                     tone="quiet"
-                    onClick={() => {
-                      const code = a.code.join("\n");
-                      setMine(code);
-                      localStorage.setItem(`dry:${anim.id}`, code);
-                    }}
+                    onClick={() => keep(a.code.join("\n"))}
                   >
                     {a.label}
                   </Btn>
