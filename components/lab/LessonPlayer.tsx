@@ -142,7 +142,7 @@ export function LessonPlayer({
         <div className="min-w-0">
           <h1 className="head text-lg max-lg:truncate">{lesson.title}</h1>
           <p className="text-[0.9375rem] text-fg-subtle max-lg:hidden">
-            Lesson {position[0]} of {position[1]} in {module.title}, {lesson.minutes} min
+            Lesson {position[0]} of {position[1]} in {module.title}
           </p>
         </div>
         <CourseDrawer outline={outline} current={lesson.id} className="btn -mt-1 min-h-10 shrink-0 px-3 2xl:hidden" />

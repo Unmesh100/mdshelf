@@ -57,13 +57,14 @@ export function MenuOverlay({
       aria-modal="true"
       aria-label="Menu"
     >
-      <div className="grid min-h-full content-start gap-x-14 gap-y-10 px-5 pb-10 pt-[calc(var(--header-h)+1.5rem)] sm:px-8 sm:pt-[calc(var(--header-h)+2.5rem)] lg:grid-cols-[minmax(0,1fr)_22rem]">
+      <div className="grid min-h-full content-start gap-x-14 gap-y-10 px-[var(--gutter)] pb-10 pt-[calc(var(--header-h)+1.5rem)] sm:pt-[calc(var(--header-h)+2.5rem)] lg:grid-cols-[minmax(0,1fr)_24rem]">
         <nav aria-label="Books">
           <ul className="shelf">
             {nav.map((b, i) => (
               <li key={b.slug} className="bk-in" style={{ ["--i" as string]: i }}>
                 <Link
                   href={`/${b.slug}/`}
+                  transitionTypes={["open-book"]}
                   onClick={onClose}
                   aria-current={b.slug === place ? "true" : undefined}
                   className="bk"
@@ -79,7 +80,7 @@ export function MenuOverlay({
               </li>
             ))}
           </ul>
-          <div className="mt-0.5 h-2 bg-[var(--board)]" aria-hidden />
+          <div className="board mt-0.5" aria-hidden />
         </nav>
         <div>
           <nav aria-label="Practice">
@@ -87,8 +88,8 @@ export function MenuOverlay({
               {ROOMS.map((room) => (
                 <li key={room.slug}>
                   <Link href={`/${room.slug}/`} onClick={onClose} aria-current={room.slug === place ? "true" : undefined} className="row-link block px-3 py-4">
-                    <span className="head block text-xl">{room.name}</span>
-                    <span className="text-fg-muted">{room.note}</span>
+                    <span className="display block text-[2.25rem] leading-none">{room.name}</span>
+                    <span className="mt-2 block text-fg-muted">{room.note}</span>
                   </Link>
                 </li>
               ))}

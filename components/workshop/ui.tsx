@@ -43,11 +43,12 @@ export function Btn({ tone = "line", size = "md", className, ...rest }: BtnProps
       type="button"
       {...rest}
       className={cn(
-        "inline-flex shrink-0 items-center justify-center gap-2 rounded-[7px] font-semibold transition-[background-color,color,transform] duration-150 active:scale-[0.97] disabled:pointer-events-none disabled:opacity-45",
+        "shrink-0 disabled:pointer-events-none disabled:opacity-45",
+        // Ink and line buttons share the site's flood; quiet ones stay a utility.
+        tone === "ink" && "btn-ink",
+        tone === "line" && "btn",
+        tone === "quiet" && "inline-flex items-center justify-center gap-2 rounded-[2px] font-semibold text-fg-muted transition-[background-color,color,scale] duration-150 hover:bg-sunken hover:text-fg active:scale-[0.97]",
         size === "sm" ? "min-h-9 px-3 text-[0.9375rem]" : "min-h-11 px-4 text-base",
-        tone === "ink" && "bg-ink text-on-ink hover:bg-ink/85",
-        tone === "line" && "text-fg shadow-[inset_0_0_0_1px_var(--line-strong)] hover:bg-sunken",
-        tone === "quiet" && "text-fg-muted hover:bg-sunken hover:text-fg",
         className,
       )}
     />

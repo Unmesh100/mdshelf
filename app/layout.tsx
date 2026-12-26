@@ -4,12 +4,15 @@ import { Header } from "@/components/Header";
 import { SmoothScroll } from "@/components/SmoothScroll";
 import { getNavigation } from "@/lib/content";
 import { SITE } from "@/lib/site";
+import { SoundBoard } from "@/components/SoundBoard";
 import "./globals.css";
 
 // Archivo letters the spines, headings and controls; Literata is the reading face; Geist Mono is for code.
 const archivo = Archivo({ subsets: ["latin"], axes: ["wdth"], variable: "--font-archivo", display: "swap" });
-const literata = Literata({ subsets: ["latin"], style: ["normal", "italic"], axes: ["opsz"], variable: "--font-literata", display: "swap" });
-const mono = Geist_Mono({ subsets: ["latin"], variable: "--font-geist-mono", display: "swap" });
+const literata = Literata({ subsets: ["latin"], style: ["normal"], axes: ["opsz"], variable: "--font-literata", display: "swap" });
+// The italic and the code face are not needed for the first screen, so they are not preloaded.
+const literataItalic = Literata({ subsets: ["latin"], style: ["italic"], axes: ["opsz"], variable: "--font-literata-italic", display: "swap", preload: false });
+const mono = Geist_Mono({ subsets: ["latin"], variable: "--font-geist-mono", display: "swap", preload: false });
 
 export const metadata: Metadata = {
   title: {
@@ -17,26 +20,38 @@ export const metadata: Metadata = {
     template: `%s | ${SITE.name}`,
   },
   description: SITE.description,
+  metadataBase: new URL(SITE.url),
+  alternates: { canonical: "./" },
+  openGraph: { type: "website", siteName: SITE.name, images: [{ url: "/og.jpg", width: 1200, height: 630, alt: "Six clothbound books on a shelf" }] },
+  twitter: { card: "summary_large_image" },
 };
+
+const jsonLd = JSON.stringify({
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  name: SITE.name,
+  url: SITE.url,
+  description: SITE.description,
+}).replace(/</g, "\\u003c");
 
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
   themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#ffffff" },
-    { media: "(prefers-color-scheme: dark)", color: "#15181a" },
+    { media: "(prefers-color-scheme: light)", color: "#f7f7f4" },
+    { media: "(prefers-color-scheme: dark)", color: "#0f1011" },
   ],
 };
 
 // Runs before paint so the saved / system theme is applied without a flash.
-const themeScript = `(function(){try{var t=localStorage.getItem('theme');if(t!=='light'&&t!=='dark'){t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}document.documentElement.dataset.theme=t}catch(e){}})()`;
+const themeScript = `(function(){try{var t=localStorage.getItem('theme');if(t!=='light'&&t!=='dark'){t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}document.documentElement.dataset.theme=t;document.documentElement.dataset.audio=localStorage.getItem('sound')==='off'?'off':'on'}catch(e){}})()`;
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   const nav = getNavigation();
   return (
     <html
       lang="en"
-      className={`${archivo.variable} ${literata.variable} ${mono.variable}`}
+      className={`${archivo.variable} ${literata.variable} ${literataItalic.variable} ${mono.variable}`}
       suppressHydrationWarning
     >
       {/* Browser extensions (e.g. ColorZilla's cz-shortcut-listen) add attributes to <body>
@@ -45,10 +60,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         {/* First in <body>, not in <head>: Netlify adds a comment to the head of every page, and React
             would then fail to match a script of ours there and draw the whole page again. */}
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd }} />
         <SmoothScroll />
+        <SoundBoard />
         <a
           href="#main"
-          className="btn-ink sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-3 focus:z-[200]"
+          className="btn-ink skip-link"
         >
           Skip to content
         </a>

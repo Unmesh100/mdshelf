@@ -291,7 +291,7 @@ const LANG_NAMES: Record<string, string> = {
 };
 
 const copyButton = () =>
-  el("button", { type: "button", className: ["copy-btn"], ariaLabel: "Copy code" }, [txt("Copy")]);
+  el("button", { type: "button", className: ["copy-btn"], ariaLabel: "Copy code", dataSound: "copy" }, [txt("Copy")]);
 
 /** Elements whose text is code or maths, and those that begin a new line of text. */
 const VERBATIM = new Set(["code", "pre", "kbd", "samp", "script", "style", "svg", "math"]);

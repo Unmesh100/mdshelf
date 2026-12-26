@@ -38,7 +38,7 @@ const WIDE = "(min-width: 1024px)";
 
 function Tool({ label, onClick, children, className }: { label: string; onClick: () => void; children: ReactNode; className?: string }) {
   return (
-    <button type="button" onClick={onClick} aria-label={label} title={label} className={cn("grid size-10 place-items-center rounded-[7px] text-fg-muted transition-colors hover:bg-sunken hover:text-fg", className)}>
+    <button type="button" onClick={onClick} aria-label={label} title={label} className={cn("grid size-10 place-items-center rounded-[2px] text-fg-muted transition-colors hover:bg-sunken hover:text-fg", className)}>
       {children}
     </button>
   );

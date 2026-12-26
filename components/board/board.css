@@ -20,9 +20,9 @@
 /* On phones the canvas reaches the corner of the window, where the host may pin its badge. */
 @media (max-width: 1023.98px) { .board .react-flow__attribution { margin-bottom: var(--badge); } }
 .board .react-flow__attribution, .board .react-flow__attribution a { color: var(--fg-subtle); }
-.board .react-flow__minimap { border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
+.board .react-flow__minimap { border: 1px solid var(--line); border-radius: 2px; overflow: hidden; }
 
-.board .react-flow__controls { border: 1px solid var(--line-strong); border-radius: 7px; overflow: hidden; background: var(--bg); }
+.board .react-flow__controls { border: 1px solid var(--line-strong); border-radius: 2px; overflow: hidden; background: var(--bg); }
 .board .react-flow__controls-button {
   display: grid;
   place-items: center;
@@ -34,7 +34,7 @@
 .board .react-flow__controls-button:hover { background: var(--sunken); color: var(--fg); }
 .board .react-flow__controls-button svg { width: 12px; max-height: 12px; fill: currentColor; }
 
-.board .react-flow__node { border-radius: 8px; }
+.board .react-flow__node { border-radius: 3px; }
 .board-node {
   position: relative;
   display: flex;
@@ -44,7 +44,7 @@
   min-height: 52px;
   padding: 0.6rem 0.8rem;
   border: 1px solid var(--line-strong);
-  border-radius: 8px;
+  border-radius: 3px;
   background: var(--bg);
   color: var(--fg);
   font-size: 0.9375rem;
@@ -58,7 +58,7 @@
   place-items: center;
   width: 30px;
   height: 30px;
-  border-radius: 7px;
+  border-radius: 2px;
   background: var(--ink);
   color: var(--on-ink);
 }
@@ -98,7 +98,7 @@
   align-items: center;
   gap: 1px;
   padding: 1px 7px;
-  border-radius: 5px;
+  border-radius: 2px;
   background: var(--bg);
   color: var(--fg-muted);
   font-size: 0.8125rem;
@@ -120,7 +120,7 @@
     max-height: min(78dvh, 40rem);
     height: 78dvh;
     border-top: 1px solid var(--line-strong);
-    border-radius: 12px 12px 0 0;
+    border-radius: 4px 4px 0 0;
     transform: translateY(102%);
     visibility: hidden;
     transition: transform 0.28s var(--ease), visibility 0s 0.28s;

@@ -108,6 +108,33 @@ export function getChapter(bookSlug: string, slug: string) {
   };
 }
 
+/** The chapter's opening paragraph as plain text, cut at a sentence so it fits a search result (about 155 characters). */
+export function openingLine(source: string, limit = 158): string {
+  const para = source
+    .replace(/\r/g, "")
+    .split(/\n\s*\n/)
+    .map((p) => p.trim())
+    .find((p) => p && !/^(#|!|\||`|>|<|[-*+] |\d+\. |\$\$|:::)/.test(p));
+  if (!para) return "";
+  const text = para
+    .replace(/!\[[^\]]*\]\([^)]*\)/g, "")
+    .replace(/\[([^\]]+)\]\([^)]*\)/g, "$1")
+    .replace(/[*_`]+/g, "")
+    .replace(/\$([^$]+)\$/g, "$1")
+    .replace(/\s+/g, " ")
+    .trim();
+  const sentences = text.match(/[^.!?]+[.!?]+["”’)]*\s*|[^.!?]+$/g) ?? [text];
+  let out = "";
+  for (const sentence of sentences) {
+    if ((out + sentence).trim().length > limit) break;
+    out += sentence;
+  }
+  out = out.trim();
+  if (out.length >= 50) return out;
+  const cut = text.slice(0, limit - 1);
+  return `${cut.slice(0, cut.lastIndexOf(" "))}…`;
+}
+
 export function getImageDir(bookSlug: string): string {
   return path.join(CONTENT_ROOT, getBook(bookSlug)!.folder);
 }

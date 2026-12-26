@@ -109,7 +109,7 @@ export function DrillGame({ id, links, next, accent }: { id: string; links: Step
               </p>
               <p className="head mt-2 max-w-2xl text-[clamp(1.6rem,3.4vw,2.2rem)] text-pretty">{rich(question.text)}</p>
               <form onSubmit={check} className="mt-8 flex max-w-xl flex-wrap items-center gap-3">
-                <label className={cn("flex h-14 min-w-0 flex-1 items-center gap-3 rounded-[7px] px-4", bad ? "shadow-[inset_0_0_0_2px_var(--bad)]" : "shadow-[inset_0_0_0_1px_var(--line-strong)] focus-within:shadow-[inset_0_0_0_2px_var(--accent)]")}>
+                <label className={cn("flex h-14 min-w-0 flex-1 items-center gap-3 rounded-[2px] px-4", bad ? "shadow-[inset_0_0_0_2px_var(--bad)]" : "shadow-[inset_0_0_0_1px_var(--line-strong)] focus-within:shadow-[inset_0_0_0_2px_var(--accent)]")}>
                   <span className="sr-only">Your estimate in {question.unit}</span>
                   <input
                     ref={input}

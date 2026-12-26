@@ -85,7 +85,7 @@ export function QuizGame({ exercise, links, next, accent }: { exercise: Quiz; li
                   >
                     <span
                       className={cn(
-                        "grid size-7 shrink-0 place-items-center rounded-[6px] text-[0.9375rem] font-semibold",
+                        "grid size-7 shrink-0 place-items-center rounded-[2px] text-[0.9375rem] font-semibold",
                         state === "right" ? "bg-good text-bg" : state === "wrong" ? "bg-bad text-bg" : "bg-sunken",
                       )}
                     >
@@ -121,7 +121,7 @@ export function QuizGame({ exercise, links, next, accent }: { exercise: Quiz; li
           <ol className="mt-8 border-t border-line">
             {questions.map((q, i) => (
               <li key={q.q} className="flex items-start gap-4 border-b border-line py-4">
-                <span className={cn("mt-0.5 grid size-5 shrink-0 place-items-center rounded-[6px] text-bg", right(i) ? "bg-[var(--lab-good)]" : "bg-[var(--lab-bad)]")}>
+                <span className={cn("mt-0.5 grid size-5 shrink-0 place-items-center rounded-[2px] text-bg", right(i) ? "bg-[var(--lab-good)]" : "bg-[var(--lab-bad)]")}>
                   {right(i) ? <CheckIcon width={11} height={11} strokeWidth={3} /> : <CloseIcon width={10} height={10} strokeWidth={3} />}
                 </span>
                 <span className="min-w-0 flex-1 leading-snug">

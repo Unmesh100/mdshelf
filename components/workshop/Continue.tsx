@@ -35,7 +35,7 @@ export function Continue({ names, start = START }: { names: Named; start?: Start
   const solved = Object.entries(p.problems).filter(([id, x]) => x.solved && names[`problem:${id}`]).length;
   const days = streak(p.days);
   return (
-    <div className="rounded-xl bg-surface p-6 sm:p-8">
+    <div className="slip">
       <h2 className="head text-2xl">{recent.length ? "Pick up where you left off" : "A good first step"}</h2>
       {recent.length ? (
         <ul className="mt-4 divide-y divide-line border-y border-line">

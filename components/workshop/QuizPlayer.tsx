@@ -266,7 +266,7 @@ export function QuizPlayer({ id, title, questions, startMode = "practice" }: { /
                         : "shadow-[inset_0_0_0_1px_var(--line-strong)] hover:bg-surface",
                 )}
               >
-                <span className="grid size-6 shrink-0 place-items-center rounded-[6px] bg-sunken text-[0.875rem] font-semibold tabular-nums">{k + 1}</span>
+                <span className="grid size-6 shrink-0 place-items-center rounded-[2px] bg-sunken text-[0.875rem] font-semibold tabular-nums">{k + 1}</span>
                 <span className="min-w-0 [&_code]:text-[0.9em]" dangerouslySetInnerHTML={{ __html: o }} />
               </button>
             );
@@ -314,7 +314,7 @@ export function QuizPlayer({ id, title, questions, startMode = "practice" }: { /
                 onClick={() => setAt(k)}
                 aria-label={`Question ${k + 1}${picked[k] !== undefined ? ", answered" : ""}`}
                 aria-current={k === at ? "step" : undefined}
-                className={cn("grid h-9 place-items-center rounded-[6px] tabular-nums", picked[k] !== undefined ? "bg-ink text-on-ink" : "bg-sunken hover:bg-line-strong", k === at && "outline-2 outline-offset-2 outline-accent")}
+                className={cn("grid h-9 place-items-center rounded-[2px] tabular-nums", picked[k] !== undefined ? "bg-ink text-on-ink" : "bg-sunken hover:bg-line-strong", k === at && "outline-2 outline-offset-2 outline-accent")}
               >
                 {k + 1}
               </button>

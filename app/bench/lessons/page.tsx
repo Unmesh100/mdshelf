@@ -39,13 +39,12 @@ export default function LessonsPage() {
               <ul className="border-t border-line">
                 {own.map((l) => (
                   <li key={l.id} className="border-b border-line">
-                    <Link href={`/bench/lessons/${l.id}/`} className="row-link grid grid-cols-[1rem_minmax(0,1fr)_auto] items-baseline gap-x-4 px-2 py-4">
+                    <Link href={`/bench/lessons/${l.id}/`} className="row-link grid grid-cols-[1rem_minmax(0,1fr)] items-baseline gap-x-4 px-2 py-4">
                       <LessonDot id={l.id} />
                       <span>
                         <span className="head block text-xl">{l.title}</span>
                         <span className="mt-1 block text-fg-muted">{l.summary}</span>
                       </span>
-                      <span className="tabular-nums text-fg-subtle">{l.minutes} min</span>
                     </Link>
                   </li>
                 ))}

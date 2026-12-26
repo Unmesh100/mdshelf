@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { Figure } from "@/components/bench/figures";
 import { Today } from "@/components/bench/Today";
 import { Continue } from "@/components/workshop/Continue";
 import { benchProblems, dataLabs, lessons } from "@/lib/bench/content";
@@ -12,8 +13,8 @@ import { topicName } from "@/lib/bench/view";
 import { REPO } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "The Bench",
-  description: "Build machine learning from its parts in your browser: judged problems in NumPy, lessons with figures you can move, papers rebuilt step by step, data labs, projects and timed sets.",
+  title: "The Bench: build machine learning from its parts",
+  description: "Build machine learning from its parts in your browser: NumPy problems, lessons with figures you can move, papers rebuilt step by step, and timed sets.",
 };
 
 export default function BenchHome() {
@@ -31,30 +32,35 @@ export default function BenchHome() {
 
   return (
     <>
-      <section className="mx-auto max-w-[96rem] px-5 pb-14 pt-10 sm:px-8 sm:pb-20 sm:pt-16">
-        <h1 className="display max-w-[21ch] text-[clamp(2.75rem,6vw,5.25rem)] leading-[0.97]">Build machine learning from its parts</h1>
-        <p className="mt-6 max-w-[40rem] text-lg leading-relaxed text-fg-muted">
-          Write the pieces yourself, in Python with NumPy, and see them work. Everything runs in your browser. There is nothing to install, to sign up for or to pay.
-        </p>
-        <div className="mt-10 grid gap-5 lg:grid-cols-2">
+      <section className="mx-auto grid max-w-[96rem] items-start gap-x-14 gap-y-10 px-[var(--gutter)] pb-16 pt-10 sm:pb-24 sm:pt-14 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]">
+        <div>
+          <h1 className="display text-balance text-[clamp(2.75rem,6vw,5.25rem)] leading-[0.97]">Build machine learning from its parts</h1>
+          <p className="lead mt-6 max-w-[34rem]">
+            Write the pieces yourself, in Python with NumPy, and see them work. Everything runs in your browser. There is nothing to install, to sign up for or to pay.
+          </p>
+          <div className="mt-9">
+            <Continue
+              names={benchNames()}
+              start={{
+                text: "Take hold of a figure and see how two arrows agree, then write it in one line of Python. Everything you do is saved in this browser.",
+                links: [
+                  { href: `/bench/lessons/${lessons()[0].id}/`, label: "Start the first lesson" },
+                  { href: "/bench/plans/", label: "Follow a plan" },
+                ],
+              }}
+            />
+          </div>
+        </div>
+        <div className="grid min-w-0 gap-10">
+          <Figure id="way-down" />
           <Today problems={problems.map((p) => ({ id: p.id, title: p.title, summary: p.summary, difficulty: p.difficulty, topic: topicName(p) }))} />
-          <Continue
-            names={benchNames()}
-            start={{
-              text: "Take hold of a figure and see how two arrows agree, then write it in one line of Python. Everything you do is saved in this browser.",
-              links: [
-                { href: `/bench/lessons/${lessons()[0].id}/`, label: "Start the first lesson" },
-                { href: "/bench/plans/", label: "Follow a plan" },
-              ],
-            }}
-          />
         </div>
       </section>
       <section className="border-t border-line" aria-label="What is on the Bench">
-        <ul className="mx-auto max-w-[96rem] divide-y divide-line px-3 sm:px-6">
+        <ul className="mx-auto max-w-[96rem] divide-y divide-line px-[var(--gutter)]">
           {rooms.map((r) => (
             <li key={r.href}>
-              <Link href={r.href} className="row-link group grid gap-x-10 gap-y-1 px-2 py-6 sm:grid-cols-[17rem_minmax(0,1fr)] sm:items-baseline lg:grid-cols-[24rem_minmax(0,1fr)]">
+              <Link href={r.href} className="row-link row-flush group grid gap-x-10 gap-y-1 py-6 sm:grid-cols-[17rem_minmax(0,1fr)] sm:items-baseline lg:grid-cols-[24rem_minmax(0,1fr)]">
                 <span className="display text-[clamp(1.5rem,2.4vw,2.125rem)] tabular-nums">
                   <span className="link-of-group">{r.name}</span>
                 </span>
@@ -65,7 +71,7 @@ export default function BenchHome() {
         </ul>
       </section>
       <section className="bg-surface" aria-labelledby="how">
-        <div className="mx-auto grid max-w-[96rem] gap-x-14 gap-y-8 px-5 py-14 sm:px-8 sm:py-20 lg:grid-cols-[minmax(0,4fr)_minmax(0,8fr)]">
+        <div className="mx-auto grid max-w-[96rem] gap-x-14 gap-y-8 px-[var(--gutter)] py-14 sm:py-20 lg:grid-cols-[minmax(0,4fr)_minmax(0,8fr)]">
           <h2 id="how" className="display text-[clamp(2rem,4.2vw,3.5rem)]">
             How it works
           </h2>

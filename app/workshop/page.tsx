@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { QuietStretch } from "@/components/QuietStretch";
 import { Continue } from "@/components/workshop/Continue";
 import { animations } from "@/lib/workshop/animations";
 import { interviews } from "@/lib/workshop/interviews";
@@ -10,7 +11,7 @@ import { quizzes } from "@/lib/workshop/quizzes";
 import { curatedSheets } from "@/lib/workshop/sheets";
 
 export const metadata: Metadata = {
-  title: "The Workshop",
+  title: "The Workshop: write and run code in your browser",
   description: "Write and run code in your browser: judged problems with a growth meter, animated algorithms, multi-file labs, quizzes, timed mock interviews, sheets, paths and duels.",
 };
 
@@ -36,20 +37,25 @@ export default function WorkshopHome() {
 
   return (
     <>
-      <section className="mx-auto grid max-w-[96rem] items-center gap-x-16 gap-y-10 px-5 pb-14 pt-10 sm:px-8 sm:pb-20 sm:pt-16 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)]">
+      <section className="mx-auto grid max-w-[96rem] items-center gap-x-14 gap-y-10 px-[var(--gutter)] pb-16 pt-10 sm:pb-24 sm:pt-14 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]">
         <div>
           <h1 className="display text-[clamp(2.75rem,6vw,5.25rem)] leading-[0.97]">Write code and run it here</h1>
-          <p className="mt-6 max-w-[36rem] text-lg leading-relaxed text-fg-muted">
+          <p className="lead mt-6 max-w-[34rem]">
             Python, JavaScript and SQL run in your browser, so there is nothing to install and nothing to sign up for. Your code and progress stay on this device.
           </p>
+          <div className="mt-9">
+            <Continue names={names} />
+          </div>
         </div>
-        <Continue names={names} />
+        <div className="min-w-0">
+          <QuietStretch />
+        </div>
       </section>
       <section className="border-t border-line" aria-label="What is in the Workshop">
-        <ul className="mx-auto max-w-[96rem] divide-y divide-line px-3 sm:px-6">
+        <ul className="mx-auto max-w-[96rem] divide-y divide-line px-[var(--gutter)]">
           {rooms.map((r) => (
             <li key={r.href}>
-              <Link href={r.href} className="row-link group grid gap-x-10 gap-y-1 px-2 py-6 sm:grid-cols-[17rem_minmax(0,1fr)] sm:items-baseline lg:grid-cols-[24rem_minmax(0,1fr)]">
+              <Link href={r.href} className="row-link row-flush group grid gap-x-10 gap-y-1 py-6 sm:grid-cols-[17rem_minmax(0,1fr)] sm:items-baseline lg:grid-cols-[24rem_minmax(0,1fr)]">
                 <span className="display text-[clamp(1.5rem,2.4vw,2.125rem)] tabular-nums">
                   <span className="link-of-group">{r.name}</span>
                 </span>
@@ -60,7 +66,7 @@ export default function WorkshopHome() {
         </ul>
       </section>
       <section className="bg-surface" aria-labelledby="how">
-        <div className="mx-auto grid max-w-[96rem] gap-x-14 gap-y-8 px-5 py-14 sm:px-8 sm:py-20 lg:grid-cols-[minmax(0,4fr)_minmax(0,8fr)]">
+        <div className="mx-auto grid max-w-[96rem] gap-x-14 gap-y-8 px-[var(--gutter)] py-14 sm:py-20 lg:grid-cols-[minmax(0,4fr)_minmax(0,8fr)]">
           <h2 id="how" className="display text-[clamp(2rem,4.2vw,3.5rem)]">
             How it works
           </h2>

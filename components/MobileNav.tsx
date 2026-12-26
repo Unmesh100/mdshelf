@@ -53,7 +53,7 @@ export function MobileNav({ book }: { book: NavBook }) {
           <div className="sheet-backdrop absolute inset-0 bg-black/50" onClick={() => setOpen(false)} />
           <div className="sheet-panel absolute inset-y-0 left-0 flex w-[min(22rem,88vw)] flex-col bg-book text-on-book">
             <div className="flex h-[var(--header-h)] shrink-0 items-center justify-end px-3">
-              <button ref={closeRef} type="button" onClick={() => setOpen(false)} className="grid size-11 place-items-center rounded-[7px]" aria-label="Close chapter list">
+              <button ref={closeRef} type="button" onClick={() => setOpen(false)} className="grid size-11 place-items-center rounded-[2px]" aria-label="Close chapter list">
                 <CloseIcon width={20} height={20} />
               </button>
             </div>

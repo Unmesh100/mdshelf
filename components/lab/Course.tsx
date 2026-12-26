@@ -30,7 +30,7 @@ export function Resume({ outline }: { outline: Outline }) {
         <p className="text-[0.9375rem] leading-snug text-fg-muted">
           <span className="text-fg">{target.title}</span>
           <br />
-          {open ? `Step ${step} of ${target.steps}` : `${target.steps} steps, ${target.minutes} min`}
+          {open ? `Step ${step} of ${target.steps}` : `${target.steps} steps`}
         </p>
       )}
     </div>
@@ -64,7 +64,7 @@ export function Course({ outline }: { outline: Outline }) {
                       </span>
                       <span className="head text-lg">{lesson.title}</span>
                       <span className="text-fg-muted max-sm:col-start-2">{lesson.summary}</span>
-                      <span className="hidden text-right text-[0.9375rem] tabular-nums text-fg-subtle sm:block">{started ? `Step ${p.at} of ${lesson.steps}` : `${lesson.minutes} min`}</span>
+                      <span className="hidden text-right text-[0.9375rem] tabular-nums text-fg-subtle sm:block">{started ? `Step ${p.at} of ${lesson.steps}` : `${lesson.steps} steps`}</span>
                     </Link>
                   </li>
                 );

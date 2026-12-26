@@ -9,7 +9,6 @@ import { stepDone } from "./PathView";
 const KEY = "workshop-pace";
 const HOURS = [2, 4, 6, 8, 12, 20];
 
-const inHours = (minutes: number) => (minutes < 60 ? `${Math.max(5, Math.round(minutes / 5) * 5)} minutes` : minutes < 90 ? "1 hour" : `${Math.round(minutes / 60)} hours`);
 
 /** Says when a path will be finished at so many hours a week, and what fits in this one. */
 export function Pace({ path }: { path: Path }) {
@@ -42,7 +41,7 @@ export function Pace({ path }: { path: Path }) {
   }
 
   return (
-    <div className="rounded-xl bg-surface p-6">
+    <div className="slip">
       <h2 className="head text-xl">Your pace</h2>
       <label className="mt-3 flex items-center gap-3">
         <select
@@ -62,7 +61,7 @@ export function Pace({ path }: { path: Path }) {
         hours a week
       </label>
       <p className="mt-3 text-fg-muted">
-        About {inHours(minutes)} left. At this pace you finish {weeks === 1 ? "this week" : <>around <b className="font-semibold text-fg">{end.toLocaleDateString("en-GB", { day: "numeric", month: "long", ...(end.getFullYear() !== new Date(now).getFullYear() ? { year: "numeric" } : {}) })}</b></>}.
+        At this pace you finish {weeks === 1 ? "this week" : <>around <b className="font-semibold text-fg">{end.toLocaleDateString("en-GB", { day: "numeric", month: "long", ...(end.getFullYear() !== new Date(now).getFullYear() ? { year: "numeric" } : {}) })}</b></>}.
       </p>
       <h3 className="mt-5 font-semibold">Next, for this week</h3>
       <ol className="mt-2 divide-y divide-line border-y border-line">
@@ -71,7 +70,6 @@ export function Pace({ path }: { path: Path }) {
             <Link href={s.href} className="min-w-0 underline-offset-4 hover:underline">
               {s.title}
             </Link>
-            <span className="shrink-0 text-[0.9375rem] tabular-nums text-fg-subtle">{s.minutes} min</span>
           </li>
         ))}
       </ol>

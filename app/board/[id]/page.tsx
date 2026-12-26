@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { Board } from "@/components/board/Board";
 import { getPuzzle, puzzles } from "@/lib/board/puzzles";
+import { openingLine } from "@/lib/content";
 
 type Props = { params: Promise<{ id: string }> };
 
@@ -15,7 +16,7 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const puzzle = getPuzzle((await params).id);
-  return puzzle ? { title: `${puzzle.title} (puzzle)`, description: puzzle.description } : { title: "Blank board" };
+  return puzzle ? { title: `${puzzle.title} (puzzle)`, description: openingLine(puzzle.description) } : { title: "Blank board" };
 }
 
 export default async function BoardPage({ params }: Props) {

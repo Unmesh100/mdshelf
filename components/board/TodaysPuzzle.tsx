@@ -14,9 +14,9 @@ export function TodaysPuzzle({ puzzles }: { puzzles: Teaser[] }) {
   const puzzle = puzzles[(day ?? 0) % puzzles.length];
 
   return (
-    <div className={`rounded-xl bg-surface p-6 transition-opacity duration-200 sm:p-9 ${day === null ? "opacity-0" : ""}`}>
+    <div className={`slip transition-opacity duration-200 ${day === null ? "opacity-0" : ""}`}>
       <p className="text-fg-muted">Today’s puzzle, {puzzle.difficulty.toLowerCase()}</p>
-      <h2 className="display mt-2 text-[clamp(1.75rem,3.2vw,2.75rem)]">{puzzle.title}</h2>
+      <h2 className="head mt-1.5 text-[1.625rem] leading-tight">{puzzle.title}</h2>
       <p className="mt-4 max-w-xl text-lg leading-relaxed text-fg-muted">{puzzle.description}</p>
       <Link href={`/board/${puzzle.id}/`} className="btn-ink mt-7">
         Start designing

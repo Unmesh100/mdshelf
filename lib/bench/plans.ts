@@ -23,7 +23,7 @@ const read = (book: string, ...numbers: number[]): PathStep[] =>
 const learn = (...ids: string[]): PathStep[] =>
   ids.map((id) => {
     const l = must(getLesson(id), `lesson ${id}`);
-    return { kind: "lesson", ref: id, title: l.title, href: `/bench/lessons/${id}/`, detail: `Lesson, ${l.minutes} min`, minutes: l.minutes };
+    return { kind: "lesson", ref: id, title: l.title, href: `/bench/lessons/${id}/`, detail: "Lesson", minutes: l.minutes };
   });
 const solve = (...ids: string[]): PathStep[] =>
   ids.map((id) => {

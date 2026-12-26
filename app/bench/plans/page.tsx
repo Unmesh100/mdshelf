@@ -2,8 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { PageHead } from "@/components/lab/PageHead";
 import { PathBar } from "@/components/workshop/PathView";
-import { minutesOf, plans } from "@/lib/bench/plans";
-import { hours } from "@/lib/format";
+import { plans } from "@/lib/bench/plans";
 import { stepCount } from "@/lib/workshop/paths";
 
 export const metadata: Metadata = {
@@ -26,7 +25,7 @@ export default function PlansPage() {
                 <span className="text-lg text-fg-muted">
                   {p.about}
                   <span className="mt-1 block text-base text-fg-subtle">
-                    {stepCount(p)} steps, about {hours(minutesOf(p))} hours
+                    {stepCount(p)} steps
                   </span>
                 </span>
                 <PathBar path={p} />

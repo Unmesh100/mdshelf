@@ -21,8 +21,8 @@ export function SectionBar({ name, tabs, children, ...rest }: { name: string; ta
 
   return (
     <nav {...rest} aria-label={name} className="z-30 border-b border-line bg-bg lg:sticky lg:top-[var(--header-h)] print:hidden">
-      <div className="flex h-12 items-stretch gap-8 px-5 sm:px-8">
-        <ul ref={list} className="no-scrollbar flex min-w-0 flex-1 gap-6 overflow-x-auto">
+      <div className="flex h-12 items-stretch gap-8 px-[var(--gutter)]">
+        <ul ref={list} className="edge-fade no-scrollbar flex min-w-0 flex-1 gap-6 overflow-x-auto">
           {tabs.map((tab) => (
             <li key={tab.href} className="flex">
               <Link href={tab.href} aria-current={tab.match.test(path) ? "page" : undefined} className="bar-link">
