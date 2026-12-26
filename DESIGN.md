@@ -203,7 +203,10 @@ over every page, still, at 5% (7% inverted in dark).
 ## Panels and editors
 
 Wherever there is an editor (problems, labs, the arena, data, animated patterns), the panels
-are resizable: a handle between the columns and one between the code and its console. A
+are resizable: a handle between the columns and one between the code and its console. The
+animated patterns also size their drawing against its caption, and the Lab's diagram
+players their diagram against the guide. A grip carries a column of dots, so it reads as
+something to take hold of even at rest. A
 handle is a thin line with a small grip; it lights in the accent when reached for. Drag it,
 or focus it and use the arrow keys (Shift for bigger steps, Home and End for the limits,
 Enter or a double click to reset). Sizes are kept per room (`localStorage split:*`).
@@ -211,9 +214,13 @@ Column handles only exist where the columns sit side by side (1024px and up).
 
 ## Dry runs
 
-Every animated pattern has a third tab, **Your own**: an editor that takes Python, or
+The code beside every animated pattern is a live editor on every tab: the line that runs is
+lit as it plays, and typing in an approach's code makes it your own version. **Dry run**
+runs whatever is in the editor, line by line, on the input on the left; the input box redraws
+the drawing as you type. The **Your own** tab keeps your version: Python, or
 pseudocode in the style the animations are written in (`for i from 0 to n - 1:`, `else if`,
-`lo = 0, hi = n - 1`, `push x onto stack`, `stop`, `none`). Pseudocode is read into Python one
+`lo = 0, hi = n - 1`, `push x onto stack`, `stop`, `none`). Pseudocode may leave out a block's colon, or say `then`, `do`, `end if` or `endwhile`;
+Enter after a line that opens a block indents the next one. Pseudocode is read into Python one
 line for one line (`lib/workshop/dryrun.ts`), so the line numbers stay yours. The code runs
 in Pyodide under Python's own tracer, which keeps every variable after each line; each
 moment becomes a frame the player draws the same way as its own: lists as rows of cells with

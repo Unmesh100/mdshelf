@@ -226,6 +226,11 @@ def _seen(v, depth=0):
         return {"obj": {k: _seen(x, depth + 1) for k, x in list(vars(v).items())[:12]}}
     return {"repr": repr(v)[:60]}
 
+def _yours(text):
+    """Line numbers in Python's messages count the wrapper's first line; count the learner's."""
+    import re
+    return re.sub(r"line (\d+)", lambda m: f"line {int(m.group(1)) - 1}", str(text))
+
 def dry_run(code, params_json, cap):
     """
     Run the learner's code one line at a time and keep what every variable held after
@@ -240,7 +245,8 @@ def dry_run(code, params_json, cap):
         compiled = compile(src, "<yours>", "exec")
     except SyntaxError as e:
         line = max(1, (e.lineno or 2) - 1)
-        return json.dumps({"ok": False, "error": f"{e.msg[:1].upper()}{e.msg[1:]}.", "line": line})
+        msg = _yours(e.msg)
+        return json.dumps({"ok": False, "error": f"{msg[:1].upper()}{msg[1:]}.", "line": line})
     def _add(s, x):
         if isinstance(s, (set, frozenset)):
             s.add(x)
@@ -295,7 +301,7 @@ def dry_run(code, params_json, cap):
         except BaseException as e:
             frames = [f for f in traceback.extract_tb(e.__traceback__) if f.filename == "<yours>"]
             where = frames[-1].lineno - 1 if frames else None
-            error = {"message": f"{type(e).__name__}: {e}" if str(e) else type(e).__name__, "line": where}
+            error = {"message": f"{type(e).__name__}: {_yours(e)}" if str(e) else type(e).__name__, "line": where}
         finally:
             sys.settrace(None)
     reply = {"ok": True, "steps": steps, "stdout": out.lines(), "capped": capped}

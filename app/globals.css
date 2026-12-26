@@ -227,17 +227,43 @@
     position: relative;
     z-index: 1;
     border: 1px solid var(--line-strong);
-    background: var(--bg);
+    background-color: var(--bg);
     border-radius: 999px;
+    box-shadow: 0 1px 3px rgb(0 0 0 / 0.12);
     transition: border-color 160ms ease, background-color 160ms ease, scale 320ms var(--spring);
   }
-  .gutter[data-axis="x"] .gutter-grip { width: 0.4375rem; height: 2.25rem; }
-  .gutter[data-axis="y"] .gutter-grip { width: 2.25rem; height: 0.4375rem; }
-  .gutter:is(:hover, :focus-visible, [data-dragging]) .gutter-grip { border-color: var(--accent); background: var(--accent); }
+  /* Grip dots, like the ridges on a slider, so it reads as something to take hold of. */
+  .gutter[data-axis="x"] .gutter-grip {
+    width: 0.75rem;
+    height: 3.25rem;
+    background-image: radial-gradient(circle, var(--fg-muted) 1.1px, transparent 1.6px);
+    background-size: 100% 0.4375rem;
+    background-position: center;
+    background-repeat: repeat-y;
+    background-clip: content-box;
+    padding-block: 0.5rem;
+  }
+  .gutter[data-axis="y"] .gutter-grip {
+    width: 3.25rem;
+    height: 0.75rem;
+    background-image: radial-gradient(circle, var(--fg-muted) 1.1px, transparent 1.6px);
+    background-size: 0.4375rem 100%;
+    background-position: center;
+    background-repeat: repeat-x;
+    background-clip: content-box;
+    padding-inline: 0.5rem;
+  }
+  .gutter[data-axis="x"] { width: 1.125rem; }
+  .gutter:is(:hover, :focus-visible, [data-dragging]) .gutter-grip { border-color: var(--accent); background-color: var(--accent); --fg-muted: var(--on-accent, #fff); }
   .gutter[data-dragging] .gutter-grip { scale: 1.15; }
   .gutter:focus-visible .gutter-grip { outline: 2px solid var(--focus, var(--accent)); outline-offset: 3px; }
   /* The grip carries the focus ring; the handle's own box would draw a second one. */
   .gutter.gutter:focus-visible { outline: none; box-shadow: none; }
+  /* Once the drawing in an animated pattern has been given a height, it keeps exactly that
+     height, and the caption below takes up whatever room is left. */
+  .player-stage { flex: 1 1 0%; min-height: 20rem; }
+  .player-stage-col[style*="--stage"] .player-stage { flex: none; height: var(--stage); min-height: 0; }
+  .player-stage-col[style*="--stage"] .player-note { flex: 1 0 auto; }
   [data-resizing] * { user-select: none !important; }
   [data-resizing] iframe { pointer-events: none; }
   [data-resizing="x"], [data-resizing="x"] * { cursor: col-resize !important; }
