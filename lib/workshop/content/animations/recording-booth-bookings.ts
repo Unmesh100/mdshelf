@@ -50,6 +50,7 @@ export const animation: Animation<Input> = {
     { label: "Eight requests", input: [[13, 17], [8, 11], [16, 18], [10, 12], [9, 10], [17, 21], [12, 13], [11, 15]] },
   ],
   inputHint: "start-end hours between 8 and 22, e.g. 9-11, 10-13, 12-14",
+  dry: (requests) => ({ requests: requests.map(([start, end]) => ({ start, end })) }),
   parse(text) {
     const parts = text.split(",").map((p) => p.trim()).filter(Boolean);
     if (parts.length === 0) throw new Error("Write each request as start-end, e.g. 9-11, 10-13.");

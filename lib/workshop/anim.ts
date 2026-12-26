@@ -99,6 +99,12 @@ export type Animation<I = unknown> = {
   random: (r: Rng) => I;
   /** One approach, or [brute force, better]. */
   approaches: Approach<I>[];
+  /**
+   * The input as the named values a learner's own code is dry-run with, when it is not
+   * already an object of named values, or when its parts are better as nodes with fields
+   * (`head.next`, `node.left`, `b.end`). Names match the pseudocode's.
+   */
+  dry?: (input: I) => Record<string, unknown>;
 };
 
 /** Run an approach to completion, capped so a bad input cannot hang the page. */

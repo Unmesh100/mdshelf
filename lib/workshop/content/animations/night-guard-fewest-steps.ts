@@ -80,6 +80,13 @@ export const animation: Animation<Input> = {
     { label: "Right next door", input: [".S.", "#G#"] },
   ],
   inputHint: "rows split by /, e.g. S.#. / ..#G / ....",
+  dry: (rows) => {
+    const at = (ch: string) => {
+      const r = rows.findIndex((row) => row.includes(ch));
+      return r < 0 ? null : [r, rows[r].indexOf(ch)];
+    };
+    return { grid: rows, start: at("S"), goal: at("G") };
+  },
   parse(text) {
     const rows = text
       .split(/[\/\n]+/)

@@ -138,6 +138,13 @@ export const animation: Animation<Input> = {
     { label: "A number filed twice", input: [30, 18, 45, 9, 30] },
   ],
   inputHint: "level by level, - for a missing child, e.g. 40, 22, 61, -, 33",
+  dry: (levels) => {
+    // The same tree the animation draws, as nodes with a value and two branches.
+    type Node = { value: number; left: Node | null; right: Node | null };
+    const nodes = build(levels);
+    const node = (i: number | null): Node | null => (i === null ? null : { value: nodes[i].value, left: node(nodes[i].left), right: node(nodes[i].right) });
+    return { root: node(0) };
+  },
   parse(text) {
     const tokens = text.split(/[\s,]+/).filter(Boolean);
     if (tokens.length === 0) throw new Error("Write the tree level by level, e.g. 40, 22, 61, -, 33.");

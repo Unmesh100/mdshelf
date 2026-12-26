@@ -26,7 +26,7 @@ export default async function BookPage({ params }: Props) {
   return (
     <>
       <ViewTransition name={`cloth-${book.slug}`} share={{ "open-book": "cloth", default: "cloth-back" }} default="none">
-        <section className="cloth relative grid overflow-hidden text-on-book md:h-[min(42rem,calc(100svh-var(--header-h)-3rem))] md:min-h-[30rem] md:grid-cols-[minmax(0,1fr)_auto]">
+        <section className="cloth relative grid overflow-hidden text-on-book lg:h-[min(42rem,calc(100svh-var(--header-h)-3rem))] lg:min-h-[30rem] lg:grid-cols-[minmax(0,1fr)_auto]">
           {/* The hinge: where the cover meets the spine. */}
           <span className="pointer-events-none absolute inset-y-0 left-0 w-6 bg-gradient-to-r from-black/25 to-transparent" aria-hidden />
           <div className="flex flex-col justify-between gap-10 px-[var(--gutter)] py-8 sm:py-10">
@@ -53,7 +53,7 @@ export default async function BookPage({ params }: Props) {
               </div>
             </div>
           </div>
-          <CoverArt motif={book.motif} className="block aspect-square h-full w-full max-md:max-h-[60vw] md:w-auto" />
+          <CoverArt motif={book.motif} className="block aspect-square h-full w-full max-lg:max-h-[60vw] lg:w-auto" />
         </section>
       </ViewTransition>
 

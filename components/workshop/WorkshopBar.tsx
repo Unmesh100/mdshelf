@@ -24,7 +24,7 @@ export function WorkshopBar() {
   const solved = Object.values(progress.problems).filter((p) => p.solved).length;
   return (
     <SectionBar name="The Workshop" tabs={TABS}>
-      <Link href="/me/" className="bar-link hidden shrink-0 tabular-nums md:flex">
+      <Link href="/me/" className="bar-link hidden shrink-0 tabular-nums lg:flex">
         {solved || days ? `${solved} solved, ${count(days, "day")} in a row` : "Your progress"}
       </Link>
     </SectionBar>

@@ -1,5 +1,6 @@
 "use client";
 
+import { Gutter } from "@/components/Gutter";
 import { strToU8, zipSync } from "fflate";
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
@@ -117,7 +118,7 @@ export function LabRoom({ lab, step, index }: { lab: LabInfo; step: LabStepView;
   const readOnly = !!step.readOnly?.includes(open);
 
   return (
-    <div className="grid border-b border-line lg:h-[calc(100dvh-var(--header-h)-3rem)] lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]">
+    <div className="relative grid border-b border-line lg:h-[calc(100dvh-var(--header-h)-3rem)] lg:grid-cols-[minmax(0,var(--left,41.667%))_minmax(0,1fr)]">
       {/* Guide */}
       <section aria-label="Guide" className="flex min-h-0 min-w-0 flex-col border-line lg:border-r">
         <div className="flex items-center justify-between gap-3 border-b border-line px-5 py-3 sm:px-8">
@@ -199,6 +200,7 @@ export function LabRoom({ lab, step, index }: { lab: LabInfo; step: LabStepView;
           </nav>
         </div>
       </section>
+      <Gutter axis="x" resizes="prev" name="--left" unit="%" initial={41.667} min={24} max={70} id="lab" label="Resize the guide and the files" />
 
       {/* Files */}
       <section aria-label="Files" className="flex min-h-0 min-w-0 flex-col border-t border-line lg:border-t-0">
@@ -261,7 +263,8 @@ export function LabRoom({ lab, step, index }: { lab: LabInfo; step: LabStepView;
           onSubmit={onCheck}
           label={`${open}, ${LANG_NAMES[lab.lang]}`}
         />
-        <div className="flex h-[16rem] shrink-0 flex-col border-t border-line bg-bg">
+        <Gutter axis="y" resizes="next" name="--out" unit="px" initial={256} min={88} max={(total) => total - 180} id="lab-console" label="Resize the files and the console" />
+        <div className="flex h-[var(--out,16rem)] shrink-0 flex-col border-t border-line bg-bg">
           <div className="flex items-center justify-between gap-4 border-b border-line px-4 sm:px-5">
             <Tabs
               label="Console"

@@ -1,8 +1,12 @@
 "use client";
 
 import { useCallback, useEffect, useMemo, useState } from "react";
+import { Gutter } from "@/components/Gutter";
 import { ChevronDown, PauseIcon, PlayIcon, ReplayIcon } from "@/components/icons";
 import { collect, type ArrayView, type Cell, type Frame, type GraphView, type GridView, type ListView, type Mark } from "@/lib/workshop/anim";
+import { dryRun, type DryRun, namedInput, startFrame } from "@/lib/workshop/dryrun";
+import { warm } from "@/lib/workshop/runner";
+import { CodeEditor } from "./CodeEditor";
 import { getAnimation } from "@/lib/workshop/animations";
 import { recordAnimation } from "@/lib/workshop/progress";
 import { seeded } from "@/lib/workshop/rng";
@@ -34,6 +38,8 @@ const MARK_STROKE: Record<Mark, string> = {
   dim: "var(--line-strong)",
 };
 
+const OWN = "own";
+
 const text = (v: Cell | boolean | undefined) => (v === null || v === undefined ? "–" : typeof v === "boolean" ? (v ? "true" : "false") : String(v));
 
 /** Plays one animation: pick an approach and an input, then step or play through its frames. */
@@ -49,18 +55,47 @@ export function AnimationPlayer({ id }: { id: string }) {
 
   const input = useCustom && custom.input !== undefined ? custom.input : anim.presets[preset].input;
   const runs = useMemo(() => anim.approaches.map((a) => collect(a, input)), [anim, input]);
-  const current = anim.approaches[Number(approach)];
-  const { frames, capped } = runs[Number(approach)];
+
+  // Your own: code you write, dry-run line by line on the same input.
+  const own = approach === OWN;
+  const [mine, setMine] = useState(() => anim.approaches[anim.approaches.length - 1].code.join("\n"));
+  const [dry, setDry] = useState<(DryRun & { code: string; input: unknown; id: number; autoplay: boolean }) | null>(null);
+  const [running, setRunning] = useState(false);
+  // What was saved in this browser can only be read once the page is on screen.
+  useEffect(() => {
+    const saved = localStorage.getItem(`dry:${anim.id}`);
+    if (saved) setMine(saved);
+  }, [anim.id]);
+
+  const named = useMemo(() => namedInput(input, anim.dry as never, mine), [input, anim, mine]);
+  const changed = !!dry && dry.code !== mine;
+  const runMine = useCallback(async () => {
+    setRunning(true);
+    setPlaying(false);
+    const code = mine;
+    const result = await dryRun(code, named);
+    // A run that went well plays from its first step.
+    setDry({ ...result, code, input, id: Date.now(), autoplay: result.frames.length > 2 && !result.error });
+    setRunning(false);
+  }, [mine, named, input]);
+  // A new input runs your code again, if it has run before.
+  useEffect(() => {
+    if (own && dry && dry.input !== input && !running) void runMine();
+  }, [own, dry, input, running, runMine]);
+
+  const current = own ? null : anim.approaches[Number(approach)];
+  const fresh = own && dry && dry.input === input ? dry : null;
+  const { frames, capped } = own ? (fresh ? fresh : { frames: [startFrame(named)], capped: false }) : runs[Number(approach)];
   const frame: Frame = frames[Math.min(i, frames.length - 1)];
   const last = i >= frames.length - 1;
 
   // A new input or approach starts from the first frame. Resetting during render avoids a stale frame flash.
   const [key, setKey] = useState("");
-  const nextKey = `${approach}|${useCustom ? custom.text : preset}`;
+  const nextKey = `${approach}|${useCustom ? custom.text : preset}|${fresh?.id ?? ""}`;
   if (key !== nextKey) {
     setKey(nextKey);
     setI(0);
-    setPlaying(false);
+    setPlaying(!!fresh?.autoplay);
   }
 
   useEffect(() => {
@@ -85,7 +120,7 @@ export function AnimationPlayer({ id }: { id: string }) {
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       const t = e.target as HTMLElement;
-      if (t.closest("input, textarea, select, [contenteditable]")) return;
+      if (e.defaultPrevented || t.closest('input, textarea, select, [contenteditable], [role="separator"]')) return;
       if (e.key === "ArrowRight") step(1);
       else if (e.key === "ArrowLeft") step(-1);
       else if (e.key === " ") {
@@ -111,13 +146,22 @@ export function AnimationPlayer({ id }: { id: string }) {
   };
 
   return (
-    <div className="grid gap-px border-y border-line bg-line lg:grid-cols-[minmax(0,1fr)_24rem]">
+    <div className="relative grid gap-px border-y border-line bg-line lg:grid-cols-[minmax(0,1fr)_minmax(0,var(--aside,24rem))]">
       {/* Stage */}
       <div className="flex min-w-0 flex-col bg-bg">
         <div className="flex flex-wrap items-center gap-x-6 gap-y-3 border-b border-line px-5 py-3 sm:px-8">
-          {anim.approaches.length > 1 && (
-            <Tabs label="Approach" value={approach} onChange={setApproach} tabs={anim.approaches.map((a, k) => ({ id: String(k), label: `${a.label}, ${runs[k].frames.length} steps` }))} />
-          )}
+          <Tabs
+            label="Approach"
+            value={approach}
+            onChange={(next) => {
+              if (next === OWN) warm("python");
+              setApproach(next);
+            }}
+            tabs={[
+              ...anim.approaches.map((a, k) => ({ id: String(k), label: `${a.label}, ${runs[k].frames.length} steps` })),
+              { id: OWN, label: fresh ? `Your own, ${fresh.frames.length} steps` : "Your own" },
+            ]}
+          />
           <label className="ml-auto flex items-center gap-2 text-fg-muted">
             Input
             <select
@@ -185,7 +229,9 @@ export function AnimationPlayer({ id }: { id: string }) {
           )}
         </div>
         <div className="border-t border-line px-5 py-4 sm:px-8">
-          <p className="min-h-[3.5rem] max-w-[60rem] text-lg leading-snug">{frame.note}</p>
+          <p className="min-h-[3.5rem] max-w-[60rem] text-lg leading-snug">
+            {own && !fresh ? (running ? "Running your code…" : "Write your idea in the editor, in pseudocode or Python, then press Dry run. Every line it runs is drawn here.") : frame.note}
+          </p>
           {frame.result && <p className="mt-1 text-lg font-semibold text-good">Answer: {frame.result}</p>}
           {capped && <p className="mt-1 text-[0.875rem] text-bad">This input makes too many steps to show them all; try a smaller one.</p>}
         </div>
@@ -226,25 +272,112 @@ export function AnimationPlayer({ id }: { id: string }) {
         </div>
       </div>
 
+      <Gutter axis="x" resizes="next" name="--aside" unit="px" initial={384} min={300} max={(total) => total - 440} id="pattern-aside" label="Resize the drawing and the code" />
+
       {/* Code and variables */}
       <aside className="flex min-w-0 flex-col bg-bg">
-        <div className="border-b border-line px-5 py-3">
-          <h2 className="head text-lg">{current.label}</h2>
-          <p className="mt-0.5 text-fg-muted">{current.cost}</p>
-        </div>
-        <ol className="m-0 list-none overflow-x-auto bg-[var(--code-bg)] py-3 font-mono text-[0.8125rem] leading-[1.7]" aria-label="Pseudocode">
-          {current.code.map((line, k) => (
-            <li
-              key={k}
-              aria-current={frame.line === k + 1 ? "step" : undefined}
-              className={cn("flex w-max min-w-full gap-3 px-4", frame.line === k + 1 && "bg-accent text-bg")}
-            >
-              <span className={cn("w-4 shrink-0 select-none text-right", frame.line !== k + 1 && "text-fg-subtle")}>{k + 1}</span>
-              <span className="whitespace-pre">{line}</span>
-            </li>
-          ))}
-        </ol>
-        <div className="flex-1 px-5 py-4">
+        {current ? (
+          <>
+            <div className="border-b border-line px-5 py-3">
+              <h2 className="head text-lg">{current.label}</h2>
+              <p className="mt-0.5 text-fg-muted">{current.cost}</p>
+            </div>
+            <ol className="m-0 h-[var(--code,auto)] list-none overflow-auto bg-[var(--code-bg)] py-3 font-mono text-[0.8125rem] leading-[1.7]" aria-label="Pseudocode">
+              {current.code.map((line, k) => (
+                <li
+                  key={k}
+                  aria-current={frame.line === k + 1 ? "step" : undefined}
+                  className={cn("flex w-max min-w-full gap-3 px-4", frame.line === k + 1 && "bg-accent text-bg")}
+                >
+                  <span className={cn("w-4 shrink-0 select-none text-right", frame.line !== k + 1 && "text-fg-subtle")}>{k + 1}</span>
+                  <span className="whitespace-pre">{line}</span>
+                </li>
+              ))}
+            </ol>
+          </>
+        ) : (
+          <>
+            <div className="flex flex-wrap items-center gap-x-3 gap-y-2 border-b border-line px-5 py-3">
+              <div className="mr-auto">
+                <h2 className="head text-lg">Your own</h2>
+                <p className="mt-0.5 text-fg-muted">Pseudocode or Python, on the input on the left</p>
+              </div>
+              <Btn size="sm" tone="ink" data-sound="run" onClick={() => void runMine()} disabled={running} title="Dry run (Ctrl+Enter)" className="min-w-[6.5rem]">
+                {running ? "Running…" : "Dry run"}
+              </Btn>
+            </div>
+            <CodeEditor
+              className="h-[var(--code,20rem)] min-h-[7rem] overflow-hidden"
+              value={mine}
+              onChange={(code) => {
+                setMine(code);
+                localStorage.setItem(`dry:${anim.id}`, code);
+              }}
+              lang="python"
+              onRun={() => void runMine()}
+              label="Your own pseudocode or Python"
+              activeLine={fresh && !changed ? frame.line : 0}
+              errorLine={fresh && !changed ? (fresh.error?.line ?? 0) : 0}
+            />
+          </>
+        )}
+        <Gutter axis="y" resizes="prev" name="--code" unit="px" initial={320} min={112} max={720} id="pattern-code" label="Resize the code and the variables" />
+        <div className="flex-1 border-t border-line px-5 py-4">
+          {own && (
+            <div className="mb-5 space-y-3 text-[0.9375rem]">
+              {fresh?.error && (
+                <p className="text-bad" role="alert">
+                  {fresh.error.line ? `Line ${fresh.error.line}: ` : ""}
+                  {fresh.error.message}
+                  {fresh.error.python && (
+                    <>
+                      {" "}It reads as <code className="font-mono">{fresh.error.python}</code>
+                    </>
+                  )}
+                </p>
+              )}
+              {changed && !running && <p className="text-fg-muted">You changed the code since it ran. Dry run again to watch the new version.</p>}
+              <p className="text-fg-muted">
+                Ready to use: {Object.keys(named).map((k, n) => (
+                  <span key={k}>
+                    {n > 0 && ", "}
+                    <code className="font-mono text-fg">{k}</code>
+                  </span>
+                ))}
+                .
+              </p>
+              <div className="flex flex-wrap items-center gap-2">
+                <span className="text-fg-muted">Start from</span>
+                {anim.approaches.map((a) => (
+                  <Btn
+                    key={a.label}
+                    size="sm"
+                    tone="quiet"
+                    onClick={() => {
+                      const code = a.code.join("\n");
+                      setMine(code);
+                      localStorage.setItem(`dry:${anim.id}`, code);
+                    }}
+                  >
+                    {a.label}
+                  </Btn>
+                ))}
+              </div>
+              <details className="group">
+                <summary className="cursor-pointer font-semibold">How to write it</summary>
+                <ul className="mt-2 space-y-1 text-fg-muted">
+                  <li>Any Python works, functions and recursion included. A bare <code className="font-mono">return</code> ends the run with your answer.</li>
+                  <li>
+                    So does pseudocode like the code here: <code className="font-mono">for i from 0 to n - 1:</code>, <code className="font-mono">for each x in prices:</code>,{" "}
+                    <code className="font-mono">else if</code>, <code className="font-mono">lo = 0, hi = n - 1</code>, <code className="font-mono">push x onto stack</code>,{" "}
+                    <code className="font-mono">x = pop stack</code>, <code className="font-mono">swap a and b</code>, <code className="font-mono">stop</code>, <code className="font-mono">none</code>,{" "}
+                    <code className="font-mono">length of xs</code>, <code className="font-mono">XOR</code>.
+                  </li>
+                  <li>Indent with spaces, as in Python. Lists draw as rows of cells, and <code className="font-mono">i</code>, <code className="font-mono">j</code>, <code className="font-mono">lo</code>, <code className="font-mono">hi</code> and the like point into them.</li>
+                </ul>
+              </details>
+            </div>
+          )}
           <h2 className="head text-lg">Variables</h2>
           <dl className="mt-3 grid grid-cols-[auto_1fr] gap-x-4 gap-y-1.5 font-mono text-[0.875rem]">
             {Object.entries(frame.vars ?? {}).map(([k, v]) => (
@@ -256,7 +389,8 @@ export function AnimationPlayer({ id }: { id: string }) {
           </dl>
           {anim.approaches.length > 1 && (
             <p className="mt-6 border-t border-line pt-4 text-fg-muted">
-              On this input: {anim.approaches.map((a, k) => `${a.label.toLowerCase()} takes ${runs[k].frames.length} steps`).join(", ")}. Try a bigger input to see the gap widen.
+              On this input: {anim.approaches.map((a, k) => `${a.label.toLowerCase()} takes ${runs[k].frames.length} steps`).join(", ")}
+              {fresh && !fresh.error ? `, yours takes ${fresh.frames.length}` : ""}. Try a bigger input to see the gap widen.
             </p>
           )}
           <p className="mt-4 hidden text-[0.9375rem] text-fg-subtle lg:block">

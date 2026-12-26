@@ -23,7 +23,8 @@
   .bk { height: max(3.75rem, calc(var(--h) * 0.215rem)); margin-top: 2px; margin-inline: var(--nudge, 0) calc(0.875rem - var(--nudge, 0rem)); }
   .bk-spine { display: flex; align-items: center; justify-content: space-between; gap: 1rem; height: 100%; padding-inline: 1.125rem; }
   .bk-spine { background: linear-gradient(180deg, rgb(0 0 0 / 0.18), rgb(0 0 0 / 0) 12%, rgb(255 255 255 / 0.08) 30%, rgb(255 255 255 / 0) 55%, rgb(0 0 0 / 0.14)), var(--weave), var(--book); }
-  .bk-title { font-weight: 800; font-stretch: 80%; letter-spacing: -0.01em; line-height: 0.9; font-size: clamp(1.6rem, 8.4vw, 3rem); }
+  /* Leading of 1: a descender on one line never reaches the capitals of the next. */
+  .bk-title { font-weight: 800; font-stretch: 80%; letter-spacing: -0.01em; line-height: 1; font-size: clamp(1.5rem, 7.6vw, 2.75rem); }
   .bk-title > span { display: inline; }
   .bk-note { font-size: 0.875rem; font-weight: 600; white-space: nowrap; font-variant-numeric: tabular-nums; }
   .bk-cover { display: none; }
@@ -91,9 +92,9 @@
       top: 1.5rem;
       right: 0.9rem;
       writing-mode: vertical-rl;
-      line-height: 0.9;
+      line-height: 1;
       font-stretch: 80%;
-      font-size: min(calc((var(--t) - 1.9rem) / 1.8), calc((var(--tall) - 6rem) / (var(--len) * 0.86)));
+      font-size: min(calc((var(--t) - 1.9rem) / 2.02), calc((var(--tall) - 6rem) / (var(--len) * 0.86)));
     }
     [data-stand] .bk-title > span { display: block; }
     [data-stand] .bk-note { position: absolute; left: 1rem; bottom: 1rem; }

@@ -5,8 +5,8 @@ import { javascript } from "@codemirror/lang-javascript";
 import { python } from "@codemirror/lang-python";
 import { sql, SQLite } from "@codemirror/lang-sql";
 import { HighlightStyle, indentUnit, syntaxHighlighting } from "@codemirror/language";
-import { Compartment, EditorState, type Extension } from "@codemirror/state";
-import { EditorView, keymap } from "@codemirror/view";
+import { Compartment, EditorState, type Extension, StateEffect, StateField } from "@codemirror/state";
+import { Decoration, type DecorationSet, EditorView, keymap } from "@codemirror/view";
 import { tags as t } from "@lezer/highlight";
 import { basicSetup } from "codemirror";
 import { useEffect, useRef } from "react";
@@ -41,6 +41,29 @@ const theme = EditorView.theme({
   ".cm-panels": { backgroundColor: "var(--surface)", color: "var(--fg)" },
   ".cm-searchMatch": { backgroundColor: tint(20) },
   ".cm-foldPlaceholder": { backgroundColor: "transparent", border: "none", color: "var(--fg-subtle)" },
+  ".cm-line.cm-step-line": { backgroundColor: tint(22), boxShadow: "inset 3px 0 0 var(--accent)" },
+  ".cm-line.cm-error-line": { backgroundColor: "color-mix(in oklab, var(--bad) 14%, transparent)", boxShadow: "inset 3px 0 0 var(--bad)" },
+});
+
+/** The line a dry run is on, and a line that failed: drawn as bands across the editor. */
+const setMarks = StateEffect.define<{ step: number; error: number }>();
+const stepLine = Decoration.line({ class: "cm-step-line" });
+const errorLine = Decoration.line({ class: "cm-error-line" });
+const marks = StateField.define<DecorationSet>({
+  create: () => Decoration.none,
+  update(set, tr) {
+    set = set.map(tr.changes);
+    for (const e of tr.effects) {
+      if (!e.is(setMarks)) continue;
+      const doc = tr.state.doc;
+      const ranges = [];
+      if (e.value.step >= 1 && e.value.step <= doc.lines) ranges.push(stepLine.range(doc.line(e.value.step).from));
+      if (e.value.error >= 1 && e.value.error <= doc.lines) ranges.push(errorLine.range(doc.line(e.value.error).from));
+      set = Decoration.set(ranges, true);
+    }
+    return set;
+  },
+  provide: (f) => EditorView.decorations.from(f),
 });
 
 function language(lang: Lang): Extension {
@@ -60,13 +83,17 @@ type Props = {
   onSubmit?: () => void;
   label: string;
   className?: string;
+  /** A 1-based line to show as running (a dry run's step), or 0 for none. */
+  activeLine?: number;
+  /** A 1-based line to show as failed, or 0 for none. */
+  errorLine?: number;
 };
 
 /**
  * A CodeMirror 6 editor. The document is owned by the editor while you type;
  * when `value` changes from outside (a reset, a new file), the editor follows.
  */
-export function CodeEditor({ value, onChange, lang, readOnly = false, onRun, onSubmit, label, className }: Props) {
+export function CodeEditor({ value, onChange, lang, readOnly = false, onRun, onSubmit, label, className, activeLine = 0, errorLine: failed = 0 }: Props) {
   const host = useRef<HTMLDivElement>(null);
   const view = useRef<EditorView | null>(null);
   const langSlot = useRef(new Compartment());
@@ -88,6 +115,7 @@ export function CodeEditor({ value, onChange, lang, readOnly = false, onRun, onS
           keys,
           basicSetup,
           theme,
+          marks,
           syntaxHighlighting(palette),
           langSlot.current.of(language(lang)),
           readSlot.current.of([EditorState.readOnly.of(readOnly), EditorView.editable.of(!readOnly)]),
@@ -115,6 +143,22 @@ export function CodeEditor({ value, onChange, lang, readOnly = false, onRun, onS
   useEffect(() => {
     view.current?.dispatch({ effects: langSlot.current.reconfigure(language(lang)) });
   }, [lang]);
+
+  useEffect(() => {
+    const v = view.current;
+    if (!v) return;
+    v.dispatch({ effects: setMarks.of({ step: activeLine, error: failed }) });
+    // Bring the line into view inside the editor only; the page itself stays where it is.
+    const at = activeLine || failed;
+    if (at < 1 || at > v.state.doc.lines) return;
+    const block = v.lineBlockAt(v.state.doc.line(at).from);
+    const box = v.scrollDOM;
+    const pad = v.documentTop - box.getBoundingClientRect().top + box.scrollTop;
+    const top = block.top + pad;
+    const bottom = block.bottom + pad;
+    if (top < box.scrollTop + 24) box.scrollTo({ top: top - 24 });
+    else if (bottom > box.scrollTop + box.clientHeight - 24) box.scrollTo({ top: bottom - box.clientHeight + 24 });
+  }, [activeLine, failed]);
 
   useEffect(() => {
     view.current?.dispatch({ effects: readSlot.current.reconfigure([EditorState.readOnly.of(readOnly), EditorView.editable.of(!readOnly)]) });

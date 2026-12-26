@@ -181,6 +181,130 @@ def call(code, entry, args_json):
     except BaseException as e:
         return json.dumps({"ok": False, "error": _describe(e), "stdout": out.lines()})
 
+class _Obj(dict):
+    """An object from the input: its fields read as attributes (node.next) and as keys."""
+    def __getattr__(self, name):
+        try:
+            return self[name]
+        except KeyError:
+            raise AttributeError(name)
+    def __setattr__(self, name, value):
+        self[name] = value
+
+class _Enough(Exception):
+    pass
+
+def _seen(v, depth=0):
+    """A value as the page will draw it, cut down to a size worth drawing."""
+    if v is None or isinstance(v, (bool, int, str)):
+        return v
+    if isinstance(v, float):
+        return v if math.isfinite(v) else ("inf" if v > 0 else "-inf" if v < 0 else "nan")
+    if depth > 3:
+        return {"repr": "…"}
+    if isinstance(v, _Obj) and "next" in v:
+        # A linked list: follow it, and stop if it loops back on itself.
+        chain, seen, node = [], set(), v
+        while isinstance(node, _Obj) and id(node) not in seen and len(chain) < 32:
+            seen.add(id(node))
+            chain.append(_seen(node.get("value"), 4))
+            node = node.get("next")
+        return {"chain": chain, "loops": isinstance(node, _Obj)}
+    if isinstance(v, _Obj) and ("left" in v or "right" in v):
+        return {"node": _seen(v.get("value"), 4)}
+    if isinstance(v, _Obj):
+        return {"obj": {str(k): _seen(x, depth + 1) for k, x in list(v.items())[:12]}}
+    if isinstance(v, list):
+        return [_seen(x, depth + 1) for x in v[:64]]
+    if isinstance(v, tuple):
+        return {"tuple": [_seen(x, depth + 1) for x in v[:16]]}
+    if isinstance(v, dict):
+        return {"map": [[_seen(k, depth + 1), _seen(x, depth + 1)] for k, x in list(v.items())[:40]]}
+    if isinstance(v, (set, frozenset)):
+        return {"set": [_seen(x, depth + 1) for x in sorted(v, key=repr)[:40]]}
+    if hasattr(v, "__dict__") and not callable(v):
+        return {"obj": {k: _seen(x, depth + 1) for k, x in list(vars(v).items())[:12]}}
+    return {"repr": repr(v)[:60]}
+
+def dry_run(code, params_json, cap):
+    """
+    Run the learner's code one line at a time and keep what every variable held after
+    each line ran. The code becomes the body of a function whose parameters are the
+    input's names, so a bare return works and the input is there to use.
+    """
+    params = json.loads(params_json, object_hook=_Obj)
+    names = list(params)
+    body = code.split("\n")
+    src = "def __yours__(" + ", ".join(names) + "):\n" + "\n".join("    " + l for l in body) + "\n    pass\n"
+    try:
+        compiled = compile(src, "<yours>", "exec")
+    except SyntaxError as e:
+        line = max(1, (e.lineno or 2) - 1)
+        return json.dumps({"ok": False, "error": f"{e.msg[:1].upper()}{e.msg[1:]}.", "line": line})
+    def _add(s, x):
+        if isinstance(s, (set, frozenset)):
+            s.add(x)
+        else:
+            s.append(x)
+    ns = {"__name__": "yours", "math": math, "inf": math.inf, "_add": _add}
+    exec(compiled, ns)
+    steps = []
+    waiting = {}
+    calls = [0]
+    result = {}
+    out = _Capture()
+
+    def snap(frame):
+        return {k: _seen(v) for k, v in frame.f_locals.items() if not k.startswith("__") and not callable(v) and not isinstance(v, type(math))}
+
+    def note(frame, line):
+        steps.append({"line": line - 1, "fn": frame.f_code.co_name, "depth": calls[0], "vars": snap(frame), "out": len(out.lines())})
+        if len(steps) >= cap:
+            raise _Enough()
+
+    def tracer(frame, event, arg):
+        if frame.f_code.co_filename != "<yours>":
+            return None
+        key = id(frame)
+        if event == "call":
+            calls[0] += 1
+            if frame.f_code.co_name != "__yours__" and len(steps):
+                steps[-1]["calls"] = frame.f_code.co_name
+        elif event in ("line", "return", "exception"):
+            line = waiting.pop(key, None)
+            if line is not None and line > 1:
+                note(frame, line)
+            if event == "line":
+                waiting[key] = frame.f_lineno
+            elif event == "return":
+                calls[0] -= 1
+                if frame.f_code.co_name == "__yours__":
+                    result["value"] = _seen(arg)
+                elif steps:
+                    steps[-1]["returned"] = [frame.f_code.co_name, _seen(arg)]
+        return tracer
+
+    error = None
+    capped = False
+    with contextlib.redirect_stdout(out):
+        sys.settrace(tracer)
+        try:
+            ns["__yours__"](*[params[n] for n in names])
+        except _Enough:
+            capped = True
+        except BaseException as e:
+            frames = [f for f in traceback.extract_tb(e.__traceback__) if f.filename == "<yours>"]
+            where = frames[-1].lineno - 1 if frames else None
+            error = {"message": f"{type(e).__name__}: {e}" if str(e) else type(e).__name__, "line": where}
+        finally:
+            sys.settrace(None)
+    reply = {"ok": True, "steps": steps, "stdout": out.lines(), "capped": capped}
+    if "value" in result:
+        reply["value"] = result["value"]
+    if error:
+        reply["failed"] = error
+    return json.dumps(reply, default=_jsonable)
+
 def run(files_json, main):
     _write(json.loads(files_json))
     out = _Capture()
@@ -223,6 +347,7 @@ onmessage = async ({ data }) => {
     else if (data.kind === "time") reply = call(py, "timing", data.code, data.entry, json(data.inputs), data.repeat || 3, (n, ms) => postMessage({ progress: true, n, ms }));
     else if (data.kind === "script") reply = call(py, "script", json(data.files), json(data.tests));
     else if (data.kind === "run") reply = call(py, "run", json(data.files), data.main);
+    else if (data.kind === "trace") reply = call(py, "dry_run", data.code, json(data.input), data.cap || 2000);
     else reply = { ok: false, error: `Unknown request ${data.kind}` };
   } catch (e) {
     reply = { ok: false, error: String((e && e.message) || e).split("\n").filter(Boolean).slice(-1)[0] };

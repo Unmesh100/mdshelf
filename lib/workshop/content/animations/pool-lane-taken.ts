@@ -43,6 +43,7 @@ export const animation: Animation<Input> = {
     { label: "One booking covers the rest", input: { bookings: [[10, 12], [9, 19], [13, 14], [16, 18]] } },
   ],
   inputHint: "bookings as start-end hours, e.g. 14-16, 9-11, 10-12, 15-17",
+  dry: ({ bookings }) => ({ bookings: bookings.map(([start, end]) => ({ start, end })) }),
   parse(text) {
     const parts = text.split(",").map((p) => p.trim()).filter(Boolean);
     if (parts.length < 1 || parts.length > 8) throw new Error("Give between 1 and 8 bookings, separated by commas.");

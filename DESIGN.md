@@ -167,12 +167,61 @@ mechanisms, short (under a third of a second) and quiet, through a gentle low-pa
 | copy | two small bells | Copy on a code block |
 | on | two rising notes | sound turned back on |
 
-Rules: sound answers a press, never a hover or a key (someone moving through the page by
-keyboard hears nothing), and with a mouse it fires on the way down, in the same frame as the
-press it belongs to. It is never the only feedback: every cue has a visual twin. The speaker
+**Typing** has its own voice, asked for by the owner: every key sounds as it goes down (the
+click of the stem, then the cap knocking on the plate) and more softly as it comes back up.
+No two keys sound alike. Each key's place on the keyboard decides its voice: the row sets
+the pitch (number row highest, space bar lowest), the column sets where it sounds from, left
+to right, and a hash of its name colours the knock. Space, Enter, Backspace, Tab, Escape,
+arrows, digits and punctuation each have a family character (a deep bar with a rattling
+stabiliser, a heavy press with a small ring, a double tick, and so on). A held key repeats
+silently, except erasing, which chatters.
+
+Rules: a press sounds, a hover never does, and with a mouse the sound fires on the way down,
+in the same frame as the press it belongs to. It is never the only feedback: every cue has a visual twin. The speaker
 in the header turns it all off, and the choice is kept (`localStorage.sound`, applied before
 first paint). It is on by default because the owner asked for it; the audio context only
 starts inside a press, as browsers require.
+
+## Scrolling
+
+There is no scrollbar anywhere, on the page or in any panel; everything still scrolls by
+wheel, touch and keys. Lenis smooths the wheel (`lerp 0.072`, on the one clock); under
+reduced motion it is off and scrolling is native.
+
+## The first visit
+
+On the first visit to the shelf in a session (`sessionStorage.opened`, set before first
+paint), the title rises out of its two lines, the board is laid from the left, the books are
+set on it one after another, and only then does the lamp come on. About two seconds, once;
+never under reduced motion, never on a return. Section titles further down a page are inked
+from the left as they come into view (`components/Reveals.tsx`); only titles that start out
+of sight wait, so nothing on screen ever blinks out.
+
+The header is frosted: the page scrolls under it, softly blurred. A fine paper grain lies
+over every page, still, at 5% (7% inverted in dark).
+
+## Panels and editors
+
+Wherever there is an editor (problems, labs, the arena, data, animated patterns), the panels
+are resizable: a handle between the columns and one between the code and its console. A
+handle is a thin line with a small grip; it lights in the accent when reached for. Drag it,
+or focus it and use the arrow keys (Shift for bigger steps, Home and End for the limits,
+Enter or a double click to reset). Sizes are kept per room (`localStorage split:*`).
+Column handles only exist where the columns sit side by side (1024px and up).
+
+## Dry runs
+
+Every animated pattern has a third tab, **Your own**: an editor that takes Python, or
+pseudocode in the style the animations are written in (`for i from 0 to n - 1:`, `else if`,
+`lo = 0, hi = n - 1`, `push x onto stack`, `stop`, `none`). Pseudocode is read into Python one
+line for one line (`lib/workshop/dryrun.ts`), so the line numbers stay yours. The code runs
+in Pyodide under Python's own tracer, which keeps every variable after each line; each
+moment becomes a frame the player draws the same way as its own: lists as rows of cells with
+`i`, `j`, `lo`, `hi` and the like pointing in, tables as grids, rows of text as maps, linked
+lists as chains, sets and maps as lists. The editor lights the line that just ran. The input
+is the one chosen on the left; its names are ready to use, with `n` (and `m`) when the code
+uses them. Errors point at their line, and a pseudocode line that cannot be read shows how
+it was read. A run stops after 1,500 steps, so a loop that never ends cannot hang the page.
 
 ## Pages
 
