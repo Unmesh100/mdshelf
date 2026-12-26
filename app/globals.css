@@ -1,76 +1,91 @@
 @import "tailwindcss";
-@import "katex/dist/katex.min.css";
 @import "./shelf.css";
 
 @custom-variant dark { @media screen { &:where([data-theme="dark"], [data-theme="dark"] *) { @slot; } } }
 
 /* ------------------------------------------------------------------ */
-/* Tokens                                                              */
-/* The page stays white and quiet. Colour comes from the books, which  */
-/* set --book and its companions (see lib/cloth.ts).                   */
+/* Tokens (see DESIGN.md)                                              */
+/* A quiet reading-room page in ink. Colour belongs to the books,      */
+/* which set --book and its companions (see lib/cloth.ts).             */
 /* ------------------------------------------------------------------ */
 
 :root {
-  --bg: #ffffff;
-  --surface: #f3f5f6;
-  --sunken: #e8ebed;
-  --fg: #14181b;
-  --fg-muted: #465057;
-  --fg-subtle: #5d6870;
-  --line: rgb(20 24 27 / 0.13);
-  --line-strong: rgb(20 24 27 / 0.3);
+  --bg: #f7f7f4;
+  --surface: #eeeeea;
+  --sunken: #e4e4df;
+  --fg: #141414;
+  --fg-muted: #505357;
+  --fg-subtle: #5c6064;
+  --line: rgb(20 20 20 / 0.13);
+  --line-strong: rgb(20 20 20 / 0.3);
   --accent: #2443d6;
   --good: #1b6e49;
   --bad: #b8261d;
   --warn: #875700;
-  --ink: #14181b;
-  --on-ink: #ffffff;
-  --board: #14181b;
-  --code-bg: #f3f5f6;
+  --ink: #141414;
+  --on-ink: #f7f7f4;
+  --board: #141414;
+  --code-bg: #eeeeea;
 
   --tok-keyword: #2443d6;
   --tok-string: #1b6e49;
-  --tok-comment: #5d6870;
+  --tok-comment: #5c6064;
   --tok-constant: #a5350f;
   --tok-function: #6a39a8;
-  --tok-punctuation: #465057;
+  --tok-punctuation: #505357;
 
   --book: var(--accent);
   --on-book: #ffffff;
+  --book-deep: #1a319f;
+  --book-mid: #6b83f2;
+  --book-light: #ffffff;
   --book-ink: var(--accent);
   --book-ink-dark: #9db0ff;
 
+  /* Bookcloth: a fine weave and a little grain, printed over a book's colour. */
+  --weave:
+    repeating-linear-gradient(0deg, rgb(0 0 0 / 0.045) 0 1px, transparent 1px 3px),
+    repeating-linear-gradient(90deg, rgb(255 255 255 / 0.04) 0 1px, transparent 1px 3px),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .9 -.32'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)' opacity='.35'/%3E%3C/svg%3E");
+
   --header-h: 4rem;
+  --gutter: clamp(1.25rem, 2.5vw, 2rem);
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-turn: cubic-bezier(0.65, 0, 0.35, 1);
+
+  --t-mega: clamp(3.25rem, 1rem + 9vw, 10.5rem);
+  --t-xl: clamp(2.6rem, 1.3rem + 4.4vw, 5.75rem);
+  --t-l: clamp(2rem, 1.25rem + 2.4vw, 3.5rem);
+  --t-m: clamp(1.375rem, 1.15rem + 0.7vw, 1.875rem);
   color-scheme: light;
 }
 
 /* On screen only: paper is always light. */
 @media screen {
   [data-theme="dark"] {
-    --bg: #15181a;
-    --surface: #1e2225;
-    --sunken: #2a2f33;
-    --fg: #e8ecee;
-    --fg-muted: #b3bcc1;
-    --fg-subtle: #98a2a8;
-    --line: rgb(232 236 238 / 0.14);
-    --line-strong: rgb(232 236 238 / 0.32);
+    --bg: #0f1011;
+    --surface: #191b1c;
+    --sunken: #242729;
+    --fg: #ecebe6;
+    --fg-muted: #b2b4b4;
+    --fg-subtle: #999c9e;
+    --line: rgb(236 235 230 / 0.13);
+    --line-strong: rgb(236 235 230 / 0.3);
     --accent: #9db0ff;
     --good: #7ed3a8;
     --bad: #ff9a8f;
     --warn: #f4c453;
-    --ink: #e8ecee;
-    --on-ink: #15181a;
-    --board: #3a4146;
-    --code-bg: #1e2225;
+    --ink: #ecebe6;
+    --on-ink: #0f1011;
+    --board: #2e3134;
+    --code-bg: #191b1c;
 
     --tok-keyword: #9db0ff;
     --tok-string: #8fd8b2;
-    --tok-comment: #98a2a8;
+    --tok-comment: #999c9e;
     --tok-constant: #ffab8c;
     --tok-function: #d0bcff;
-    --tok-punctuation: #b3bcc1;
+    --tok-punctuation: #b2b4b4;
     color-scheme: dark;
   }
 }
@@ -97,6 +112,23 @@
   --font-mono: var(--font-geist-mono), ui-monospace, SFMono-Regular, Menlo, monospace;
 }
 
+/* Cloth on board has square corners; things on the page take only a hint of a radius. */
+@theme {
+  --radius-sm: 2px;
+  --radius-md: 2px;
+  --radius-lg: 3px;
+  --radius-xl: 4px;
+  --radius-2xl: 5px;
+}
+
+@property --fade-l { syntax: "<length>"; inherits: false; initial-value: 0px; }
+@property --fade-r { syntax: "<length>"; inherits: false; initial-value: 0px; }
+@keyframes tab-fade {
+  0% { --fade-l: 0px; --fade-r: 2.5rem; }
+  8%, 92% { --fade-l: 2.5rem; --fade-r: 2.5rem; }
+  100% { --fade-l: 2.5rem; --fade-r: 0px; }
+}
+
 @layer base {
   html {
     --anchor-offset: calc(var(--header-h) + 1.5rem);
@@ -105,6 +137,9 @@
     /* `clip`, unlike `hidden`, keeps sticky bars working. */
     overflow-x: clip;
   }
+  /* No word left alone on the last line of a paragraph; headings share their lines out evenly. */
+  p, li, dd, figcaption, blockquote { text-wrap: pretty; }
+  h1, h2, h3 { text-wrap: balance; }
   /* Below lg, pages with the sticky chapter bar need extra room under the header. */
   @media (max-width: 1023.98px) {
     html:has([data-chapter-bar]) { --anchor-offset: calc(var(--header-h) + 4.25rem); }
@@ -123,6 +158,7 @@
     line-height: 1.5;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
+    font-feature-settings: "kern";
   }
 
   h1, h2, h3 { text-wrap: balance; }
@@ -130,32 +166,47 @@
   button, summary { cursor: pointer; }
   button:disabled { cursor: default; }
 
-  ::selection { background: var(--accent); color: var(--bg); }
+  ::selection { background: var(--book); color: var(--on-book); }
 
   :focus-visible {
-    outline: 2px solid var(--accent);
-    outline-offset: 2px;
-    border-radius: 3px;
+    outline: 2px solid var(--fg);
+    outline-offset: 3px;
+    border-radius: 2px;
   }
 }
 
 @layer components {
   /* ------------------------------------------------------------------ */
-  /* Type and controls                                                   */
+  /* Type                                                                */
   /* ------------------------------------------------------------------ */
 
-  /* Headings: a wide, heavy grotesque, the way a spine is lettered. */
+  /* The catalogue voice: large, normal width, not heavy. */
   .display {
-    font-weight: 720;
-    font-stretch: 106%;
-    letter-spacing: -0.032em;
-    line-height: 1.02;
+    font-weight: 560;
+    font-stretch: 100%;
+    letter-spacing: -0.042em;
+    line-height: 0.98;
+  }
+  /* Spine lettering: condensed and heavy, for the titles of books. */
+  .spine {
+    font-weight: 800;
+    font-stretch: 74%;
+    letter-spacing: -0.012em;
+    line-height: 0.88;
   }
   .head {
-    font-weight: 660;
-    font-stretch: 102%;
-    letter-spacing: -0.016em;
+    font-weight: 600;
+    font-stretch: 100%;
+    letter-spacing: -0.02em;
     line-height: 1.25;
+  }
+  /* The book's own voice, for leads and statements beside the catalogue. */
+  .lead {
+    font-family: var(--font-read);
+    font-size: clamp(1.125rem, 1.05rem + 0.35vw, 1.3125rem);
+    line-height: 1.55;
+    font-weight: 400;
+    color: var(--fg-muted);
   }
   /* Small supporting text beside something larger. */
   .label {
@@ -163,43 +214,84 @@
     line-height: 1.4;
     font-weight: 500;
   }
+  .t-mega { font-size: var(--t-mega); }
+  .t-xl { font-size: var(--t-xl); }
+  .t-l { font-size: var(--t-l); }
+  .t-m { font-size: var(--t-m); }
 
   .border-book { border-color: var(--book); }
+
+  /* Bookcloth over a book's colour. */
+  .cloth { background: var(--weave), var(--book); }
 
   .scroll-thin { scrollbar-width: thin; scrollbar-color: var(--line-strong) transparent; }
   .no-scrollbar { scrollbar-width: none; }
   .no-scrollbar::-webkit-scrollbar { display: none; }
 
-  /* A link inside text or standing beside a button. */
-  .link {
-    text-decoration: underline;
-    text-decoration-thickness: 1px;
-    text-decoration-color: var(--line-strong);
-    text-underline-offset: 0.25em;
-    transition: text-decoration-color 140ms ease;
-  }
-  .link:hover, .group:hover .link-of-group { text-decoration: underline; text-decoration-thickness: 1px; text-decoration-color: currentColor; text-underline-offset: 0.25em; }
+  /* ------------------------------------------------------------------ */
+  /* Links and controls                                                  */
+  /* ------------------------------------------------------------------ */
 
+  /* A link inside text or beside a button: underlined at rest; the line rises into a band. */
+  .link, .link-of-group {
+    text-decoration: none;
+    background:
+      linear-gradient(color-mix(in oklab, var(--book) 24%, transparent) 0 0) 0 100% / 100% 0 no-repeat,
+      linear-gradient(currentColor 0 0) 0 100% / 100% 1px no-repeat;
+    -webkit-box-decoration-break: clone;
+    box-decoration-break: clone;
+    padding-bottom: 0.06em;
+    transition: background-size 380ms var(--ease);
+  }
+  .link-of-group { background-size: 100% 0, 0 1px; }
+  /* A little air above an inline link makes it a 24 px target without moving its underline. */
+  .link { padding-top: 0.2em; }
+  @media (hover: hover) {
+    .link:hover, .group:hover .link-of-group { background-size: 100% 0.5em, 100% 1px; }
+  }
+  .link:focus-visible, .group:focus-visible .link-of-group { background-size: 100% 0.5em, 100% 1px; }
+
+  /* Primary action: ink, and the book's cloth floods up from below like a book drawn out of a row. */
   .btn, .btn-ink {
+    --flood: var(--book);
+    --on-flood: var(--on-book);
+    position: relative;
+    isolation: isolate;
+    overflow: clip;
     display: inline-flex;
     align-items: center;
     justify-content: center;
     gap: 0.5rem;
-    min-height: 2.75rem;
-    padding: 0.5rem 1.125rem;
-    border-radius: 7px;
+    min-height: 2.875rem;
+    padding: 0.5rem 1.25rem;
+    border-radius: 2px;
     font-size: 1rem;
     font-weight: 600;
     line-height: 1.2;
-    transition: background-color 140ms ease, transform 140ms var(--ease);
+    letter-spacing: -0.005em;
+    transition: color 260ms var(--ease), box-shadow 260ms var(--ease), scale 160ms var(--ease);
+  }
+  .btn::before, .btn-ink::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: var(--flood);
+    translate: 0 101%;
+    transition: translate 420ms var(--ease);
   }
   .btn-ink { background: var(--ink); color: var(--on-ink); }
-  .btn { box-shadow: inset 0 0 0 1px var(--line-strong); color: var(--fg); }
-  .btn-ink:active, .btn:active { transform: scale(0.97); }
+  .btn { box-shadow: inset 0 0 0 1px var(--line-strong); color: var(--fg); --flood: var(--ink); --on-flood: var(--on-ink); }
+  .btn-ink:active, .btn:active { scale: 0.97; }
   @media (hover: hover) {
-    .btn-ink:hover { background: color-mix(in oklab, var(--ink) 84%, var(--bg)); }
-    .btn:hover { background: var(--surface); }
+    :is(.btn, .btn-ink):hover { color: var(--on-flood); }
+    :is(.btn, .btn-ink):hover::before { translate: 0 0; }
+    .btn:hover { box-shadow: inset 0 0 0 1px var(--ink); }
   }
+  :is(.btn, .btn-ink):focus-visible { color: var(--on-flood); }
+  :is(.btn, .btn-ink):focus-visible::before { translate: 0 0; }
+  :is(.btn, .btn-ink) svg { transition: translate 380ms var(--ease); }
+  @media (hover: hover) { :is(.btn, .btn-ink):hover svg { translate: 0.25rem 0; } }
 
   /* Square icon button in bars and dialogs. */
   .icon-btn {
@@ -208,13 +300,22 @@
     width: 2.5rem;
     height: 2.5rem;
     flex-shrink: 0;
-    border-radius: 7px;
+    border-radius: 2px;
     color: var(--fg-muted);
-    transition: background-color 140ms ease, color 140ms ease;
+    transition: background-color 160ms ease, color 160ms ease;
   }
-  @media (hover: hover) { .icon-btn:hover { background: var(--sunken); color: var(--fg); } }
+  .icon-btn svg { transition: scale 300ms var(--ease), rotate 400ms var(--ease); }
+  @media (hover: hover) {
+    .icon-btn:hover { background: var(--sunken); color: var(--fg); }
+    .icon-btn:hover svg { scale: 1.12; }
+  }
 
-  /* Tabs and page links in a bar: the current one is underlined in ink. */
+  /* The search button: the lens leans in to look. */
+  .search-trigger svg { transition: rotate 420ms var(--ease), scale 420ms var(--ease); }
+  @media (hover: hover) { .search-trigger:hover svg { rotate: -14deg; scale: 1.15; } }
+  .search-trigger:focus-visible svg { rotate: -14deg; scale: 1.15; }
+
+  /* Tabs and page links in a bar: a line draws in under the one you point at; the current one keeps it. */
   .bar-link {
     position: relative;
     display: flex;
@@ -223,26 +324,107 @@
     font-size: 0.9375rem;
     font-weight: 500;
     color: var(--fg-muted);
-    transition: color 140ms ease;
+    transition: color 160ms ease;
   }
-  .bar-link:hover { color: var(--fg); }
-  .bar-link:is([aria-current="page"], [aria-selected="true"]) { color: var(--fg); font-weight: 620; }
-  .bar-link:is([aria-current="page"], [aria-selected="true"])::after { content: ""; position: absolute; inset: auto 0 0; height: 2px; background: var(--fg); }
+  .bar-link::after {
+    content: "";
+    position: absolute;
+    inset: auto 0 0;
+    height: 2px;
+    background: var(--fg);
+    scale: 0 1;
+    transform-origin: left;
+    transition: scale 420ms var(--ease), opacity 420ms var(--ease);
+  }
+  /* A hover draws a faint rule; only the page you are on keeps the full one. */
+  @media (hover: hover) {
+    .bar-link:hover { color: var(--fg); }
+    .bar-link:hover::after { scale: 1 1; opacity: 0.32; }
+  }
+  .bar-link:focus-visible::after { scale: 1 1; opacity: 0.32; }
+  /* The ring hugs the word, not the full height of the bar, so it never meets the bar's edges. */
+  .bar-link:focus-visible { outline: none; }
+  .bar-link:focus-visible::before {
+    content: "";
+    position: absolute;
+    inset: calc(50% - 1rem) -0.5rem;
+    border: 2px solid var(--fg);
+    border-radius: 2px;
+    pointer-events: none;
+  }
 
-  /* A row in a list that is one link. */
-  .row-link { transition: background-color 140ms ease; }
-  @media (hover: hover) { .row-link:hover { background: var(--surface); } }
+  /* A slip: a ruled card tucked into a room, marked with a tab of cloth like a bookmark. */
+  .slip { position: relative; border-top: 1px solid var(--line-strong); padding-top: 1.5rem; }
+  .slip::before { content: ""; position: absolute; top: -2px; left: 0; width: 2.5rem; height: 3px; background: var(--weave), var(--book); }
+
+  /* A row of tabs or a line of code wider than its box fades at whichever edge has more to scroll to. */
+  .edge-fade {
+    mask-image: linear-gradient(to right, transparent, #000 var(--fade-l), #000 calc(100% - var(--fade-r)), transparent);
+  }
+  @supports (animation-timeline: scroll()) {
+    .edge-fade { animation: tab-fade linear both; animation-timeline: scroll(self inline); }
+  }
+
+  /* Skip link: hidden above the header until it takes focus, then it sits over the logo. */
+  .skip-link {
+    position: fixed;
+    top: 0.5rem;
+    left: var(--gutter);
+    z-index: 200;
+    min-width: 11rem;
+    translate: 0 calc(-100% - 1rem);
+  }
+  .skip-link:focus { translate: 0 0; }
+  .bar-link:is([aria-current="page"], [aria-selected="true"]) { color: var(--fg); font-weight: 620; }
+  .bar-link:is([aria-current="page"], [aria-selected="true"])::after { scale: 1 1; opacity: 1; }
+
+  /* A row in a list that is one link: pointed at, it slides out a little and shows a tab of cloth,
+     like a book pulled half out of the shelf to read its spine. */
+  .row-link {
+    position: relative;
+    transition: translate 420ms var(--ease), background-color 200ms ease;
+  }
+  .row-link::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0.5rem;
+    bottom: 0.5rem;
+    width: 3px;
+    background: var(--book);
+    scale: 1 0;
+    transition: scale 420ms var(--ease);
+  }
+  @media (hover: hover) {
+    .row-link:hover { translate: 0.5rem 0; }
+    .row-link:hover::before { scale: 1 1; }
+  }
+  .row-link:focus-visible::before { scale: 1 1; }
+  /* A row with no inner padding hangs its tab in the gutter, clear of the first letter. */
+  .row-flush::before { left: -0.75rem; }
 
   .field {
     width: 100%;
-    border-radius: 7px;
+    border-radius: 2px;
     background: var(--bg);
     box-shadow: inset 0 0 0 1px var(--line-strong);
     font-size: 1rem;
-    transition: box-shadow 140ms ease;
+    transition: box-shadow 160ms ease;
   }
-  .field:focus { outline: none; box-shadow: inset 0 0 0 2px var(--accent); }
+  .field:focus { outline: none; box-shadow: inset 0 0 0 2px var(--fg); }
   .field::placeholder { color: var(--fg-subtle); }
+
+  /* Contents: a title, a dotted leader, the minutes. */
+  .leader { display: flex; align-items: last baseline; min-width: 0; }
+  .leader::after {
+    content: "";
+    flex: 1 1 1.5rem;
+    min-width: 1.5rem;
+    margin-inline: 0.5rem 0.25rem;
+    border-bottom: 1px dotted var(--line-strong);
+    translate: 0 -0.28em;
+  }
+
 
   /* ------------------------------------------------------------------ */
   /* Overlays: short entrances, shorter exits                            */
@@ -300,16 +482,36 @@
 
   .prose :is(h2, h3, h4, h5, h6) { position: relative; font-family: var(--font-sans); text-wrap: balance; }
   .prose h2 {
-    font-size: 1.85em;
-    font-weight: 720;
-    font-stretch: 104%;
-    line-height: 1.12;
-    letter-spacing: -0.028em;
-    margin-top: 2.4em;
+    font-size: 1.9em;
+    font-weight: 580;
+    line-height: 1.08;
+    letter-spacing: -0.038em;
+    margin-top: 2.6em;
+    padding-top: 0.9em;
   }
-  .prose h3 { font-size: 1.28em; font-weight: 680; letter-spacing: -0.016em; line-height: 1.28; margin-top: 2em; }
-  .prose :is(h4, h5, h6) { font-size: 1.04em; font-weight: 680; line-height: 1.35; margin-top: 1.7em; }
+  /* Each section opens under a short rule in the book's cloth, as a printed section break. */
+  .prose h2::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 2.5rem;
+    height: 3px;
+    background: var(--book);
+  }
+  .prose h3 { font-size: 1.3em; font-weight: 620; letter-spacing: -0.022em; line-height: 1.25; margin-top: 2em; }
+  .prose :is(h4, h5, h6) { font-size: 1.04em; font-weight: 660; line-height: 1.35; margin-top: 1.7em; }
   .prose > :is(h2, h3):first-child { margin-top: 0; }
+
+  /* The chapter opens with a drop cap in the book's ink. */
+  .prose-opening > p:first-child::first-letter {
+    initial-letter: 3;
+    -webkit-initial-letter: 3;
+    margin-right: 0.12em;
+    font-weight: 600;
+    color: var(--book-ink);
+  }
+  @media screen { [data-theme="dark"] .prose-opening > p:first-child::first-letter { color: var(--book-ink-dark); } }
   .prose :is(h2, h3, h4) + * { margin-top: 0.7em; }
 
   .prose .heading-anchor {
@@ -323,15 +525,25 @@
   .prose :is(h2, h3, h4):hover .heading-anchor, .prose .heading-anchor:focus-visible { opacity: 1; }
 
   .prose a:not(.heading-anchor) {
-    text-decoration: underline;
-    text-decoration-thickness: 1px;
-    text-decoration-color: var(--fg-subtle);
-    text-underline-offset: 0.2em;
-    transition: color 140ms ease, text-decoration-color 140ms ease;
+    text-decoration: none;
+    background:
+      linear-gradient(color-mix(in oklab, var(--book) 22%, transparent) 0 0) 0 100% / 100% 0 no-repeat,
+      linear-gradient(var(--fg-subtle) 0 0) 0 100% / 100% 1px no-repeat;
+    -webkit-box-decoration-break: clone;
+    box-decoration-break: clone;
+    transition: background-size 380ms var(--ease);
   }
-  .prose a:not(.heading-anchor):hover { color: var(--accent); text-decoration-color: currentColor; }
+  @media (hover: hover) { .prose a:not(.heading-anchor):hover { background-size: 100% 0.55em, 100% 1px; } }
+  .prose a:not(.heading-anchor):focus-visible { background-size: 100% 0.55em, 100% 1px; }
 
   .prose strong { font-weight: 680; }
+
+  /* Literata's italic is its own file (not preloaded), so italic text in the reading voice names it. */
+  .prose :is(em, i, cite, blockquote, .figure-caption), :is(.lead, .font-read) :is(em, i) {
+    font-family: var(--font-literata-italic), var(--font-literata), Georgia, serif;
+  }
+  .prose :is(h2, h3, h4, h5, h6, th, .dialogue-speaker) :is(em, i) { font-family: inherit; }
+  .prose blockquote :is(strong, b) { font-family: var(--font-read); }
 
   .prose :is(ul, ol) { padding-left: 1.5em; }
   .prose ul { list-style: disc; }
@@ -343,7 +555,8 @@
   .prose li > p { margin: 0; }
   .prose li > p + p { margin-top: 0.6em; }
 
-  .prose blockquote { padding: 1em 1.25em; border-radius: 8px; background: var(--surface); }
+  .prose blockquote { padding: 0.15em 0 0.15em 1.25em; border-left: 3px solid var(--book); font-style: italic; color: var(--fg-muted); }
+  .prose blockquote :is(strong, code) { font-style: normal; color: var(--fg); }
   .prose blockquote > * + * { margin-top: 0.7em; }
 
   .prose hr { border: 0; height: 1px; background: var(--line); margin-block: 2.8em; }
@@ -353,7 +566,7 @@
     font-size: 0.85em;
     background: var(--sunken);
     padding: 0.1em 0.35em;
-    border-radius: 4px;
+    border-radius: 2px;
     white-space: break-spaces;
   }
 
@@ -369,8 +582,8 @@
   /* Figures. Each drawing has a light and a dark version; the theme shows one. */
   .prose figure.figure { margin-top: 2em; text-align: center; }
   .prose figure.figure + * { margin-top: 1.6em; }
-  .prose img { display: inline-block; max-width: 100%; height: auto; border-radius: 8px; cursor: zoom-in; }
-  .prose .figure-caption { margin-top: 0.7em; text-align: center; font-family: var(--font-sans); font-size: 0.9375rem; line-height: 1.45; color: var(--fg-muted); }
+  .prose img { display: inline-block; max-width: 100%; height: auto; border-radius: 3px; cursor: zoom-in; }
+  .prose .figure-caption { max-width: 34rem; margin: 0.8em auto 0; text-align: center; font-style: italic; font-size: 0.9375rem; line-height: 1.5; color: var(--fg-muted); }
   .fig-dark, [data-theme="dark"] .fig-light { display: none !important; }
   [data-theme="dark"] .fig-dark { display: inline-block !important; }
 
@@ -396,12 +609,12 @@
   /* Code                                                                */
   /* ------------------------------------------------------------------ */
 
-  .prose .code-block { margin-top: 1.5em; border-radius: 8px; background: var(--code-bg); overflow: hidden; }
+  .prose .code-block { margin-top: 1.5em; border-radius: 3px; background: var(--code-bg); overflow: hidden; box-shadow: inset 3px 0 0 var(--book); }
   .prose .code-block + * { margin-top: 1.5em; }
   .prose .code-header { display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; height: 2.75rem; padding: 0 0.375rem 0 1.125rem; font-family: var(--font-sans); }
   .prose .code-header + pre { padding-top: 0.1rem; }
   .prose :is(.code-lang, .code-tab, .copy-btn) { font-size: 0.875rem; font-weight: 500; color: var(--fg-subtle); }
-  .prose .copy-btn { height: 2rem; padding: 0 0.75rem; border-radius: 6px; flex-shrink: 0; transition: color 140ms ease, background-color 140ms ease; }
+  .prose .copy-btn { height: 2rem; padding: 0 0.75rem; border-radius: 2px; flex-shrink: 0; transition: color 140ms ease, background-color 140ms ease; }
   .prose .copy-btn:hover { color: var(--fg); background: var(--sunken); }
   .prose .copy-btn[data-copied] { color: var(--good); }
 
@@ -436,8 +649,50 @@
   .tp { color: var(--tok-punctuation); }
 }
 
+/* ------------------------------------------------------------------ */
+/* Between pages (React <ViewTransition>, see DESIGN.md)               */
+/* The header and the chapter rail hold still; the page crossfades;    */
+/* chapters turn like pages; a book's cloth opens into its own page.   */
+/* ------------------------------------------------------------------ */
+
+::view-transition { pointer-events: none; }
+::view-transition-group(site-header), ::view-transition-group(book-rail) { animation: none; z-index: 100; }
+::view-transition-old(site-header), ::view-transition-old(book-rail) { display: none; }
+::view-transition-new(site-header), ::view-transition-new(book-rail) { animation: none; }
+
+/* Any other page is laid down like a leaf turned over from the right, over the one before. */
+::view-transition-old(.page) { animation: 420ms ease-in both vt-sink; }
+::view-transition-new(.page) { animation: 500ms var(--ease-turn) both vt-leaf; }
+
+/* Opening a book: the cloth does the moving, so the pages around it only fade. */
+::view-transition-old(.open-book) { animation: 180ms ease-in both vt-fade-out; }
+::view-transition-new(.open-book) { animation: 320ms ease-out 300ms both vt-fade-in; }
+
+::view-transition-old(.turn-forward) { animation: 380ms var(--ease-turn) both vt-leave-left; }
+::view-transition-new(.turn-forward) { animation: 520ms var(--ease) 120ms both vt-arrive-right; }
+::view-transition-old(.turn-back) { animation: 380ms var(--ease-turn) both vt-leave-right; }
+::view-transition-new(.turn-back) { animation: 520ms var(--ease) 120ms both vt-arrive-left; }
+
+/* The cloth: the old book and the new cover are cropped, not stretched, so the cover seems to open out. */
+::view-transition-group(.cloth) { animation-duration: 680ms; animation-timing-function: var(--ease-turn); z-index: 50; }
+::view-transition-image-pair(.cloth) { overflow: clip; }
+::view-transition-old(.cloth), ::view-transition-new(.cloth) { height: 100%; object-fit: cover; object-position: left top; }
+/* The small spine is gone before it is blown up; the large cover, crisp when shrunk, carries the move. */
+::view-transition-old(.cloth) { animation: 110ms linear both vt-fade-out; }
+::view-transition-new(.cloth) { animation: 160ms ease-out both vt-fade-in; }
+
+@keyframes vt-fade-out { to { opacity: 0; } }
+@keyframes vt-fade-in { from { opacity: 0; } }
+@keyframes vt-sink { to { opacity: 0; translate: -24px 0; } }
+@keyframes vt-leaf { from { clip-path: inset(0 0 0 100%); translate: 40px 0; } to { clip-path: inset(0 0 0 0); } }
+@keyframes vt-leave-left { to { opacity: 0; translate: -64px 0; } }
+@keyframes vt-arrive-right { from { opacity: 0; translate: 64px 0; } }
+@keyframes vt-leave-right { to { opacity: 0; translate: 64px 0; } }
+@keyframes vt-arrive-left { from { opacity: 0; translate: -64px 0; } }
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: 0.01ms !important; animation-delay: 0ms !important; transition: none !important; }
+  ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; }
 }
 
 @media print {

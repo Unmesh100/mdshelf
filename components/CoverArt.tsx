@@ -14,7 +14,7 @@ function Patterns() {
   return (
     <>
       {bars.map((h, i) => (
-        <rect key={i} x={(i - 2) * 10} y={100 - h} width={10.05} height={h} className={i >= 6 && i <= 8 ? "art-light" : "art-deep"} />
+        <rect key={i} x={(i - 2) * 10} y={100 - h} width={10.4} height={h} className={i >= 6 && i <= 8 ? "art-light" : "art-deep"} />
       ))}
       <path d="M41.2 100V14H68.8V100" className="art-line" strokeWidth={2.4} />
     </>

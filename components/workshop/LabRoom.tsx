@@ -144,7 +144,7 @@ export function LabRoom({ lab, step, index }: { lab: LabInfo; step: LabStepView;
                     <span
                       aria-label={state === "pass" ? "Done" : state === "fail" ? "Not passing yet" : "Not checked"}
                       role="img"
-                      className={cn("grid size-6 shrink-0 place-items-center rounded-[6px] text-[0.875rem] font-semibold tabular-nums", state === "pass" ? "bg-good text-bg" : state === "fail" ? "bg-bad text-bg" : "bg-sunken")}
+                      className={cn("grid size-6 shrink-0 place-items-center rounded-[2px] text-[0.875rem] font-semibold tabular-nums", state === "pass" ? "bg-good text-bg" : state === "fail" ? "bg-bad text-bg" : "bg-sunken")}
                     >
                       {state === "pass" ? <CheckIcon width={15} height={15} strokeWidth={3} /> : k + 1}
                     </span>

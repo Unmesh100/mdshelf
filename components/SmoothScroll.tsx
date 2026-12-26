@@ -3,6 +3,7 @@
 import Lenis from "lenis";
 import { usePathname } from "next/navigation";
 import { useEffect } from "react";
+import { onFrame } from "@/lib/clock";
 import { scrollToTarget, setLenis } from "@/lib/scroll";
 
 /**
@@ -15,19 +16,25 @@ export function SmoothScroll() {
   useEffect(() => {
     const reduce = window.matchMedia("(prefers-reduced-motion: reduce)");
     let lenis: Lenis | null = null;
+    let off: (() => void) | null = null;
 
     const start = () => {
       if (reduce.matches || lenis) return;
-      lenis = new Lenis({
-        autoRaf: true,
+      const instance = new Lenis({
+        // Driven by the site's one clock rather than a loop of its own.
+        autoRaf: false,
         duration: 1.15,
         easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
         // Let sidebars, the outline, code blocks and overlays scroll natively.
         allowNestedScroll: true,
       });
+      lenis = instance;
+      off = onFrame((time) => instance.raf(time));
       setLenis(lenis);
     };
     const stop = () => {
+      off?.();
+      off = null;
       lenis?.destroy();
       lenis = null;
       setLenis(null);

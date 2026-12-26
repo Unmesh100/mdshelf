@@ -2,35 +2,51 @@
 
    A book is as thick as it is long: --h is its reading time in hours. On a
    narrow screen the books lie in a pile. On a wide one they stand on a shelf
-   with one turned to show its cover; turning another slides its neighbours. */
+   under a reading lamp, with one turned to show its cover; turning another
+   slides its neighbours, and its title widens from spine lettering to cover
+   lettering as it comes round. */
 
 @layer components {
   .shelf { position: relative; }
   .bk { position: relative; display: block; color: var(--on-book); }
 
+  /* Cloth over board: a weave, and the curve of a rounded spine (dark at the joints, a sheen just off centre). */
+  .bk-spine, .bk-cover {
+    background:
+      linear-gradient(90deg, rgb(0 0 0 / 0.2), rgb(0 0 0 / 0) 9%, rgb(255 255 255 / 0.09) 26%, rgb(255 255 255 / 0) 46%, rgb(0 0 0 / 0) 82%, rgb(0 0 0 / 0.16)),
+      var(--weave),
+      var(--book);
+  }
+  .bk-cover { background: linear-gradient(90deg, rgb(0 0 0 / 0.16), rgb(0 0 0 / 0) 4%, rgb(255 255 255 / 0.05) 7%, rgb(255 255 255 / 0) 12%), var(--weave), var(--book); }
+
   /* Lying in a pile */
   .bk { height: max(3.75rem, calc(var(--h) * 0.215rem)); margin-top: 2px; margin-inline: var(--nudge, 0) calc(0.875rem - var(--nudge, 0rem)); }
-  .bk-spine { display: flex; align-items: center; justify-content: space-between; gap: 1rem; height: 100%; padding-inline: 1.125rem; background: var(--book); }
-  .bk-title { font-weight: 740; font-stretch: 104%; letter-spacing: -0.035em; line-height: 1; font-size: clamp(1.35rem, 6.6vw, 2.5rem); }
+  .bk-spine { display: flex; align-items: center; justify-content: space-between; gap: 1rem; height: 100%; padding-inline: 1.125rem; }
+  .bk-spine { background: linear-gradient(180deg, rgb(0 0 0 / 0.18), rgb(0 0 0 / 0) 12%, rgb(255 255 255 / 0.08) 30%, rgb(255 255 255 / 0) 55%, rgb(0 0 0 / 0.14)), var(--weave), var(--book); }
+  .bk-title { font-weight: 800; font-stretch: 80%; letter-spacing: -0.01em; line-height: 0.9; font-size: clamp(1.6rem, 8.4vw, 3rem); }
   .bk-title > span { display: inline; }
-  .bk-note { font-size: 0.9375rem; font-weight: 600; white-space: nowrap; }
+  .bk-note { font-size: 0.875rem; font-weight: 600; white-space: nowrap; font-variant-numeric: tabular-nums; }
   .bk-cover { display: none; }
   .bk:focus-visible { outline-offset: 3px; z-index: 5; }
+  .bk:active .bk-spine { translate: 0.375rem 0; }
+  .bk-spine { transition: translate 300ms var(--ease); }
 
   /* In the menu on a wide screen the pile grows to fill the height. */
   @media (min-width: 1024px) {
     .menu-panel .bk { height: max(3.75rem, calc(var(--h) * clamp(0.215rem, 0.6svh, 0.5rem))); }
-    .menu-panel .bk-title { font-size: clamp(2.25rem, 5.6svh, 3.75rem); }
+    .menu-panel .bk-title { font-size: clamp(2.5rem, 6.2svh, 4.25rem); }
     .menu-panel .bk-spine { padding-inline: 1.5rem; }
+    @media (hover: hover) { .menu-panel .bk:hover .bk-spine { translate: 1rem 0; } }
   }
 
   /* Standing on a shelf */
   @media (min-width: 900px) {
     .shelf-frame { container-type: inline-size; }
+    .shelf-stage { position: relative; isolation: isolate; }
     .shelf[data-stand] {
-      --gap: 4px;
-      --cover: clamp(15.5rem, 24cqw, 21.5rem);
-      --tall: clamp(21rem, 50svh, 30rem);
+      --gap: 3px;
+      --cover: clamp(15.5rem, 24cqw, 22.5rem);
+      --tall: clamp(21rem, calc(100svh - 25.5rem), 38rem);
       --unit: calc((100cqw - var(--cover) - 5 * var(--gap)) / var(--spread));
       --cover-out: calc(var(--cover) + (var(--h-out) - var(--thinnest)) * var(--unit));
       height: var(--tall);
@@ -46,19 +62,38 @@
       margin: 0;
       transform: translateX(calc(var(--before) * var(--unit) + var(--after-cover) * var(--cover-out) + var(--i) * var(--gap)));
       transform-style: preserve-3d;
-      transition: transform 480ms var(--ease);
+      transition: transform 560ms var(--ease);
     }
-    [data-stand] .bk-box { position: absolute; inset: 0; transform-style: preserve-3d; transform-origin: var(--t) 50%; transition: transform 480ms var(--ease); }
+    [data-stand] .bk-box { position: absolute; inset: 0; transform-style: preserve-3d; transform-origin: var(--t) 50%; transition: transform 560ms var(--ease), translate 420ms var(--ease); }
+    /* The book that faces you lifts off the board under the pointer, ready to be taken down. */
+    [data-stand] .bk[data-out]:is(:hover, :focus-visible) .bk-box { translate: 0 -0.625rem; }
     [data-stand] :is(.bk-spine, .bk-cover) { position: absolute; inset: 0 auto 0 0; backface-visibility: hidden; }
-    [data-stand] .bk-spine { display: block; width: var(--t); padding: 0; }
+    [data-stand] .bk-spine {
+      display: block;
+      width: var(--t);
+      padding: 0;
+      background:
+        linear-gradient(90deg, rgb(0 0 0 / 0.22), rgb(0 0 0 / 0) 10%, rgb(255 255 255 / 0.1) 27%, rgb(255 255 255 / 0) 48%, rgb(0 0 0 / 0) 80%, rgb(0 0 0 / 0.18)),
+        var(--weave),
+        var(--book);
+    }
+    /* Two stamped rules near the head of the spine, as on a cloth binding. */
+    [data-stand] .bk-spine::before {
+      content: "";
+      position: absolute;
+      inset: 0.55rem 0.7rem auto;
+      height: 0.3rem;
+      border-block: 1.5px solid currentColor;
+      opacity: 0.4;
+    }
     [data-stand] .bk-spine .bk-title {
       position: absolute;
-      top: 1.25rem;
-      right: 1rem;
+      top: 1.5rem;
+      right: 0.9rem;
       writing-mode: vertical-rl;
-      line-height: 0.92;
-      font-stretch: 100%;
-      font-size: min(calc((var(--t) - 2.1rem) / 1.84), calc((var(--tall) - 5.75rem) / var(--len)));
+      line-height: 0.9;
+      font-stretch: 80%;
+      font-size: min(calc((var(--t) - 1.9rem) / 1.8), calc((var(--tall) - 6rem) / (var(--len) * 0.86)));
     }
     [data-stand] .bk-title > span { display: block; }
     [data-stand] .bk-note { position: absolute; left: 1rem; bottom: 1rem; }
@@ -67,27 +102,127 @@
       display: block;
       width: calc(var(--cover) + (var(--h) - var(--thinnest)) * var(--unit));
       overflow: hidden;
-      background: var(--book);
       transform-origin: 0 50%;
       transform: translateX(var(--t)) rotateY(90deg);
       visibility: hidden;
-      transition: visibility 0s 480ms;
+      transition: visibility 0s 560ms;
     }
-    .bk-cover .bk-title { position: absolute; left: 1.25rem; top: 1.125rem; font-size: calc(var(--cover) * 0.142); line-height: 0.94; }
+    /* On the cover the title is set wide; it widens as the book turns to face you. */
+    .bk-cover .bk-title {
+      position: absolute;
+      left: 1.25rem;
+      top: 1.125rem;
+      font-size: calc(var(--cover) * 0.142);
+      line-height: 0.92;
+      font-stretch: 70%;
+      transition: font-stretch 700ms var(--ease) 120ms;
+    }
     .bk-cover svg { position: absolute; inset: auto 0 0; width: 100%; height: var(--cover); overflow: visible; }
 
     [data-stand] .bk[data-out] { width: var(--cover-out); z-index: 2; }
     [data-stand] .bk[data-out] .bk-box { transform: translateX(calc(var(--t) * -1)) rotateY(-90deg); }
     [data-stand] .bk[data-out] .bk-cover { visibility: visible; transition-delay: 0s; }
+    [data-stand] .bk[data-out] .bk-cover .bk-title { font-stretch: 102%; }
+
+    /* The reading lamp: a pool of light over the shelf, darker towards the ends. */
+    .shelf-light {
+      position: absolute;
+      inset: 0;
+      z-index: 3;
+      overflow: clip;
+      pointer-events: none;
+      mix-blend-mode: soft-light;
+    }
+    .shelf-lamp {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: -100%;
+      width: 200%;
+      translate: var(--lamp, 25%) 0;
+      will-change: translate;
+      background:
+        radial-gradient(ellipse 22% 120% at 50% -12%, rgb(255 255 255 / 0.62), rgb(255 255 255 / 0.18) 45%, rgb(255 255 255 / 0) 72%),
+        radial-gradient(ellipse 48% 160% at 50% 0%, rgb(0 0 0 / 0) 40%, rgb(0 0 0 / 0.42) 100%),
+        linear-gradient(rgb(0 0 0 / 0) 55%, rgb(0 0 0 / 0.22));
+    }
+    [data-theme="dark"] .shelf-lamp {
+      background:
+        radial-gradient(ellipse 22% 120% at 50% -12%, rgb(255 244 220 / 0.7), rgb(255 244 220 / 0.2) 45%, rgb(255 244 220 / 0) 72%),
+        radial-gradient(ellipse 46% 150% at 50% 0%, rgb(0 0 0 / 0) 34%, rgb(0 0 0 / 0.75) 100%),
+        linear-gradient(rgb(0 0 0 / 0) 50%, rgb(0 0 0 / 0.38));
+    }
   }
 
+  /* The shelf board under every row or pile of books. */
+  .board { height: 0.625rem; background: var(--board); }
+
   /* The menu's pile slides in from the left, book by book. */
-  .bk-in { animation: bk-in 300ms var(--ease) both; animation-delay: calc(var(--i) * 28ms); }
-  @keyframes bk-in { from { opacity: 0; transform: translateX(-2.5rem); } }
+  .bk-in { animation: bk-in 420ms var(--ease) both; animation-delay: calc(var(--i) * 36ms); }
+  @keyframes bk-in { from { opacity: 0; transform: translateX(-3rem); } }
 
   /* Cover art, printed in the tones of its cloth */
   .art-deep { fill: var(--book-deep); }
   .art-mid { fill: var(--book-mid); }
   .art-light { fill: var(--book-light); }
   .art-line { fill: none; stroke: var(--book-light); }
+}
+
+/* Without motion the shelf holds still: no turning, the first book shows its cover, the lamp hangs over it. */
+@media (prefers-reduced-motion: reduce) {
+  .bk-cover .bk-title { font-stretch: 102% !important; }
+}
+
+@layer components {
+  /* The shelf label changes with the book: its description settles in. */
+  .shelf-swap { animation: shelf-swap 420ms var(--ease) both; }
+  @keyframes shelf-swap { from { opacity: 0; translate: 0 6px; } }
+
+  /* A book's tab in the contents: pointed at, its title widens, as a book does when it turns to face you. */
+  .contents-tab > span:first-child { transition: font-stretch 520ms var(--ease), letter-spacing 520ms var(--ease); }
+  @media (hover: hover) { .contents-tab:hover > span:first-child { font-stretch: 96%; letter-spacing: -0.025em; } }
+  .contents-tab:focus-visible > span:first-child { font-stretch: 96%; }
+}
+
+@layer components {
+  /* The mark: pointed at, its spines rise one after another, as if lifted off the shelf in turn. */
+  .mark-spine { transition: translate 420ms var(--ease); transition-delay: calc(var(--i) * 28ms); }
+  @media (hover: hover) { .mark:hover .mark-spine { translate: 0 -3px; } }
+  .mark:focus-visible .mark-spine { translate: 0 -3px; }
+  .mark svg { overflow: visible; }
+}
+
+@layer components {
+  /* The next chapter: the page lifts a little at its corner and the arrow travels on. */
+  .turn { position: relative; clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%); transition: clip-path 480ms var(--ease), translate 480ms var(--ease); }
+  .turn::after {
+    content: "";
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 0;
+    height: 0;
+    background: linear-gradient(135deg, var(--book-light) 50%, transparent 50%);
+    opacity: 0.85;
+    transition: width 480ms var(--ease), height 480ms var(--ease);
+  }
+  .turn-arrow { transition: translate 480ms var(--ease); }
+  @media (hover: hover) {
+    .turn:hover { clip-path: polygon(0 0, 100% 0, 100% calc(100% - 1.75rem), calc(100% - 1.75rem) 100%, 0 100%); }
+    .turn:hover::after { width: 1.75rem; height: 1.75rem; }
+    .turn:hover .turn-arrow { translate: 0.4rem 0; }
+  }
+  .turn:focus-visible { clip-path: none; }
+  .turn:focus-visible .turn-arrow { translate: 0.4rem 0; }
+  .turn:active { translate: -0.25rem 0; }
+}
+
+@layer components {
+  /* A bare spine in its cloth, for shelves without titles (the 404). */
+  .cloth-spine {
+    background:
+      linear-gradient(90deg, rgb(0 0 0 / 0.22), rgb(0 0 0 / 0) 12%, rgb(255 255 255 / 0.1) 30%, rgb(255 255 255 / 0) 52%, rgb(0 0 0 / 0.18)),
+      var(--weave),
+      var(--book);
+  }
 }

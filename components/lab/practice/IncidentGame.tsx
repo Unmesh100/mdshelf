@@ -96,7 +96,7 @@ export function IncidentGame({ exercise, links, next, accent }: { exercise: Inci
             {options.map((o, i) => (
               <li key={o.text} className="border-t border-line last:border-b">
                 <button type="button" onClick={() => pick(i)} className="row-link flex w-full items-start gap-3.5 px-1 py-3.5 text-left leading-snug">
-                  <span className="grid size-6 shrink-0 place-items-center rounded-[6px] bg-sunken text-[0.875rem] font-semibold">{LETTERS[i]}</span>
+                  <span className="grid size-6 shrink-0 place-items-center rounded-[2px] bg-sunken text-[0.875rem] font-semibold">{LETTERS[i]}</span>
                   <span className="flex-1 pt-0.5">{o.text}</span>
                   {tried.includes(i) && <span className={cn("shrink-0 text-[0.9375rem] font-semibold", TRIED[o.verdict].tone)}>{TRIED[o.verdict].word}</span>}
                 </button>

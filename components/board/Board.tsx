@@ -16,7 +16,7 @@ import "./board.css";
 
 type Panel = "brief" | "parts" | null;
 
-const BUTTON = "inline-flex h-10 items-center gap-2 rounded-[7px] bg-bg px-3.5 text-[0.9375rem] font-semibold shadow-[inset_0_0_0_1px_var(--line-strong)] transition-colors hover:bg-sunken disabled:pointer-events-none disabled:opacity-45 max-sm:px-3";
+const BUTTON = "inline-flex h-10 items-center gap-2 rounded-[2px] bg-bg px-3.5 text-[0.9375rem] font-semibold shadow-[inset_0_0_0_1px_var(--line-strong)] transition-colors hover:bg-sunken disabled:pointer-events-none disabled:opacity-45 max-sm:px-3";
 
 export function Board(props: { id: string; puzzle?: Puzzle }) {
   return (

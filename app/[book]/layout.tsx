@@ -1,4 +1,5 @@
 import { notFound } from "next/navigation";
+import "katex/dist/katex.min.css";
 import { BookRail } from "@/components/BookRail";
 import { MobileNav } from "@/components/MobileNav";
 import { books, getBook, getNavigation } from "@/lib/content";

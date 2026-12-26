@@ -47,7 +47,7 @@ export function QuietStretch() {
   const height = (level: number) => `${((level - FLOOR) / (CEILING - FLOOR)) * 100}%`;
 
   return (
-    <div className="grid overflow-hidden rounded-xl bg-surface lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)]" style={bookStyle("#2443d6")}>
+    <div className="grid overflow-hidden rounded-xl bg-surface" style={bookStyle("#2443d6")}>
       <div className="flex flex-col p-5 sm:p-8">
         <p className="head text-xl" aria-live="polite">
           {best === 0 ? "No quiet minute at this limit" : `Longest quiet stretch: ${best} minute${best === 1 ? "" : "s"}`}
@@ -70,8 +70,8 @@ export function QuietStretch() {
           <Slider id={`${id}b`} label="Loud minutes allowed" value={String(allowed)} min={0} max={5} at={allowed} onChange={setAllowed} />
         </div>
       </div>
-      <div className="flex min-w-0 flex-col justify-between gap-6 border-line p-5 max-lg:border-t sm:p-8 lg:border-l">
-        <pre className="scroll-thin overflow-x-auto font-mono text-[0.875rem] leading-[1.75]" tabIndex={0} aria-label="The algorithm in Python">
+      <div className="flex min-w-0 flex-col justify-between gap-6 border-t border-line p-5 sm:flex-row sm:items-end sm:p-8">
+        <pre className="edge-fade scroll-thin min-w-0 overflow-x-auto font-mono text-[0.875rem] leading-[1.75]" tabIndex={0} aria-label="The algorithm in Python">
           {CODE.map((line, i) => (
             <span key={i} className="block">
               {line.map(([text, token], k) => (
@@ -82,7 +82,7 @@ export function QuietStretch() {
             </span>
           ))}
         </pre>
-        <Link href="/workshop/problems/quiet-stretch/" className="btn self-start">
+        <Link href="/workshop/problems/quiet-stretch/" className="btn shrink-0 self-start sm:self-end">
           Solve this problem yourself
         </Link>
       </div>

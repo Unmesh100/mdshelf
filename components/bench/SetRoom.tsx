@@ -366,7 +366,7 @@ export function SetRoom({ set, problems, questions }: { set: SetSpec; problems: 
           <ol className="no-scrollbar order-last flex w-full gap-1 overflow-x-auto lg:order-none lg:w-auto lg:flex-1" aria-label="Parts of the paper">
             {sections.map((s, i) => (
               <li key={i} className="shrink-0">
-                <button type="button" aria-current={tab === i ? "step" : undefined} onClick={() => setTab(i)} className={cn("min-h-10 rounded-[7px] px-3.5 font-semibold", tab === i ? "bg-ink text-on-ink" : "text-fg-muted hover:bg-sunken hover:text-fg")}>
+                <button type="button" aria-current={tab === i ? "step" : undefined} onClick={() => setTab(i)} className={cn("min-h-10 rounded-[2px] px-3.5 font-semibold", tab === i ? "bg-ink text-on-ink" : "text-fg-muted hover:bg-sunken hover:text-fg")}>
                   {s.name}
                   {s.done && <span className={tab === i ? "" : "text-good"}> ✓</span>}
                 </button>

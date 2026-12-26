@@ -48,7 +48,7 @@ export function Verdict({ kind, title, why, children }: { kind: VerdictKind; tit
   return (
     <div className="lab-tones lab-swap" role="status">
       <p className="flex items-center gap-2.5 font-semibold" style={{ color }}>
-        <span className="grid size-6 place-items-center rounded-[6px] text-bg" style={{ background: color }}>
+        <span className="grid size-6 place-items-center rounded-[2px] text-bg" style={{ background: color }}>
           {good ? <CheckIcon width={14} height={14} strokeWidth={3} /> : kind === "bad" ? <CloseIcon width={13} height={13} strokeWidth={3} /> : <span className="h-[3px] w-2.5 rounded-[1px] bg-current" />}
         </span>
         {word}

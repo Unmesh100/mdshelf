@@ -150,7 +150,7 @@ export function Search() {
 
   return (
     <>
-      <button type="button" onClick={openSearch} className="flex h-10 items-center gap-2 rounded-[7px] px-2.5 text-[0.9375rem] font-medium text-fg-muted transition-colors hover:bg-sunken hover:text-fg" aria-keyshortcuts="Meta+K Control+K">
+      <button type="button" onClick={openSearch} className="search-trigger flex h-10 items-center gap-2 rounded-[2px] px-2.5 text-[0.9375rem] font-medium text-fg-muted transition-colors hover:bg-sunken hover:text-fg" aria-keyshortcuts="Meta+K Control+K">
         <SearchIcon />
         <span className="max-md:sr-only">Search</span>
         <kbd aria-hidden className="hidden font-sans text-fg-subtle lg:inline">⌘K</kbd>

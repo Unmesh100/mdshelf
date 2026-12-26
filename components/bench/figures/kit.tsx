@@ -41,7 +41,7 @@ export function Pick<T extends string>({ label, options, value, onChange, wide }
   return (
     <div className={cn("min-w-0", wide && "sm:col-span-2")}>
       <span className="block text-fg-muted">{label}</span>
-      <div role="radiogroup" aria-label={label} className="mt-1.5 flex flex-wrap gap-1 rounded-[8px] bg-sunken p-1">
+      <div role="radiogroup" aria-label={label} className="mt-1.5 flex flex-wrap gap-1 rounded-[3px] bg-sunken p-1">
         {options.map(([id, name]) => (
           <button
             key={id}
@@ -49,7 +49,7 @@ export function Pick<T extends string>({ label, options, value, onChange, wide }
             role="radio"
             aria-checked={value === id}
             onClick={() => onChange(id)}
-            className={cn("min-h-9 flex-1 whitespace-nowrap rounded-[6px] px-3 text-[0.9375rem] font-semibold", value === id ? "bg-bg text-fg shadow-[0_1px_2px_rgb(0_0_0/0.18)]" : "text-fg-muted hover:text-fg")}
+            className={cn("min-h-9 flex-1 whitespace-nowrap rounded-[2px] px-3 text-[0.9375rem] font-semibold", value === id ? "bg-bg text-fg shadow-[0_1px_2px_rgb(0_0_0/0.18)]" : "text-fg-muted hover:text-fg")}
           >
             {name}
           </button>

@@ -17,11 +17,11 @@ export function Today({ problems }: { problems: Daily[] }) {
   const p = problems[pickFor(day ?? 0, problems.length)];
   const solved = !!progress.problems[p.id]?.solved;
   return (
-    <div className={cn("rounded-xl bg-surface p-6 transition-opacity duration-200 sm:p-8", day === null && "opacity-0")}>
+    <div className={cn("slip transition-opacity duration-200", day === null && "opacity-0")}>
       <p className="text-fg-muted">
         Today&rsquo;s problem, {p.difficulty.toLowerCase()}, {p.topic.toLowerCase()}
       </p>
-      <h2 className="display mt-2 text-[clamp(1.75rem,3vw,2.5rem)]">{p.title}</h2>
+      <h2 className="head mt-1.5 text-[1.625rem] leading-tight">{p.title}</h2>
       <p className="mt-3 text-lg text-fg-muted">{p.summary}</p>
       <p className="mt-6 flex flex-wrap items-center gap-4">
         <Link href={`/bench/problems/${p.id}/`} className="btn-ink">

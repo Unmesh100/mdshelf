@@ -204,7 +204,7 @@ export function InterviewRoom({ interview, problem }: { interview: InterviewView
                   type="button"
                   onClick={() => setBeat(k)}
                   aria-current={beat === k ? "step" : undefined}
-                  className={cn("min-h-11 rounded-[7px] px-4 font-semibold", beat === k ? "bg-ink text-on-ink" : "text-fg-muted hover:bg-sunken hover:text-fg")}
+                  className={cn("min-h-11 rounded-[2px] px-4 font-semibold", beat === k ? "bg-ink text-on-ink" : "text-fg-muted hover:bg-sunken hover:text-fg")}
                 >
                   {k + 1}. {s}
                 </button>
@@ -344,7 +344,7 @@ export function InterviewRoom({ interview, problem }: { interview: InterviewView
                   type="button"
                   onClick={() => setBeat(k)}
                   aria-current={k === beat ? "step" : undefined}
-                  className={cn("flex min-h-11 w-full items-center gap-3 rounded-[7px] px-3 py-2 text-left", k === beat ? "bg-ink text-on-ink" : "text-fg-muted hover:bg-sunken hover:text-fg")}
+                  className={cn("flex min-h-11 w-full items-center gap-3 rounded-[2px] px-3 py-2 text-left", k === beat ? "bg-ink text-on-ink" : "text-fg-muted hover:bg-sunken hover:text-fg")}
                 >
                   <span className="min-w-0 flex-1 font-semibold">{x.title}</span>
                   {notes[x.id]?.trim() && (
@@ -608,7 +608,7 @@ function ReviewRound({
                           role="radio"
                           aria-checked={draft.severity === s}
                           onClick={() => setDraft((d) => ({ ...d, severity: s }))}
-                          className={cn("min-h-9 rounded-[7px] px-3 text-[0.9375rem] font-semibold", draft.severity === s ? "bg-ink text-on-ink" : "text-fg-muted hover:bg-sunken hover:text-fg")}
+                          className={cn("min-h-9 rounded-[2px] px-3 text-[0.9375rem] font-semibold", draft.severity === s ? "bg-ink text-on-ink" : "text-fg-muted hover:bg-sunken hover:text-fg")}
                         >
                           {s}
                         </button>

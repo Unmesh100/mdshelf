@@ -125,7 +125,7 @@ export function LookingBack() {
       {whole === "one" ? (
         <div className="space-y-1" role="group" aria-label="Choose the word that asks">
           {words.map((name, j) => (
-            <button key={j} type="button" aria-pressed={j === asker} onClick={() => setAsker(j)} className={cn("block min-h-9 w-full rounded-[6px] py-1 text-left", j === asker ? "bg-bg shadow-[0_1px_2px_rgb(0_0_0/0.18)]" : "hover:bg-sunken")}>
+            <button key={j} type="button" aria-pressed={j === asker} onClick={() => setAsker(j)} className={cn("block min-h-9 w-full rounded-[2px] py-1 text-left", j === asker ? "bg-bg shadow-[0_1px_2px_rgb(0_0_0/0.18)]" : "hover:bg-sunken")}>
               <BarRow name={name} share={w[j]} value={hide && j > asker ? "hidden" : pct(w[j])} />
             </button>
           ))}
