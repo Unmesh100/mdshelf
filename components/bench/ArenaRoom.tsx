@@ -1,5 +1,6 @@
 "use client";
 
+import { Gutter } from "@/components/Gutter";
 import { useEffect, useRef, useState } from "react";
 import { AskAI } from "@/components/workshop/AskAI";
 import { CodeEditor } from "@/components/workshop/CodeEditor";
@@ -112,7 +113,7 @@ export function ArenaRoom() {
   const next = RIVALS[RIVALS.findIndex((r) => r.id === match?.rival) + 1];
 
   return (
-    <div className="grid border-b border-line lg:h-[calc(100dvh-var(--header-h)-3rem)] lg:grid-cols-2">
+    <div className="relative grid border-b border-line lg:h-[calc(100dvh-var(--header-h)-3rem)] lg:grid-cols-[minmax(0,var(--left,50%))_minmax(0,1fr)]">
       <section aria-label="The game" className="flex min-h-0 min-w-0 flex-col border-line lg:border-r">
         <div className="border-b border-line px-5 sm:px-8">
           <Tabs
@@ -205,6 +206,7 @@ export function ArenaRoom() {
           )}
         </div>
       </section>
+      <Gutter axis="x" resizes="prev" name="--left" unit="%" initial={50} min={24} max={70} id="arena" label="Resize the game and the code" />
 
       <section aria-label="Your squirrel" className="flex min-h-0 min-w-0 flex-col border-t border-line lg:border-t-0">
         <div className="flex flex-wrap items-center gap-x-3 gap-y-2 border-b border-line px-4 py-2.5 sm:px-5">
@@ -246,7 +248,8 @@ export function ArenaRoom() {
           </div>
         </div>
         <CodeEditor className="min-h-[22rem] flex-1 overflow-hidden lg:min-h-0" value={code} onChange={edit} lang="python" onRun={() => play()} onSubmit={() => play()} label="Your squirrel's Python code" />
-        <div className="shrink-0 border-t border-line bg-bg px-4 py-3 sm:px-5" aria-live="polite">
+        <Gutter axis="y" resizes="next" name="--out" unit="px" initial={120} min={88} max={(total) => total - 180} id="arena-score" label="Resize the code and the score" />
+        <div className="h-[var(--out,auto)] shrink-0 overflow-y-auto border-t border-line bg-bg px-4 py-3 sm:px-5" aria-live="polite">
           {error ? (
             <pre className="max-h-40 overflow-auto whitespace-pre-wrap font-mono text-[0.875rem] text-bad">{error}</pre>
           ) : busy ? (

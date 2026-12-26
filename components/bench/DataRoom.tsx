@@ -1,5 +1,6 @@
 "use client";
 
+import { Gutter } from "@/components/Gutter";
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { AskAI } from "@/components/workshop/AskAI";
@@ -109,7 +110,7 @@ export function DataRoom({ lab }: { lab: DataView }) {
   };
 
   return (
-    <div className="grid border-b border-line lg:h-[calc(100dvh-var(--header-h)-3rem)] lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]">
+    <div className="relative grid border-b border-line lg:h-[calc(100dvh-var(--header-h)-3rem)] lg:grid-cols-[minmax(0,var(--left,41.667%))_minmax(0,1fr)]">
       <section aria-label="The task" className="flex min-h-0 min-w-0 flex-col border-line lg:border-r">
         <div className="border-b border-line px-5 sm:px-8">
           <Tabs
@@ -237,6 +238,7 @@ export function DataRoom({ lab }: { lab: DataView }) {
           )}
         </div>
       </section>
+      <Gutter axis="x" resizes="prev" name="--left" unit="%" initial={41.667} min={24} max={70} id="data" label="Resize the task and the code" />
 
       <section aria-label="Your code" className="flex min-h-0 min-w-0 flex-col border-t border-line lg:border-t-0">
         <div className="flex flex-wrap items-center gap-3 border-b border-line px-4 py-2.5 sm:px-5">
@@ -260,7 +262,8 @@ export function DataRoom({ lab }: { lab: DataView }) {
           </div>
         </div>
         <CodeEditor className="min-h-[22rem] flex-1 overflow-hidden lg:min-h-0" value={code} onChange={edit} lang="python" onRun={() => go("practice")} onSubmit={() => go("submit")} label="Your Python code" />
-        <div className="flex h-[19rem] shrink-0 flex-col border-t border-line bg-bg">
+        <Gutter axis="y" resizes="next" name="--out" unit="px" initial={304} min={88} max={(total) => total - 180} id="data-console" label="Resize the code and the results" />
+        <div className="flex h-[var(--out,19rem)] shrink-0 flex-col border-t border-line bg-bg">
           <div className="flex items-center justify-between gap-4 border-b border-line px-4 py-2.5 sm:px-5">
             <h2 className="head text-lg">{run ? (run.kind === "practice" ? "Practice" : "Hidden rows") : busy === "submit" ? "Hidden rows" : "Practice"}</h2>
             <span className="hidden text-[0.875rem] text-fg-subtle xl:block">

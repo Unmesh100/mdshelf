@@ -92,7 +92,12 @@ export default function HomePage() {
         <section className={`${WRAP} overflow-x-clip pb-16 pt-7 sm:pt-10 min-[900px]:pb-20`} aria-labelledby="title">
           <div className={`${GRID} mb-7 items-end gap-y-5 sm:mb-9`}>
             <h1 id="title" className="display col-span-12 text-[clamp(2.75rem,1rem+3.9vw,4.75rem)] leading-[0.94] lg:col-span-8">
-              Six books on building software
+              <span className="intro-line" style={{ ["--l" as string]: 0 }}>
+                <span>Six books on</span>
+              </span>{" "}
+              <span className="intro-line" style={{ ["--l" as string]: 1 }}>
+                <span>building software</span>
+              </span>
             </h1>
             <p className="lead col-span-12 max-w-[34rem] lg:col-span-4">
               {chapters} long chapters with tested code and drawn figures, and four rooms to practise what they teach. Free to read, and open source.

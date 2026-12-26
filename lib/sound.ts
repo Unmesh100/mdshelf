@@ -54,7 +54,7 @@ function audio(): AudioContext | null {
     // A gentle low-pass takes the edge off every cue, so nothing is ever shrill.
     const soften = ctx.createBiquadFilter();
     soften.type = "lowpass";
-    soften.frequency.value = 7200;
+    soften.frequency.value = 11000;
     out.connect(soften).connect(ctx.destination);
     // One second of noise, reused for every paper and cloth sound.
     grain = ctx.createBuffer(1, ctx.sampleRate, ctx.sampleRate);
@@ -184,4 +184,190 @@ export function play(cue: Cue, { force = false }: { force?: boolean } = {}) {
   const c = audio();
   if (!c || !out) return;
   make(c, c.currentTime + 0.005);
+}
+
+/* ---------------------------------------------------------------------------------------
+ * The keyboard. A key is a click and a knock, not a note: the stem snaps past its click
+ * (a bright transient a few milliseconds long), then the cap bottoms out on the plate (a
+ * short hollow knock, a resonance in noise, never a sine). Letting go makes a smaller,
+ * higher sound. Each sound dies away exponentially, the way struck things do.
+ * ------------------------------------------------------------------------------------- */
+
+/** A burst of noise through one resonance, starting at full strength and dying away. */
+function knock(c: AudioContext, to: AudioNode, at: number, type: BiquadFilterType, freq: number, q: number, decay: number, level: number) {
+  const src = c.createBufferSource();
+  src.buffer = grain;
+  const f = c.createBiquadFilter();
+  f.type = type;
+  f.frequency.value = Math.min(freq, 16000);
+  f.Q.value = q;
+  const env = c.createGain();
+  env.gain.setValueAtTime(level, at);
+  env.gain.setTargetAtTime(0, at + 0.0004, decay);
+  src.connect(f).connect(env).connect(to);
+  src.start(at, Math.random() * 0.8);
+  src.stop(at + decay * 9);
+}
+
+/** A short struck note, for the keys that ring a little (Enter, Escape). */
+function ping(c: AudioContext, to: AudioNode, at: number, freq: number, decay: number, level: number) {
+  const o = c.createOscillator();
+  o.type = "sine";
+  o.frequency.value = freq;
+  const env = c.createGain();
+  env.gain.setValueAtTime(level, at);
+  env.gain.setTargetAtTime(0, at + 0.0004, decay);
+  o.connect(env).connect(to);
+  o.start(at);
+  o.stop(at + decay * 9);
+}
+
+/** The keyboard as it is laid out, row by row, so a key can sound from where it sits. */
+const ROWS: string[][] = [
+  ["Escape", "F1", "F2", "F3", "F4", "F5", "F6", "F7", "F8", "F9", "F10", "F11", "F12"],
+  ["Backquote", "Digit1", "Digit2", "Digit3", "Digit4", "Digit5", "Digit6", "Digit7", "Digit8", "Digit9", "Digit0", "Minus", "Equal", "Backspace"],
+  ["Tab", "KeyQ", "KeyW", "KeyE", "KeyR", "KeyT", "KeyY", "KeyU", "KeyI", "KeyO", "KeyP", "BracketLeft", "BracketRight", "Backslash"],
+  ["CapsLock", "KeyA", "KeyS", "KeyD", "KeyF", "KeyG", "KeyH", "KeyJ", "KeyK", "KeyL", "Semicolon", "Quote", "Enter"],
+  ["ShiftLeft", "KeyZ", "KeyX", "KeyC", "KeyV", "KeyB", "KeyN", "KeyM", "Comma", "Period", "Slash", "ShiftRight"],
+  ["ControlLeft", "AltLeft", "MetaLeft", "Space", "MetaRight", "AltRight", "ArrowLeft", "ArrowUp", "ArrowDown", "ArrowRight"],
+];
+const PLACE = new Map<string, { row: number; col: number }>();
+ROWS.forEach((keys, row) => keys.forEach((code, i) => PLACE.set(code, { row, col: keys.length > 1 ? i / (keys.length - 1) : 0.5 })));
+
+type Family = "letter" | "digit" | "mark" | "space" | "enter" | "erase" | "tab" | "escape" | "arrow" | "modifier" | "function";
+
+type KeyVoice = {
+  family: Family;
+  /** Multiplies every resonance: higher rows and keys to the right sound higher. */
+  pitch: number;
+  /** -1 is hard left, 1 hard right: where the key sits on the board. */
+  pan: number;
+  /** How hollow the knock is (the resonance's Q). */
+  hollow: number;
+  /** How bright the click of the stem is, in Hz. */
+  click: number;
+  /** Second resonance of the cap, as a ratio of the first: what makes one key's voice its own. */
+  body: number;
+  /** Longer or shorter ring. */
+  ring: number;
+  level: number;
+};
+
+function hash(text: string, seed: number) {
+  let h = 2166136261 ^ seed;
+  for (let i = 0; i < text.length; i++) h = Math.imul(h ^ text.charCodeAt(i), 16777619);
+  return ((h >>> 0) % 10007) / 10007;
+}
+
+function familyOf(code: string, key: string): Family {
+  if (key === " " || code === "Space") return "space";
+  if (key === "Enter" || code === "Enter" || code === "NumpadEnter") return "enter";
+  if (key === "Backspace" || key === "Delete") return "erase";
+  if (key === "Tab") return "tab";
+  if (key === "Escape") return "escape";
+  if (key.startsWith("Arrow")) return "arrow";
+  if (/^F\d+$/.test(key)) return "function";
+  if (["Shift", "Meta", "Control", "Alt", "AltGraph", "CapsLock", "Fn"].includes(key)) return "modifier";
+  if (/^Digit|^Numpad\d/.test(code)) return "digit";
+  if (/^Key/.test(code) || /^\p{L}$/u.test(key)) return "letter";
+  return "mark";
+}
+
+/**
+ * Every key has a voice of its own, the same each time it is pressed: its row sets the
+ * pitch (the number row highest, the space bar lowest), its column where it sounds from,
+ * and its name the colour of its knock.
+ */
+function voiceOf(code: string, key: string): KeyVoice {
+  const id = code || key;
+  const place = PLACE.get(code) ?? { row: 3, col: hash(id, 7) };
+  const family = familyOf(code, key);
+  const rowPitch = [1.32, 1.2, 1.06, 0.95, 0.85, 0.74][place.row] ?? 1;
+  const voice: KeyVoice = {
+    family,
+    pitch: rowPitch * (0.9 + place.col * 0.24) * (0.96 + hash(id, 1) * 0.08),
+    pan: (place.col - 0.5) * 1.3,
+    hollow: 1.6 + hash(id, 2) * 3.4,
+    click: 2400 + hash(id, 3) * 2800,
+    body: 1.45 + hash(id, 4) * 1.2,
+    ring: 0.75 + hash(id, 5) * 0.6,
+    level: 1,
+  };
+  if (family === "digit") Object.assign(voice, { click: voice.click * 1.2, ring: voice.ring * 0.8 });
+  if (family === "mark") Object.assign(voice, { click: voice.click * 1.35, ring: voice.ring * 0.7, level: 0.85 });
+  if (family === "space") Object.assign(voice, { pitch: 0.55, pan: 0, hollow: 2.2, ring: 1.9, level: 1.1 });
+  if (family === "enter") Object.assign(voice, { pitch: 0.72, hollow: 3, ring: 1.5, level: 1.05 });
+  if (family === "erase") Object.assign(voice, { pitch: voice.pitch * 1.08, click: 4600, ring: 0.7, level: 0.95 });
+  if (family === "tab") Object.assign(voice, { pitch: 0.82, hollow: 1.4, ring: 1.3 });
+  if (family === "escape") Object.assign(voice, { pitch: 1.4, click: 5200, ring: 0.6 });
+  if (family === "modifier") Object.assign(voice, { pitch: voice.pitch * 0.8, hollow: 1.1, click: 1800, ring: 1.1, level: 0.6 });
+  if (family === "function") Object.assign(voice, { pitch: voice.pitch * 1.1, click: 5600, ring: 0.5, level: 0.7 });
+  if (family === "arrow") {
+    const up = key === "ArrowUp" ? 1.25 : key === "ArrowDown" ? 0.85 : 1.02;
+    Object.assign(voice, { pitch: up, pan: key === "ArrowLeft" ? -0.7 : key === "ArrowRight" ? 0.7 : 0.35, click: 4200, ring: 0.55, level: 0.8 });
+  }
+  return voice;
+}
+
+const KEY_GAIN = 0.9;
+
+/**
+ * Play the sound of a key going down (or, with `up`, coming back), unless sound is off.
+ * `code` is the physical key (`KeyboardEvent.code`), `key` what it means.
+ */
+export function keySound(code: string, key: string, up = false) {
+  if (typeof window === "undefined" || !soundOn()) return;
+  const c = audio();
+  if (!c || !out) return;
+  const k = voiceOf(code, key);
+  const t = c.currentTime + 0.002;
+  const v = (0.92 + Math.random() * 0.16) * k.level * KEY_GAIN;
+  const p = k.pitch * (0.992 + Math.random() * 0.016);
+  const to = c.createStereoPanner();
+  to.pan.value = Math.max(-0.85, Math.min(0.85, k.pan));
+  to.connect(out);
+  setTimeout(() => to.disconnect(), 400);
+
+  if (up) {
+    knock(c, to, t, "bandpass", k.click * 0.9 * p, 1.4, 0.0022, 0.1 * v);
+    knock(c, to, t, "bandpass", 640 * p, k.hollow, 0.006 * k.ring, 0.15 * v);
+    if (k.family === "space" || k.family === "enter") knock(c, to, t + 0.009, "bandpass", 1900 * p, 2.5, 0.003, 0.07 * v);
+    return;
+  }
+
+  // The click of the stem, then the cap bottoming out: a hollow knock with a second body
+  // resonance above it that gives the key its own voice.
+  knock(c, to, t, "bandpass", k.click * p, 0.9, 0.0028, 0.26 * v);
+  knock(c, to, t, "highpass", 6500, 0.7, 0.0012, 0.12 * v);
+  knock(c, to, t + 0.003, "bandpass", 420 * p, k.hollow, 0.011 * k.ring, 0.6 * v);
+  knock(c, to, t + 0.003, "bandpass", 420 * p * k.body, k.hollow * 1.4, 0.006 * k.ring, 0.22 * v);
+  knock(c, to, t + 0.003, "lowpass", 1100 * p, 0.6, 0.005, 0.2 * v);
+
+  switch (k.family) {
+    case "space":
+      // The long bar: a deep thock, and the wire stabiliser ticking at both ends.
+      knock(c, to, t + 0.004, "lowpass", 260, 1.2, 0.03, 0.5 * v);
+      knock(c, to, t + 0.012, "bandpass", 2100, 3, 0.004, 0.1 * v);
+      knock(c, to, t + 0.017, "bandpass", 2400, 3, 0.003, 0.07 * v);
+      break;
+    case "enter":
+      // A heavy press that lands with a small bright ring.
+      knock(c, to, t + 0.004, "lowpass", 340, 1, 0.02, 0.4 * v);
+      knock(c, to, t + 0.012, "bandpass", 2300, 3, 0.004, 0.09 * v);
+      ping(c, to, t + 0.018, 1760, 0.05, 0.035 * v);
+      break;
+    case "erase":
+      // Taking back: a second, smaller tick right behind the first.
+      knock(c, to, t + 0.026, "bandpass", 3900 * p, 1.6, 0.0025, 0.12 * v);
+      break;
+    case "tab":
+      knock(c, to, t + 0.008, "bandpass", 900 * p, 1.2, 0.012, 0.18 * v);
+      break;
+    case "escape":
+      ping(c, to, t + 0.004, 2490, 0.03, 0.03 * v);
+      break;
+    case "arrow":
+      knock(c, to, t + 0.014, "bandpass", 3000 * p, 2, 0.002, 0.08 * v);
+      break;
+  }
 }

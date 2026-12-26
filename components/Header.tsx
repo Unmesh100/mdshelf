@@ -32,7 +32,7 @@ export function Header({ nav }: { nav: NavBook[] }) {
 
   return (
     <>
-      <header style={{ viewTransitionName: "site-header" }} className={`sticky top-0 h-[var(--header-h)] border-b border-line bg-bg ${mounted ? "z-[75]" : "z-40"}`}>
+      <header style={{ viewTransitionName: "site-header" }} className={`site-header sticky top-0 h-[var(--header-h)] border-b border-line ${mounted ? "z-[75]" : "z-40"}`}>
         <div className="flex h-full items-center gap-8 px-[var(--gutter)]">
           <Link
             href="/"
@@ -42,7 +42,7 @@ export function Header({ nav }: { nav: NavBook[] }) {
             <Mark cloth={cloth} />
             <span className="mark-word text-[1.3125rem] font-[640] leading-none tracking-[-0.045em]">{SITE.name}</span>
           </Link>
-          <nav aria-label="Main" className="hidden h-full md:block">
+          <nav aria-label="Main" className="hidden h-full lg:block">
             <ul className="flex h-full gap-6">
               <li className="flex">
                 <Link href="/#index" className="bar-link">

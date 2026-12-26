@@ -26,6 +26,7 @@ export const animation: Animation<Input> = {
     { label: "The lost tag is 0", input: [4, 0, 9, 4, 9] },
   ],
   inputHint: "tag numbers 0 to 255, pairs plus one single, e.g. 12, 7, 12, 3, 7",
+  dry: (tags) => ({ tags }),
   parse(text) {
     const tags = parseInts(text, "tag numbers");
     if (tags.length === 0) throw new Error("Give at least one tag number.");

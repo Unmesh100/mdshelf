@@ -23,8 +23,9 @@ export function SmoothScroll() {
       const instance = new Lenis({
         // Driven by the site's one clock rather than a loop of its own.
         autoRaf: false,
-        duration: 1.15,
-        easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
+        // A long, soft glide: each wheel step eases out over most of a second.
+        lerp: 0.072,
+        wheelMultiplier: 0.95,
         // Let sidebars, the outline, code blocks and overlays scroll natively.
         allowNestedScroll: true,
       });

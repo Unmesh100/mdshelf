@@ -160,6 +160,92 @@
   html.lenis, html.lenis body { height: auto; }
   .lenis:not(.lenis-autoToggle).lenis-stopped { overflow: clip; }
   .lenis [data-lenis-prevent] { overscroll-behavior: contain; }
+
+  /* The header is frosted glass: the page shows through it, softly, as it scrolls under. */
+  .site-header { background: var(--bg); }
+  @supports (backdrop-filter: blur(1px)) {
+    .site-header {
+      background: color-mix(in oklab, var(--bg) 78%, transparent);
+      backdrop-filter: blur(18px) saturate(1.6);
+    }
+  }
+
+  /* Paper: a fine, still grain over every page, as on an uncoated sheet. */
+  body::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: 100;
+    pointer-events: none;
+    opacity: 0.05;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.9 0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+  [data-theme="dark"] body::after { opacity: 0.07; filter: invert(1); }
+  @media print { body::after { display: none; } }
+
+  /* The opening, on a first visit to the shelf: the title rises out of its lines, the
+     board is laid, and the books are set on it one after another. */
+  .intro-line { display: inline-block; }
+  [data-intro] .intro-line { overflow: clip; overflow-clip-margin: 0.12em; vertical-align: top; }
+  [data-intro] .intro-line > span { display: inline-block; animation: intro-rise 1000ms var(--ease) both; animation-delay: calc(80ms + var(--l) * 110ms); }
+  [data-intro] .board { transform-origin: 0 50%; animation: intro-lay 900ms var(--ease) 200ms both; }
+  [data-intro] main .shelf .bk { animation: intro-shelve 820ms var(--ease) both; animation-delay: calc(420ms + var(--i, 0) * 75ms); }
+  [data-intro] .shelf-frame > div.mt-6 { animation: intro-fade 700ms ease 1100ms both; }
+  /* The lamp comes on once the books are there to light. */
+  [data-intro] .shelf-lamp { animation: intro-light 900ms ease 950ms both; }
+  @keyframes intro-light { from { opacity: 0; } }
+  @keyframes intro-rise { from { translate: 0 108%; } }
+  @keyframes intro-lay { from { scale: 0 1; } }
+  @keyframes intro-shelve { from { translate: 0 -2.5rem; opacity: 0; } 60% { opacity: 1; } }
+  @keyframes intro-fade { from { opacity: 0; translate: 0 0.5rem; } }
+
+  /* Section titles are printed as they come into view: the line is inked from the left. */
+  [data-reveal="waiting"] { clip-path: inset(-0.2em 100% -0.3em 0); translate: 0 0.35em; }
+  [data-reveal="shown"] { clip-path: inset(-0.2em 0 -0.3em 0); translate: 0 0; transition: clip-path 1000ms var(--ease-turn), translate 1000ms var(--ease); }
+
+  /* Handles between panels. A column handle stands astride the boundary; a row handle takes
+     no room and lays its grab area over the line between two panels. The line lights in the
+     accent as it is reached for; a small grip sits in its middle so it can be found at rest. */
+  .gutter { position: absolute; z-index: 25; display: grid; place-items: center; touch-action: none; outline: none; }
+  .gutter[data-axis="x"] { inset-block: 0; width: 0.875rem; cursor: col-resize; display: none; }
+  .gutter[data-axis="x"][data-resizes="prev"] { translate: -50% 0; }
+  .gutter[data-axis="x"][data-resizes="next"] { translate: 50% 0; }
+  @media (min-width: 1024px) { .gutter[data-axis="x"] { display: grid; } }
+  .gutter[data-axis="y"] { position: relative; height: 0; flex: none; cursor: row-resize; }
+  .gutter[data-axis="y"]::after { content: ""; position: absolute; inset-inline: 0; top: -0.4375rem; height: 0.875rem; }
+  .gutter::before {
+    content: "";
+    position: absolute;
+    background: var(--accent);
+    opacity: 0;
+    transition: opacity 160ms ease, scale 320ms var(--spring-soft);
+  }
+  .gutter[data-axis="x"]::before { inset-block: 0; left: 50%; width: 2px; translate: -50% 0; scale: 1 0.4; }
+  .gutter[data-axis="y"]::before { inset-inline: 0; top: -1px; height: 2px; scale: 0.4 1; }
+  .gutter:is(:hover, :focus-visible, [data-dragging])::before { opacity: 1; scale: 1; }
+  .gutter-grip {
+    position: relative;
+    z-index: 1;
+    border: 1px solid var(--line-strong);
+    background: var(--bg);
+    border-radius: 999px;
+    transition: border-color 160ms ease, background-color 160ms ease, scale 320ms var(--spring);
+  }
+  .gutter[data-axis="x"] .gutter-grip { width: 0.4375rem; height: 2.25rem; }
+  .gutter[data-axis="y"] .gutter-grip { width: 2.25rem; height: 0.4375rem; }
+  .gutter:is(:hover, :focus-visible, [data-dragging]) .gutter-grip { border-color: var(--accent); background: var(--accent); }
+  .gutter[data-dragging] .gutter-grip { scale: 1.15; }
+  .gutter:focus-visible .gutter-grip { outline: 2px solid var(--focus, var(--accent)); outline-offset: 3px; }
+  /* The grip carries the focus ring; the handle's own box would draw a second one. */
+  .gutter.gutter:focus-visible { outline: none; box-shadow: none; }
+  [data-resizing] * { user-select: none !important; }
+  [data-resizing] iframe { pointer-events: none; }
+  [data-resizing="x"], [data-resizing="x"] * { cursor: col-resize !important; }
+  [data-resizing="y"], [data-resizing="y"] * { cursor: row-resize !important; }
+
+  /* No scrollbars anywhere: the page and every panel still scroll by wheel, touch and keys. */
+  html, * { scrollbar-width: none !important; }
+  html::-webkit-scrollbar, *::-webkit-scrollbar { display: none !important; width: 0 !important; height: 0 !important; }
   .lenis.lenis-smooth iframe { pointer-events: none; }
 
   body {

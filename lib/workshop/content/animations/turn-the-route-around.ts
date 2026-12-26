@@ -54,6 +54,12 @@ export const animation: Animation<Input> = {
     { label: "A single stop", input: [6] },
   ],
   inputHint: "stop numbers from the depot outward, e.g. 4, 9, 2, 7",
+  dry: (stops) => {
+    type Node = { value: number; next: Node | null };
+    let head: Node | null = null;
+    for (const value of [...stops].reverse()) head = { value, next: head };
+    return { head };
+  },
   parse(text) {
     const stops = parseInts(text, "stop numbers");
     if (stops.length === 0) throw new Error("Give at least one stop number.");

@@ -1,5 +1,6 @@
 "use client";
 
+import { Gutter } from "@/components/Gutter";
 import Link from "next/link";
 import { CheckIcon } from "@/components/icons";
 import { useEffect, useRef, useState } from "react";
@@ -212,7 +213,7 @@ export function ProblemRoom({
   };
 
   return (
-    <div className="grid border-b border-line lg:h-[calc(100dvh-var(--header-h)-3rem)] lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]">
+    <div className="relative grid border-b border-line lg:h-[calc(100dvh-var(--header-h)-3rem)] lg:grid-cols-[minmax(0,var(--left,41.667%))_minmax(0,1fr)]">
       {/* Left: the problem, hints, solution and past submissions. */}
       <section aria-label="Problem" className="flex min-h-0 min-w-0 flex-col border-line lg:border-r">
         <div className="border-b border-line px-5 sm:px-8">
@@ -368,6 +369,7 @@ export function ProblemRoom({
           )}
         </div>
       </section>
+      <Gutter axis="x" resizes="prev" name="--left" unit="%" initial={41.667} min={24} max={70} id="problem" label="Resize the problem and the code" />
 
       {/* Right: the editor and its console. */}
       <section aria-label="Your code" className="flex min-h-0 min-w-0 flex-col border-t border-line lg:border-t-0">
@@ -414,7 +416,8 @@ export function ProblemRoom({
           onSubmit={onSubmit}
           label={`Your ${LANG_NAMES[lang]} code`}
         />
-        <div className="flex h-[17rem] shrink-0 flex-col border-t border-line bg-bg">
+        <Gutter axis="y" resizes="next" name="--out" unit="px" initial={272} min={88} max={(total) => total - 180} id="problem-console" label="Resize the code and the console" />
+        <div className="flex h-[var(--out,17rem)] shrink-0 flex-col border-t border-line bg-bg">
           <div className="flex items-center justify-between gap-4 border-b border-line px-4 sm:px-5">
             <Tabs
               label="Console"
