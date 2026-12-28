@@ -491,6 +491,38 @@
   @media (hover: hover) { .search-trigger:hover svg { rotate: -14deg; scale: 1.15; } }
   .search-trigger:focus-visible svg { rotate: -14deg; scale: 1.15; }
 
+  /* Sponsor: the heart badge in a proper button; the heart beats once under the pointer. */
+  .sponsor-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.4rem;
+    height: 2.5rem;
+    min-width: 2.25rem;
+    flex-shrink: 0;
+    padding: 0;
+    border-radius: 2px;
+    color: var(--fg);
+    font-size: 0.9375rem;
+    font-weight: 600;
+    letter-spacing: -0.005em;
+    box-shadow: inset 0 0 0 1px var(--line-strong);
+    transition: background-color 180ms ease, box-shadow 180ms ease, scale 160ms ease;
+  }
+  @media (min-width: 640px) { .sponsor-btn { padding: 0 0.7rem 0 0.4rem; min-width: 2.5rem; } }
+  .sponsor-btn:active { scale: 0.97; }
+  .sponsor-mark { width: 1.5rem; height: 1.5rem; transition: rotate 320ms var(--ease), scale 320ms var(--spring-soft); }
+  .sponsor-mark-heart { transform-box: fill-box; transform-origin: center; transition: scale 320ms var(--spring-soft); }
+  @media (hover: hover) {
+    .sponsor-btn:hover {
+      background: color-mix(in oklab, #ee4b86 9%, transparent);
+      box-shadow: inset 0 0 0 1px color-mix(in oklab, #c72467 42%, var(--line-strong));
+    }
+    .sponsor-btn:hover .sponsor-mark { rotate: -4deg; }
+    .sponsor-btn:hover .sponsor-mark-heart { scale: 1.12; }
+  }
+  .sponsor-btn:focus-visible .sponsor-mark-heart { scale: 1.12; }
+
   /* Tabs and page links in a bar: a line draws in under the one you point at; the current one keeps it. */
   .bar-link {
     position: relative;

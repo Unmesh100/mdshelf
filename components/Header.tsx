@@ -6,12 +6,13 @@ import { useCallback, useEffect, useState } from "react";
 import type { NavBook } from "@/lib/content";
 import { bookStyle, OPEN_MENU_EVENT } from "@/lib/format";
 import { ROOMS } from "@/lib/rooms";
-import { REPO, SITE } from "@/lib/site";
+import { REPO, SITE, SPONSOR } from "@/lib/site";
 import { usePresence } from "@/lib/use-presence";
 import { GitHubMark } from "./GitHubMark";
 import { MENU_EXIT_MS, MenuOverlay } from "./MenuOverlay";
 import { Search } from "./Search";
 import { SoundToggle } from "./SoundToggle";
+import { SponsorMark } from "./SponsorMark";
 import { ThemeToggle } from "./ThemeToggle";
 
 export function Header({ nav }: { nav: NavBook[] }) {
@@ -33,14 +34,14 @@ export function Header({ nav }: { nav: NavBook[] }) {
   return (
     <>
       <header style={{ viewTransitionName: "site-header" }} className={`site-header sticky top-0 h-[var(--header-h)] border-b border-line ${mounted ? "z-[75]" : "z-40"}`}>
-        <div className="flex h-full items-center gap-8 px-[var(--gutter)]">
+        <div className="flex h-full items-center gap-3 px-[var(--gutter)] sm:gap-8">
           <Link
             href="/"
-            className="mark -my-3 flex items-center gap-2 py-3"
+            className="mark -my-3 flex items-center gap-1.5 py-3 sm:gap-2"
             aria-label={`${SITE.name}, home`}
           >
             <Mark cloth={cloth} />
-            <span className="mark-word text-[1.3125rem] font-[640] leading-none tracking-[-0.045em]">{SITE.name}</span>
+            <span className="mark-word text-[1.25rem] font-[640] leading-none tracking-[-0.045em] sm:text-[1.3125rem]">{SITE.name}</span>
           </Link>
           <nav aria-label="Main" className="hidden h-full lg:block">
             <ul className="flex h-full gap-6">
@@ -59,8 +60,12 @@ export function Header({ nav }: { nav: NavBook[] }) {
             </ul>
           </nav>
 
-          <div className="ml-auto flex items-center gap-1">
+          <div className="ml-auto flex items-center gap-0 sm:gap-1">
             <Search />
+            <a href={SPONSOR.url} target="_blank" rel="noopener noreferrer" aria-label="Sponsor on GitHub" className="sponsor-btn">
+              <SponsorMark className="sponsor-mark" />
+              <span className="hidden sm:inline">Sponsor</span>
+            </a>
             <a href={REPO.url} target="_blank" rel="noopener noreferrer" aria-label={`${REPO.name} on GitHub`} className="icon-btn max-sm:hidden">
               <GitHubMark />
             </a>
@@ -70,7 +75,7 @@ export function Header({ nav }: { nav: NavBook[] }) {
               type="button"
               data-sound="fold"
               onClick={() => setMenuOpen((o) => !o)}
-              className="btn-ink ml-1 !min-h-10 !gap-2 !px-3 !text-[0.9375rem]"
+              className="btn-ink ml-1 !min-h-10 !gap-2 !px-2.5 !text-[0.9375rem] sm:!px-3"
               aria-label={menuOpen ? "Close menu" : "Open menu"}
               aria-expanded={menuOpen}
             >
@@ -97,7 +102,7 @@ export function Header({ nav }: { nav: NavBook[] }) {
  */
 function Mark({ cloth }: { cloth: string }) {
   return (
-    <svg viewBox="2 4 29 24" className="mark-glyph h-[1.75rem] w-auto overflow-visible" style={bookStyle(cloth)} aria-hidden>
+    <svg viewBox="2 4 29 24" className="mark-glyph h-6 w-auto overflow-visible sm:h-[1.75rem]" style={bookStyle(cloth)} aria-hidden>
       <rect className="mark-book" x="4" y="7" width="6" height="18" />
       <rect className="mark-band" x="4" y="9.5" width="6" height="1" />
       <rect className="mark-book mark-book-2" x="11.5" y="8" width="6" height="17" />
