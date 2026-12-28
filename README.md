@@ -224,7 +224,7 @@ npm start        # serve out/
 | `lib/bench/`, `components/bench/` | The Bench: problems, lessons, data labs and projects as Markdown files in `lib/bench/content/`, papers, sets and plans as typed data, and the figures. |
 | `public/workshop/` | The workers that run Python, JavaScript and SQL. |
 | `public/bench/` | The data labs' tables and scoring, and the rules of the arena. |
-| `lib/site.ts` | Site name, home page copy and repository link. |
+| `lib/site.ts` | Site name, home page copy, repository and sponsor links. |
 | `lib/content.ts`, `lib/markdown.ts` | Read the chapters and turn them into pages. |
 | `app/`, `components/` | Pages and interface. |
 | `scripts/` | Run before `dev` and `build`: recolour the figures for the light and dark pages, copy them to `public/content/`, and list the Workshop's content files. The `bench-*.py` scripts are run by hand when the Bench changes. |
@@ -257,6 +257,10 @@ npm start        # serve out/
 ## Contributing
 
 Corrections, new chapters, puzzles and problems are welcome. Text, code and figures must be your own work. Run `npm run lint` and `npm run build` before you open a pull request. Everyone who takes part is expected to follow the [code of conduct](CODE_OF_CONDUCT.md).
+
+## Sponsor
+
+mdshelf is free and open source, with no ads and no tracking. If it helps you, you can [sponsor it on GitHub](https://github.com/sponsors/Unmesh100).
 
 ## License
 

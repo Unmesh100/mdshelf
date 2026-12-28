@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { REPO, SITE } from "@/lib/site";
+import { REPO, SITE, SPONSOR } from "@/lib/site";
 import { StretchWord } from "./StretchWord";
 
 /** The colophon: how the books are made, and where their source lives. */
@@ -34,6 +34,11 @@ export function Footer() {
           <li>
             <a href={REPO.url} target="_blank" rel="noopener noreferrer" className="link inline-block bg-origin-content py-1">
               Source on GitHub
+            </a>
+          </li>
+          <li>
+            <a href={SPONSOR.url} target="_blank" rel="noopener noreferrer" className="link inline-block bg-origin-content py-1">
+              Sponsor on GitHub
             </a>
           </li>
         </ul>

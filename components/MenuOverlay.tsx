@@ -6,7 +6,7 @@ import { useEffect } from "react";
 import type { NavBook } from "@/lib/content";
 import { bookStyle, type BookStyle, count, hours } from "@/lib/format";
 import { ROOMS } from "@/lib/rooms";
-import { REPO } from "@/lib/site";
+import { REPO, SPONSOR } from "@/lib/site";
 
 /** Matches the closing animation of `.menu-panel` in globals.css. */
 export const MENU_EXIT_MS = 140;
@@ -109,6 +109,11 @@ export function MenuOverlay({
             <li>
               <a href={REPO.url} target="_blank" rel="noopener noreferrer" className="link">
                 GitHub
+              </a>
+            </li>
+            <li>
+              <a href={SPONSOR.url} target="_blank" rel="noopener noreferrer" className="link">
+                Sponsor on GitHub
               </a>
             </li>
           </ul>

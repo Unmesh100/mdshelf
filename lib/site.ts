@@ -13,3 +13,8 @@ export const REPO = {
   name: "mdshelf",
   url: "https://github.com/Unmesh100/mdshelf",
 } as const;
+
+/** GitHub Sponsors page for the work behind this site (linked from the menu and footer). */
+export const SPONSOR = {
+  url: `https://github.com/sponsors/${REPO.owner}`,
+} as const;
