@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { QuietStretch } from "@/components/QuietStretch";
 import { Continue } from "@/components/workshop/Continue";
+import { DESK_OPEN } from "@/lib/site";
 import { animations } from "@/lib/workshop/animations";
 import { interviews } from "@/lib/workshop/interviews";
 import { labs } from "@/lib/workshop/labs";
@@ -30,6 +31,7 @@ export default function WorkshopHome() {
     { href: "/workshop/labs/", name: `${labs.length} labs`, about: "Several files, a guide beside them and hidden checks for every task. Build step by step, hunt bugs, or take a project home as a zip." },
     { href: "/workshop/quizzes/", name: `${questions} quiz questions`, about: "Two for every chapter, with the reason for every answer. Practise, sit a timed exam, or review what you got wrong." },
     { href: "/workshop/interviews/", name: `${interviews.length} mock interviews`, about: "Coding, code review, object design and system design rounds on a clock, each with a debrief." },
+    ...(DESK_OPEN ? [{ href: "/workshop/companies/", name: "Company briefs", about: "Name a company you are about to talk to and see what its engineers write about, sorted by subject, beside our own pages on the same ground." }] : []),
     { href: "/workshop/paths/", name: `${allPaths().length} paths`, about: "An order to work in across the books and the Workshop, in weekly milestones that tick themselves." },
     { href: "/workshop/sheets/", name: `${curatedSheets().length} sheets`, about: "Lists of problems with a tick for each. Make your own and share it as a link." },
     { href: "/workshop/duel/", name: "Duels", about: "Race a friend on the same problem. The results travel in a link." },
@@ -72,9 +74,10 @@ export default function WorkshopHome() {
           </h2>
           <dl className="space-y-7 text-lg">
             {[
-              ["Nothing leaves your browser", "Code runs in a worker inside this tab: Python through Pyodide, SQL through SQLite compiled to WebAssembly. Progress, code and notes are saved in local storage, and you can export them from your page."],
+              ["Your work stays in your browser", "Code runs in a worker inside this tab: Python through Pyodide, SQL through SQLite compiled to WebAssembly. Progress, code and notes are saved in local storage, and you can export them from your page."],
               ["Everything is tied to the books", "Every problem, animation, quiz question and lab links back to the chapter that teaches it, and every chapter lists the practice that goes with it."],
               ["An AI helper, if you want one", "It is off until you add your own Anthropic API key on your page. Then an Ask AI panel appears beside problems, labs and interview debriefs. The key stays in your browser."],
+              ...(DESK_OPEN ? [["A desk that looks things up", "It finds what a company’s engineers have written before you interview there, and checks facts for the AI helper on about a hundred sites we trust. What is looked up goes to our server and on to context.dev, without your name."]] : []),
             ].map(([t, d]) => (
               <div key={t}>
                 <dt className="head text-xl">{t}</dt>

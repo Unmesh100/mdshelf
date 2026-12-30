@@ -23,12 +23,30 @@ const CLOTH: Record<string, Cloth> = {
   "#1f7a52": { on: "#ffffff", deep: "#145238", mid: "#5fae8b", light: "#eaf7f0", ink: "#1b6e49", inkDark: "#7ed3a8" },
 };
 
-export const clothOf = (accent: string): Cloth =>
-  CLOTH[accent] ?? {
-    on: "#ffffff",
+/** The red, green and blue of a #rrggbb colour as light, from 0 to 1. */
+const light = (hex: string) =>
+  [1, 3, 5].map((i) => {
+    const c = parseInt(hex.slice(i, i + 2), 16) / 255;
+    return c <= 0.04045 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4;
+  });
+const luminance = ([r, g, b]: number[]) => 0.2126 * r + 0.7152 * g + 0.0722 * b;
+const hexOf = (rgb: number[]) => `#${rgb.map((c) => Math.round(255 * (c <= 0.0031308 ? c * 12.92 : 1.055 * c ** (1 / 2.4) - 0.055)).toString(16).padStart(2, "0")).join("")}`;
+
+/** The brightest a colour may be for small text on --surface, the darker of the two light backgrounds (4.6 to 1). */
+const READABLE = (luminance(light("#eeeeea")) + 0.05) / 4.6 - 0.05;
+
+/** Cloth of any colour: white or black lettering, whichever reads better, and a darker ink when the colour is too pale for text. */
+function dyed(accent: string): Cloth {
+  const rgb = light(accent);
+  const l = luminance(rgb);
+  return {
+    on: 1.05 / (l + 0.05) >= 4.5 ? "#ffffff" : "#000000",
     deep: `color-mix(in oklab, ${accent} 72%, black)`,
     mid: `color-mix(in oklab, ${accent} 60%, white)`,
     light: `color-mix(in oklab, ${accent} 8%, white)`,
-    ink: accent,
+    ink: l > READABLE ? hexOf(rgb.map((c) => (c * READABLE) / l)) : accent,
     inkDark: `color-mix(in oklab, ${accent} 48%, white)`,
   };
+}
+
+export const clothOf = (accent: string): Cloth => CLOTH[accent] ?? dyed(accent);

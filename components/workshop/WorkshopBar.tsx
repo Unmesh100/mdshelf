@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { SectionBar } from "@/components/SectionBar";
 import { count } from "@/lib/format";
+import { DESK_OPEN } from "@/lib/site";
 import { streak, useWorkshop } from "@/lib/workshop/progress";
 
 const TABS = [
@@ -12,6 +13,7 @@ const TABS = [
   { href: "/workshop/labs/", label: "Labs", match: /^\/workshop\/labs\// },
   { href: "/workshop/quizzes/", label: "Quizzes", match: /^\/workshop\/quizzes\// },
   { href: "/workshop/interviews/", label: "Interviews", match: /^\/workshop\/interviews\// },
+  ...(DESK_OPEN ? [{ href: "/workshop/companies/", label: "Companies", match: /^\/workshop\/companies\// }] : []),
   { href: "/workshop/sheets/", label: "Sheets", match: /^\/workshop\/sheets\// },
   { href: "/workshop/paths/", label: "Paths", match: /^\/workshop\/paths\// },
   { href: "/workshop/duel/", label: "Duels", match: /^\/workshop\/duel\// },

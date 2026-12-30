@@ -33,3 +33,9 @@ export const REPO = {
 export const SPONSOR = {
   url: `https://github.com/sponsors/${REPO.owner}`,
 } as const;
+
+/**
+ * Whether this copy of the site has a desk (server/), which looks things up elsewhere.
+ * next.config.ts sets it from whether there was a context.dev key when the site was built.
+ */
+export const DESK_OPEN = process.env.NEXT_PUBLIC_DESK === "open";

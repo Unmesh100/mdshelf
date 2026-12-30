@@ -1,0 +1,17 @@
+{
+  "problem-patterns": ["algorithms"],
+  "systems-at-scale": ["systems"],
+  "objects-with-purpose": ["design"],
+  "learning-systems": ["learning"],
+  "generative-systems": ["generative"],
+  "pocket-apps": ["mobile"],
+  "lab": ["systems"],
+  "lab/blueprints/assistant": ["systems", "generative"],
+  "bench": ["maths", "learning", "generative"],
+  "board": ["systems"],
+  "board/a-payment-in-a-blink": ["systems", "learning"],
+  "board/answers-with-sources": ["systems", "generative"],
+  "board/what-to-play-next": ["systems", "learning"],
+  "board/one-model-many-voices": ["systems", "generative"],
+  "workshop": ["algorithms", "design", "systems"]
+}

@@ -1,0 +1,52 @@
+{
+  "objects-with-purpose/01-start-from-behaviour": [
+    {"url": "https://steve-yegge.blogspot.com/2006/03/execution-in-kingdom-of-nouns.html", "title": "Execution in the Kingdom of Nouns", "by": "Steve Yegge", "year": 2006, "site": "Stevey’s Blog Rants", "kind": "essay", "note": "In King Java’s land no verb may go out without a noun beside it, so taking out the rubbish needs an Executor."},
+    {"url": "https://c2.com/doc/oopsla89/paper.html", "title": "A Laboratory For Teaching Object-Oriented Thinking", "by": "Kent Beck and Ward Cunningham", "year": 1989, "site": "Cunningham & Cunningham", "kind": "paper", "note": "Index cards for objects, and designers who point at the empty spot where the next card will go."},
+    {"url": "https://martinfowler.com/bliki/GetterEradicator.html", "title": "Getter Eradicator", "year": 2006, "kind": "essay", "note": "Fowler on people who remove every getter: the aim is to hide decisions that may change, not to hide all data."}
+  ],
+  "objects-with-purpose/02-drawing-the-lines": [
+    {"url": "https://github.com/johnousterhout/aposd-vs-clean-code", "title": "A Philosophy of Software Design vs Clean Code", "by": "John Ousterhout and Robert Martin", "year": 2025, "site": "GitHub", "kind": "essay", "note": "Ousterhout and Martin argue over one class split into eight tiny methods, and each rewrites it his own way."},
+    {"url": "https://shopify.engineering/a-packwerk-retrospective", "title": "A Packwerk Retrospective", "by": "Gannon McGibbon and Chris Salzberg", "year": 2024, "kind": "story", "note": "Every boundary check passed, and the package still would not start when it was loaded on its own."},
+    {"url": "https://wstomv.win.tue.nl/edu/2ip30/references/criteria_for_modularization.pdf", "title": "On the Criteria To Be Used in Decomposing Systems into Modules", "by": "D. L. Parnas", "year": 1972, "site": "TU Eindhoven", "kind": "paper", "note": "One small program split up two ways, by its steps and by its secrets, and then asked to change."}
+  ],
+  "objects-with-purpose/03-parts-instead-of-parents": [
+    {"url": "https://cowboyprogramming.com/2007/01/05/evolve-your-heirachy/", "title": "Evolve Your Hierarchy", "by": "Mick West", "year": 2007, "site": "Cowboy Programming", "kind": "story", "note": "Two years spent turning the Tony Hawk games’ class tree into parts, with the skater as one huge part at first."},
+    {"url": "https://hynek.me/articles/python-subclassing-redux/", "title": "Subclassing in Python Redux", "by": "Hynek Schlawack", "year": 2021, "site": "hynek.me", "kind": "essay", "note": "Splits subclassing into three kinds: one harmful, one you can do without, and one you cannot write Python without."},
+    {"url": "https://www.cs.cmu.edu/~wing/publications/LiskovWing94.pdf", "title": "A Behavioral Notion of Subtyping", "by": "Barbara Liskov and Jeannette Wing", "year": 1994, "kind": "paper", "note": "The careful version of Liskov’s rule, worked through with a stack that may safely stand in for a bag."}
+  ],
+  "objects-with-purpose/04-rules-you-can-swap": [
+    {"url": "https://martinfowler.com/bliki/RulesEngine.html", "title": "Rules Engine", "year": 2009, "kind": "essay", "note": "The promise is that business people will write the rules themselves, and Fowler has seldom seen it go that way."},
+    {"url": "https://blog.github.com/engineering/engineering-principles/move-fast/", "title": "Move Fast and Fix Things", "by": "Vicent Martí", "year": 2015, "kind": "story", "note": "Old and new merge code ran side by side on live traffic, and a file with 768 conflicts turned out to count as clean."},
+    {"url": "https://arxiv.org/abs/2103.03198", "title": "Catala: A Programming Language for the Law", "by": "Denis Merigoux and others", "year": 2021, "kind": "paper", "note": "Tax and benefit rules written so that lawyers can check them, which turned up a bug in the official French program."}
+  ],
+  "objects-with-purpose/05-things-that-change-state": [
+    {"url": "https://gameprogrammingpatterns.com/state.html", "title": "State", "by": "Robert Nystrom", "kind": "book", "note": "A game heroine who can jump, duck and dive goes from a tangle of flags to a small chart of states."},
+    {"url": "https://www.cs.columbia.edu/~junfeng/08fa-e6998/sched/readings/therac25.pdf", "title": "An Investigation of the Therac-25 Accidents", "by": "Nancy G. Leveson and Clark S. Turner", "year": 1993, "site": "Columbia University", "kind": "paper", "note": "A flag was added to instead of set, so every 256th time it rolled over to zero and a safety check was skipped."},
+    {"url": "https://lamport.azurewebsites.net/tla/formal-methods-amazon.pdf", "title": "Use of Formal Methods at Amazon Web Services", "by": "Chris Newcombe and others", "year": 2014, "site": "Leslie Lamport", "kind": "paper", "note": "A machine search through the states of a design found a data loss bug that took 35 steps to reach."}
+  ],
+  "objects-with-purpose/06-letting-others-know": [
+    {"url": "https://nolanlawson.com/2020/02/19/fixing-memory-leaks-in-web-applications/", "title": "Fixing memory leaks in web applications", "by": "Nolan Lawson", "year": 2020, "site": "Read the Tea Leaves", "kind": "guide", "note": "Open and close the same dialog seven times, then look for anything left behind seven times, often a listener."},
+    {"url": "https://lord.io/spreadsheets/", "title": "How to Recalculate a Spreadsheet", "year": 2020, "site": "Lord.io", "kind": "essay", "note": "VisiCalc went over every cell until nothing moved, and the better orders that came later are shown with burritos."},
+    {"url": "https://martinfowler.com/articles/201701-event-driven.html", "title": "What do you mean by “Event-Driven”?", "year": 2017, "kind": "essay", "note": "Four different things people mean by it, and a trap to avoid: the event that is really a command in disguise."}
+  ],
+  "objects-with-purpose/07-making-things-properly": [
+    {"url": "https://www.crockford.com/base32.html", "title": "Base 32", "by": "Douglas Crockford", "year": 2019, "site": "crockford.com", "kind": "docs", "note": "An alphabet for codes read over the phone: I and L count as 1, O as 0, and U is left out to avoid rude words."},
+    {"url": "https://lexi-lambda.github.io/blog/2019/11/05/parse-don-t-validate/", "title": "Parse, don’t validate", "by": "Alexis King", "year": 2019, "site": "lexi-lambda.github.io", "kind": "essay", "note": "A check throws away what it found out, so turn the input into a type that cannot hold the bad case."},
+    {"url": "https://testing.googleblog.com/2008/08/by-miko-hevery-so-you-join-new-project.html", "title": "Singletons are Pathological Liars", "by": "Miško Hevery", "year": 2008, "site": "Google Testing Blog", "kind": "essay", "note": "Each run of a small test costs 100 dollars, because nothing says the credit card class leans on hidden singletons."}
+  ],
+  "objects-with-purpose/08-a-shared-laundry-room": [
+    {"url": "https://martin.kleppmann.com/2014/11/25/hermitage-testing-the-i-in-acid.html", "title": "Hermitage: Testing the “I” in ACID", "year": 2014, "kind": "essay", "note": "A race that most databases allow by default nearly broke a Bitcoin exchange, and small tests show what each level stops."},
+    {"url": "https://www.postgresql.org/docs/current/rangetypes.html", "title": "Range Types", "kind": "docs", "note": "One line makes the database refuse a second booking of the same room at an overlapping time."},
+    {"url": "https://martinfowler.com/apsupp/recurring.pdf", "title": "Recurring Events for Calendars", "kind": "paper", "note": "Street cleaning on the first and third Monday, April to October, except holidays, built up from small rules."}
+  ],
+  "objects-with-purpose/09-splitting-the-bill": [
+    {"url": "https://martin.kleppmann.com/2011/03/07/accounting-for-computer-scientists.html", "title": "Accounting for Computer Scientists", "year": 2011, "kind": "essay", "note": "Accounts are dots and payments are arrows: a start-up’s books told through bagels, burritos and an office chair."},
+    {"url": "https://stripe.dev/blog/ledger-stripe-system-for-tracking-and-validating-money-movement", "title": "Ledger: Stripe’s system for tracking and validating money movement", "by": "Ilya Ganelin", "year": 2024, "kind": "story", "note": "Five billion events a day go through double-entry books, so one that is missing shows up as a balance that is not zero."},
+    {"url": "https://wstomv.win.tue.nl/publications/settling-debts.pdf", "title": "Settling Multiple Debts Efficiently: An Invitation to Computing Science", "by": "Tom Verhoeff", "year": 2003, "site": "TU Eindhoven", "kind": "paper", "note": "Friends settling up sounds like an easy sum, yet finding the fewest payments is one of the famously hard problems."}
+  ],
+  "objects-with-purpose/10-undo-and-redo": [
+    {"url": "https://alistapart.com/article/neveruseawarning/", "title": "Never Use a Warning When you Mean Undo", "by": "Aza Raskin", "year": 2007, "site": "A List Apart", "kind": "essay", "note": "The hand clicks OK before the mind has read the question, so a louder warning fails where a way back works."},
+    {"url": "https://www.figma.com/blog/how-figmas-multiplayer-technology-works/", "title": "How Figma’s multiplayer technology works", "by": "Evan Wallace", "year": 2019, "kind": "story", "note": "Their test for undo with many people drawing: go far back, copy something, come forward, and nothing has changed."},
+    {"url": "https://code.visualstudio.com/blogs/2018/03/23/text-buffer-reimplementation", "title": "Text Buffer Reimplementation", "by": "Peng Lyu", "year": 2018, "site": "Visual Studio Code", "kind": "story", "note": "A 35 MB file took 600 MB to open, so the editor now keeps the original text and a tree of the pieces added."}
+  ]
+}

@@ -3,6 +3,7 @@ import { Archivo, Geist_Mono, Literata } from "next/font/google";
 import { Header } from "@/components/Header";
 import { SmoothScroll } from "@/components/SmoothScroll";
 import { PaidGate } from "@/components/billing/PaidGate";
+import { PaymentReturn } from "@/components/billing/PaymentReturn";
 import { ACCOUNT_KEYS, OPEN_PATHS } from "@/lib/access";
 import { getNavigation } from "@/lib/content";
 import { SITE } from "@/lib/site";
@@ -69,6 +70,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd }} />
         <SmoothScroll />
         <SoundBoard />
+        <PaymentReturn />
         <Reveals />
         <a
           href="#main"

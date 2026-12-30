@@ -1,0 +1,77 @@
+{
+  "problem-patterns/01-two-indices": [
+    {"url": "https://blog.dlang.org/archive/2020/05/14/lomutos-comeback/", "title": "Lomuto’s Comeback", "year": 2020, "site": "The D Blog", "kind": "essay", "note": "The partition scheme that always lost to Hoare’s wins once the branch is taken out of its loop."},
+    {"url": "https://github.com/python/cpython/blob/main/Objects/listsort.txt", "title": "listsort.txt", "site": "CPython", "kind": "docs", "note": "Why Python’s sort gallops through one run when merging, and how it notices when that does not pay."},
+    {"url": "https://arxiv.org/abs/1404.0799", "title": "Threesomes, Degenerates, and Love Triangles", "by": "Allan Grønlund and Seth Pettie", "year": 2014, "kind": "paper", "note": "Finding three numbers that sum to zero was thought to need quadratic time, until the method here beat it."}
+  ],
+  "problem-patterns/02-sliding-windows": [
+    {"url": "https://blog.cloudflare.com/counting-things-a-lot-of-different-things/", "title": "How we built rate limiting capable of scaling to millions of domains", "by": "Julien Desgats", "year": 2017, "kind": "story", "note": "Two counters per visitor stand in for a sliding window, and of 400 million requests only 0.003% were judged wrongly."},
+    {"url": "https://restic.net/blog/2015-09-12/restic-foundation1-cdc/", "title": "Foundation - Introducing Content Defined Chunking (CDC)", "year": 2015, "site": "restic", "kind": "essay", "note": "How a backup tool cuts files where the content says so, so 20 bytes added at the front change one piece of four."},
+    {"url": "https://arxiv.org/abs/2009.13768", "title": "In-Order Sliding-Window Aggregation in Worst-Case Constant Time", "by": "Kanat Tangwongsan and others", "year": 2020, "kind": "paper", "note": "A running answer over a window in constant time per step, even when an item’s effect cannot be undone."}
+  ],
+  "problem-patterns/03-hash-lookups": [
+    {"url": "https://samwho.dev/hashing/", "title": "Hashing", "year": 2023, "kind": "demo", "note": "A weak hash leaves stripes across the grid, and flipping one input bit shows how far a good one scatters it."},
+    {"url": "https://go.dev/blog/swisstable", "title": "Faster Go maps with Swiss Tables", "by": "Michael Pratt", "year": 2025, "site": "The Go Blog", "kind": "story", "note": "Go now checks eight slots at once, and splits big maps into small tables so no single insert waits long for growth."},
+    {"url": "https://www.usenix.org/conference/12th-usenix-security-symposium/denial-service-algorithmic-complexity-attacks", "title": "Denial of Service via Algorithmic Complexity Attacks", "by": "Scott A. Crosby and Dan S. Wallach", "year": 2003, "kind": "paper", "note": "Keys chosen to collide: a stream slower than a dial-up line made an intrusion detector drop up to 71% of its traffic."}
+  ],
+  "problem-patterns/04-running-totals": [
+    {"url": "https://www.robustperception.io/why-are-prometheus-histograms-cumulative/", "title": "Why are Prometheus histograms cumulative?", "by": "Brian Brazil", "year": 2017, "site": "Robust Perception", "kind": "essay", "note": "Each bucket counts everything below it too, so buckets can be thrown away later and the quantiles still work."},
+    {"url": "https://www.cs.cmu.edu/~efros/courses/LBMV07/Papers/viola-cvpr-01.pdf", "title": "Rapid Object Detection using a Boosted Cascade of Simple Features", "by": "Paul Viola and Michael Jones", "year": 2001, "kind": "paper", "note": "Any rectangle of a picture summed with four lookups, which let a 700 MHz Pentium III find faces 15 times a second."},
+    {"url": "https://www.cambridge.org/core/journals/journal-of-functional-programming/article/you-could-have-invented-fenwick-trees/B4628279D4E54229CED97249E96F721D", "title": "You could have invented Fenwick trees", "by": "Brent Yorgey", "year": 2025, "site": "Journal of Functional Programming", "kind": "paper", "note": "Starts from an ordinary tree of sums and removes what is not needed until the odd bit tricks appear on their own."}
+  ],
+  "problem-patterns/05-intervals": [
+    {"url": "https://www.cs.utexas.edu/~EWD/transcriptions/EWD08xx/EWD831.html", "title": "Why numbering should start at zero", "by": "Edsger W. Dijkstra", "year": 1982, "site": "E. W. Dijkstra Archive", "kind": "essay", "note": "Dijkstra weighs the four ways to write 2 to 12 as a range, and keeps the one that includes only the start."},
+    {"url": "https://www.ntp.org/documentation/4.2.8-series/select/", "title": "Clock Select Algorithm", "site": "NTP", "kind": "docs", "note": "Each time server claims an interval, and the clock trusts the smallest stretch that the largest number of them share."},
+    {"url": "https://en.wikipedia.org/wiki/Klee%27s_measure_problem", "title": "Klee’s measure problem", "kind": "docs", "note": "Adding up the length that many intervals cover takes one sort, and the best way in three dimensions is still unknown."}
+  ],
+  "problem-patterns/06-binary-search": [
+    {"url": "https://research.google/blog/extra-extra-read-all-about-it-nearly-all-binary-searches-and-mergesorts-are-broken/", "title": "Extra, Extra - Read All About It: Nearly All Binary Searches and Mergesorts are Broken", "by": "Joshua Bloch", "year": 2006, "kind": "essay", "note": "A binary search proved correct in a famous book held a bug for two decades: adding the two ends can overflow."},
+    {"url": "https://research.swtch.com/bisect", "title": "Hash-Based Bisect Debugging in Compilers and Runtimes", "year": 2024, "kind": "essay", "note": "The same halving, aimed at places in the program instead of versions, to find which changed line broke a test."},
+    {"url": "https://en.algorithmica.org/hpc/data-structures/binary-search/", "title": "Binary Search", "by": "Sergey Slotin", "site": "Algorithmica", "kind": "book", "note": "The same search made up to four times faster in under 15 lines, by removing branches and rearranging the array."}
+  ],
+  "problem-patterns/07-stacks": [
+    {"url": "https://matklad.github.io/2020/04/15/from-pratt-to-dijkstra.html", "title": "From Pratt to Dijkstra", "year": 2020, "site": "matklad", "kind": "essay", "note": "A parser that calls itself is rewritten one small step at a time until the hidden stack is a plain list."},
+    {"url": "https://craftinginterpreters.com/a-virtual-machine.html", "title": "A Virtual Machine", "by": "Robert Nystrom", "site": "Crafting Interpreters", "kind": "book", "note": "Builds the loop at the heart of a language, where every sum pushes and pops a stack of 256 values."},
+    {"url": "https://en.wikipedia.org/wiki/All_nearest_smaller_values", "title": "All nearest smaller values", "kind": "docs", "note": "One question, the last smaller number to the left, turns up in merging, trees and matching brackets."}
+  ],
+  "problem-patterns/08-heaps": [
+    {"url": "https://www.confluent.io/blog/apache-kafka-purgatory-hierarchical-timing-wheels/", "title": "Apache Kafka, Purgatory, and Hierarchical Timing Wheels", "by": "Yasuhiro Matsuda", "year": 2015, "kind": "story", "note": "Finished requests sat in the timer queue until memory could run out, so Kafka now queues buckets of timers instead."},
+    {"url": "https://docs.python.org/3/library/heapq.html", "title": "Heap queue algorithm", "kind": "docs", "note": "The last section explains sorting what will not fit in memory, with a heap that turns out runs twice its size."},
+    {"url": "https://arxiv.org/abs/1902.04023", "title": "Computing Extremely Accurate Quantiles Using t-Digests", "by": "Ted Dunning and Otmar Ertl", "year": 2019, "kind": "paper", "note": "When there are too many values to keep for an exact median, a small sketch stays most accurate at the extremes."}
+  ],
+  "problem-patterns/09-linked-lists": [
+    {"url": "https://antirez.com/news/138", "title": "In defense of linked lists", "site": "antirez", "kind": "essay", "note": "Why Redis could join one reply buffer to another in a single step, and other kind words for an unloved structure."},
+    {"url": "https://docs.kernel.org/core-api/list.html", "title": "Linked Lists in Linux", "by": "Nicolas Frattaroli", "site": "Linux kernel documentation", "kind": "docs", "note": "The links live inside each item instead of around it, shown by loading named clowns into a clown car."},
+    {"url": "https://www.cl.cam.ac.uk/teaching/0506/Algorithms/skiplists.pdf", "title": "Skip Lists: A Probabilistic Alternative to Balanced Trees", "by": "William Pugh", "site": "University of Cambridge", "kind": "paper", "note": "Chance decides how tall each item stands, which is enough to make a list as quick to search as a balanced tree."}
+  ],
+  "problem-patterns/10-trees-and-tries": [
+    {"url": "https://planetscale.com/blog/btrees-and-database-indexes", "title": "B-trees and database indexes", "by": "Ben Dicken", "year": 2024, "kind": "demo", "note": "Add keys one at a time and watch the tree split, then compare what random and ordered keys do to it."},
+    {"url": "https://burntsushi.net/transducers/", "title": "Index 1,600,000,000 Keys with Automata and Rust", "by": "Andrew Gallant", "year": 2015, "site": "burntsushi.net", "kind": "essay", "note": "1.6 billion web addresses, 134 GB of them, packed into an index of 27 GB that can still be searched."},
+    {"url": "https://www.cs.cmu.edu/afs/cs/academic/class/15451-s06/www/lectures/scrabble.pdf", "title": "The World’s Fastest Scrabble Program", "by": "Andrew W. Appel and Guy J. Jacobson", "year": 1988, "kind": "paper", "note": "A dictionary of 94,240 words starts as a trie, then shrinks to about a sixth of the nodes by sharing word endings."}
+  ],
+  "problem-patterns/11-graphs": [
+    {"url": "https://www.redblobgames.com/pathfinding/a-star/introduction.html", "title": "Introduction to the A* Algorithm", "by": "Amit Patel", "year": 2014, "kind": "demo", "note": "Drag the start and the goal around the map, and see how much ground each search covers before it gets there."},
+    {"url": "https://research.facebook.com/blog/2016/2/three-and-a-half-degrees-of-separation/", "title": "Three and a half degrees of separation", "by": "Sergey Edunov and others", "year": 2016, "site": "Meta Research", "kind": "story", "note": "On average 3.57 people stand between any two Facebook users, estimated by passing bit patterns from friend to friend."},
+    {"url": "https://arxiv.org/abs/1504.05140", "title": "Route Planning in Transportation Networks", "by": "Hannah Bast and others", "year": 2015, "kind": "paper", "note": "How driving directions across a continent come back in milliseconds or less, and why buses and trains are harder."}
+  ],
+  "problem-patterns/12-backtracking": [
+    {"url": "https://blog.cloudflare.com/details-of-the-cloudflare-outage-on-july-2-2019/", "title": "Details of the Cloudflare outage on July 2, 2019", "by": "John Graham-Cumming", "year": 2019, "kind": "story", "note": "One regular expression with too many ways to match took Cloudflare down for 27 minutes, its steps counted at the end."},
+    {"url": "https://www.cs.cmu.edu/afs/cs/academic/class/15451-s06/www/lectures/scrabble.pdf", "title": "The World’s Fastest Scrabble Program", "by": "Andrew W. Appel and Guy J. Jacobson", "year": 1988, "kind": "paper", "note": "A search made fast by preparing its data first. It takes the top-scoring word, plans nothing, and seldom loses to people."},
+    {"url": "https://arxiv.org/abs/cs/0011047", "title": "Dancing links", "by": "Donald E. Knuth", "year": 2000, "kind": "paper", "note": "A removed item keeps its own links, so it can be put straight back, which makes undoing a step of the search cheap."}
+  ],
+  "problem-patterns/13-dynamic-programming": [
+    {"url": "https://trekhleb.dev/blog/2021/content-aware-image-resizing-in-javascript/", "title": "Content-aware image resizing in JavaScript", "by": "Oleksii Trekhleb", "year": 2021, "site": "trekhleb.dev", "kind": "demo", "note": "Load your own photo and squeeze it: the path of pixels that matters least is found and removed, again and again."},
+    {"url": "https://blog.jcoglan.com/2017/02/12/the-myers-diff-algorithm-part-1/", "title": "The Myers diff algorithm: part 1", "by": "James Coglan", "year": 2017, "site": "The If Works", "kind": "guide", "note": "What git diff does by default, drawn as the shortest walk across a grid of the two versions."},
+    {"url": "https://arxiv.org/abs/cs/0504020", "title": "The Viterbi Algorithm: A Personal History", "by": "G. David Forney Jr", "year": 2005, "kind": "story", "note": "Published in 1967 to help a proof and called impractical by its author, it ended up inside about a billion phones."}
+  ],
+  "problem-patterns/14-greedy-choices": [
+    {"url": "https://www.huffmancoding.com/my-uncle/scientific-american", "title": "Encoding the “Neatness” of Ones and Zeroes", "by": "Gary Stix", "year": 1991, "site": "Huffman Coding", "kind": "story", "note": "He had given up and was binning his notes when the answer came, and it spared him the final exam."},
+    {"url": "https://cs.uwaterloo.ca/~shallit/Papers/change2.pdf", "title": "What This Country Needs is an 18¢ Piece", "by": "Jeffrey Shallit", "year": 2002, "site": "University of Waterloo", "kind": "paper", "note": "Replacing the dime with an 18 cent coin cuts average change from 4.7 coins to 3.89, though greedy change then fails."},
+    {"url": "https://jeffe.cs.illinois.edu/teaching/algorithms/book/04-greedy.pdf", "title": "Greedy Algorithms", "kind": "book", "note": "Proofs by swapping for tapes, timetables and codes, then how new doctors are matched with hospitals."}
+  ],
+  "problem-patterns/15-bits-and-numbers": [
+    {"url": "https://vaibhavsagar.com/blog/2019/09/08/popcount/", "title": "You Won’t Believe This One Weird CPU Instruction!", "by": "Vaibhav Sagar", "year": 2019, "site": "vaibhavsagar.com", "kind": "talk", "note": "Counting the ones in a word: rumoured to be there for code breakers, now used for chess, molecules and hash tables."},
+    {"url": "https://graphics.stanford.edu/~seander/bithacks.html", "title": "Bit Twiddling Hacks", "by": "Sean Eron Anderson", "kind": "docs", "note": "Dozens of short tricks for counting, reversing and comparing bits, and ten dollars for finding a bug in one."},
+    {"url": "https://paulkocher.com/doc/TimingAttacks.pdf", "title": "Timing Attacks on Implementations of Diffie-Hellman, RSA, DSS, and Other Systems", "by": "Paul C. Kocher", "site": "paulkocher.com", "kind": "paper", "note": "Raising to a secret power takes extra work for some bits, so careful timing is enough to read out the key."}
+  ]
+}

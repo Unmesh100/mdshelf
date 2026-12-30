@@ -46,7 +46,11 @@ function parse<T>(raw: string | null): T | null {
 
 const tokens = () => parse<Tokens>(localStorage.getItem(TOKENS));
 
+/** Bumped on every change, so an older account request cannot overwrite a newer result. */
+let accountVersion = 0;
+
 function save(t: Tokens | null, account?: Account | null) {
+  accountVersion++;
   if (t) localStorage.setItem(TOKENS, JSON.stringify(t));
   else localStorage.removeItem(TOKENS);
   if (account) localStorage.setItem(ACCOUNT, JSON.stringify(account));
@@ -93,19 +97,30 @@ class Refused extends Error {
   }
 }
 
-async function send<T>(path: string, init: { method?: "GET" | "POST"; body?: unknown; token?: string } = {}): Promise<T> {
+type Init = {
+  method?: "GET" | "POST";
+  body?: unknown;
+  signal?: AbortSignal;
+  /** Which server to ask: the account service, or the desk, which answers on this site's own address. */
+  at?: "accounts" | "desk";
+};
+
+async function send<T>(path: string, init: Init & { token?: string } = {}): Promise<T> {
+  const desk = init.at === "desk";
   let res: Response;
   try {
-    res = await fetch(`${API_URL}${path}`, {
+    res = await fetch(desk ? path : `${API_URL}${path}`, {
       method: init.method ?? "GET",
+      signal: init.signal,
       headers: {
         ...(init.body !== undefined ? { "Content-Type": "application/json" } : {}),
         ...(init.token ? { Authorization: `Bearer ${init.token}` } : {}),
       },
       body: init.body !== undefined ? JSON.stringify(init.body) : undefined,
     });
-  } catch {
-    throw new Error("Could not reach the account service. Check your connection and try again.");
+  } catch (e) {
+    if (init.signal?.aborted) throw e;
+    throw new Error(`Could not reach ${desk ? "the desk" : "the account service"}. Check your connection and try again.`);
   }
   const data = res.status === 204 ? null : ((await res.json().catch(() => null)) as { error?: { message?: string } } | null);
   if (!res.ok) throw new Refused(data?.error?.message ?? "Something went wrong. Try again in a moment.", res.status);
@@ -133,7 +148,7 @@ function refresh(): Promise<Tokens | null> {
 }
 
 /** A request as the signed-in person. An expired access token is renewed once, without them noticing. */
-export async function asMe<T>(path: string, init: { method?: "GET" | "POST"; body?: unknown } = {}): Promise<T> {
+export async function asMe<T>(path: string, init: Init = {}): Promise<T> {
   const t = tokens();
   if (!t) throw new Error("Sign in to do that.");
   try {
@@ -173,9 +188,18 @@ export async function acceptTokens(t: Tokens): Promise<Account> {
   }
 }
 
+/** Store an account the service just returned (for example after verifying a payment) and notify listeners. */
+export function rememberAccount(user: Account): void {
+  const t = tokens();
+  if (t) save(t, user);
+}
+
 /** Ask the server for the account again, for example to see a plan that has changed. */
 export async function loadAccount(): Promise<Account> {
+  const version = accountVersion;
   const { user } = await asMe<{ user: Account }>("/auth/me");
+  // A payment verification or sign-in may have arrived while this was in flight; keep the newer account.
+  if (accountVersion !== version) return current().account ?? user;
   const t = tokens();
   if (t) save(t, user);
   return user;

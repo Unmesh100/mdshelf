@@ -1,4 +1,6 @@
+import { FurtherReading } from "@/components/reading/FurtherReading";
 import type { Puzzle } from "@/lib/board/puzzles";
+import type { Reading } from "@/lib/reading";
 
 const List = ({ title, items }: { title: string; items: string[] }) => (
   <section className="mt-7">
@@ -13,7 +15,7 @@ const List = ({ title, items }: { title: string; items: string[] }) => (
   </section>
 );
 
-export function Brief({ puzzle, revealed }: { puzzle?: Puzzle; revealed: boolean }) {
+export function Brief({ puzzle, reading, revealed }: { puzzle?: Puzzle; reading: Reading[]; revealed: boolean }) {
   if (!puzzle) {
     return (
       <div>
@@ -30,7 +32,12 @@ export function Brief({ puzzle, revealed }: { puzzle?: Puzzle; revealed: boolean
       <h1 className="display text-[1.75rem]">{puzzle.title}</h1>
       <p className="mt-2 text-fg-subtle">{puzzle.difficulty}</p>
       <p className="mt-4 leading-relaxed text-fg-muted">{puzzle.description}</p>
-      {revealed && <List title="Why this works" items={puzzle.answer.notes} />}
+      {revealed && (
+        <>
+          <List title="Why this works" items={puzzle.answer.notes} />
+          <FurtherReading items={reading} title="How others built it" className="mt-7" />
+        </>
+      )}
       <List title="It must" items={puzzle.functional} />
       <List title="How well" items={puzzle.nonFunctional} />
       <List title="You may assume" items={puzzle.assumptions} />

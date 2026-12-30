@@ -18,6 +18,11 @@ const nextConfig: NextConfig = {
   // Only for `next build`: in dev, export mode throws on unknown URLs instead
   // of rendering the 404 page.
   output: isBuild ? "export" : undefined,
+  // The desk (server/) cannot be static. A Netlify function answers for it on the live site, and in
+  // dev its .dev.ts route does; a build does not see that file.
+  ...(isBuild ? {} : { pageExtensions: ["dev.ts", "tsx", "ts", "jsx", "js"] }),
+  // Whether there is a desk to ask, so that pages do not offer one that would only turn readers away.
+  env: { NEXT_PUBLIC_DESK: process.env.CONTEXT_DEV_API_KEY ? "open" : "" },
   trailingSlash: true,
   images: { unoptimized: true },
   turbopack: { root: process.cwd() },

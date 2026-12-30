@@ -1,9 +1,11 @@
 "use client";
 
 import { useMemo, useRef, useState } from "react";
+import { FurtherReading } from "@/components/reading/FurtherReading";
 import { saveResult, useProgress } from "@/lib/lab/progress";
 import { shuffled } from "@/lib/lab/shuffle";
 import type { Incident } from "@/lib/lab/types";
+import type { Reading } from "@/lib/reading";
 import { cn } from "@/lib/utils";
 import { PlayerFrame } from "../PlayerFrame";
 import { type StageHandle, StageView } from "../StageView";
@@ -15,7 +17,7 @@ const LETTERS = "ABCDEF";
 /** How an option you already tried is marked. */
 const TRIED = { best: { word: "Fixes it", tone: "text-good" }, ok: { word: "Helps", tone: "text-warn" }, bad: { word: "Tried", tone: "text-bad" } };
 
-export function IncidentGame({ exercise, links, next, accent }: { exercise: Incident; links: StepLinks; next: NextExercise; accent: string }) {
+export function IncidentGame({ exercise, reading, links, next, accent }: { exercise: Incident; reading: Reading[]; links: StepLinks; next: NextExercise; accent: string }) {
   const options = useMemo(() => shuffled(exercise.options, exercise.id), [exercise]);
   const scenes = useMemo(() => [exercise.start.scene, ...options.map((o) => o.scene)], [exercise, options]);
   const [picked, setPicked] = useState<number | null>(null);
@@ -82,6 +84,7 @@ export function IncidentGame({ exercise, links, next, accent }: { exercise: Inci
               <Takeaway text={exercise.takeaway} />
               <SeeStep link={links[exercise.see]} className="mt-7" />
               {tried.length === 1 && saved?.first && <p className="mt-6 font-semibold text-good">Solved on the first try</p>}
+              <FurtherReading items={reading} title="It has happened for real" className="mt-9" />
             </>
           ) : (
             <p className="mt-6 text-fg-muted">Undo it and try something else. The diagram shows where this choice leads.</p>

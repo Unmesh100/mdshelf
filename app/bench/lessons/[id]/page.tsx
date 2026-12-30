@@ -4,9 +4,12 @@ import { notFound } from "next/navigation";
 import { CheckYourself } from "@/components/bench/CheckYourself";
 import { Figure } from "@/components/bench/figures";
 import { SolvedDot } from "@/components/bench/Solved";
+import { AskDesk } from "@/components/desk/AskDesk";
+import { FurtherReading } from "@/components/reading/FurtherReading";
 import { DetailBody, DetailHead } from "@/components/workshop/DetailHead";
 import { getBenchProblem, getLesson, lessons } from "@/lib/bench/content";
 import { getSubject, SUBJECTS } from "@/lib/bench/topics";
+import { readingFor } from "@/lib/reading";
 import { chapterLink, md, questionsView } from "@/lib/workshop/view";
 
 type Props = { params: Promise<{ id: string }> };
@@ -63,6 +66,7 @@ export default async function LessonPage({ params }: Props) {
               Check yourself
             </h2>
             <CheckYourself lesson={l.id} questions={await questionsView(l.questions)} />
+            <AskDesk page={`bench/lessons/${l.id}`} about="this lesson" className="mt-14" />
           </section>
           <aside className="space-y-10 lg:sticky lg:top-32 lg:self-start">
             {tries.length > 0 && (
@@ -83,7 +87,7 @@ export default async function LessonPage({ params }: Props) {
             )}
             {reads.length > 0 && (
               <div>
-                <h2 className="head text-xl">Read further</h2>
+                <h2 className="head text-xl">In the library</h2>
                 <ul className="mt-3 space-y-2">
                   {reads.map((c) => (
                     <li key={c.href}>
@@ -95,6 +99,7 @@ export default async function LessonPage({ params }: Props) {
                 </ul>
               </div>
             )}
+            <FurtherReading items={readingFor(`bench/lessons/${l.id}`)} />
           </aside>
         </div>
 

@@ -1,0 +1,57 @@
+{
+  "board/spread-the-load": [
+    {"url": "https://samwho.dev/load-balancing/", "title": "Load Balancing", "year": 2023, "kind": "demo", "note": "Press shuffle until a strong server turns weak, and watch the traffic move away from it."},
+    {"url": "https://slack.engineering/a-terrible-horrible-no-good-very-bad-day-at-slack/", "title": "A Terrible, Horrible, No-Good, Very Bad Day at Slack", "by": "Laura Nolan", "year": 2020, "kind": "story", "note": "Their list of live servers had been out of date for eight hours before anything broke."},
+    {"url": "https://blog.github.com/engineering/infrastructure/glb-director-open-source-load-balancer/", "title": "GLB: GitHub’s open source load balancer", "by": "Theo Julienne", "year": 2018, "kind": "story", "note": "The machines that share out the traffic remember nothing, so any one of them can go."}
+  ],
+  "board/short-links": [
+    {"url": "https://developers.googleblog.com/google-url-shortener-links-will-no-longer-be-available/", "title": "Google URL Shortener links will no longer be available [updated]", "by": "Sumit Chandel and Eldhose Mathokkil Babu", "year": 2024, "site": "Google Developers Blog", "kind": "story", "note": "Google meant to switch every goo.gl link off, then kept the ones that people still use."},
+    {"url": "https://cloud.google.com/blog/products/databases/bitly-migrates-link-data-from-mysql-to-bigtable-for-scalability", "title": "From MySQL to NoSQL: Bitly’s big move to Bigtable", "by": "Zoe McCormick", "year": 2023, "kind": "story", "note": "Forty billion links moved house in six days, then each click compared the old copy with the new."},
+    {"url": "https://arxiv.org/abs/1604.02734", "title": "Gone in Six Characters: Short URLs Considered Harmful for Cloud Services", "by": "Martin Georgiev and Vitaly Shmatikov", "year": 2016, "kind": "paper", "note": "Two researchers tried the short codes one by one, and found other people’s files and journeys."}
+  ],
+  "board/file-drop": [
+    {"url": "https://www.harvey.ai/blog/faster-more-reliable-vault-uploads", "title": "Building a Faster, More Reliable Upload Experience in Vault", "by": "Cindy Nguyen and Adam Shen", "year": 2026, "site": "Harvey", "kind": "story", "note": "Files go straight to storage with a signed address, and take the old road when a firewall says no."},
+    {"url": "https://dropbox.tech/infrastructure/streaming-file-synchronization", "title": "Streaming File Synchronization", "by": "Nipunn Koorapati", "year": 2014, "kind": "story", "note": "Files travel as 4 MB pieces, and a second computer starts fetching before the first has finished."},
+    {"url": "https://detectify.com/blog/bypassing-and-exploiting-bucket-upload-policies-and-signed-urls", "title": "Bypassing and exploiting Bucket Upload Policies and Signed URLs", "by": "Frans Rosén", "year": 2018, "site": "Detectify", "kind": "essay", "note": "Ask for a signed address to one picture, bend the path a little, and get a list of every file."}
+  ],
+  "board/chat-for-millions": [
+    {"url": "https://slack.engineering/real-time-messaging/", "title": "Real-time Messaging", "by": "Sameera Thangudu", "year": 2023, "kind": "story", "note": "Each channel lives in one server’s memory, and when that machine dies a new one is ready in 20 seconds."},
+    {"url": "https://engineering.fb.com/2014/10/09/production-engineering/building-mobile-first-infrastructure-for-messenger/", "title": "Building Mobile-First Infrastructure for Messenger", "by": "Jeremy Fein", "year": 2014, "kind": "story", "note": "One ordered queue for each person, with one bookmark for the phone and another for the disk."},
+    {"url": "https://discord.com/blog/how-discord-scaled-elixir-to-5-000-000-concurrent-users", "title": "How Discord Scaled Elixir to 5,000,000 Concurrent Users", "by": "Stanislav Vishnevskiy", "year": 2017, "kind": "story", "note": "Telling 30,000 people one thing took up to two seconds, until the list was first split by machine."}
+  ],
+  "board/pictures-everywhere": [
+    {"url": "https://code.flickr.net/2015/06/25/real-time-resizing-of-flickr-images-using-gpus/", "title": "Real-time Resizing of Flickr Images Using GPUs", "by": "Archie Russell", "year": 2015, "site": "Flickr", "kind": "story", "note": "Eleven sizes of each photo took nearly as much room as the original, so some are now made on request."},
+    {"url": "https://discord.com/blog/how-discord-resizes-150-million-images-every-day-with-go-and-c", "title": "How Discord Resizes 150 Million Images Every Day with Go and C++", "by": "Brian Armstrong", "year": 2017, "kind": "story", "note": "Rewriting the resizer cut the servers by 60%, after a hunt for a leak of 16 bytes a request."},
+    {"url": "https://www.cs.cornell.edu/~qhuang/papers/sosp_fbanalysis.pdf", "title": "An Analysis of Facebook Photo Caching", "by": "Qi Huang and others", "year": 2013, "kind": "paper", "note": "Of 77 million requests for photos, two thirds never left the browser and one in ten reached storage."}
+  ],
+  "board/a-growing-cache": [
+    {"url": "https://netflixtechblog.com/cache-warming-agility-for-a-stateful-service-2d3b1da82642", "title": "Cache warming: Agility for a stateful service", "by": "Deva Jayaraman and others", "year": 2018, "kind": "story", "note": "How they fill a 700 TB cache in a day, so that a new copy never has to start out empty."},
+    {"url": "https://research.google/blog/consistent-hashing-with-bounded-loads/", "title": "Consistent Hashing with Bounded Loads", "by": "Vahab Mirrokni and Morteza Zadimoghaddam", "year": 2017, "kind": "essay", "note": "A limit on how busy each machine on the ring may get, which cut Vimeo’s cache bandwidth almost eightfold."},
+    {"url": "https://www.usenix.org/conference/nsdi13/technical-sessions/presentation/nishtala", "title": "Scaling Memcache at Facebook", "by": "Rajesh Nishtala and others", "year": 2013, "kind": "paper", "note": "About 1% of the machines sit ready to take over from failed ones, which keeps the load off the database."}
+  ],
+  "board/live-support": [
+    {"url": "https://www.uber.com/us/en/blog/building-scalable-real-time-chat/", "title": "Building Scalable, Real-Time Chat to Improve Customer Experience", "by": "Avijit Singh and others", "year": 2024, "kind": "story", "note": "Failed deliveries of a chat to an agent fell from 46% to 0.45% once they rebuilt the path."},
+    {"url": "https://www.linkedin.com/blog/engineering/product-design/now-you-see-me-now-you-dont-linkedins-real-time-presence-platf", "title": "Now You See Me, Now You Don’t: LinkedIn’s Real-Time Presence Platform", "by": "Akhilesh Gupta and Meng Lay", "year": 2018, "site": "LinkedIn Engineering", "kind": "story", "note": "How the green dot survives a trip through a tunnel, with one small timer for every person online."},
+    {"url": "https://zulip.readthedocs.io/en/latest/subsystems/events-system.html", "title": "Real-time push and events", "site": "Zulip", "kind": "docs", "note": "Each browser names the last event it saw, so nothing is lost when its connection drops for a while."}
+  ],
+  "board/a-payment-in-a-blink": [
+    {"url": "https://stripe.dev/blog/how-we-built-it-stripe-radar", "title": "How we built it: Stripe Radar", "by": "Ryan Drapeau", "year": 2023, "kind": "story", "note": "A thousand clues in a tenth of a second, and why half of a model that worked was thrown out."},
+    {"url": "https://fraud-detection-handbook.github.io/fraud-detection-handbook/Chapter_2_Background/FDS.html", "title": "Credit card fraud detection system", "site": "Fraud Detection Handbook", "kind": "book", "note": "Of the five checks on a card payment, only two happen before it goes through, and the last is a person."},
+    {"url": "https://stripe.dev/blog/shepherd-how-stripe-adapted-chronon-to-scale-ml-feature-development", "title": "Shepherd: How Stripe adapted Chronon to scale ML feature development", "by": "Ben Mears", "year": 2024, "kind": "story", "note": "How the running totals a fraud model reads are kept within 150 milliseconds of the truth."}
+  ],
+  "board/answers-with-sources": [
+    {"url": "https://slack.engineering/how-we-built-slack-ai-to-be-secure-and-private/", "title": "How We Built Slack AI To Be Secure and Private", "by": "Kelly Moran and others", "year": 2024, "kind": "story", "note": "The search runs with the asker’s own permissions, and the answers are never written to disk."},
+    {"url": "https://www.anthropic.com/research/contextual-retrieval", "title": "Introducing Contextual Retrieval", "by": "Daniel Ford", "year": 2024, "kind": "essay", "note": "A little context added to every piece cut failed searches by 49%, or by 67% with reranking."},
+    {"url": "https://dropbox.tech/machine-learning/building-dash-rag-multi-step-ai-agents-business-users", "title": "Building Dash: How RAG and AI agents help us meet the needs of businesses", "by": "Ranjitha Gurunath Kulkarni and James Johnson", "year": 2025, "kind": "story", "note": "They kept an ordinary word index, cut pages up as each question came, and mostly stayed under two seconds."}
+  ],
+  "board/what-to-play-next": [
+    {"url": "https://engineering.atspotify.com/2021/11/the-rise-and-lessons-learned-of-ml-models-to-personalize-content-on-home-part-i", "title": "The Rise (and Lessons Learned) of ML Models to Personalize Content on Home (Part I)", "by": "Annie Edmundson", "year": 2021, "kind": "story", "note": "One line of code treated live data differently from training data, and it went unseen for four months."},
+    {"url": "https://research.atspotify.com/2023/07/optimizing-for-the-long-term-without-delay", "title": "Optimizing for the Long-Term Without Delay", "by": "Thomas M. McDonald and others", "year": 2023, "site": "Spotify Research", "kind": "essay", "note": "A new show takes 60 days to prove itself, and ten or twenty can be enough to guess well."},
+    {"url": "https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/45530.pdf", "title": "Deep Neural Networks for YouTube Recommendations", "by": "Paul Covington and others", "year": 2016, "site": "Google Research", "kind": "paper", "note": "Millions of videos narrowed to hundreds, then dozens, by a model that predicts watch time, not clicks."}
+  ],
+  "board/one-model-many-voices": [
+    {"url": "https://www.anthropic.com/research/a-postmortem-of-three-recent-issues", "title": "A postmortem of three recent issues", "by": "Sam McAllister", "year": 2025, "kind": "story", "note": "A routine change to load balancing sent more people to the wrong servers, and kept them there."},
+    {"url": "https://github.com/deepseek-ai/open-infra-index/blob/main/202502OpenSourceWeek/day_6_one_more_thing_deepseekV3R1_inference_system_overview.md", "title": "Day 6: One More Thing, DeepSeek-V3/R1 Inference System Overview", "year": 2025, "site": "GitHub", "kind": "story", "note": "One real day in numbers: 608 billion tokens read, over half of them found already in the cache."},
+    {"url": "https://www.usenix.org/conference/osdi22/presentation/yu", "title": "Orca: A Distributed Serving System for Transformer-Based Generative Models", "by": "Gyeong-In Yu and others", "year": 2022, "kind": "paper", "note": "Letting finished answers leave the batch and waiting ones join gave 36.9 times the throughput."}
+  ]
+}

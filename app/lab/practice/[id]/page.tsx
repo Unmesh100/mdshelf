@@ -7,6 +7,7 @@ import type { StepLinks } from "@/components/lab/practice/shared";
 import { SpotGame } from "@/components/lab/practice/SpotGame";
 import { exercises, moduleOf, stepLink } from "@/lib/lab/catalog";
 import type { Exercise } from "@/lib/lab/types";
+import { readingFor } from "@/lib/reading";
 
 type Props = { params: Promise<{ id: string }> };
 
@@ -37,7 +38,7 @@ export default async function ExercisePage({ params }: Props) {
 
   switch (exercise.kind) {
     case "incident":
-      return <IncidentGame exercise={exercise} {...shared} />;
+      return <IncidentGame exercise={exercise} reading={readingFor(`lab/practice/${id}`)} {...shared} />;
     case "spot":
       return <SpotGame exercise={exercise} {...shared} />;
     case "drill":

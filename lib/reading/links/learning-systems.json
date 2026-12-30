@@ -1,0 +1,52 @@
+{
+  "learning-systems/01-is-it-a-learning-problem": [
+    {"url": "https://eugeneyan.com/writing/first-rule-of-ml", "title": "The First Rule of Machine Learning: Start without Machine Learning", "year": 2021, "kind": "essay", "note": "The string comparison that was cheaper and more accurate than the neural network somebody else was hired to build."},
+    {"url": "https://developers.google.com/machine-learning/guides/rules-of-ml", "title": "Rules of Machine Learning: Best Practices for ML Engineering", "by": "Martin Zinkevich", "kind": "guide", "note": "Forty-three rules from Google’s teams, including the stale table whose refresh alone raised installs by 2%."},
+    {"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4869349/", "title": "Prediction Policy Problems", "by": "Jon Kleinberg and others", "year": 2015, "site": "PubMed Central", "kind": "paper", "note": "Why carrying an umbrella and dancing for rain are different questions, tested on hip and knee replacements."}
+  ],
+  "learning-systems/02-data-and-labels": [
+    {"url": "https://labelerrors.com/", "title": "Label Errors in Benchmark ML Datasets", "by": "Curtis Northcutt and others", "site": "labelerrors.com", "kind": "demo", "note": "Flick through the pictures ImageNet gets wrong, with the given label beside the one that people chose."},
+    {"url": "https://www.fast.ai/posts/2017-11-13-validation-sets.html", "title": "How (and why) to create a good validation set", "by": "Rachel Thomas", "year": 2017, "site": "fast.ai", "kind": "essay", "note": "Why photos of one driver, or of one fishing boat, must not sit on both sides of the split."},
+    {"url": "https://ai.stanford.edu/blog/weak-supervision/", "title": "Weak Supervision: A New Programming Paradigm for Machine Learning", "by": "Alex Ratner and others", "year": 2019, "kind": "essay", "note": "Experts who wrote rules instead of labels built models 2.8 times faster, and the models were 45.5% better on average."}
+  ],
+  "learning-systems/03-features-without-leaks": [
+    {"url": "https://reproducible.cs.princeton.edu/", "title": "Leakage and the Reproducibility Crisis in ML-based Science", "by": "Sayash Kapoor and Arvind Narayanan", "year": 2023, "kind": "essay", "note": "A running table of leaks in published science, which had reached 648 papers across 30 fields at the last count."},
+    {"url": "https://netflixtechblog.com/distributed-time-travel-for-feature-generation-389cccdd3907", "title": "Distributed Time Travel for Feature Generation", "by": "Hossein Taghavi and others", "year": 2016, "kind": "story", "note": "How Netflix photographs its live services each day, so that a new feature can be worked out for any past date."},
+    {"url": "https://scikit-learn.org/stable/common_pitfalls.html", "title": "Common pitfalls and recommended practices", "kind": "docs", "note": "Pure noise scores 76% when the columns are picked before the split, and 50% when they are picked after."}
+  ],
+  "learning-systems/04-from-baseline-to-model": [
+    {"url": "https://arogozhnikov.github.io/2016/06/24/gradient_boosting_explained.html", "title": "Gradient Boosting explained", "by": "Alex Rogozhnikov", "year": 2016, "site": "Brilliantly Wrong", "kind": "demo", "note": "Drag the depth and the number of trees, and watch a stack of blocky guesses close in on a smooth surface."},
+    {"url": "https://karpathy.github.io/2019/04/25/recipe/", "title": "A Recipe for Training Neural Networks", "year": 2019, "kind": "guide", "note": "Six stages that begin with hours of looking at the data, and a habit of making two examples overfit on purpose."},
+    {"url": "https://arxiv.org/abs/2207.08815", "title": "Why do tree-based models still outperform deep learning on tabular data?", "by": "Léo Grinsztajn and others", "year": 2022, "kind": "paper", "note": "Trees against neural networks on 45 tables, and three reasons why the trees kept winning."}
+  ],
+  "learning-systems/05-measuring-what-matters": [
+    {"url": "https://pair.withgoogle.com/explorables/uncertainty-calibration/", "title": "Are Model Predictions Probabilities?", "by": "Nithum Thain and others", "year": 2022, "site": "Google PAIR", "kind": "demo", "note": "Sort a rain forecaster’s scores into buckets, remap them, and see what happens when the weather changes."},
+    {"url": "https://www.evanmiller.org/how-not-to-run-an-ab-test.html", "title": "How Not To Run an A/B Test", "year": 2010, "kind": "essay", "note": "Stop a test the moment it looks significant, and a change that does nothing wins 26% of the time."},
+    {"url": "https://www.exp-platform.com/Documents/puzzlingOutcomesInControlledExperiments.pdf", "title": "Trustworthy Online Controlled Experiments: Five Puzzling Outcomes Explained", "by": "Ron Kohavi and others", "year": 2012, "site": "Microsoft ExP", "kind": "paper", "note": "A bug made Bing’s results worse while queries and revenue per user both rose, and what to measure instead."}
+  ],
+  "learning-systems/06-serving-predictions": [
+    {"url": "https://huyenchip.com/2022/01/02/real-time-machine-learning-challenges-and-solutions.html", "title": "Real-time machine learning: challenges and solutions", "year": 2022, "kind": "guide", "note": "Three stages from scores worked out in advance to features made on the spot, after talks with about 30 companies."},
+    {"url": "https://careersatdoordash.com/blog/building-a-gigascale-ml-feature-store-with-redis/", "title": "Building a Scalable ML Feature Store with Redis", "by": "Arbaz Khan and Zohaib Sibte Hassan", "year": 2020, "site": "DoorDash", "kind": "story", "note": "Five key-value stores raced against each other, then the winner squeezed from 298 GB of memory to 112 GB."},
+    {"url": "https://www.usenix.org/conference/nsdi17/technical-sessions/presentation/crankshaw", "title": "Clipper: A Low-Latency Online Prediction Serving System", "by": "Daniel Crankshaw and others", "year": 2017, "kind": "paper", "note": "One layer that caches, batches and picks between models, measured against TensorFlow Serving."}
+  ],
+  "learning-systems/07-watching-for-drift": [
+    {"url": "https://gking.harvard.edu/files/gking/files/0314policyforumff.pdf", "title": "The Parable of Google Flu: Traps in Big Data Analysis", "by": "David Lazer and others", "year": 2014, "kind": "paper", "note": "The flu forecast that ran too high in 100 weeks out of 108, and the changes to search that helped to cause it."},
+    {"url": "https://huyenchip.com/2022/02/07/data-distribution-shifts-and-monitoring.html", "title": "Data Distribution Shifts and Monitoring", "year": 2022, "kind": "guide", "note": "Why 60 of 96 failures in one Google pipeline were not really about machine learning, and how to spot the rest."},
+    {"url": "https://proceedings.neurips.cc/paper/2015/hash/86df7dcfd896fcaf2674f757a2463eba-Abstract.html", "title": "Hidden Technical Debt in Machine Learning Systems", "by": "D. Sculley and others", "year": 2015, "kind": "paper", "note": "The model is the small box in the middle, and the glue, loops and hidden users around it are what cost you."}
+  ],
+  "learning-systems/08-promising-a-delivery-time": [
+    {"url": "https://davidmaister.com/articles/1/52/", "title": "The Psychology of Waiting Lines", "year": 1985, "site": "David Maister", "kind": "essay", "note": "Mirrors by a hotel’s lifts cut complaints without cutting the wait, and eight rules that explain it."},
+    {"url": "https://careersatdoordash.com/blog/improving-etas-with-multi-task-models-deep-learning-and-probabilistic-forecasts/", "title": "Improving ETAs with multi-task models, deep learning, and probabilistic forecasts", "by": "Chi Zhang and others", "year": 2024, "site": "DoorDash", "kind": "story", "note": "One layer predicts the whole spread of arrival times, and a separate layer decides what to tell the customer."},
+    {"url": "https://arxiv.org/abs/2107.07511", "title": "A Gentle Introduction to Conformal Prediction and Distribution-Free Uncertainty Quantification", "by": "Anastasios N. Angelopoulos and Stephen Bates", "year": 2021, "kind": "paper", "note": "Turn any model’s guess into a range that holds as often as you asked, in a few lines of Python."}
+  ],
+  "learning-systems/09-sorting-support-messages": [
+    {"url": "https://www.uber.com/us/en/blog/cota/", "title": "COTA: Improving Uber Customer Care with NLP & Machine Learning", "by": "Huaixiu Zheng and others", "year": 2018, "kind": "story", "note": "Agents are shown the three likeliest issues and replies for each ticket, and handling time fell by about 10%."},
+    {"url": "https://scikit-learn.org/stable/auto_examples/text/plot_document_classification_20newsgroups.html", "title": "Classification of text documents using sparse features", "kind": "docs", "note": "A classifier that had been reading the senders’ email addresses, and how its scores fell once they were gone."},
+    {"url": "https://arxiv.org/abs/2107.11277", "title": "Machine Learning with a Reject Option: A Survey", "by": "Kilian Hendrickx and others", "year": 2021, "kind": "paper", "note": "Two reasons for a model to hold back: the case sits between two classes, or it looks like nothing seen before."}
+  ],
+  "learning-systems/10-suggesting-recipes": [
+    {"url": "https://netflixtechblog.com/artwork-personalization-c589f074ad76", "title": "Artwork Personalization at Netflix", "by": "Ashok Chandrashekar and others", "year": 2017, "kind": "story", "note": "Which picture from Good Will Hunting you are shown depends on whether you watch romances or comedies."},
+    {"url": "https://eugeneyan.com/writing/system-design-for-discovery", "title": "System Design for Recommendations and Search", "year": 2021, "kind": "guide", "note": "One two-by-two grid that fits the designs of Alibaba, Facebook, JD, DoorDash and LinkedIn."},
+    {"url": "https://www.cs.cornell.edu/people/tj/publications/joachims_etal_17a.pdf", "title": "Unbiased Learning-to-Rank with Biased Feedback", "by": "Thorsten Joachims and others", "year": 2017, "kind": "paper", "note": "Count a click for more where few people look, and a biased log can still train a fair ranker."}
+  ]
+}
