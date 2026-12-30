@@ -39,12 +39,9 @@ export function MenuOverlay({
     if (!open) return;
     const onKey = (e: KeyboardEvent) => e.key === "Escape" && onClose();
     document.addEventListener("keydown", onKey);
-    const { overflow } = document.body.style;
-    document.body.style.overflow = "hidden";
-    return () => {
-      document.removeEventListener("keydown", onKey);
-      document.body.style.overflow = overflow;
-    };
+    // The page scroll is locked by usePresence via lockScroll on <html>; locking
+    // <body> instead would break the sticky header whenever the page is scrolled.
+    return () => document.removeEventListener("keydown", onKey);
   }, [open, onClose]);
 
   if (!mounted) return null;
