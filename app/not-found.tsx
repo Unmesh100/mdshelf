@@ -16,7 +16,7 @@ const TALL = ["100%", "93%", "97%", "91%", "100%", "95%"];
 /** A gap on the shelf where the page should be, and the book beside it leaning into it. */
 export default function NotFound() {
   return (
-    <main id="main" className="flex min-h-[calc(100dvh-var(--header-h))] flex-col justify-between overflow-x-clip pt-12 sm:pt-20">
+    <main id="main" data-open-page className="flex min-h-[calc(100dvh-var(--header-h))] flex-col justify-between overflow-x-clip pt-12 sm:pt-20">
       <div className="mx-auto grid w-full max-w-[96rem] grid-cols-12 gap-x-[var(--gutter)] gap-y-6 px-[var(--gutter)]">
         <h1 className="display col-span-12 text-[length:var(--t-xl)] lg:col-span-7">This page is not on the shelf</h1>
         <div className="col-span-12 lg:col-span-4 lg:col-start-9 lg:self-end">

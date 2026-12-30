@@ -622,6 +622,12 @@
   /* A row with no inner padding hangs its tab in the gutter, clear of the first letter. */
   .row-flush::before { left: -0.75rem; }
 
+  /* The paid plan (components/billing/PaidGate.tsx): a locked page gives way to the plan.
+     A page that marks itself open, as the 404 does, is shown whatever its address. */
+  #paywall { display: none; }
+  [data-access="locked"]:not(:has([data-open-page])) #gated { display: none; }
+  [data-access="locked"]:not(:has([data-open-page])) #paywall { display: block; }
+
   .field {
     width: 100%;
     border-radius: 2px;

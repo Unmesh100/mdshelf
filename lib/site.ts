@@ -4,8 +4,23 @@ export const SITE = {
   url: "https://mdshelf.netlify.app",
   tagline: "Books and Practice for Software Engineers",
   description:
-    "Six free books on coding, system design, objects, machine learning, generative AI and mobile apps, and four rooms in your browser to practise what they teach.",
+    "Six books on coding, system design, objects, machine learning, generative AI and mobile apps, and four rooms in your browser to practise what they teach. One price, paid once.",
 };
+
+/**
+ * Where the account service (a separate server, kept in its own repository) is reached. Set
+ * NEXT_PUBLIC_API_URL when building for a real host; it is fixed into the pages at build time.
+ */
+export const API_URL = (process.env.NEXT_PUBLIC_API_URL ?? "http://localhost:4000").replace(/\/+$/, "");
+
+/**
+ * The plan as the pages word it. What is actually charged is set by the account
+ * service; change both together.
+ */
+export const PLAN = {
+  price: "₹150",
+  terms: "paid once",
+} as const;
 
 /** The GitHub repository behind this site (linked from the header, menu and footer). */
 export const REPO = {

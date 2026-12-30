@@ -1,4 +1,10 @@
 node_modules/
+# Local settings and secrets. Only the .env.example files are kept.
+.env
+.env.*
+!.env.example
+# The account service is a separate repository; a checkout of it may sit here.
+backend/
 .next/
 out/
 next-env.d.ts
