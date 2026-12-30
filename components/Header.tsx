@@ -33,17 +33,17 @@ export function Header({ nav }: { nav: NavBook[] }) {
   return (
     <>
       <header style={{ viewTransitionName: "site-header" }} className="site-header sticky top-0 z-[75] h-[var(--header-h)] border-b border-line">
-        <div className="flex h-full items-center gap-3 px-[var(--gutter)] sm:gap-8">
+        <div className="flex h-full items-center gap-2 px-[var(--gutter)] xl:gap-8">
           <Link
             href="/"
-            className="mark -my-3 flex items-center gap-1.5 py-3 sm:gap-2"
+            className="mark -my-3 flex shrink-0 items-center gap-1.5 py-3 sm:gap-2"
             aria-label={`${SITE.name}, home`}
           >
             <Mark />
             <span className="mark-word text-[1.25rem] font-[640] leading-none tracking-[-0.045em] sm:text-[1.3125rem]">{SITE.name}</span>
           </Link>
-          <nav aria-label="Main" className="hidden h-full lg:block">
-            <ul className="flex h-full gap-6">
+          <nav aria-label="Main" className="hidden h-full xl:block">
+            <ul className="flex h-full gap-5">
               <li className="flex">
                 <Link href="/#index" className="bar-link">
                   Chapters
@@ -59,13 +59,13 @@ export function Header({ nav }: { nav: NavBook[] }) {
             </ul>
           </nav>
 
-          <div className="ml-auto flex items-center gap-0 sm:gap-1">
+          <div className="ml-auto flex shrink-0 items-center gap-0 sm:gap-1">
             <Search />
-            <a href={SPONSOR.url} target="_blank" rel="noopener noreferrer" aria-label="Sponsor on GitHub" className="sponsor-btn">
+            <a href={SPONSOR.url} target="_blank" rel="noopener noreferrer" aria-label="Sponsor on GitHub" className="sponsor-btn max-[374px]:hidden">
               <SponsorMark className="sponsor-mark" />
-              <span className="hidden sm:inline">Sponsor</span>
+              <span className="hidden md:inline">Sponsor</span>
             </a>
-            <a href={REPO.url} target="_blank" rel="noopener noreferrer" aria-label={`${REPO.name} on GitHub`} className="icon-btn max-sm:hidden">
+            <a href={REPO.url} target="_blank" rel="noopener noreferrer" aria-label={`${REPO.name} on GitHub`} className="icon-btn max-md:hidden">
               <GitHubMark />
             </a>
             <SoundToggle />
