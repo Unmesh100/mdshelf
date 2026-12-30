@@ -1,10 +1,13 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { AskDesk } from "@/components/desk/AskDesk";
 import { LessonPlayer, StepBody } from "@/components/lab/LessonPlayer";
+import { FurtherReading } from "@/components/reading/FurtherReading";
 import { bookStyle } from "@/lib/format";
 import { chapterLink, exercises, getLesson, getOutline, lessons } from "@/lib/lab/catalog";
 import { describeScene } from "@/lib/lab/describe";
+import { readingFor } from "@/lib/reading";
 
 type Props = { params: Promise<{ lesson: string }> };
 
@@ -58,6 +61,7 @@ export default async function LessonPage({ params }: Props) {
               ))}
             </ol>
           </details>
+          <AskDesk page={`lab/learn/${lesson.id}`} about="this lesson" className="mt-12 max-w-[42rem]" />
         </div>
 
         <aside className="space-y-10">
@@ -98,6 +102,7 @@ export default async function LessonPage({ params }: Props) {
               </ul>
             </div>
           )}
+          <FurtherReading items={readingFor(`lab/learn/${lesson.id}`)} />
         </aside>
       </div>
     </>

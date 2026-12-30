@@ -2,13 +2,16 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArticleEnhancer } from "@/components/ArticleEnhancer";
+import { AskDesk } from "@/components/desk/AskDesk";
 import { ArrowRight } from "@/components/icons";
+import { FurtherReading } from "@/components/reading/FurtherReading";
 import { ReadingProgress } from "@/components/ReadingProgress";
 import { MobileToc, Toc } from "@/components/Toc";
 import { books, getBook, getChapter, getChapters, getImageDir, openingLine } from "@/lib/content";
 import { count } from "@/lib/format";
 import { labForChapter } from "@/lib/lab/catalog";
 import { renderMarkdown } from "@/lib/markdown";
+import { readingFor } from "@/lib/reading";
 import { ChapterEnd } from "@/components/workshop/ChapterEnd";
 import { benchFor } from "@/lib/bench/for-chapter";
 import { practiceFor } from "@/lib/workshop/for-chapter";
@@ -83,6 +86,8 @@ export default async function ChapterPage({ params }: Props) {
 
           <div className="mx-auto max-w-[40rem]">
             <ChapterEnd book={book.slug} chapter={meta.slug} />
+            <AskDesk page={`${book.slug}/${meta.slug}`} about="this chapter" className="mt-12" />
+            <FurtherReading items={readingFor(`${book.slug}/${meta.slug}`)} className="mt-12" />
             <nav className="mt-12 grid gap-3" aria-label="Chapter navigation">
               {next ? (
                 <Link href={`/${book.slug}/${next.slug}/`} transitionTypes={["turn-forward"]} className="turn cloth group block px-6 py-7 text-on-book">

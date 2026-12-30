@@ -1,12 +1,15 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { AskDesk } from "@/components/desk/AskDesk";
 import { BlueprintExplorer } from "@/components/lab/BlueprintExplorer";
+import { FurtherReading } from "@/components/reading/FurtherReading";
 import { bookStyle } from "@/lib/format";
 import { blueprints, chapterLink, stepLink } from "@/lib/lab/catalog";
 import { describeScene } from "@/lib/lab/describe";
 import { rich } from "@/lib/lab/text";
 import { TONE_ACCENT } from "@/lib/lab/tones";
+import { readingFor } from "@/lib/reading";
 
 type Props = { params: Promise<{ id: string }> };
 
@@ -69,27 +72,29 @@ export default async function BlueprintPage({ params }: Props) {
               ))}
             </ol>
           </details>
+          <AskDesk page={`lab/blueprints/${id}`} about="this design" className="mt-12 max-w-[42rem]" />
         </div>
-        {chapters.length > 0 && (
-          <aside>
-            <h2 className="head text-xl">In the library</h2>
-            <ul className="mt-3 border-t border-line">
-              {chapters.map((c) => (
-                <li key={c.href} style={bookStyle(c.accent)}>
-                  <Link href={c.href} className="group grid grid-cols-[0.5rem_minmax(0,1fr)] gap-x-4 border-b border-line py-3.5">
-                        <span className="rounded-[2px] bg-book" aria-hidden />
-                        <span>
-                          <span className="head link-of-group text-lg">{c.title}</span>
-                          <span className="mt-0.5 block text-fg-subtle">
-                            {c.book}
-                          </span>
-                        </span>
-                      </Link>
-                </li>
-              ))}
-            </ul>
-          </aside>
-        )}
+        <aside className="space-y-10">
+          {chapters.length > 0 && (
+            <div>
+              <h2 className="head text-xl">In the library</h2>
+              <ul className="mt-3 border-t border-line">
+                {chapters.map((c) => (
+                  <li key={c.href} style={bookStyle(c.accent)}>
+                    <Link href={c.href} className="group grid grid-cols-[0.5rem_minmax(0,1fr)] gap-x-4 border-b border-line py-3.5">
+                      <span className="rounded-[2px] bg-book" aria-hidden />
+                      <span>
+                        <span className="head link-of-group text-lg">{c.title}</span>
+                        <span className="mt-0.5 block text-fg-subtle">{c.book}</span>
+                      </span>
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
+          <FurtherReading items={readingFor(`lab/blueprints/${id}`)} title="How others built it" />
+        </aside>
       </div>
     </>
   );

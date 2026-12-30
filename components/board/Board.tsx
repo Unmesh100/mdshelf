@@ -8,6 +8,7 @@ import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } fro
 import { answerOf, loadDesign, makeEdge, makeNode, saveDesign, type PartNode, type WireEdge } from "@/lib/board/design";
 import type { PartId } from "@/lib/board/parts";
 import type { Puzzle } from "@/lib/board/puzzles";
+import type { Reading } from "@/lib/reading";
 import { cn } from "@/lib/utils";
 import { Brief } from "./Brief";
 import { Canvas } from "./Canvas";
@@ -18,7 +19,9 @@ type Panel = "brief" | "parts" | null;
 
 const BUTTON = "inline-flex h-10 items-center gap-2 rounded-[2px] bg-bg px-3.5 text-[0.9375rem] font-semibold shadow-[inset_0_0_0_1px_var(--line-strong)] transition-colors hover:bg-sunken disabled:pointer-events-none disabled:opacity-45 max-sm:px-3";
 
-export function Board(props: { id: string; puzzle?: Puzzle }) {
+type BoardProps = { id: string; puzzle?: Puzzle; reading: Reading[] };
+
+export function Board(props: BoardProps) {
   return (
     <ReactFlowProvider>
       <Workspace key={props.id} {...props} />
@@ -26,7 +29,7 @@ export function Board(props: { id: string; puzzle?: Puzzle }) {
   );
 }
 
-function Workspace({ id, puzzle }: { id: string; puzzle?: Puzzle }) {
+function Workspace({ id, puzzle, reading }: BoardProps) {
   const [nodes, setNodes, onNodesChange] = useNodesState<PartNode>([]);
   const [edges, setEdges, onEdgesChange] = useEdgesState<WireEdge>([]);
   const [ready, setReady] = useState(false);
@@ -91,7 +94,7 @@ function Workspace({ id, puzzle }: { id: string; puzzle?: Puzzle }) {
           <Link href="/board/" className="link mb-6 inline-block text-fg-muted">
             All puzzles
           </Link>
-          <Brief puzzle={puzzle} revealed={revealed} />
+          <Brief puzzle={puzzle} reading={reading} revealed={revealed} />
         </div>
       </Drawer>
 

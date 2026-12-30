@@ -3,6 +3,7 @@ import Link from "next/link";
 import { PageHead } from "@/components/lab/PageHead";
 import { SplitSection, SplitSections } from "@/components/SplitSection";
 import { InterviewScore } from "@/components/workshop/InterviewScore";
+import { DESK_OPEN } from "@/lib/site";
 import { interviews, KIND_NAMES, roundName } from "@/lib/workshop/interviews";
 
 export const metadata: Metadata = {
@@ -50,6 +51,15 @@ export default function InterviewsPage() {
             </SplitSection>
           );
         })}
+        {DESK_OPEN && (
+          <aside className="slip max-w-[46rem]">
+            <h2 className="head text-xl">Know which company it is?</h2>
+            <p className="mt-1.5 text-lg text-fg-muted">See what its engineers write about, and practise the same ground here before you meet them.</p>
+            <Link href="/workshop/companies/" className="btn mt-5">
+              Look a company up
+            </Link>
+          </aside>
+        )}
       </SplitSections>
     </>
   );

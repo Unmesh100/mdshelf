@@ -1,0 +1,62 @@
+{
+  "systems-at-scale/01-asking-better-questions": [
+    {"url": "https://basecamp.com/shapeup/1.2-chapter-03", "title": "Set Boundaries", "by": "Ryan Singer", "site": "Basecamp", "kind": "book", "note": "Looking behind one customer’s request turned six weeks of permission rules into a one-day warning message."},
+    {"url": "https://www.industrialempathy.com/posts/design-docs-at-google/", "title": "Design Docs at Google", "by": "Malte Ubl", "year": 2020, "site": "Industrial Empathy", "kind": "guide", "note": "What Google engineers put in a design document, and why the goals you decline deserve their own list."},
+    {"url": "https://queue.acm.org/doi/10.1145/3084693.3096459", "title": "The Calculus of Service Availability", "by": "Benjamin Treynor Sloss and others", "year": 2017, "kind": "essay", "note": "Why everything you depend on needs one more nine than the promise you are making."}
+  ],
+  "systems-at-scale/02-rough-numbers": [
+    {"url": "https://github.com/sirupsen/napkin-math", "title": "Napkin Math", "by": "Simon Eskildsen", "site": "GitHub", "kind": "guide", "note": "Latencies and prices measured again on today’s cloud machines, rounded so that you can remember them."},
+    {"url": "https://brooker.co.za/blog/2023/05/10/open-closed.html", "title": "Open and Closed, Omission and Collapse", "year": 2023, "kind": "essay", "note": "A load test that waits for each answer can make your slowest requests look 25 times faster than they are."},
+    {"url": "https://cacm.acm.org/research/the-tail-at-scale/", "title": "The Tail at Scale", "by": "Jeffrey Dean and Luiz André Barroso", "year": 2013, "site": "Communications of the ACM", "kind": "paper", "note": "Sending a second copy of a slow read cut the 99.9th percentile from 1,800 ms to 74 ms."}
+  ],
+  "systems-at-scale/03-choosing-where-data-lives": [
+    {"url": "https://discord.com/blog/how-discord-stores-trillions-of-messages", "title": "How Discord Stores Trillions of Messages", "by": "Bo Ingram", "year": 2023, "kind": "story", "note": "How one busy channel slowed everyone, and why moving trillions of messages stuck at 99.9999%."},
+    {"url": "https://martin.kleppmann.com/2014/11/25/hermitage-testing-the-i-in-acid.html", "title": "Hermitage: Testing the “I” in ACID", "year": 2014, "kind": "essay", "note": "Small tests that catch databases meaning different things by the same isolation level."},
+    {"url": "https://danluu.com/file-consistency/", "title": "Files are hard", "kind": "essay", "note": "How many steps it takes to change three letters in a file so that a crash cannot leave half a word."}
+  ],
+  "systems-at-scale/04-caching-with-care": [
+    {"url": "https://builder.aws.com/content/3K9TeXp6strMiJ4vhakpRD7BQWO/caching-challenges-and-strategies", "title": "Caching challenges and strategies", "by": "Jas Chhabra", "year": 2019, "site": "Amazon Builders’ Library", "kind": "guide", "note": "Give each value two expiry times, so that an old answer can stand in while the source is down."},
+    {"url": "https://engineering.fb.com/2022/06/08/core-infra/cache-made-consistent/", "title": "Cache made consistent", "by": "Lu Pan", "year": 2022, "kind": "story", "note": "A watcher asks the cache what a client would, and sounds the alarm when an answer stays wrong."},
+    {"url": "https://www.usenix.org/conference/nsdi13/technical-sessions/presentation/nishtala", "title": "Scaling Memcache at Facebook", "by": "Rajesh Nishtala and others", "year": 2013, "kind": "paper", "note": "One token for each missing key, so that a crowd of servers does not ask the database at once."}
+  ],
+  "systems-at-scale/05-work-that-can-wait": [
+    {"url": "https://slack.engineering/scaling-slacks-job-queue/", "title": "Scaling Slack’s Job Queue", "by": "Saroj Yadav and others", "year": 2017, "kind": "story", "note": "Redis filled up, and even taking a job out needed free memory, so Kafka was slipped in front."},
+    {"url": "https://builder.aws.com/content/3EuRcgkTP1MI0c7zM8W6HL3WIqA/avoiding-insurmountable-queue-backlogs", "title": "Avoiding insurmountable queue backlogs", "by": "David Yanacek", "year": 2019, "site": "Amazon Builders’ Library", "kind": "guide", "note": "Half an hour of messages at ten times what the consumers can take means five hours of catching up."},
+    {"url": "https://www.linkedin.com/blog/engineering/distributed-systems/log-what-every-software-engineer-should-know-about-real-time-datas-unifying", "title": "The Log: What every software engineer should know about real-time data’s unifying abstraction", "by": "Jay Kreps", "year": 2013, "site": "LinkedIn Engineering", "kind": "essay", "note": "How one plain ordered list of records turns out to sit under databases, replication and streams."}
+  ],
+  "systems-at-scale/06-splitting-and-copying": [
+    {"url": "https://blog.github.com/news-insights/company-news/oct21-post-incident-analysis/", "title": "October 21 post-incident analysis", "by": "Jason Warner", "year": 2018, "kind": "story", "note": "A link was down for 43 seconds, both coasts had taken writes, and putting it right took a day."},
+    {"url": "https://www.figma.com/blog/how-figmas-databases-team-lived-to-tell-the-scale/", "title": "How Figma’s databases team lived to tell the scale", "by": "Sammy Steele", "year": 2024, "kind": "story", "note": "Views in Postgres let them behave as if the tables were split, and step back, before any row moved."},
+    {"url": "https://www.allthingsdistributed.com/2007/10/amazons_dynamo.html", "title": "Amazon’s Dynamo", "by": "Giuseppe DeCandia and others", "year": 2007, "kind": "paper", "note": "Why a shopping basket must never refuse a change, even if a deleted item sometimes comes back."}
+  ],
+  "systems-at-scale/07-when-things-fail": [
+    {"url": "https://slack.engineering/slacks-incident-on-2-22-22/", "title": "Slack’s Incident on 2-22-22", "by": "Laura Nolan and others", "year": 2022, "kind": "story", "note": "Upgrading a helper program emptied the cache machine by machine, until the database gave way."},
+    {"url": "https://builder.aws.com/content/3EumjoZascWd1oZiEgL8ORlv3qE/timeouts-retries-and-backoff-with-jitter", "title": "Timeouts, retries, and backoff with jitter", "by": "Marc Brooker", "year": 2019, "site": "Amazon Builders’ Library", "kind": "guide", "note": "Three tries at each of five layers can put 243 times the load on the database at the bottom."},
+    {"url": "https://www.usenix.org/publications/loginonline/metastable-failures-wild", "title": "Metastable Failures in the Wild", "by": "Lexiang Huang and others", "year": 2022, "kind": "essay", "note": "Hundreds of public incident reports, searched for the failures that stayed after their cause had gone."}
+  ],
+  "systems-at-scale/08-fair-use-limits": [
+    {"url": "https://stripe.com/blog/rate-limiters", "title": "Scaling your API with rate limiters", "by": "Paul Tarjan", "year": 2017, "kind": "guide", "note": "Four kinds of limiter at work, from one that refuses millions a month to one that refused a hundred."},
+    {"url": "https://blog.cloudflare.com/counting-things-a-lot-of-different-things/", "title": "How we built rate limiting capable of scaling to millions of domains", "by": "Julien Desgats", "year": 2017, "kind": "story", "note": "Two counters for each visitor, and an estimate that misjudged 0.003% of 400 million requests."},
+    {"url": "https://builder.aws.com/content/3Eupj3d2bo4fEvlzYbICMZNhQ3B/fairness-in-multi-tenant-systems", "title": "Fairness in multi-tenant systems", "by": "David Yanacek", "year": 2020, "site": "Amazon Builders’ Library", "kind": "guide", "note": "The ways Amazon shares one limit among many servers, and when it lets a caller run over."}
+  ],
+  "systems-at-scale/09-selling-the-last-seat": [
+    {"url": "https://shopify.engineering/scaling-inventory-reservations", "title": "We replaced Redis with MySQL for inventory reservations—and it scaled", "by": "Emilie Noel", "year": 2026, "kind": "story", "note": "Why one count of the stock became a pool of rows, and the bottleneck that nobody had been measuring."},
+    {"url": "https://blog.cloudflare.com/how-waiting-room-queues/", "title": "How Waiting Room makes queueing decisions on Cloudflare’s highly distributed network", "by": "George Thomas", "year": 2023, "kind": "story", "note": "How 300 cities share one guest list when each hears of the others a few seconds late."},
+    {"url": "https://brandur.org/idempotency-keys", "title": "Implementing Stripe-like Idempotency Keys in Postgres", "year": 2017, "kind": "guide", "note": "A payment that can crash at any line and be picked up again, built step by step in Postgres."}
+  ],
+  "systems-at-scale/10-tracking-parcels": [
+    {"url": "https://engineering.atspotify.com/2016/02/spotifys-event-delivery-the-road-to-the-cloud-part-i", "title": "Spotify’s Event Delivery – The Road to the Cloud (Part I)", "by": "Igor Maravić", "year": 2016, "kind": "story", "note": "An hour counted as complete once every server said so, and a dead server meant waiting until somebody stepped in."},
+    {"url": "https://queue.acm.org/doi/10.1145/2857274.2884038", "title": "Immutability Changes Everything", "by": "Pat Helland", "year": 2016, "kind": "essay", "note": "Why accountants never rub anything out, and what databases gain from working the same way."},
+    {"url": "https://www.oreilly.com/radar/the-world-beyond-batch-streaming-101/", "title": "Streaming 101: The world beyond batch", "by": "Tyler Akidau", "year": 2015, "site": "O’Reilly", "kind": "essay", "note": "Why the time a thing happened and the time you heard of it need separate clocks."}
+  ],
+  "systems-at-scale/11-a-shared-shopping-list": [
+    {"url": "https://jakelazaroff.com/words/an-interactive-intro-to-crdts/", "title": "An Interactive Intro to CRDTs", "year": 2023, "site": "Jake Lazaroff", "kind": "demo", "note": "Two small canvases to draw on, with a switch that cuts the network between them."},
+    {"url": "https://www.figma.com/blog/how-figmas-multiplayer-technology-works/", "title": "How Figma’s multiplayer technology works", "by": "Evan Wallace", "year": 2019, "kind": "story", "note": "Type in the same box at the same moment and one of you loses, and why Figma decided that was fine."},
+    {"url": "https://www.inkandswitch.com/essay/local-first/", "title": "Local-first software: You own your data, in spite of the cloud", "by": "Martin Kleppmann and others", "year": 2019, "kind": "essay", "note": "Seven promises that a shared app could keep if your own copy of the data came first."}
+  ],
+  "systems-at-scale/12-backing-up-photos": [
+    {"url": "https://restic.net/blog/2015-09-12/restic-foundation1-cdc/", "title": "Foundation - Introducing Content Defined Chunking (CDC)", "year": 2015, "site": "restic", "kind": "essay", "note": "One byte added to the front of a file changes every fixed-size piece, unless the content picks the cuts."},
+    {"url": "https://dropbox.tech/infrastructure/pocket-watch", "title": "Pocket watch: Verifying exabytes of data", "by": "James Cowling", "year": 2016, "kind": "story", "note": "Over half the work their disks do is checking, as the sums that promise 27 nines cannot be trusted."},
+    {"url": "https://sre.google/sre-book/data-integrity/", "title": "Data Integrity: What You Read Is What You Wrote", "by": "Raymond Blum and Rhandeev Singh", "kind": "book", "note": "A clean-up job at Google Music deleted 600,000 tracks, and over 5,000 tapes came back by truck."}
+  ]
+}

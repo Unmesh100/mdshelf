@@ -231,6 +231,32 @@ is the one chosen on the left; its names are ready to use, with `n` (and `m`) wh
 uses them. Errors point at their line, and a pseudocode line that cannot be read shows how
 it was read. A run stops after 1,500 steps, so a loop that never ends cannot hang the page.
 
+## Further reading and the desk
+
+What comes from other sites is set like our own, and always says whose it is. A link is a ruled
+row: the title in the heading face, a line in Literata on what is waiting there, then its kind,
+author, site and year in grey. No logos, no thumbnails, and none of the other site's colours.
+
+The desk answers in the reading voice, under a slip with a cloth tab. The last sentence taken
+from a page ends in a small raised number, and the numbers lead to the ruled rows below. When
+the sites do not answer the question it says so and offers the pages that come closest. The
+small print says what was sent, and to whom. The AI helper uses the same numbers, and lists in
+grey each search it made and each page it read, in the order it did.
+
+A lookup costs money and some seconds, so it starts only when the reader asks. While it runs,
+the box cannot be changed, the progress line from the sign-in page moves (it stands still under
+reduced motion) and the button says Stop. The box and the button are the same two elements all
+along and never `disabled`, so that a reader on a keyboard keeps their place (`AskBtn` in
+`components/workshop/ui.tsx`).
+
+Links never give an exercise away. On the Board and in the Lab's incidents they appear once the
+answer has been seen.
+
+A company's brief is the one place a colour comes from outside. The company is the subject
+there, so its brief is bound in its own colour, as a plain cloth book with its name on the cover
+and no logo. The colour goes through the dye like every other cloth (`lib/cloth.ts`), so that
+the lettering on it can always be read.
+
 ## Pages
 
 ```
@@ -262,6 +288,9 @@ BOOK: cover opened flat (cloth, spine lettering at mega size, cover art), then c
 leaders and a sticky summary.
 CHAPTER: cloth rail with the contents, chapter opener (number in the cloth, title, meta),
 practice notes as a ribbon list, drop cap, the page-turn link to the next chapter.
+COMPANY BRIEF: the question on a slip; then the company as a cloth cover on the left, what it does
+in the lead voice and our nearest pages on the right; then a ruled section for each subject its
+engineers write on, their posts on the right and our pages under the subject's name on the left.
 404: a gap on the shelf where the book should be, one book leaning into it.
 AUTH (sign in, create an account, callback): the heading, three account notes and a shelf of
 six cloth spines on the left; the form on a hairline-ruled leaf with a cobalt cloth tab on the

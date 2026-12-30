@@ -1,0 +1,54 @@
+{
+  "generative-systems/01-one-token-at-a-time": [
+    {"url": "https://poloclub.github.io/transformer-explainer/", "title": "Transformer Explainer", "by": "Aeree Cho and others", "site": "Polo Club of Data Science", "kind": "demo", "note": "Type a sentence, turn the temperature up, and watch GPT-2’s odds for the next word flatten."},
+    {"url": "https://thinkingmachines.ai/blog/defeating-nondeterminism-in-llm-inference/", "title": "Defeating Nondeterminism in LLM Inference", "by": "Horace He and others", "year": 2025, "site": "Thinking Machines Lab", "kind": "essay", "note": "One question asked a thousand times at temperature zero gave 80 answers, and the blame lies with how busy the server is."},
+    {"url": "https://arxiv.org/abs/1904.09751", "title": "The Curious Case of Neural Text Degeneration", "by": "Ari Holtzman and others", "year": 2019, "kind": "paper", "note": "Why always taking the likeliest text ends in loops, shown on a story about unicorns, and where top-p came from."}
+  ],
+  "generative-systems/02-prompts-are-interfaces": [
+    {"url": "https://simonwillison.net/2025/May/25/claude-4-system-prompt/", "title": "Highlights from the Claude 4 system prompt", "year": 2025, "kind": "essay", "note": "The instructions behind a real product, read line by line, with 6,471 tokens of them about searching alone."},
+    {"url": "https://www.lmsys.org/blog/2024-02-05-compressed-fsm/", "title": "Fast JSON Decoding for Local LLMs with Compressed Finite State Machine", "by": "Liangsheng Yin and others", "year": 2024, "site": "LMSYS", "kind": "story", "note": "Where the schema leaves only one way on, skip ahead: half the wait and 2.5 times the throughput at best."},
+    {"url": "https://arxiv.org/abs/2310.11324", "title": "Quantifying Language Models’ Sensitivity to Spurious Features in Prompt Design or: How I learned to start worrying about prompt formatting", "by": "Melanie Sclar and others", "year": 2023, "kind": "paper", "note": "The same prompt with different colons and spaces, and a gap of up to 76 points in accuracy."}
+  ],
+  "generative-systems/03-answers-from-documents": [
+    {"url": "https://www.anthropic.com/research/contextual-retrieval", "title": "Introducing Contextual Retrieval", "by": "Daniel Ford", "year": 2024, "kind": "essay", "note": "A line of context on each chunk, a keyword index and a reranker take failed searches from 5.7% down to 1.9%."},
+    {"url": "https://www.uber.com/us/en/blog/enhanced-agentic-rag/", "title": "Enhanced Agentic-RAG: What If Chatbots Could Deliver Near-Human Precision?", "by": "Arnab Chakraborty and others", "year": 2025, "kind": "story", "note": "Policy tables five pages long fell apart in the PDF reader, and what it took to cut the wrong advice by 60%."},
+    {"url": "https://research.google/blog/deeper-insights-into-retrieval-augmented-generation-the-role-of-sufficient-context/", "title": "Deeper insights into retrieval augmented generation: The role of sufficient context", "by": "Cyrus Rashtchian and Da-Cheng Juan", "year": 2025, "kind": "essay", "note": "With no passages Gemma got 10.2% of questions wrong, and with passages that lacked the answer it got 66.1% wrong."}
+  ],
+  "generative-systems/04-models-that-use-tools": [
+    {"url": "https://ampcode.com/notes/how-to-build-an-agent", "title": "How to Build an Agent", "by": "Thorsten Ball", "year": 2025, "site": "Amp", "kind": "code", "note": "A loop, a model and three tools that list, read and edit files, in under 400 lines of Go."},
+    {"url": "https://www.anthropic.com/research/building-effective-agents", "title": "Building effective agents", "by": "Erik S. and Barry Zhang", "year": 2024, "kind": "guide", "note": "Five patterns to try before an agent, and a tool that stopped failing once it insisted on full file paths."},
+    {"url": "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/", "title": "The lethal trifecta for AI agents: private data, untrusted content, and external communication", "year": 2025, "kind": "essay", "note": "Seventeen real products that were talked into leaking, and the three ingredients they had in common."},
+    {"url": "https://arxiv.org/abs/2406.12045", "title": "τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains", "by": "Shunyu Yao and others", "year": 2024, "kind": "paper", "note": "A shop assistant that passes 61% of its tasks once passes fewer than 25% of them eight times running."}
+  ],
+  "generative-systems/05-teaching-a-model-your-way": [
+    {"url": "https://engineering.grab.com/improved-translation-experience-with-cost-efficiency", "title": "How we improved translation experience with cost efficiency", "by": "Jie Zhang and others", "year": 2024, "site": "Grab", "kind": "story", "note": "Models 99% smaller than their teacher and nearly as good, plus a check for the phone numbers they sometimes changed."},
+    {"url": "https://magazine.sebastianraschka.com/p/practical-tips-for-finetuning-llms", "title": "Practical Tips for Finetuning LLMs Using LoRA (Low-Rank Adaptation)", "year": 2023, "kind": "guide", "note": "Lessons from hundreds of runs, such as the 4-bit trick that saved a third of the memory and took 39% longer."},
+    {"url": "https://arxiv.org/abs/2305.11206", "title": "LIMA: Less Is More for Alignment", "by": "Chunting Zhou and others", "year": 2023, "kind": "paper", "note": "A thousand hand-picked examples, after which people rated its answers as good as GPT-4’s or better 43% of the time."}
+  ],
+  "generative-systems/06-pictures-from-noise": [
+    {"url": "https://poloclub.github.io/diffusion-explainer/", "title": "Diffusion Explainer: Stable Diffusion Explained with Visualization", "by": "Seongmin Lee and others", "site": "Polo Club of Data Science", "kind": "demo", "note": "Change the prompt, the seed or the guidance, and step through the noise as it clears into a picture."},
+    {"url": "https://openai.com/index/dall-e-2-pre-training-mitigations/", "title": "DALL·E 2 pre-training mitigations", "by": "Alex Nichol", "year": 2022, "kind": "story", "note": "Filtering out violent and sexual pictures thinned out the women too, until the rest were weighted to make up for it."},
+    {"url": "https://sander.ai/2024/09/02/spectral-autoregression.html", "title": "Diffusion is spectral autoregression", "year": 2024, "site": "Sander Dieleman", "kind": "essay", "note": "Noise hides the fine detail first, so a diffusion model works from coarse to fine, with the spectra to show it."}
+  ],
+  "generative-systems/07-judging-open-answers": [
+    {"url": "https://openai.com/index/expanding-on-sycophancy/", "title": "Expanding on what we missed with sycophancy", "year": 2025, "kind": "story", "note": "The tests looked good, a few experts felt that something was off, it shipped anyway and was pulled within days."},
+    {"url": "https://hamel.dev/blog/posts/evals/", "title": "Your AI Product Needs Evals", "year": 2024, "site": "Hamel Husain", "kind": "guide", "note": "A property assistant had stopped getting better, until its makers wrote tests and read its logs by hand."},
+    {"url": "https://arxiv.org/abs/2306.05685", "title": "Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena", "by": "Lianmin Zheng and others", "year": 2023, "kind": "paper", "note": "A strong model judge agrees with people over 80% of the time, and order or sheer length can still sway it."}
+  ],
+  "generative-systems/08-fast-enough-and-affordable": [
+    {"url": "https://ngrok.com/blog/prompt-caching", "title": "Prompt caching: 10x cheaper LLM tokens, but how?", "by": "Sam Rose", "year": 2025, "site": "ngrok", "kind": "guide", "note": "Click through embeddings and attention grids until you reach the two tables of numbers that a provider keeps."},
+    {"url": "https://blog.character.ai/optimizing-ai-inference-at-character-ai-2/", "title": "Optimizing AI Inference at Character.AI", "year": 2024, "site": "Character.AI", "kind": "story", "note": "With 180 messages before the average one, a cache that hits 95% of the time and takes a twentieth of the space."},
+    {"url": "https://kipp.ly/p/transformer-inference-arithmetic", "title": "Transformer Inference Arithmetic", "year": 2022, "site": "kipply’s blog", "kind": "essay", "note": "Milliseconds per token worked out on paper from a chip’s speed and memory, then held against Nvidia’s benchmarks."}
+  ],
+  "generative-systems/09-keeping-people-safe": [
+    {"url": "https://decisions.civilresolutionbc.ca/crt/crtd/en/item/525448/index.do", "title": "Moffatt v. Air Canada", "by": "Christopher C. Rivers", "year": 2024, "site": "Civil Resolution Tribunal", "kind": "story", "note": "Air Canada argued that its chatbot answered for its own words, and the tribunal made it pay $812.02."},
+    {"url": "https://www.ncsc.gov.uk/blog-post/prompt-injection-is-not-sql-injection", "title": "Prompt injection is not SQL injection (it may be worse)", "by": "Dave Chismon", "year": 2025, "site": "National Cyber Security Centre", "kind": "essay", "note": "Why the cure for SQL injection has no twin here, and how to build around a model that will sometimes be fooled."},
+    {"url": "https://arxiv.org/abs/2501.07238", "title": "Lessons From Red Teaming 100 Generative AI Products", "by": "Blake Bullwinkel and others", "year": 2025, "kind": "paper", "note": "Eight lessons from more than 80 exercises at Microsoft, one of which got in through an old video library."}
+  ],
+  "generative-systems/10-a-museum-guide": [
+    {"url": "https://beta.nasjonalmuseet.no/2026/10/when-the-machine-read-redsel-as-red/", "title": "When the machine read “redsel” as red", "by": "Tord Nilsen", "year": 2026, "site": "Nasjonalmuseet", "kind": "story", "note": "A search for the Norwegian word for dread came back full of red things, because redsel starts with red."},
+    {"url": "https://techblog.brooklynmuseum.org/index.html@p=7855.html", "title": "Image Matching Now Supporting iBeacon Results", "by": "Zack Sheppard", "year": 2016, "site": "Brooklyn Museum", "kind": "story", "note": "Flat works matched a visitor’s photo 92% of the time and sculptures 2%, so location stayed the main clue."},
+    {"url": "https://www.cooperhewitt.org/cooper-hewitt-guidelines-for-image-description/", "title": "Cooper Hewitt Guidelines for Image Description", "by": "Sina Bahram and others", "site": "Cooper Hewitt", "kind": "guide", "note": "How to put a birdcage, a road sign and a portrait of Michelle Obama into words for somebody who cannot see them."},
+    {"url": "https://arxiv.org/abs/2202.01747", "title": "The Met Dataset: Instance-level Recognition for Artworks", "by": "Nikolaos-Antonios Ypsilantis and others", "year": 2022, "kind": "paper", "note": "Visitors’ own snapshots against 224,000 exhibits, most of them known from a single studio photograph."}
+  ]
+}

@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { Board } from "@/components/board/Board";
 import { getPuzzle, puzzles } from "@/lib/board/puzzles";
 import { openingLine } from "@/lib/content";
+import { readingFor } from "@/lib/reading";
 
 type Props = { params: Promise<{ id: string }> };
 
@@ -25,7 +26,7 @@ export default async function BoardPage({ params }: Props) {
   if (!puzzle && id !== BLANK) notFound();
   return (
     <main id="main">
-      <Board id={id} puzzle={puzzle} />
+      <Board id={id} puzzle={puzzle} reading={puzzle ? readingFor(`board/${id}`) : []} />
     </main>
   );
 }

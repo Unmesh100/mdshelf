@@ -45,7 +45,6 @@ export function PayButton() {
       await pay();
     } catch (e) {
       setError(e instanceof Error ? e.message : "The payment did not go through. Try again.");
-    } finally {
       setBusy(false);
     }
   };
@@ -53,10 +52,10 @@ export function PayButton() {
   return (
     <div>
       <button type="button" onClick={() => void buy()} disabled={busy} className="btn-ink w-full disabled:pointer-events-none disabled:opacity-45">
-        {busy ? "Opening Razorpay…" : `Pay ${PLAN.price}`}
+        {busy ? "Opening Dodo Payments…" : `Pay ${PLAN.price}`}
         {!busy && <ArrowRight />}
       </button>
-      <p className="plan-note">Paid through Razorpay, by UPI, card or netbanking. Your payment details go to Razorpay and not to this site.</p>
+      <p className="plan-note">Paid securely through Dodo Payments, by UPI, card or netbanking. Dodo Payments is the merchant of record; your payment details go to Dodo and not to this site.</p>
       {error && (
         <p className="auth-error mt-3" role="alert">
           {error}

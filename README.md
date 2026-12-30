@@ -158,11 +158,12 @@ Write code and run it, without installing anything. Python runs through Pyodide,
 | `/workshop/labs/` | 10 labs with several files, a guide and hidden checks for every task: build a cache, a rate limiter or a job queue, hunt bugs, or fix a report in SQL. Any step downloads as a zip with a script that runs the checks on your machine. |
 | `/workshop/quizzes/` | Two questions for every chapter, with the reason for each answer. Practise, sit a timed exam, draw a mock exam across books, or review your mistakes. |
 | `/workshop/interviews/` | 18 timed rounds: coding, code review, object design and system design, each ending in a debrief. Four of them are for machine learning jobs. |
+| `/workshop/companies/` | A company's name in, and out comes what it does, what its engineers have written, and which of our pages go with that. Needs [the desk](#the-desk). |
 | `/workshop/paths/`, `/workshop/sheets/` | 5 study paths whose steps tick themselves, and lists of problems you can make and share as a link. |
 | `/workshop/duel/` | Race a friend on the same problem. Both results travel in the link. |
 | `/me/` | Streak, badges, chapter notes, certificates for finished paths, and export and import of your progress. |
 
-Progress, code and notes are saved in your browser and nowhere else. An AI helper is off until you add your own Anthropic API key on `/me/`; the key stays in your browser and is sent only to Anthropic.
+Progress, code and notes are saved in your browser and nowhere else. An AI helper is off until you add your own Anthropic API key on `/me/`; the key stays in your browser and is sent only to Anthropic. When the helper is unsure of a fact it can ask [the desk](#the-desk), and it shows every search it makes.
 
 ## The Bench
 
@@ -191,11 +192,36 @@ The data labs use these tables, which keep their own licences:
 
 Each lab's page says what was changed.
 
+## Further reading
+
+Most pages end with three or four things to read elsewhere: papers, stories of outages, talks, demos. Each has a line on what is waiting there. They are chosen by hand and kept in `lib/reading/links/`, one file for each book and room, so the pages never fetch them. On the Board and in the Lab's incidents they appear once you have seen the answer.
+
+## The desk
+
+For everything else there is a reference desk. It looks things up through [context.dev](https://www.context.dev/), on [a hundred sites we trust](lib/reading/trusted.json), and it is the only part of the site that needs a server.
+
+| Where | What it does |
+| --- | --- |
+| Under chapters, lessons, blueprints and papers | Answers a question about the page in a few sentences, and names the source of each one. |
+| ⌘K | Takes the words you typed to those sites, and lists what it finds under our own pages. |
+| `/workshop/companies/` | Finds what a company's engineers have written, before you interview there. |
+| Ask AI | Searches and reads pages for the AI helper. |
+
+The desk is for readers with the plan. A question goes to the site's own server and from there to context.dev, without a name or an account. The server keeps each answer for a while, so that the next reader who asks the same gets it at once and it is not paid for twice. It also counts what each reader has used that day, under a scrambled account number.
+
+**To open it**, make a key at context.dev. One that may only use the data APIs is enough. Without a key the panels and links are left out, and the rest of the site works as usual.
+
+- On your machine, put the key in `.env.local` as `CONTEXT_DEV_API_KEY`. `npm run dev` then answers at `/api/desk/`.
+- On Netlify, set `CONTEXT_DEV_API_KEY` for builds and functions, and `NEXT_PUBLIC_API_URL` to the public address of the account service, which says who has the plan. Then deploy again, from git or with Netlify's command line, since those take `netlify/functions/desk/` along.
+- On another host, serve `desk()` from `server/desk.ts` at `/api/desk/`. It takes a standard `Request` and a `Store`, which is three functions to remember things with.
+
+The key must never have a name that starts with `NEXT_PUBLIC_`, because those are built into the pages. A search costs up to 2 credits, a page 1, an answer up to 12 and a company up to 18. One reader can spend 100 a day and everybody together 1,000, unless `DESK_READER_CREDITS` and `DESK_DAILY_CREDITS` say otherwise.
+
 ## Accounts and the plan
 
-On the hosted site the books and rooms are for readers with the plan: ₹150, paid once through Razorpay, with nothing to renew. `/pricing/` describes it. The home page, signing in and `/me/` are open to everyone, and making an account is free. Progress, code and notes stay in your browser whether or not you sign in.
+On the hosted site the books and rooms are for readers with the plan: ₹150, paid once through Dodo Payments, with nothing to renew. `/pricing/` describes it. The home page, signing in and `/me/` are open to everyone, and making an account is free. Progress, code and notes stay in your browser whether or not you sign in.
 
-`/login/` and `/signup/` take an email address and a password, or Google. An account holds who you are and whether you have the plan, and nothing else. Signing in and paying are handled by a small separate account service, built on Bun, Supabase Auth, Prisma and Razorpay. It is kept in its own repository and is not part of this one. The website reaches it at `NEXT_PUBLIC_API_URL`, which is `http://localhost:4000` unless you set it when building (see `.env.example`). Without the service the site still builds and the open pages work; signing in and paying do not.
+`/login/` and `/signup/` take an email address and a password, or Google. An account holds who you are and whether you have the plan, and nothing else. Signing in and paying are handled by a small separate account service, built on Bun, Supabase Auth, Prisma and Dodo Payments. It is kept in its own repository and is not part of this one. The website reaches it at `NEXT_PUBLIC_API_URL`, which is `http://localhost:4000` unless you set it when building (see `.env.example`). Without the service the site still builds and the open pages work; signing in and paying do not.
 
 The lock is kept by the browser (`lib/access.ts` lists the open pages, `components/billing/PaidGate.tsx` does the hiding). The source, including every chapter, remains here under the MIT licence.
 
@@ -207,7 +233,7 @@ The lock is kept by the browser (`lib/access.ts` lists the open pages, `componen
 - Zoomable figures, interview-style conversations and an "On this page" outline
 - Search across chapters, lessons, puzzles, the Workshop and the Bench with ⌘K, with synonyms and typo tolerance
 - Light and dark themes, with every figure drawn for both, and support for `prefers-reduced-motion`
-- Works on phones, and exports to plain static files that can be hosted anywhere
+- Works on phones, and exports to plain static files that can be hosted anywhere. Only [the desk](#the-desk) needs a server
 
 ## Run it
 
@@ -232,12 +258,15 @@ npm start        # serve out/
 | `lib/bench/`, `components/bench/` | The Bench: problems, lessons, data labs and projects as Markdown files in `lib/bench/content/`, papers, sets and plans as typed data, and the figures. |
 | `public/workshop/` | The workers that run Python, JavaScript and SQL. |
 | `public/bench/` | The data labs' tables and scoring, and the rules of the arena. |
+| `lib/reading/`, `components/reading/` | Further reading: the links with their notes, the sites we trust, and what each page is about. |
+| `server/`, `netlify/functions/` | The desk: what it answers, who may ask, what it remembers, and its address on Netlify. `app/api/desk/` serves it in `npm run dev`. |
+| `lib/desk.ts`, `components/desk/` | The website's side of the desk. |
 | `lib/site.ts` | Site name, home page copy, repository and sponsor links. |
 | `lib/auth.ts`, `components/auth/` | The website's side of accounts: the sign-in pages and the signed-in state. |
-| `lib/billing.ts`, `lib/access.ts`, `components/billing/` | The website's side of the plan: Razorpay's checkout, the list of open pages, and the lock. |
+| `lib/billing.ts`, `lib/access.ts`, `components/billing/` | The website's side of the plan: Dodo Payments' hosted checkout, verifying the return, the list of open pages, and the lock. |
 | `lib/content.ts`, `lib/markdown.ts` | Read the chapters and turn them into pages. |
 | `app/`, `components/` | Pages and interface. |
-| `scripts/` | Run before `dev` and `build`: recolour the figures for the light and dark pages, copy them to `public/content/`, and list the Workshop's content files. The `bench-*.py` scripts are run by hand when the Bench changes. |
+| `scripts/` | Run before `dev` and `build`: recolour the figures for the light and dark pages, copy them to `public/content/`, and list the Workshop's content files. The `bench-*.py` scripts are run by hand when the Bench changes, and `reading.mjs` when further reading does. |
 
 <details>
 <summary>Adding a chapter, a book, a puzzle, a problem or something for the Bench</summary>
@@ -259,6 +288,8 @@ npm start        # serve out/
 **A Bench lesson** is a Markdown file in `lib/bench/content/lessons/` that names one figure. Figures are in `components/bench/figures/`.
 
 **A data lab** is a Markdown file in `lib/bench/content/data/` and two tables in `public/bench/data/`, which `scripts/bench-data.py` prepares. Use data that may be shared, and say where it comes from and what you changed.
+
+**Further reading** is a list in `lib/reading/links/`, under the page's address, such as `lab/learn/caching`. `npm run reading -- find <page>` suggests pages from the sites in `lib/reading/trusted.json`, `look <address>` says what a page is about, and `check` opens every link to see that it is still there. It needs Node.js 22.6 or newer, and the first two need a context.dev key. Open what you choose, and write the note yourself. A new page of ours also needs a line in `lib/reading/topics.json`.
 
 **A project** is a Markdown file in `lib/bench/content/projects/`. The format is described in `lib/bench/projects.ts`. Run `python3 scripts/bench-projects.py <name>`: every solution must pass its checks, and no starting file may.
 

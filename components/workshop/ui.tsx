@@ -55,6 +55,30 @@ export function Btn({ tone = "line", size = "md", className, ...rest }: BtnProps
   );
 }
 
+/**
+ * The button of a form that asks something. It sends the question and, while the reply is on its way,
+ * stops it. One button all along and never `disabled`, so that a reader on a keyboard keeps their place.
+ */
+export function AskBtn({ asking, ready, stop, size, children }: { asking: boolean; ready: boolean; stop: () => void; size?: BtnProps["size"]; children: ReactNode }) {
+  return (
+    <Btn
+      size={size}
+      tone={asking ? "line" : "ink"}
+      type={asking ? "button" : "submit"}
+      aria-disabled={!asking && !ready}
+      className="aria-disabled:pointer-events-none aria-disabled:opacity-45"
+      onClick={(e) => {
+        // Stopping turns this back into a button that sends before the browser is done with the click, which
+        // would then ask the same thing again. Enter in the box arrives here as a click too.
+        if (asking || !ready) e.preventDefault();
+        if (asking) stop();
+      }}
+    >
+      {asking ? "Stop" : children}
+    </Btn>
+  );
+}
+
 export function Tabs<T extends string>({
   tabs,
   value,

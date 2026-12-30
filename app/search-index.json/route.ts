@@ -3,6 +3,7 @@ import { puzzles } from "@/lib/board/puzzles";
 import { labEntries } from "@/lib/lab/search-entries";
 import { extractHeadings } from "@/lib/markdown";
 import type { SearchEntry } from "@/lib/search";
+import { DESK_OPEN } from "@/lib/site";
 import { benchProblems, dataLabs, lessons } from "@/lib/bench/content";
 import { papers } from "@/lib/bench/papers";
 import { plans } from "@/lib/bench/plans";
@@ -50,6 +51,7 @@ export function GET() {
     ...labs.map((l, i) => ({ ...shop, kind: "practice-lab" as const, title: l.title, href: `/workshop/labs/${l.id}/`, chapter: l.kind === "bug" ? "Bug hunt" : l.kind === "project" ? "Project" : l.level, number: i + 1, words: [l.summary, l.lang, ...l.steps.map((s) => s.title)].join(" ") })),
     ...quizzes.map((q, i) => ({ ...shop, kind: "quiz" as const, title: q.title, href: `/workshop/quizzes/${q.id}/`, chapter: `${q.questions.length} questions`, number: i + 1, words: q.about })),
     ...interviews.map((x, i) => ({ ...shop, kind: "interview" as const, title: x.title, href: `/workshop/interviews/${x.id}/`, chapter: KIND_NAMES[x.kind], number: i + 1, words: `${x.summary} mock interview` })),
+    ...(DESK_OPEN ? [{ ...shop, kind: "interview" as const, title: "Company briefs", href: "/workshop/companies/", chapter: "What a company’s engineers write about", number: interviews.length + 1, words: "company employer prepare engineering blog" }] : []),
   ];
   const seat = { book: "bench", bookShort: "The Bench", accent: "#e8552b" };
   const bench: SearchEntry[] = [

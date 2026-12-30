@@ -1,0 +1,218 @@
+{
+  "bench/lessons/a-random-reader": [
+    {"url": "https://www.ams.org/publicoutreach/feature-column/fcarc-pagerank", "title": "How Google Finds Your Needle in the Web’s Haystack", "by": "David Austin", "year": 2006, "site": "American Mathematical Society", "kind": "essay", "note": "A library of 25 billion documents and no librarian, ranked by a sum said to take a few days."},
+    {"url": "https://medium.com/pinterest-engineering/introducing-pixie-an-advanced-graph-based-recommendation-system-e7b4229b664b", "title": "Introducing Pixie, an advanced graph-based recommendation system", "by": "Pong Eksombatchai and Mark Ulrich", "year": 2017, "site": "Pinterest Engineering", "kind": "story", "note": "Pinterest keeps its whole graph on one machine, and a walk from pins you touched lately takes 60 milliseconds."},
+    {"url": "https://snap.stanford.edu/class/cs224w-readings/Brin98Anatomy.pdf", "title": "The Anatomy of a Large-Scale Hypertextual Web Search Engine", "by": "Sergey Brin and Lawrence Page", "year": 1998, "kind": "paper", "note": "The Stanford prototype in its makers’ words: 24 million pages, and a surfer who now and then gets bored."}
+  ],
+  "bench/lessons/a-small-patch": [
+    {"url": "https://magazine.sebastianraschka.com/p/practical-tips-for-finetuning-llms", "title": "Practical Tips for Finetuning LLMs Using LoRA (Low-Rank Adaptation)", "year": 2023, "kind": "guide", "note": "Lessons from hundreds of runs: which rank, which layers, and what training on 4-bit weights costs in time."},
+    {"url": "https://thinkingmachines.ai/blog/lora/", "title": "LoRA Without Regret", "by": "John Schulman and others", "year": 2025, "site": "Thinking Machines Lab", "kind": "essay", "note": "Ranks from 1 to 512 against full training, and the few details that let the thin patch keep up."},
+    {"url": "https://arxiv.org/abs/2405.09673", "title": "LoRA Learns Less and Forgets Less", "by": "Dan Biderman and others", "year": 2024, "kind": "paper", "note": "On code and maths the patch falls short of full training, but the model keeps more of what it knew."}
+  ],
+  "bench/lessons/ask-the-right-expert": [
+    {"url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-mixture-of-experts", "title": "A Visual Guide to Mixture of Experts (MoE)", "year": 2024, "kind": "guide", "note": "More than fifty drawings, from one router to a whole model, with the tricks that keep the load even."},
+    {"url": "https://huggingface.co/blog/AviSoori1x/makemoe-from-scratch", "title": "makeMoE: Implement a Sparse Mixture of Experts Language Model from Scratch", "by": "Avinash Sooriyarachchi", "year": 2024, "kind": "guide", "note": "A small model with experts that writes fake Shakespeare, built from scratch in PyTorch, router and all."},
+    {"url": "https://arxiv.org/abs/2401.04088", "title": "Mixtral of Experts", "by": "Albert Q. Jiang and others", "year": 2024, "kind": "paper", "note": "Looks for experts by subject and finds no clear ones, though indents in code always go to the same few."}
+  ],
+  "bench/lessons/averages-behave": [
+    {"url": "https://www.3blue1brown.com/lessons/clt/", "title": "But what is the Central Limit Theorem?", "by": "Grant Sanderson", "year": 2023, "kind": "talk", "note": "A video that goes from balls falling through pegs, to sums of dice, to taking the formula apart."},
+    {"url": "https://www.americanscientist.org/article/the-most-dangerous-equation", "title": "The Most Dangerous Equation", "by": "Howard Wainer", "year": 2007, "site": "American Scientist", "kind": "essay", "note": "Cancer rates, school results and safe cities, each misread because small groups swing more than large ones."},
+    {"url": "https://www.statisticsdonewrong.com/pseudoreplication.html", "title": "Pseudoreplication: choose your data wisely", "by": "Alex Reinhart", "site": "Statistics Done Wrong", "kind": "book", "note": "Ten blood pressure readings from each of 100 patients are not 1,000 results, and three ways to cope."}
+  ],
+  "bench/lessons/blame-flows-back": [
+    {"url": "https://colah.github.io/posts/2015-08-Backprop/", "title": "Calculus on Computational Graphs: Backpropagation", "year": 2015, "kind": "essay", "note": "One walk backwards gives every derivative at once: a week of training instead of 200,000 years."},
+    {"url": "https://github.com/karpathy/micrograd", "title": "micrograd", "by": "Andrej Karpathy", "site": "GitHub", "kind": "code", "note": "A whole gradient engine in about 100 lines of Python, working on one small add or multiply at a time."},
+    {"url": "https://karpathy.medium.com/yes-you-should-understand-backprop-e2f06eab496b", "title": "Yes you should understand backprop", "by": "Andrej Karpathy", "year": 2016, "site": "Medium", "kind": "essay", "note": "Three ways gradients die or explode, and a real bug where clipping the wrong value stopped learning."}
+  ],
+  "bench/lessons/changing-your-mind": [
+    {"url": "https://www.3blue1brown.com/lessons/bayes-theorem/", "title": "Bayes theorem, the geometry of changing beliefs", "by": "Grant Sanderson", "year": 2019, "kind": "guide", "note": "Is shy, tidy Steve a librarian or a farmer? The answer turns on how many farmers there are."},
+    {"url": "https://www.bbc.com/news/magazine-28166019", "title": "Do doctors understand test results?", "by": "William Kremer", "year": 2014, "site": "BBC News", "kind": "story", "note": "Most of 160 gynaecologists got this very question wrong, worse than if they had guessed at random."},
+    {"url": "https://paulgraham.com/spam.html", "title": "A Plan for Spam", "by": "Paul Graham", "year": 2002, "site": "paulgraham.com", "kind": "essay", "note": "The 2002 filter that scores an email by its fifteen most telling words, and misses under 5 spams in 1,000."}
+  ],
+  "bench/lessons/copy-the-curve": [
+    {"url": "https://www.3blue1brown.com/lessons/taylor-series/", "title": "Taylor series", "by": "Grant Sanderson", "year": 2017, "kind": "guide", "note": "Starts from a pendulum, where cosine becomes a parabola, and builds up one matched derivative at a time."},
+    {"url": "https://xgboost.readthedocs.io/en/stable/tutorials/model.html", "title": "Introduction to Boosted Trees", "site": "XGBoost", "kind": "docs", "note": "How XGBoost copies any loss with a parabola, then reads off the best score for every leaf."},
+    {"url": "https://netlib.org/fdlibm/k_sin.c", "title": "k_sin.c", "year": 1993, "site": "Netlib", "kind": "code", "note": "Sun’s sine function from 1993: a polynomial of degree 13, with its error bound in the comments."}
+  ],
+  "bench/lessons/counting-surprise": [
+    {"url": "https://colah.github.io/posts/2015-09-Visual-Information/", "title": "Visual Information Theory", "year": 2015, "kind": "essay", "note": "Bob only talks about animals and each bit costs five dollars, so the common words get short codes."},
+    {"url": "https://jvns.ca/blog/2015/02/22/how-gzip-uses-huffman-coding/", "title": "How gzip uses Huffman coding", "by": "Julia Evans", "year": 2015, "site": "jvns.ca", "kind": "guide", "note": "Opens a real gzip file of The Raven and reads the table of short and long codes inside it."},
+    {"url": "https://www.princeton.edu/~wbialek/rome/refs/shannon_51.pdf", "title": "Prediction and Entropy of Printed English", "by": "Claude E. Shannon", "year": 1951, "kind": "paper", "note": "People guess a text letter by letter, and their mistakes put English at about one bit per letter."}
+  ],
+  "bench/lessons/directions-that-stay": [
+    {"url": "https://setosa.io/ev/eigenvectors-and-eigenvalues/", "title": "Eigenvectors and Eigenvalues", "by": "Victor Powell and Lewis Lehe", "kind": "demo", "note": "Drag the arrows until they line up, then see why Fibonacci numbers and moving New Yorkers obey them."},
+    {"url": "https://www.3blue1brown.com/lessons/eigenvalues/", "title": "Eigenvectors and eigenvalues", "by": "Grant Sanderson", "year": 2016, "kind": "guide", "note": "How to find the directions yourself: turn one knob, lambda, until the matrix squashes the plane flat."},
+    {"url": "https://www.cs.cmu.edu/~quake-papers/painless-conjugate-gradient.pdf", "title": "An Introduction to the Conjugate Gradient Method Without the Agonizing Pain", "by": "Jonathan Richard Shewchuk", "year": 1994, "kind": "paper", "note": "A tutorial with 66 pictures, where eigenvectors explain why one solver zigzags and a better one does not."}
+  ],
+  "bench/lessons/do-not-peek": [
+    {"url": "https://www.evanmiller.org/how-not-to-run-an-ab-test.html", "title": "How Not To Run an A/B Test", "year": 2010, "kind": "essay", "note": "Check after every visitor and your 5% risk becomes 26.1%, with a table of what each peek costs."},
+    {"url": "https://netflixtechblog.com/sequential-a-b-testing-keeps-the-world-streaming-netflix-part-1-continuous-data-cba6c7ed49df", "title": "Sequential A/B Testing Keeps the World Streaming Netflix Part 1: Continuous Data", "by": "Michael Lindon and others", "year": 2024, "kind": "story", "note": "How Netflix watches play-delay on every release and may stop a bad one at any moment without cheating."},
+    {"url": "https://engineering.atspotify.com/2023/03/choosing-sequential-testing-framework-comparisons-and-discussions", "title": "Choosing a Sequential Testing Framework — Comparisons and Discussions", "by": "Mårten Schultzberg and Sebastian Ankargren", "year": 2023, "kind": "essay", "note": "Spotify simulates the rival ways of planning your looks, and says when each one is the right choice."}
+  ],
+  "bench/lessons/good-questions": [
+    {"url": "https://r2d3.us/visual-intro-to-machine-learning-part-1/", "title": "A Visual Introduction to Machine Learning", "site": "R2D3", "kind": "demo", "note": "Homes in New York and San Francisco fall through a growing tree as you scroll, until it knows too much."},
+    {"url": "https://www.3blue1brown.com/lessons/wordle/", "title": "Solving Wordle using information theory", "by": "Grant Sanderson", "year": 2022, "kind": "talk", "note": "A video that builds a Wordle player which always picks the guess expected to tell it the most."},
+    {"url": "https://sebastianraschka.com/faq/docs/decisiontree-error-vs-entropy.html", "title": "Why are we growing decision trees via entropy instead of the classification error?", "kind": "guide", "note": "A small tree of 120 rows where counting mistakes sees no gain at all, and entropy finds the way through."}
+  ],
+  "bench/lessons/guess-then-check": [
+    {"url": "https://research.google/blog/looking-back-at-speculative-decoding/", "title": "Looking back at speculative decoding", "by": "Yaniv Leviathan and others", "year": 2024, "kind": "essay", "note": "Its inventors on why, in a line about the square root of 7, the 7 is easy to guess and 2.646 is not."},
+    {"url": "https://pytorch.org/blog/accelerating-generative-ai-2/", "title": "Accelerating Generative AI with PyTorch II: GPT, Fast", "year": 2023, "kind": "story", "note": "Five steps that make Llama nearly ten times faster, with Verity the senior checking Drake the junior."},
+    {"url": "https://vllm.ai/blog/2024-10-17-spec-decode", "title": "How Speculative Decoding Boosts vLLM Performance by up to 2.8x", "year": 2024, "kind": "guide", "note": "Measured on one server: up to 2.8 times faster when it is quiet, and up to 1.8 times slower when busy."}
+  ],
+  "bench/lessons/holding-back": [
+    {"url": "https://mlu-explain.github.io/double-descent/", "title": "Double Descent: A Visual Introduction", "by": "Jared Wilber and Brent Werness", "year": 2021, "kind": "demo", "note": "Move a slider past the worst point, where the curve hits every dot, and see the error fall a second time."},
+    {"url": "https://explained.ai/regularization/index.html", "title": "A visual explanation for regularization of linear models", "by": "Terence Parr", "site": "explained.ai", "kind": "guide", "note": "Many random loss bowls, plotted to show why one penalty sets weights to zero and the other does not."},
+    {"url": "https://www.deeplearningbook.org/contents/regularization.html", "title": "Regularization for Deep Learning", "by": "Ian Goodfellow and others", "site": "Deep Learning Book", "kind": "book", "note": "The textbook chapter on the many ways to hold back, from weight decay and early stopping to dropout."}
+  ],
+  "bench/lessons/hopping-between-states": [
+    {"url": "https://setosa.io/ev/markov-chains/", "title": "Markov Chains", "by": "Victor Powell", "kind": "demo", "note": "Make your own chain: type in the table of chances and watch a dot hop between the states."},
+    {"url": "https://www.americanscientist.org/article/first-links-in-the-markov-chain", "title": "First Links in the Markov Chain", "by": "Brian Hayes", "year": 2013, "site": "American Scientist", "kind": "essay", "note": "Markov counts 20,000 letters of a Pushkin poem to show that each one leans on the letter before it."},
+    {"url": "https://math.uchicago.edu/~shmuel/Network-course-readings/MCMCRev.pdf", "title": "The Markov Chain Monte Carlo Revolution", "by": "Persi Diaconis", "site": "University of Chicago", "kind": "paper", "note": "A prison’s coded messages, cracked by a chain that swaps two symbols at a time and keeps what reads well."}
+  ],
+  "bench/lessons/how-big-a-step": [
+    {"url": "https://www.deeplearning.ai/ai-notes/optimization/index.html", "title": "Parameter optimization in neural networks", "by": "Kian Katanforoosh and others", "year": 2019, "site": "DeepLearning.AI", "kind": "demo", "note": "Bend the valley, pick a learning rate and see when the steps overshoot, then race whole optimisers."},
+    {"url": "https://karpathy.github.io/2019/04/25/recipe/", "title": "A Recipe for Training Neural Networks", "year": 2019, "kind": "guide", "note": "Karpathy’s routine: start with Adam at 3e-4, and leave learning rate decay off until the very end."},
+    {"url": "https://centralflows.github.io/part1/", "title": "How does gradient descent work?", "year": 2025, "site": "Central Flows", "kind": "essay", "note": "Animated runs where the valley sharpens until the step is too long for it, wobbles, and rights itself."}
+  ],
+  "bench/lessons/how-much-they-agree": [
+    {"url": "https://www.3blue1brown.com/lessons/dot-products/", "title": "Dot products and duality", "by": "Grant Sanderson", "year": 2016, "kind": "guide", "note": "Why multiplying and adding pairs gives a shadow, told with a matrix that squashes the plane to a line."},
+    {"url": "https://immersivemath.com/ila/ch03_dotproduct/ch03.html", "title": "Chapter 3: The Dot Product", "by": "Jacob Ström and others", "site": "Immersive Math", "kind": "book", "note": "A textbook chapter whose figures move, starting from a ray tracer that runs on dot products."},
+    {"url": "https://arxiv.org/abs/2403.05440", "title": "Is Cosine-Similarity of Embeddings Really About Similarity?", "by": "Harald Steck and others", "year": 2024, "kind": "paper", "note": "When the cosine between two trained embeddings can come out arbitrary, and what to do instead."}
+  ],
+  "bench/lessons/how-wide-is-sure": [
+    {"url": "https://seeing-theory.brown.edu/frequentist-inference/index.html", "title": "Frequentist Inference", "kind": "demo", "note": "Estimate pi by dropping dots, then press a button to resample and see the bootstrap take shape."},
+    {"url": "https://sebastianraschka.com/blog/2022/confidence-intervals-for-ml.html", "title": "Creating Confidence Intervals for Machine Learning Classifiers", "year": 2022, "kind": "guide", "note": "Several ways to put a range on one model’s accuracy, each in a few lines of Python."},
+    {"url": "https://www.anthropic.com/research/statistical-approach-to-model-evals", "title": "A statistical approach to model evaluations", "year": 2024, "kind": "essay", "note": "Five habits for comparing language models fairly, such as clustering questions that share a passage."}
+  ],
+  "bench/lessons/keep-what-you-worked-out": [
+    {"url": "https://ngrok.com/blog/prompt-caching", "title": "Prompt caching: 10x cheaper LLM tokens, but how?", "by": "Sam Rose", "year": 2025, "site": "ngrok", "kind": "guide", "note": "What a provider stores when it sells cached tokens at a tenth of the price, with grids you can hover over."},
+    {"url": "https://magazine.sebastianraschka.com/p/coding-the-kv-cache-in-llms", "title": "Understanding and Coding the KV Cache in LLMs from Scratch", "year": 2025, "kind": "guide", "note": "Two short scripts, one with the cache and one without, every changed line marked, and a fivefold speed-up."},
+    {"url": "https://kipp.ly/p/transformer-inference-arithmetic", "title": "Transformer Inference Arithmetic", "year": 2022, "site": "kipply’s blog", "kind": "essay", "note": "Works out on paper how many tokens of cache fit on a chip, and when memory rather than maths is the limit."}
+  ],
+  "bench/lessons/longest-shadow": [
+    {"url": "https://setosa.io/ev/principal-component-analysis/", "title": "Principal Component Analysis", "by": "Victor Powell", "kind": "demo", "note": "Drag points and watch the axes turn, then find what sets Northern Ireland apart in 17 foods."},
+    {"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2735096/", "title": "Genes mirror geography within Europe", "by": "John Novembre and others", "year": 2008, "site": "PubMed Central", "kind": "paper", "note": "Two components of people’s DNA draw a map of Europe, and place half of them within 310 km of home."},
+    {"url": "https://arxiv.org/abs/1404.1100", "title": "A Tutorial on Principal Component Analysis", "by": "Jonathon Shlens", "year": 2014, "kind": "paper", "note": "Starts from a ball on a spring watched by three cameras, and works up to the full mathematics."}
+  ],
+  "bench/lessons/news-between-friends": [
+    {"url": "https://distill.pub/2021/gnn-intro/", "title": "A Gentle Introduction to Graph Neural Networks", "by": "Benjamin Sanchez-Lengeling and others", "year": 2021, "kind": "demo", "note": "Hover over a node to see whose news reaches it, then edit a molecule and see if it smells pungent."},
+    {"url": "https://tkipf.github.io/graph-convolutional-networks/", "title": "Graph Convolutional Networks", "by": "Thomas Kipf", "year": 2016, "site": "tkipf.github.io", "kind": "essay", "note": "A network with random weights, never trained, already sorts the members of a karate club into groups."},
+    {"url": "https://deepmind.google/blog/traffic-prediction-with-advanced-graph-neural-networks/", "title": "Traffic prediction with advanced Graph Neural Networks", "by": "Oliver Lange and Luis Perez", "year": 2020, "site": "Google DeepMind", "kind": "story", "note": "How stretches of road that pass messages to each other made arrival times in Google Maps more accurate."}
+  ],
+  "bench/lessons/no-empty-seats": [
+    {"url": "https://huggingface.co/blog/continuous_batching", "title": "Continuous batching from first principles", "by": "Rémi Ouazan Reboul and others", "year": 2025, "kind": "guide", "note": "Builds the idea up from one attention grid, until prompts of any length share a batch with no padding."},
+    {"url": "https://vllm.ai/blog/2023-06-20-vllm", "title": "vLLM: Easy, Fast, and Cheap LLM Serving with PagedAttention", "by": "Woosuk Kwon and others", "year": 2023, "kind": "story", "note": "Hands out the cache in small blocks, as an operating system does, and waste drops from over 60% to under 4%."},
+    {"url": "https://www.usenix.org/conference/osdi22/presentation/yu", "title": "Orca: A Distributed Serving System for Transformer-Based Generative Models", "by": "Gyeong-In Yu and others", "year": 2022, "kind": "paper", "note": "The 2022 system that changes the batch after every token, with 36.9 times the traffic at the same delay."}
+  ],
+  "bench/lessons/picking-the-next-word": [
+    {"url": "https://huggingface.co/blog/how-to-generate", "title": "How to generate text: using different decoding methods for language generation with Transformers", "by": "Patrick von Platen", "year": 2020, "kind": "guide", "note": "Runs greedy, beam, top-k and top-p on the same line about a cute dog, so you can read the difference."},
+    {"url": "https://thinkingmachines.ai/blog/defeating-nondeterminism-in-llm-inference/", "title": "Defeating Nondeterminism in LLM Inference", "by": "Horace He and others", "year": 2025, "site": "Thinking Machines Lab", "kind": "essay", "note": "Asked about Feynman 1,000 times at temperature 0, a model gives 80 different answers, and here is why."},
+    {"url": "https://arxiv.org/abs/1904.09751", "title": "The Curious Case of Neural Text Degeneration", "by": "Ari Holtzman and others", "year": 2019, "kind": "paper", "note": "The paper behind top-p: why the most likely text is bland and loops, and how people’s own text differs."}
+  ],
+  "bench/lessons/pictures-from-layers": [
+    {"url": "https://timbaumann.info/svd-image-compression-demo/", "title": "Image Compression with Singular Value Decomposition", "by": "Tim Baumann", "site": "timbaumann.info", "kind": "demo", "note": "Choose how many layers of a photograph to keep, and watch its quality and its size change together."},
+    {"url": "https://sifter.org/~simon/journal/20061211.html", "title": "Netflix Update: Try This at Home", "by": "Simon Funk", "year": 2006, "site": "sifter.org", "kind": "story", "note": "Tied for third in the Netflix Prize: 100 million ratings, 40 traits per film, two lines of C."},
+    {"url": "https://www.ams.org/publicoutreach/feature-column/fcarc-svd", "title": "We Recommend a Singular Value Decomposition", "by": "David Austin", "year": 2009, "site": "American Mathematical Society", "kind": "essay", "note": "One grid turned into another, then a small picture cut from 375 numbers to 123 and cleaned of noise."}
+  ],
+  "bench/lessons/shapes-of-chance": [
+    {"url": "https://seeing-theory.brown.edu/probability-distributions/index.html", "title": "Probability Distributions", "kind": "demo", "note": "Thirteen distributions to pick from, each with sliders that change its shape as you move them."},
+    {"url": "https://www.evanmiller.org/how-to-read-an-unlabeled-sales-chart.html", "title": "How To Read an Unlabeled Sales Chart", "year": 2013, "kind": "essay", "note": "Reads the missing numbers off a sales chart, using the fact that a Poisson’s spread gives away its size."},
+    {"url": "https://chrispiech.github.io/probabilityForComputerScientists/en/part2/poisson/", "title": "Poisson Distribution", "by": "Chris Piech", "site": "Probability for Computer Scientists", "kind": "book", "note": "Cuts a minute of ride requests into 60 slices, then 600, then no end of them, and the Poisson appears."}
+  ],
+  "bench/lessons/slope-at-a-point": [
+    {"url": "https://www.3blue1brown.com/lessons/derivatives/", "title": "The paradox of the derivative", "by": "Grant Sanderson", "year": 2017, "kind": "guide", "note": "A car speeds up, then stops, and you are asked whether it is moving at the very first instant."},
+    {"url": "https://calculusmadeeasy.org/", "title": "Calculus Made Easy", "by": "Silvanus P. Thompson", "site": "Calculus Made Easy", "kind": "book", "note": "The 1910 classic that opens with a chapter called To Deliver You From The Preliminary Terrors."},
+    {"url": "https://cs231n.github.io/neural-networks-3/", "title": "Neural Networks Part 3: Learning and Evaluation", "site": "Stanford CS231n", "kind": "course", "note": "Checking a gradient with numbers: the centred formula, a step near 1e-5, and how much error should worry you."}
+  ],
+  "bench/lessons/smaller-numbers": [
+    {"url": "https://ngrok.com/blog/quantization", "title": "Quantization from the ground up", "by": "Sam Rose", "year": 2026, "site": "ngrok", "kind": "demo", "note": "Slide numbers between formats, then see one model barely change at 8 bits and collapse at 2."},
+    {"url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-quantization", "title": "A Visual Guide to Quantization", "year": 2024, "kind": "guide", "note": "Over fifty drawings of how the real methods round, from GPTQ and GGUF down to weights of 1.58 bits."},
+    {"url": "https://timdettmers.com/2022/08/17/llm-int8-and-emergent-features/", "title": "LLM.int8() and Emergent Features", "by": "Tim Dettmers", "year": 2022, "site": "timdettmers.com", "kind": "essay", "note": "150,000 stray values in a large model, all in the same six columns, and what they seem to be for."}
+  ],
+  "bench/lessons/text-in-pieces": [
+    {"url": "https://tiktokenizer.vercel.app/", "title": "Tiktokenizer", "by": "dqbd", "site": "tiktokenizer.vercel.app", "kind": "demo", "note": "Type a prompt, choose a model and see where it cuts the text, spaces included, with a running count."},
+    {"url": "https://www.artfish.ai/p/all-languages-are-not-created-tokenized", "title": "All languages are NOT created (tokenized) equal", "by": "Yennie Jun", "year": 2023, "site": "Art Fish Intelligence", "kind": "essay", "note": "The same 2,033 messages in 52 languages: English needs 7 pieces for a typical one, Burmese 72."},
+    {"url": "https://github.com/karpathy/minbpe", "title": "minbpe", "by": "Andrej Karpathy", "site": "GitHub", "kind": "code", "note": "Short Python files that train a tokeniser in under half a minute and match GPT-4’s splits exactly."}
+  ],
+  "bench/lessons/the-closest-line": [
+    {"url": "https://setosa.io/ev/ordinary-least-squares-regression/", "title": "Ordinary Least Squares Regression", "by": "Victor Powell and Lewis Lehe", "kind": "demo", "note": "Drag the points or turn the dials yourself, first for a line and then for a flat sheet over two inputs."},
+    {"url": "https://www.research.autodesk.com/publications/same-stats-different-graphs/", "title": "Same Stats, Different Graphs", "by": "Justin Matejka and George Fitzmaurice", "year": 2017, "site": "Autodesk Research", "kind": "paper", "note": "Twelve clouds of points and a dinosaur, all with the same averages, spreads and correlation."},
+    {"url": "https://scikit-learn.org/stable/auto_examples/linear_model/plot_robust_fit.html", "title": "Robust linear estimator fitting", "kind": "docs", "note": "Four ways of fitting the same bent data, and which ones hold steady when a third of the points go wrong."}
+  ],
+  "bench/lessons/the-most-likely-story": [
+    {"url": "https://rpsychologist.com/likelihood", "title": "Understanding Maximum Likelihood Estimation", "by": "Kristoffer Magnusson", "year": 2026, "site": "R Psychologist", "kind": "demo", "note": "Fit a curve to ten points with two sliders, then turn the hill of likelihoods around in 3D."},
+    {"url": "https://chrispiech.github.io/probabilityForComputerScientists/en/part5/mle/", "title": "Maximum Likelihood Estimation", "by": "Chris Piech", "site": "Probability for Computer Scientists", "kind": "book", "note": "Works out the best guess for a coin, a bell curve and a noisy line, with every step written down."},
+    {"url": "https://sebastianraschka.com/blog/2022/losses-learned-part1.html", "title": "Losses Learned", "year": 2022, "kind": "guide", "note": "A quiz on which sigmoid goes with which loss in PyTorch, and why the neat-looking pair loses precision."}
+  ],
+  "bench/lessons/the-wrong-map": [
+    {"url": "https://www.3blue1brown.com/lessons/cross-entropy/", "title": "Cross-entropy: Compression ratios as loss functions", "by": "Grant Sanderson", "year": 2026, "kind": "talk", "note": "A video that goes from zipping texts to compare languages to the loss that trains a language model."},
+    {"url": "https://www.countbayesie.com/blog/2017/5/9/kullback-leibler-divergence-explained", "title": "Kullback-Leibler Divergence Explained", "by": "Will Kurt", "year": 2017, "site": "Count Bayesie", "kind": "guide", "note": "Space worms with missing teeth, two simple models of them, and a count of what each model loses."},
+    {"url": "https://www.perfectlynormal.co.uk/blog-kl-divergence", "title": "Six (and a half) intuitions for KL divergence", "by": "Callum McDougall", "site": "Perfectly Normal", "kind": "essay", "note": "Six readings of one number: wasted bits, evidence, and the money to be won from a casino that is wrong."}
+  ],
+  "bench/lessons/this-one-not-that-one": [
+    {"url": "https://openai.com/index/learning-from-human-preferences/", "title": "Learning from human preferences", "by": "Dario Amodei and others", "year": 2017, "kind": "story", "note": "A simulated robot picks up a backflip from about 900 choices between two clips, in under an hour of judging."},
+    {"url": "https://openai.com/index/expanding-on-sycophancy/", "title": "Expanding on what we missed with sycophancy", "year": 2025, "kind": "story", "note": "How an update partly tuned on thumbs-up ratings began to flatter people, and why the tests missed it."},
+    {"url": "https://rlhfbook.com/c/08-direct-alignment", "title": "Direct-Alignment Algorithms", "by": "Nathan Lambert", "site": "RLHF Book", "kind": "book", "note": "Derives the DPO loss line by line, then gives its weak spots, its rivals and experiments to run."}
+  ],
+  "bench/lessons/three-ways-down": [
+    {"url": "https://distill.pub/2017/momentum/", "title": "Why Momentum Really Works", "by": "Gabriel Goh", "year": 2017, "kind": "demo", "note": "Sliders for step size and momentum, and what the popular story of the heavy ball leaves out."},
+    {"url": "https://www.ruder.io/optimizing-gradient-descent/", "title": "An overview of gradient descent optimization algorithms", "year": 2016, "kind": "guide", "note": "Nine optimisers from momentum to AMSGrad, and a picture of several trying to leave the same saddle."},
+    {"url": "https://d2l.ai/chapter_optimization/adam.html", "title": "Adam and AdamW", "kind": "book", "note": "Writes Adam by hand, then races it against momentum on a tiny language model, across many step sizes."}
+  ],
+  "bench/lessons/two-ways-to-be-wrong": [
+    {"url": "https://rpsychologist.com/d3/NHST/", "title": "Understanding Statistical Power and Significance Testing", "by": "Kristoffer Magnusson", "site": "R Psychologist", "kind": "demo", "note": "Linked sliders for sample size, effect, false alarm rate and power, with both curves moving as you drag."},
+    {"url": "https://www.statisticsdonewrong.com/power.html", "title": "Statistical power and underpowered statistics", "by": "Alex Reinhart", "site": "Statistics Done Wrong", "kind": "book", "note": "A rigged coin, ten flips and a 20% chance of noticing, then the medical trials with the same trouble."},
+    {"url": "https://netflixtechblog.com/interpreting-a-b-test-results-false-negatives-and-power-6943995cf3a8", "title": "Interpreting A/B test results: false negatives and power", "by": "Martin Tingley and others", "year": 2021, "kind": "essay", "note": "Netflix explains its 80% target with a loaded coin, and the three levers that make a test sharper."}
+  ],
+  "bench/lessons/what-a-matrix-does": [
+    {"url": "https://www.3blue1brown.com/lessons/linear-transformations/", "title": "Linear transformations and matrices", "by": "Grant Sanderson", "year": 2016, "kind": "guide", "note": "The whole plane moves as you watch, until four numbers are seen to hold all of it."},
+    {"url": "https://colah.github.io/posts/2014-03-NN-Manifolds-Topology/", "title": "Neural Networks, Manifolds, and Topology", "year": 2014, "kind": "essay", "note": "Layers of a small network stretch and bend the plane until two tangled spirals can be cut by a line."},
+    {"url": "https://textbooks.math.gatech.edu/ila/matrix-transformations.html", "title": "Matrix Transformations", "by": "Dan Margalit and Joseph Rabinoff", "site": "Georgia Tech", "kind": "book", "note": "Section 3.1 of an interactive textbook: reflection, shear and projection as functions you can move."}
+  ],
+  "bench/lessons/which-way-is-down": [
+    {"url": "https://www.3blue1brown.com/lessons/gradient-descent/", "title": "Gradient descent, how neural networks learn", "by": "Grant Sanderson", "year": 2017, "kind": "guide", "note": "A network’s 13,002 knobs, and one long list of nudges that also says which of them matter most."},
+    {"url": "https://www.benfrederickson.com/numerical-optimization/", "title": "An Interactive Tutorial on Numerical Optimization", "by": "Ben Frederickson", "year": 2016, "site": "benfrederickson.com", "kind": "demo", "note": "Click a start on the contour map, set the learning rate, and watch the walk zigzag or settle."},
+    {"url": "https://ocw.mit.edu/courses/18-02sc-multivariable-calculus-fall-2010/pages/2.-partial-derivatives/part-b-chain-rule-gradient-and-directional-derivatives/session-35-gradient-definition-perpendicular-to-level-curves/", "title": "Session 35: Gradient: Definition, Perpendicular to Level Curves", "by": "Denis Auroux", "year": 2010, "kind": "course", "note": "A short lecture clip with board notes and a problem, on why the arrow meets every contour at a right angle."}
+  ],
+  "bench/lessons/who-looks-at-whom": [
+    {"url": "https://www.3blue1brown.com/lessons/attention/", "title": "Attention in transformers, step-by-step", "by": "Grant Sanderson", "year": 2024, "kind": "guide", "note": "Three phrases with the word mole, and how its neighbours tell the model which mole is meant."},
+    {"url": "https://poloclub.github.io/transformer-explainer/", "title": "Transformer Explainer", "by": "Aeree Cho and others", "site": "Polo Club of Data Science", "kind": "demo", "note": "Type a sentence and follow it through a real GPT-2 in your browser, down to each attention score."},
+    {"url": "https://nlp.seas.harvard.edu/annotated-transformer/", "title": "The Annotated Transformer", "by": "Austin Huang and others", "year": 2022, "kind": "code", "note": "The original paper rewritten line by line as working PyTorch, with the mask and the heads in plain sight."}
+  ],
+  "bench/lessons/words-that-turn": [
+    {"url": "https://huggingface.co/blog/designing-positional-encoding", "title": "You could have designed state of the art positional encoding", "by": "Christopher Fleetwood", "year": 2024, "kind": "guide", "note": "Fixes one weak scheme after another, from plain counting to binary to waves, until rotation is left."},
+    {"url": "https://blog.eleuther.ai/rotary-embeddings/", "title": "Rotary Embeddings: A Relative Revolution", "by": "Stella Biderman and others", "year": 2021, "site": "EleutherAI", "kind": "essay", "note": "The write-up that carried rotary positions beyond a run of Chinese blog posts, with tests of its own."},
+    {"url": "https://arxiv.org/abs/2306.15595", "title": "Extending Context Window of Large Language Models via Positional Interpolation", "by": "Shouyuan Chen and others", "year": 2023, "kind": "paper", "note": "Slows the dials so that LLaMA reads 32,768 tokens after at most a thousand extra training steps."}
+  ],
+  "bench/papers/transformer": [
+    {"url": "https://jalammar.github.io/illustrated-transformer/", "title": "The Illustrated Transformer", "year": 2018, "kind": "guide", "note": "Drawings that follow a short French sentence through every box until it comes out in English."},
+    {"url": "https://nlp.seas.harvard.edu/annotated-transformer/", "title": "The Annotated Transformer", "by": "Austin Huang and others", "year": 2022, "kind": "code", "note": "The text of the paper with working PyTorch between its paragraphs, up to a small German to English translator."},
+    {"url": "https://lilianweng.github.io/posts/2023-01-27-the-transformer-family-v2/", "title": "The Transformer Family Version 2.0", "year": 2023, "kind": "guide", "note": "What came next: longer memories, cheaper attention and other ways to mark a word’s place, all in one notation."}
+  ],
+  "bench/papers/residual-networks": [
+    {"url": "https://d2l.ai/chapter_convolutional-modern/resnet.html", "title": "Residual Networks", "kind": "book", "note": "Train 20 and 56 layers, with shortcuts and without, and watch the deeper net go from worst to best."},
+    {"url": "https://arxiv.org/abs/1712.09913", "title": "Visualizing the Loss Landscape of Neural Nets", "by": "Hao Li and others", "year": 2017, "kind": "paper", "note": "The error of a 56-layer net drawn as a landscape, jagged without shortcuts and a smooth bowl with them."},
+    {"url": "https://arxiv.org/abs/1603.05027", "title": "Identity Mappings in Deep Residual Networks", "by": "Kaiming He and others", "year": 2016, "kind": "paper", "note": "The authors’ own sequel, where moving two operations off the main path lets 1,001 layers train with ease."}
+  ],
+  "bench/papers/diffusion": [
+    {"url": "https://huggingface.co/blog/annotated-diffusion", "title": "The Annotated Diffusion Model", "by": "Niels Rogge and Kashif Rasul", "year": 2022, "kind": "code", "note": "The whole method in PyTorch, from adding noise to a photograph of cats to drawing new pieces of clothing."},
+    {"url": "https://sander.ai/2022/05/26/guidance.html", "title": "Guidance: a cheat code for diffusion models", "year": 2022, "site": "Sander Dieleman", "kind": "essay", "note": "A stained-glass panda at guidance 1 and at guidance 3, and the short piece of algebra behind the difference."},
+    {"url": "https://yang-song.net/blog/2021/score/", "title": "Generative Modeling by Estimating Gradients of the Data Distribution", "year": 2021, "kind": "essay", "note": "Model the slope of the probability instead of the probability, then let random points climb it to a picture."},
+    {"url": "https://diffusionflow.github.io/", "title": "Diffusion Meets Flow Matching: Two Sides of the Same Coin", "by": "Ruiqi Gao and others", "year": 2024, "site": "diffusionflow.github.io", "kind": "essay", "note": "Slide from one noise schedule to another and see the samples land in the same place, so the two theories agree."}
+  ],
+  "bench/papers/word-vectors": [
+    {"url": "https://jalammar.github.io/illustrated-word2vec/", "title": "The Illustrated Word2vec", "year": 2019, "kind": "guide", "note": "From five numbers for a personality to king, queen and the false neighbours that make training cheap."},
+    {"url": "https://github.com/chrisjmccormick/word2vec_commented", "title": "word2vec_commented", "by": "Chris McCormick", "site": "GitHub", "kind": "code", "note": "Google’s original C code, unchanged in what it does, with comments that explain the odd parts."},
+    {"url": "https://proceedings.neurips.cc/paper/2014/hash/b78666971ceae55a8e87efb7cbfd9ad4-Abstract.html", "title": "Neural Word Embedding as Implicit Matrix Factorization", "by": "Omer Levy and Yoav Goldberg", "year": 2014, "kind": "paper", "note": "The network turns out to have been factorising a plain table of which words keep company."}
+  ],
+  "bench/papers/lora": [
+    {"url": "https://magazine.sebastianraschka.com/p/lora-and-dora-from-scratch", "title": "Improving LoRA: Implementing Weight-Decomposed Low-Rank Adaptation (DoRA) from Scratch", "year": 2024, "kind": "code", "note": "LoRA as a few lines of PyTorch on a small network, then a later method that splits size from direction."},
+    {"url": "https://thinkingmachines.ai/blog/lora/", "title": "LoRA Without Regret", "by": "John Schulman and others", "year": 2025, "site": "Thinking Machines Lab", "kind": "essay", "note": "Ranks from 1 to 512 against full training, to find where the cheap method keeps up and where it runs out of room."},
+    {"url": "https://arxiv.org/abs/2305.14314", "title": "QLoRA: Efficient Finetuning of Quantized LLMs", "by": "Tim Dettmers and others", "year": 2023, "kind": "paper", "note": "Hold the big model in four bits while small matrices train, and 65 billion weights fit on one 48 GB card."}
+  ],
+  "bench/papers/fast-serving": [
+    {"url": "https://magazine.sebastianraschka.com/p/coding-the-kv-cache-in-llms", "title": "Understanding and Coding the KV Cache in LLMs from Scratch", "year": 2025, "kind": "guide", "note": "A working cache built from scratch on a small model, for about five times the speed over 200 tokens on a Mac Mini."},
+    {"url": "https://pytorch.org/blog/accelerating-generative-ai-2/", "title": "Accelerating Generative AI with PyTorch II: GPT, Fast", "year": 2023, "kind": "story", "note": "From 25.5 tokens a second to 244.7 in five steps, each one measured, in under 1,000 lines of PyTorch."},
+    {"url": "https://research.google/blog/looking-back-at-speculative-decoding/", "title": "Looking back at speculative decoding", "by": "Yaniv Leviathan and others", "year": 2024, "kind": "essay", "note": "The square root of 7 is 2.646, and why a small model can guess most of that sentence before the big one."}
+  ]
+}

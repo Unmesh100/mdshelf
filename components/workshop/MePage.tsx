@@ -9,6 +9,7 @@ import { AccountPanel } from "@/components/auth/AccountPanel";
 import { CheckIcon } from "@/components/icons";
 import { SplitSection, SplitSections } from "@/components/SplitSection";
 import { count } from "@/lib/format";
+import { DESK_OPEN } from "@/lib/site";
 import { cn } from "@/lib/utils";
 import { KeyForm } from "./AskAI";
 import { pathProgress } from "./PathView";
@@ -255,7 +256,7 @@ export function MePage({ totals, paths }: { totals: MeTotals; paths: Path[] }) {
         )}
       </SplitSection>
 
-      <SplitSection id="ai" title="The AI helper" about={<>Off until you add your own key. Then an &ldquo;Ask AI&rdquo; panel appears beside problems, lab steps and interview debriefs, with the page, your code and your results as context.</>}>
+      <SplitSection id="ai" title="The AI helper" about={<>Off until you add your own key. Then an &ldquo;Ask AI&rdquo; panel appears beside problems, lab steps and interview debriefs, with the page, your code and your results as context.{DESK_OPEN && " When it is unsure of a fact it can look on the sites we trust, and it shows you every search."}</>}>
         <div id="ai-key">
           <KeyForm />
         </div>

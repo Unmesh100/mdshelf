@@ -1,0 +1,282 @@
+{
+  "lab/learn/a-request": [
+    {"url": "https://hpbn.co/primer-on-web-performance/", "title": "Primer on Web Performance", "by": "Ilya Grigorik", "year": 2013, "site": "High Performance Browser Networking", "kind": "book", "note": "One Yahoo page load read bar by bar: 52 files from 30 hosts, and where the time went."},
+    {"url": "https://messwithdns.net/", "title": "mess with dns", "by": "Julia Evans and Marie Claire LeBlanc Flanagan", "site": "Wizard Zines", "kind": "demo", "note": "Your own subdomain to break, with every DNS query for it listed as it arrives."},
+    {"url": "https://blog.cloudflare.com/the-road-to-quic/", "title": "The Road to QUIC", "by": "Alessandro Ghedini", "year": 2018, "kind": "essay", "note": "Why TCP and TLS spend two round trips before the first byte, and how QUIC gets that down to one."}
+  ],
+  "lab/learn/latency": [
+    {"url": "https://blog.danslimmon.com/2016/08/26/the-most-important-thing-to-understand-about-queues/", "title": "The most important thing to understand about queues", "year": 2016, "site": "Dan Slimmon", "kind": "essay", "note": "A simulated queue that looks healthy until it is 80% busy, then makes people wait 20 seconds at 96%."},
+    {"url": "https://colin-scott.github.io/personal_website/research/interactive_latency.html", "title": "Latency Numbers Every Programmer Should Know", "site": "Colin Scott", "kind": "demo", "note": "Drag the year from 1990 to 2020: disks get faster, a trip from California to the Netherlands does not."},
+    {"url": "https://cacm.acm.org/research/the-tail-at-scale/", "title": "The Tail at Scale", "by": "Jeffrey Dean and Luiz André Barroso", "year": 2013, "site": "Communications of the ACM", "kind": "paper", "note": "Asking a second server after 10 ms cut the slowest reads from 1,800 ms to 74 ms, for 2% more requests."}
+  ],
+  "lab/learn/estimation": [
+    {"url": "https://engineering.fb.com/2014/03/13/web/looking-back-on-look-back-videos/", "title": "Looking back on “Look Back” videos", "by": "Krish Bandaru and Alexey Spiridonov", "year": 2014, "kind": "story", "note": "They planned for 187 Gbps and 25 petabytes, and got more than 450 Gbps and 11 petabytes."},
+    {"url": "https://github.com/sirupsen/napkin-math", "title": "Napkin Math", "by": "Simon Eskildsen", "site": "GitHub", "kind": "guide", "note": "Rounded figures for memory, disk, network and monthly cost, small enough to keep in your head."},
+    {"url": "https://sre.google/workbook/non-abstract-design/", "title": "Introducing Non-Abstract Large System Design", "by": "Salim Virji and others", "kind": "book", "note": "One advert dashboard sized by hand, from a single machine to several data centres."}
+  ],
+  "lab/learn/availability": [
+    {"url": "https://sre.google/sre-book/embracing-risk/", "title": "Embracing Risk", "by": "Marc Alvidrez", "kind": "book", "note": "Why someone on a 99% reliable phone cannot tell four nines from five, and what one more nine is worth."},
+    {"url": "https://brooker.co.za/blog/2019/06/20/redundancy.html", "title": "When Redundancy Actually Helps", "year": 2019, "kind": "essay", "note": "Four rules for when a second copy helps, and when it only adds another thing to break."},
+    {"url": "https://queue.acm.org/doi/10.1145/3084693.3096459", "title": "The Calculus of Service Availability", "by": "Benjamin Treynor Sloss and others", "year": 2017, "kind": "essay", "note": "A year’s 53 minutes of allowed downtime, shared out between five dependencies and your own mistakes."}
+  ],
+  "lab/learn/scaling": [
+    {"url": "https://nickcraver.com/blog/2016/02/17/stack-overflow-the-architecture-2016-edition/", "title": "Stack Overflow: The Architecture - 2016 Edition", "year": 2016, "site": "Nick Craver", "kind": "story", "note": "209 million requests a day on 11 web servers, and proof by accident that one would do."},
+    {"url": "https://letsencrypt.org/2021/01/21/next-gen-database-servers.html", "title": "The Next Gen Database Servers Powering Let’s Encrypt", "by": "Josh Aas and James Renken", "year": 2021, "site": "Let’s Encrypt", "kind": "story", "note": "One database behind 235 million websites, and the new machine that cut a typical request from 90 ms to 9."},
+    {"url": "https://www.usenix.org/conference/hotos15/workshop-program/presentation/mcsherry", "title": "Scalability! But at what COST?", "by": "Frank McSherry and others", "year": 2015, "kind": "paper", "note": "Clusters timed against a single thread: some need hundreds of cores to win, and some never do."}
+  ],
+  "lab/learn/load-balancing": [
+    {"url": "https://samwho.dev/load-balancing/", "title": "Load Balancing", "year": 2023, "kind": "demo", "note": "Press play to send requests to strong and weak servers, then see round robin win the median and lose the tail."},
+    {"url": "https://builder.aws.com/content/3Ev53O39izHCtWLzp4XU6t8PC1O/implementing-health-checks", "title": "Implementing health checks", "by": "David Yanacek", "year": 2019, "site": "Amazon Builders’ Library", "kind": "guide", "note": "A server that could only draw blank pages was the fastest of all, so it was sent more of the work."},
+    {"url": "https://sre.google/sre-book/load-balancing-datacenter/", "title": "Load Balancing in the Datacenter", "by": "Alejandro Forero Cuervo", "kind": "book", "note": "Why a service that reserves 1,000 processors may only get to use 700, and how to win the rest back."}
+  ],
+  "lab/learn/stateless": [
+    {"url": "https://blog.github.com/security/vulnerability-research/how-we-found-and-fixed-a-rare-race-condition-in-our-session-handling/", "title": "How we found and fixed a rare race condition in our session handling", "by": "Dirkjan Bussink", "year": 2021, "kind": "story", "note": "Someone was suddenly signed in as someone else, because one object was shared between two requests."},
+    {"url": "https://netflixtechblog.com/scryer-netflixs-predictive-auto-scaling-engine-a3f8fc922270", "title": "Scryer: Netflix’s Predictive Auto Scaling Engine", "by": "Daniel Jacobson and others", "year": 2013, "kind": "story", "note": "Netflix forecasts demand and starts servers before it comes, with ordinary scaling kept as a safety net."},
+    {"url": "https://12factor.net/processes", "title": "VI. Processes", "by": "Adam Wiggins", "site": "The Twelve-Factor App", "kind": "guide", "note": "The rule in its best-known form: nothing kept in memory or on disk is assumed to be there next time."}
+  ],
+  "lab/learn/caching": [
+    {"url": "https://planetscale.com/blog/caching", "title": "Caching", "by": "Ben Dicken", "year": 2025, "kind": "demo", "note": "Click requests through a cache and see what each rule for making room throws away."},
+    {"url": "https://builder.aws.com/content/3K9TeXp6strMiJ4vhakpRD7BQWO/caching-challenges-and-strategies", "title": "Caching challenges and strategies", "by": "Jas Chhabra", "year": 2019, "site": "Amazon Builders’ Library", "kind": "guide", "note": "How a service grows addicted to its cache, and why to test it with the cache switched off."},
+    {"url": "https://www.usenix.org/conference/nsdi13/technical-sessions/presentation/nishtala", "title": "Scaling Memcache at Facebook", "by": "Rajesh Nishtala and others", "year": 2013, "kind": "paper", "note": "Leases that cut a burst of 17,000 database queries a second down to 1,300."}
+  ],
+  "lab/learn/cdn": [
+    {"url": "https://jakearchibald.com/2016/caching-best-practices/", "title": "Caching best practices & max-age gotchas", "year": 2016, "site": "Jake Archibald", "kind": "essay", "note": "Page, cache and server talk it through, and a ten-minute max-age mixes old files with new."},
+    {"url": "https://netflixtechblog.com/netflix-and-fill-c43a32b490c0", "title": "Netflix and Fill", "by": "Michael Costello and Ellen Livengood", "year": 2016, "kind": "story", "note": "The opposite habit: films are copied out before anyone asks, from a neighbour if possible and S3 last."},
+    {"url": "https://blog.cloudflare.com/instant-purge/", "title": "Instant Purge: invalidating cached content in under 150ms", "by": "Alex Krivit and others", "year": 2024, "kind": "story", "note": "How a purge that had to cross the Pacific and back came to reach 330 cities in under 150 milliseconds."}
+  ],
+  "lab/learn/choosing-a-database": [
+    {"url": "https://mcfunley.com/choose-boring-technology", "title": "Choose Boring Technology", "year": 2015, "site": "Dan McKinley", "kind": "essay", "note": "About three innovation tokens per company, and why the best tool for one job can cost too much."},
+    {"url": "https://discord.com/blog/how-discord-stores-billions-of-messages", "title": "How Discord Stores Billions of Messages", "by": "Stanislav Vishnevskiy", "year": 2017, "kind": "story", "note": "Seven needs written down first, then the choice, then a channel with one message that took 20 seconds to open."},
+    {"url": "https://dl.acm.org/doi/10.1145/3685980.3685984", "title": "What Goes Around Comes Around... And Around...", "by": "Michael Stonebraker and Andrew Pavlo", "year": 2024, "site": "ACM Digital Library", "kind": "paper", "note": "Twenty years of attempts to replace SQL, and how it took the best ideas from each and stayed."}
+  ],
+  "lab/learn/indexes": [
+    {"url": "https://planetscale.com/blog/btrees-and-database-indexes", "title": "B-trees and database indexes", "by": "Ben Dicken", "year": 2024, "kind": "demo", "note": "Add keys in order and then at random, and count how many nodes each search has to visit."},
+    {"url": "https://use-the-index-luke.com/3-minute-quiz", "title": "3-Minute Quiz: What do you know about SQL performance?", "by": "Markus Winand", "kind": "demo", "note": "Five questions about slow queries, of which six in ten people get three or fewer right."},
+    {"url": "https://www.postgresql.org/docs/current/using-explain.html", "title": "Using EXPLAIN", "kind": "docs", "note": "How to read a query plan line by line: what the planner expected, and what then happened."}
+  ],
+  "lab/learn/storage-engines": [
+    {"url": "https://samwho.dev/bloom-filters/", "title": "Bloom Filters", "year": 2024, "kind": "demo", "note": "Type words, see which three of 32 bits they set, and drag a slider until the wrong answers grow."},
+    {"url": "https://queue.acm.org/doi/10.1145/3212477.3220266", "title": "Algorithms Behind Modern Storage Systems", "by": "Alex Petrov", "year": 2018, "kind": "essay", "note": "What a B-tree and a log-structured tree each do well, and why reads, writes and space cannot all be cheap."},
+    {"url": "https://www.usenix.org/conference/fast21/presentation/dong", "title": "Evolution of Development Priorities in Key-value Stores Serving Large-scale Applications: The RocksDB Experience", "by": "Siying Dong and others", "year": 2021, "kind": "paper", "note": "Eight years of changing goals at RocksDB: first fewer writes, then less space, then less processor time."}
+  ],
+  "lab/learn/replication": [
+    {"url": "https://blog.github.com/news-insights/company-news/oct21-post-incident-analysis/", "title": "October 21 post-incident analysis", "by": "Jason Warner", "year": 2018, "kind": "story", "note": "43 seconds without a link to one data centre led to 24 hours and 11 minutes of trouble."},
+    {"url": "https://brandur.org/postgres-reads", "title": "Scaling Postgres with Read Replicas & Using WAL to Counter Stale Reads", "year": 2017, "kind": "guide", "note": "Remember how far the log had got at a user’s last write, and read only from copies past that point."},
+    {"url": "https://about.gitlab.com/blog/postmortem-of-database-outage-of-january-31/", "title": "Postmortem of database outage of January 31", "year": 2017, "site": "GitLab", "kind": "story", "note": "The wrong server was wiped, the backups turned out not to exist, and the warning emails had been refused."}
+  ],
+  "lab/learn/sharding": [
+    {"url": "https://www.notion.com/blog/sharding-postgres-at-notion", "title": "Herding elephants: Lessons learned from sharding Postgres at Notion", "by": "Garrett Fidalgo", "year": 2021, "site": "Notion", "kind": "story", "note": "480 logical shards on 32 databases, split by workspace, and five minutes of planned downtime."},
+    {"url": "https://brooker.co.za/blog/2023/02/07/hot-keys.html", "title": "Hot Keys, Scalability, and the Zipf Distribution", "year": 2023, "kind": "essay", "note": "Baby names as keys: errors start near 50 machines, not 100, because of everyone called Olivia."},
+    {"url": "https://slack.engineering/scaling-datastores-at-slack-with-vitess/", "title": "Scaling Datastores at Slack with Vitess", "by": "Arka Ganguli and others", "year": 2020, "kind": "story", "note": "Sharding by customer worked until the biggest customers outgrew the biggest machine."}
+  ],
+  "lab/learn/consistent-hashing": [
+    {"url": "https://web.stanford.edu/class/cs168/l/l1.pdf", "title": "Introduction and Consistent Hashing", "by": "Tim Roughgarden and Gregory Valiant", "year": 2024, "kind": "course", "note": "The 1999 Star Wars trailer, a rejected paper, and the ring worked out from the start."},
+    {"url": "https://research.google/blog/consistent-hashing-with-bounded-loads/", "title": "Consistent Hashing with Bounded Loads", "by": "Vahab Mirrokni and Morteza Zadimoghaddam", "year": 2017, "kind": "essay", "note": "A limit on how full any server may get, which cut the bandwidth of Vimeo’s cache almost eightfold."},
+    {"url": "https://dgryski.medium.com/consistent-hashing-algorithmic-tradeoffs-ef6b8e2fcae8", "title": "Consistent Hashing: Algorithmic Tradeoffs", "by": "Damian Gryski", "year": 2018, "site": "Medium", "kind": "essay", "note": "Ring, jump, Maglev and two more ways to spread keys, and what each gives up in memory, speed or balance."}
+  ],
+  "lab/learn/quorums": [
+    {"url": "https://martin.kleppmann.com/2015/05/11/please-stop-calling-databases-cp-or-ap.html", "title": "Please stop calling databases CP or AP", "year": 2015, "kind": "essay", "note": "Why many databases are neither CP nor AP once the theorem’s own definitions are applied."},
+    {"url": "https://www.allthingsdistributed.com/2007/10/amazons_dynamo.html", "title": "Amazon’s Dynamo", "by": "Giuseppe DeCandia and others", "year": 2007, "kind": "paper", "note": "A shopping basket that must always accept a change, and the N, R and W each service sets for itself."},
+    {"url": "https://jepsen.io/consistency/models", "title": "Consistency Models", "kind": "guide", "note": "A clickable map of the promises a database can make, coloured by how available each can stay."}
+  ],
+  "lab/learn/transactions": [
+    {"url": "https://planetscale.com/blog/database-transactions", "title": "Database Transactions", "by": "Ben Dicken", "year": 2026, "kind": "demo", "note": "Replay two sessions side by side and see what each one can read, in Postgres and in MySQL."},
+    {"url": "https://martin.kleppmann.com/2014/11/25/hermitage-testing-the-i-in-acid.html", "title": "Hermitage: Testing the “I” in ACID", "year": 2014, "kind": "essay", "note": "“Repeatable read” turns out to mean something different in PostgreSQL, MySQL and SQL Server."},
+    {"url": "https://www.bailis.org/papers/acidrain-sigmod2017.pdf", "title": "ACIDRain: Concurrency-Related Attacks on Database-Backed Web Applications", "by": "Todd Warszawski and Peter Bailis", "year": 2017, "site": "Peter Bailis", "kind": "paper", "note": "Twelve shop programs, 22 flaws, and a gift card that could be spent again and again."}
+  ],
+  "lab/learn/object-storage": [
+    {"url": "https://www.allthingsdistributed.com/2023/07/building-and-operating-a-pretty-big-storage-system.html", "title": "Building and operating a pretty big storage system called S3", "by": "Andy Warfield", "year": 2023, "kind": "story", "note": "A drive head scaled up to a jumbo jet just above the grass, and one burst spread over a million disks."},
+    {"url": "https://www.backblaze.com/blog/reed-solomon/", "title": "Backblaze Open-sources Reed-Solomon Erasure Coding Source Code", "by": "Brian Beach", "year": 2015, "site": "Backblaze", "kind": "guide", "note": "Sixteen letters in six rows: cross out any two rows and watch the arithmetic bring them back."},
+    {"url": "https://www.usenix.org/conference/osdi14/technical-sessions/presentation/muralidhar", "title": "f4: Facebook’s Warm BLOB Storage System", "by": "Subramanian Muralidhar and others", "year": 2014, "kind": "paper", "note": "Older photos kept in 2.1 copies instead of 3.6, and still there if a whole data centre is lost."}
+  ],
+  "lab/learn/unique-ids": [
+    {"url": "https://code.flickr.net/2010/02/08/ticket-servers-distributed-unique-primary-keys-on-the-cheap/", "title": "Ticket Servers: Distributed Unique Primary Keys on the Cheap", "year": 2010, "site": "Flickr", "kind": "story", "note": "Two MySQL servers hand out every number, one the odd ones and the other the even, since January 2006."},
+    {"url": "https://buildkite.engineering/goodbye-integers-hello-uuids/", "title": "Goodbye integers. Hello UUIDv7!", "by": "Gordon Chan", "year": 2023, "site": "Buildkite", "kind": "story", "note": "Time-ordered UUIDs, with other changes, halved what the main database wrote to its log."},
+    {"url": "https://www.rfc-editor.org/rfc/rfc9562.html", "title": "Universally Unique IDentifiers (UUIDs)", "by": "Kyzer R. Davis and others", "year": 2024, "site": "RFC Editor", "kind": "docs", "note": "What to do when the clock runs backwards or two IDs share a millisecond, from the standard itself."}
+  ],
+  "lab/learn/api-styles": [
+    {"url": "https://martinfowler.com/articles/richardsonMaturityModel.html", "title": "Richardson Maturity Model", "year": 2010, "kind": "guide", "note": "One doctor’s appointment booked four ways, from a single endpoint to links that say what comes next."},
+    {"url": "https://engineering.fb.com/2015/09/14/core-infra/graphql-a-data-query-language/", "title": "GraphQL: A data query language", "by": "Lee Byron", "year": 2015, "kind": "story", "note": "Why Facebook’s phone apps needed a new way to ask, and one API still serving nearly 1,000 app versions."},
+    {"url": "https://stripe.com/blog/api-versioning", "title": "APIs as infrastructure: future-proofing Stripe with versioning", "by": "Brandur Leach", "year": 2017, "kind": "story", "note": "Each reply is built in today’s shape, then walked back through dated changes to the one you signed up with."}
+  ],
+  "lab/learn/queues": [
+    {"url": "https://slack.engineering/scaling-slacks-job-queue/", "title": "Scaling Slack’s Job Queue", "by": "Saroj Yadav and others", "year": 2017, "kind": "story", "note": "Redis ran out of memory, and taking a job off the queue needed memory too, so it stayed stuck."},
+    {"url": "https://builder.aws.com/content/3EuRcgkTP1MI0c7zM8W6HL3WIqA/avoiding-insurmountable-queue-backlogs", "title": "Avoiding insurmountable queue backlogs", "by": "David Yanacek", "year": 2019, "site": "Amazon Builders’ Library", "kind": "guide", "note": "Why an hour’s outage can cost a second hour, and how to put old messages aside to serve fresh ones."},
+    {"url": "https://bravenewgeek.com/you-cannot-have-exactly-once-delivery/", "title": "You Cannot Have Exactly-Once Delivery", "by": "Tyler Treat", "year": 2015, "site": "Brave New Geek", "kind": "essay", "note": "Turn-by-turn directions sent twice lead a friend astray, so tell him where you are instead."}
+  ],
+  "lab/learn/event-logs": [
+    {"url": "https://www.confluent.io/blog/publishing-apache-kafka-new-york-times/", "title": "Publishing with Apache Kafka at The New York Times", "by": "Boerge Svingen", "year": 2017, "kind": "story", "note": "Everything the Times has published since 1851, kept in one log and in the order it came out."},
+    {"url": "https://martin.kleppmann.com/2015/05/27/logs-for-data-infrastructure.html", "title": "Using logs to build a solid data infrastructure (or: why dual writes are a bad idea)", "year": 2015, "kind": "talk", "note": "Why writing to two systems goes wrong, and how one ordered log keeps them all in step."},
+    {"url": "https://www.linkedin.com/blog/engineering/distributed-systems/log-what-every-software-engineer-should-know-about-real-time-datas-unifying", "title": "The Log: What every software engineer should know about real-time data’s unifying abstraction", "by": "Jay Kreps", "year": 2013, "site": "LinkedIn Engineering", "kind": "essay", "note": "The long piece that set out the idea, by one of the people who built Kafka at LinkedIn."}
+  ],
+  "lab/learn/realtime": [
+    {"url": "https://www.uber.com/us/en/blog/real-time-push-platform/", "title": "Uber’s Real-Time Push Platform", "by": "Madan Thangavelu and others", "year": 2020, "kind": "story", "note": "At one point, four in five calls to Uber’s gateway were phones asking for news."},
+    {"url": "https://hpbn.co/server-sent-events-sse/", "title": "Server-Sent Events (SSE)", "by": "Ilya Grigorik", "year": 2013, "site": "High Performance Browser Networking", "kind": "book", "note": "How a dropped stream picks up where it left off, shown line by line on the wire."},
+    {"url": "https://www.rfc-editor.org/rfc/rfc6455.html", "title": "The WebSocket Protocol", "by": "Ian Fette and Alexey Melnikov", "year": 2011, "site": "RFC Editor", "kind": "docs", "note": "The standard itself: the opening handshake, the frames, and how each side says goodbye."}
+  ],
+  "lab/learn/failover": [
+    {"url": "https://blog.github.com/news-insights/company-news/oct21-post-incident-analysis/", "title": "October 21 post-incident analysis", "by": "Jason Warner", "year": 2018, "kind": "story", "note": "A network cut of 43 seconds, two data centres that both took writes, and a day of repair."},
+    {"url": "https://builder.aws.com/content/3K9SiqiJ369TGkkGzqPM95BuYWI/static-stability-using-availability-zones", "title": "Static stability using Availability Zones", "by": "Mike Furr", "year": 2019, "site": "Amazon Builders’ Library", "kind": "guide", "note": "Why Amazon keeps the spare servers running beforehand, half as many again as it needs."},
+    {"url": "https://www.postgresql.org/docs/current/warm-standby-failover.html", "title": "Failover", "kind": "docs", "note": "What Postgres leaves to you: noticing the failure, and keeping the old primary down."}
+  ],
+  "lab/learn/consensus": [
+    {"url": "https://thesecretlivesofdata.com/raft/", "title": "Raft: Understandable Distributed Consensus", "site": "The Secret Lives of Data", "kind": "demo", "note": "Watch a cluster split in two with a leader in each half, then heal and agree again."},
+    {"url": "https://blog.cloudflare.com/a-byzantine-failure-in-the-real-world/", "title": "A Byzantine failure in the real world", "by": "Tom Lianza and Chris Snook", "year": 2020, "kind": "story", "note": "A half-broken switch, and a server that kept calling elections it could not win."},
+    {"url": "https://raft.github.io/raft.pdf", "title": "In Search of an Understandable Consensus Algorithm (Extended Version)", "by": "Diego Ongaro and John Ousterhout", "year": 2014, "site": "Raft", "kind": "paper", "note": "Written to be understood: of 43 students taught both, 33 answered better on Raft than on Paxos."}
+  ],
+  "lab/learn/retries": [
+    {"url": "https://encore.dev/blog/retries", "title": "Retries: An interactive study of common retry methods", "by": "Sam Rose", "year": 2023, "site": "Encore", "kind": "demo", "note": "Set the failure rate, then watch each way of retrying help the server or bury it."},
+    {"url": "https://builder.aws.com/content/3EumjoZascWd1oZiEgL8ORlv3qE/timeouts-retries-and-backoff-with-jitter", "title": "Timeouts, retries, and backoff with jitter", "by": "Marc Brooker", "year": 2019, "site": "Amazon Builders’ Library", "kind": "guide", "note": "How Amazon picks a timeout, and why three retries at each of five layers means 243 times the load."},
+    {"url": "https://www.usenix.org/publications/loginonline/metastable-failures-wild", "title": "Metastable Failures in the Wild", "by": "Lexiang Huang and others", "year": 2022, "kind": "essay", "note": "Twenty-one real outages that would not end by themselves, over half of them kept alive by retries."}
+  ],
+  "lab/learn/idempotency": [
+    {"url": "https://stripe.com/blog/idempotency", "title": "Designing robust and predictable APIs with idempotency", "by": "Brandur Leach", "year": 2017, "kind": "guide", "note": "The three ways a call can fail, and how one key makes asking again safe in all of them."},
+    {"url": "https://brandur.org/idempotency-keys", "title": "Implementing Stripe-like Idempotency Keys in Postgres", "year": 2017, "kind": "guide", "note": "The table, the recovery points and the code, worked through for a ride-booking app."},
+    {"url": "https://queue.acm.org/doi/10.1145/2181796.2187821", "title": "Idempotence Is Not a Medical Condition", "by": "Pat Helland", "year": 2012, "kind": "essay", "note": "What to build when any message may turn up late, twice or not at all."}
+  ],
+  "lab/learn/rate-limiting": [
+    {"url": "https://smudge.ai/blog/ratelimit-algorithms", "title": "Visualizing algorithms for rate limiting", "year": 2024, "site": "smudge.ai", "kind": "demo", "note": "Press Hit until you are refused, and see how each way of counting treats you."},
+    {"url": "https://blog.cloudflare.com/counting-things-a-lot-of-different-things/", "title": "How we built rate limiting capable of scaling to millions of domains", "by": "Julien Desgats", "year": 2017, "kind": "story", "note": "With two numbers per counter, Cloudflare misjudged only 0.003% of 400 million requests."},
+    {"url": "https://stripe.com/blog/rate-limiters", "title": "Scaling your API with rate limiters", "by": "Paul Tarjan", "year": 2017, "kind": "guide", "note": "The four limiters Stripe runs in production, starting with the one to build first."}
+  ],
+  "lab/learn/observability": [
+    {"url": "https://sre.google/sre-book/monitoring-distributed-systems/", "title": "Monitoring Distributed Systems", "by": "Rob Ewaschuk", "year": 2017, "kind": "book", "note": "Google’s four signals to watch first, and what is worth waking a person for."},
+    {"url": "https://danluu.com/tracing-analytics/", "title": "A simple way to get more value from tracing", "kind": "essay", "note": "At Twitter, putting traces into plain tables meant anybody could question them with SQL."},
+    {"url": "https://research.google/pubs/dapper-a-large-scale-distributed-systems-tracing-infrastructure/", "title": "Dapper, a Large-Scale Distributed Systems Tracing Infrastructure", "by": "Benjamin H. Sigelman and others", "year": 2010, "kind": "paper", "note": "Google traced nearly everything by changing a few shared libraries and keeping only a sample."}
+  ],
+  "lab/learn/services": [
+    {"url": "https://shopify.engineering/deconstructing-monolith-designing-software-maximizes-developer-productivity", "title": "Deconstructing the Monolith: Designing Software that Maximizes Developer Productivity", "by": "Kirsten Westeinde", "year": 2019, "kind": "story", "note": "Over a thousand developers in one codebase, and why Shopify drew borders inside it instead of splitting."},
+    {"url": "https://martinfowler.com/articles/break-monolith-into-microservices.html", "title": "How to break a Monolith into Microservices", "by": "Zhamak Dehghani", "year": 2018, "kind": "guide", "note": "Which piece to take out first, and why each move should finish before the next begins."},
+    {"url": "https://www.twilio.com/en-us/blog/developers/best-practices/goodbye-microservices", "title": "Goodbye Microservices: From 100s of problem children to 1 superstar", "by": "Alexandra Noonan", "year": 2018, "site": "Twilio", "kind": "story", "note": "When three engineers did little but keep 140 services alive, Segment went back to one."}
+  ],
+  "lab/learn/service-discovery": [
+    {"url": "https://medium.com/airbnb-engineering/smartstack-service-discovery-in-the-cloud-4b8a080de619", "title": "SmartStack: Service Discovery in the Cloud", "by": "Igor Serebryany and Martin Rhoads", "year": 2013, "site": "Airbnb Engineering", "kind": "story", "note": "Airbnb’s two small helpers: one reports which servers are well, the other routes calls to them."},
+    {"url": "https://www.envoyproxy.io/docs/envoy/latest/intro/arch_overview/upstream/service_discovery", "title": "Service discovery", "site": "Envoy", "kind": "docs", "note": "Envoy’s rule: if the list says a server is gone but its health check still passes, keep using it."},
+    {"url": "https://www.uber.com/us/en/blog/gatewayuberapi/", "title": "Designing Edge Gateway, Uber’s API Lifecycle Management Platform", "by": "Pavel Astakhov and others", "year": 2020, "kind": "story", "note": "How Uber’s one front door grew past a million lines of code, and had to be thought out again."}
+  ],
+  "lab/learn/sagas": [
+    {"url": "https://www.enterpriseintegrationpatterns.com/ramblings/18_starbucks.html", "title": "Starbucks Does Not Use Two-Phase Commit", "by": "Gregor Hohpe", "year": 2004, "site": "Enterprise Integration Patterns", "kind": "essay", "note": "A coffee counter has three ways to recover: write it off, try again, or undo it."},
+    {"url": "https://debezium.io/blog/2019/02/19/reliable-microservices-data-exchange-with-the-outbox-pattern/", "title": "Reliable Microservices Data Exchange With the Outbox Pattern", "by": "Gunnar Morling", "year": 2019, "site": "Debezium", "kind": "guide", "note": "Save the event beside the order in one transaction, and let the database’s log send it."},
+    {"url": "https://www.cs.cornell.edu/andru/cs711/2002fa/reading/sagas.pdf", "title": "Sagas", "by": "Hector Garcia-Molina and Kenneth Salem", "year": 1987, "kind": "paper", "note": "The 1987 original, where every step comes with another that can undo it."}
+  ],
+  "lab/learn/stream-processing": [
+    {"url": "https://www.oreilly.com/radar/the-world-beyond-batch-streaming-102/", "title": "Streaming 102: The world beyond batch", "by": "Tyler Akidau", "year": 2016, "site": "O’Reilly", "kind": "guide", "note": "Ten small events, four questions, and an animation for every way of answering them."},
+    {"url": "https://www.uber.com/us/en/blog/real-time-exactly-once-ad-event-processing/", "title": "Real-Time Exactly-Once Ad Event Processing with Apache Flink, Kafka, and Pinot", "by": "Jacob Tsafatinos and others", "year": 2021, "kind": "story", "note": "How Uber counts each ad event exactly once, with a checkpoint every two minutes."},
+    {"url": "https://nightlies.apache.org/flink/flink-docs-stable/docs/concepts/stateful-stream-processing/", "title": "Stateful Stream Processing", "site": "Apache Flink", "kind": "docs", "note": "Flink’s answer to a crash: small markers travel with the data, telling each step when to save what it knows."}
+  ],
+  "lab/learn/authentication": [
+    {"url": "https://dropbox.tech/security/how-dropbox-securely-stores-your-passwords", "title": "How Dropbox securely stores your passwords", "by": "Devdatta Akhawe", "year": 2016, "kind": "story", "note": "Three layers round every password, the last with a key kept well away from the database."},
+    {"url": "https://webauthn.guide/", "title": "Guide to Web Authentication", "by": "Suby Raman", "site": "webauthn.guide", "kind": "guide", "note": "How a key kept on your own device can stand in for a password, with the code for each step."},
+    {"url": "https://rist.tech.cornell.edu/6431papers/MorrisThompson1979.pdf", "title": "Password Security: A Case History", "by": "Robert Morris and Ken Thompson", "year": 1979, "kind": "paper", "note": "From 1979: why Unix began to salt its passwords and slow the scrambling down."}
+  ],
+  "lab/learn/authorization": [
+    {"url": "https://www.figma.com/blog/how-we-rolled-out-our-own-permissions-dsl-at-figma/", "title": "How we built a custom permissions DSL at Figma", "by": "Jorge Silva", "year": 2024, "kind": "story", "note": "What Figma built once its access checks had grown so long that people were afraid to change them."},
+    {"url": "https://cheatsheetseries.owasp.org/cheatsheets/Insecure_Direct_Object_Reference_Prevention_Cheat_Sheet.html", "title": "Insecure Direct Object Reference Prevention", "kind": "guide", "note": "How to make sure that changing 123 to 124 in the address never shows somebody else’s record."},
+    {"url": "https://research.google/pubs/zanzibar-googles-consistent-global-authorization-system/", "title": "Zanzibar: Google’s Consistent, Global Authorization System", "by": "Ruoming Pang and others", "year": 2019, "kind": "paper", "note": "One service decides who may open what in YouTube, Drive, Calendar and hundreds of others."}
+  ],
+  "lab/learn/encryption": [
+    {"url": "https://tls13.xargs.org/", "title": "The Illustrated TLS 1.3 Connection", "site": "xargs.org", "kind": "demo", "note": "Click any part of one real connection, from the first hello on, to see what its bytes are for."},
+    {"url": "https://docs.cloud.google.com/kms/docs/envelope-encryption", "title": "Envelope encryption", "kind": "docs", "note": "A new key for every piece of data, and one guarded key that locks up all the others."},
+    {"url": "https://ee.stanford.edu/~hellman/publications/24.pdf", "title": "New Directions in Cryptography", "by": "Whitfield Diffie and Martin E. Hellman", "year": 1976, "kind": "paper", "note": "From 1976: how two strangers can agree on a secret while everyone else is listening."}
+  ],
+  "lab/learn/deploys": [
+    {"url": "https://engineering.fb.com/2017/08/31/web/rapid-release-at-massive-scale/", "title": "Rapid release at massive scale", "by": "Chuck Rossi", "year": 2017, "kind": "story", "note": "Each change goes to Facebook’s own staff first, then to 2% of production, then to everyone."},
+    {"url": "https://stripe.com/blog/online-migrations", "title": "Online migrations at scale", "by": "Jacqueline Xu", "year": 2017, "kind": "story", "note": "Four steps that moved hundreds of millions of records to a new table while customers went on paying."},
+    {"url": "https://sre.google/workbook/canarying-releases/", "title": "Canarying Releases", "by": "Alec Warner and Štěpán Davidovič", "year": 2018, "kind": "book", "note": "How big the first group should be, how long to wait, and which numbers to compare."}
+  ],
+  "lab/learn/url-shortener": [
+    {"url": "https://cloud.google.com/blog/products/databases/bitly-migrates-link-data-from-mysql-to-bigtable-for-scalability", "title": "From MySQL to NoSQL: Bitly’s big move to Bigtable", "by": "Zoe McCormick", "year": 2023, "kind": "story", "note": "What Bitly’s own table of links had grown to: 80 billion rows, moved out in six days."},
+    {"url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Redirections", "title": "Redirections in HTTP", "kind": "docs", "note": "What 301, 302, 307 and 308 each promise, set side by side in tables."},
+    {"url": "https://arxiv.org/abs/1604.02734", "title": "Gone in Six Characters: Short URLs Considered Harmful for Cloud Services", "by": "Martin Georgiev and Vitaly Shmatikov", "year": 2016, "kind": "paper", "note": "Two researchers tried one short code after another, and up came strangers’ files and map routes."}
+  ],
+  "lab/learn/news-feed": [
+    {"url": "https://jazco.dev/2025/02/19/imperfection/", "title": "When Imperfect Systems are Good, Actually: Bluesky’s Lossy Timelines", "year": 2025, "site": "Jaz’s Blog", "kind": "story", "note": "Reaching two million followers could take five minutes, until Bluesky let the busiest feeds miss some posts."},
+    {"url": "https://engineering.fb.com/2015/03/10/production-engineering/serving-facebook-multifeed-efficiency-performance-gains-through-redesign/", "title": "Serving Facebook Multifeed: Efficiency, performance gains through redesign", "by": "Yufei Zhu", "year": 2015, "kind": "story", "note": "The other way round: Facebook asks all 20 servers in a group each time you open your feed."},
+    {"url": "https://jeffterrace.com/docs/feeding-frenzy-sigmod10-web.pdf", "title": "Feeding Frenzy: Selectively Materializing Users’ Event Feeds", "by": "Adam Silberstein and others", "year": 2010, "site": "Jeff Terrace", "kind": "paper", "note": "When to deliver a post early and when to fetch it late, worked out for each pair of people."}
+  ],
+  "lab/learn/chat": [
+    {"url": "https://slack.engineering/real-time-messaging/", "title": "Real-time Messaging", "by": "Sameera Thangudu", "year": 2023, "kind": "story", "note": "The four kinds of server that carry a Slack message round the world in half a second."},
+    {"url": "https://engineering.fb.com/2014/10/09/production-engineering/building-mobile-first-infrastructure-for-messenger/", "title": "Building Mobile-First Infrastructure for Messenger", "by": "Jeremy Fein", "year": 2014, "kind": "story", "note": "One ordered queue with two bookmarks: one for your phone, one for the disk."},
+    {"url": "https://signal.org/docs/specifications/doubleratchet/", "title": "The Double Ratchet Algorithm", "by": "Trevor Perrin and others", "year": 2025, "site": "Signal", "kind": "docs", "note": "How every message gets a key of its own, so that one stolen key does not open the rest."}
+  ],
+  "lab/learn/nearby": [
+    {"url": "https://jimkang.com/quadtreevis/", "title": "An interactive explanation of quadtrees", "site": "Jim Kang", "kind": "demo", "note": "Add a hundred points and watch the squares split to make room for them."},
+    {"url": "https://www.uber.com/us/en/blog/h3/", "title": "H3: Uber’s Hexagonal Hierarchical Spatial Index", "by": "Isaac Brodsky", "year": 2018, "kind": "story", "note": "Why Uber cuts the world into hexagons: every neighbour is the same distance away."},
+    {"url": "https://engineering.grab.com/pharos-searching-nearby-drivers-on-road-network-at-scale", "title": "Pharos - Searching Nearby Drivers on Road Network at Scale", "by": "Hao Wu and others", "year": 2020, "site": "Grab", "kind": "story", "note": "Grab keeps its drivers in memory and finds the closest by road, not in a straight line."}
+  ],
+  "lab/learn/payments": [
+    {"url": "https://martin.kleppmann.com/2011/03/07/accounting-for-computer-scientists.html", "title": "Accounting for Computer Scientists", "year": 2011, "kind": "essay", "note": "Bookkeeping redrawn as a graph: accounts are the dots, payments the arrows between them."},
+    {"url": "https://shopify.engineering/building-resilient-payment-systems", "title": "10 Tips for Building Resilient Payment Systems", "by": "Bart de Water", "year": 2022, "kind": "guide", "note": "Ten habits from Shopify’s payments team, beginning with much shorter timeouts."},
+    {"url": "https://stripe.dev/blog/ledger-stripe-system-for-tracking-and-validating-money-movement", "title": "Ledger: Stripe’s system for tracking and validating money movement", "by": "Ilya Ganelin", "year": 2024, "kind": "story", "note": "How Stripe checks five billion events a day for money that has gone astray."}
+  ],
+  "lab/practice/backlog": [
+    {"url": "https://incident.io/blog/intermittent-downtime", "title": "Intermittent downtime from repeated crashes", "by": "Lawrence Jones", "year": 2022, "site": "incident.io", "kind": "story", "note": "One bad message crashed the app each time it was picked up, until somebody emptied the queue."},
+    {"url": "https://slack.engineering/scaling-slacks-job-queue/", "title": "Scaling Slack’s Job Queue", "by": "Saroj Yadav and others", "year": 2017, "kind": "story", "note": "Close to it: slow jobs filled the queue’s memory, and then nothing could be taken out."},
+    {"url": "https://builder.aws.com/content/3EuRcgkTP1MI0c7zM8W6HL3WIqA/avoiding-insurmountable-queue-backlogs", "title": "Avoiding insurmountable queue backlogs", "by": "David Yanacek", "year": 2019, "site": "Amazon Builders’ Library", "kind": "guide", "note": "The cure at Amazon: failing and stale messages go to queues of their own, so fresh ones get through."}
+  ],
+  "lab/practice/charged-twice": [
+    {"url": "https://www.twilio.com/en-us/blog/company/communications/billing-incident-post-mortem-breakdown-analysis-and-root-cause-html", "title": "Billing Incident Post-Mortem: Breakdown, Analysis and Root Cause", "year": 2013, "site": "Twilio", "kind": "story", "note": "Cards were charged again and again because the new balance could not be written down."},
+    {"url": "https://blog.github.com/news-insights/the-library/revenge-of-the-double-billing/", "title": "Revenge of the double billing", "by": "Tekkub", "year": 2009, "kind": "story", "note": "Monday’s billing ran twice, and the clean-up missed the cards that were being retried."},
+    {"url": "https://medium.com/airbnb-engineering/avoiding-double-payments-in-a-distributed-payments-system-2981f6b070bb", "title": "Avoiding double payments in a distributed payments system", "by": "Jon Chew", "year": 2019, "site": "Airbnb Engineering", "kind": "guide", "note": "The cure at Airbnb: a key for every payment, kept in the main database and never read from a copy."}
+  ],
+  "lab/practice/empty-baskets": [
+    {"url": "https://engineering.clever.com/2021/08/10/how-we-handle-multi-region-sessions-at-clever/", "title": "How we handle multi-region sessions at Clever", "by": "Nathan Leiby", "year": 2021, "site": "Clever Engineering", "kind": "story", "note": "The same fault one size up: a visitor sent to the wrong region seems to have no session."},
+    {"url": "https://miro.com/articles/engineering/a-sticky-post-mortem/", "title": "A Sticky Post Mortem", "by": "Dominic Hauton", "year": 2026, "site": "Miro", "kind": "story", "note": "Where sending people back to the same server can lead: some stuck there for hours, and extra servers no relief."},
+    {"url": "https://www.allthingsdistributed.com/2007/10/amazons_dynamo.html", "title": "Amazon’s Dynamo", "by": "Giuseppe DeCandia and others", "year": 2007, "kind": "paper", "note": "The cure at Amazon’s size: baskets live in a store of their own, open for writing even while servers fail."}
+  ],
+  "lab/practice/friday-release": [
+    {"url": "https://blog.github.com/news-insights/company-news/github-availability-report-august-2025/", "title": "GitHub Availability Report: August 2025", "by": "Jakub Oleksy", "year": 2025, "kind": "story", "note": "A column was dropped while running code still asked for it, and three weeks later it happened again."},
+    {"url": "https://www.sec.gov/files/litigation/admin/2013/34-70694.pdf", "title": "In the Matter of Knight Capital Americas LLC", "year": 2013, "site": "US Securities and Exchange Commission", "kind": "story", "note": "New code reached seven of eight servers, and the next 45 minutes cost over $460 million."},
+    {"url": "https://martinfowler.com/bliki/ParallelChange.html", "title": "Parallel Change", "by": "Danilo Sato", "year": 2014, "kind": "essay", "note": "The cure in three steps: add the new, move everyone across, then take away the old."}
+  ],
+  "lab/practice/lost-orders": [
+    {"url": "https://shopify.engineering/scaling-inventory-reservations", "title": "We replaced Redis with MySQL for inventory reservations—and it scaled", "by": "Emilie Noel", "year": 2026, "kind": "story", "note": "The same gap at Shopify: an item could be sold and never taken off the stock, as two systems had to agree."},
+    {"url": "https://gocardless.com/blog/syncing-postgres-to-elasticsearch-lessons-learned", "title": "Syncing Postgres to Elasticsearch: lessons learned", "by": "Chris Sinjakli", "year": 2019, "site": "GoCardless", "kind": "story", "note": "A server that dies between the save and the message loses the change, so a regular sweep sends it again."},
+    {"url": "https://brandur.org/job-drain", "title": "Transactionally Staged Job Drains in Postgres", "year": 2017, "kind": "guide", "note": "The cure with its code: write the job to a table in the same transaction, then drain it to the queue."}
+  ],
+  "lab/practice/slow-neighbour": [
+    {"url": "https://engineering.atspotify.com/2013/6/incident-management-at-spotify", "title": "Incident Management at Spotify", "by": "David Poblador i Garcia", "year": 2013, "kind": "story", "note": "One of Spotify’s smallest services, the one that knew who followed a playlist, held up music across Europe."},
+    {"url": "https://slack.engineering/slacks-outage-on-january-4th-2021/", "title": "Slack’s Outage on January 4th 2021", "by": "Laura Nolan", "year": 2021, "kind": "story", "note": "Threads sat waiting, so processors looked idle, and the system took servers away."},
+    {"url": "https://netflixtechblog.com/fault-tolerance-in-a-high-volume-distributed-system-91ab4faae74a", "title": "Fault Tolerance in a High Volume, Distributed System", "by": "Ben Christensen", "year": 2012, "kind": "guide", "note": "The cure at Netflix: a time limit and a separate pool of threads for each neighbour, and something to show instead."}
+  ],
+  "lab/practice/slower-every-week": [
+    {"url": "https://status.vapi.ai/incident/438296", "title": "API is degraded", "year": 2024, "site": "Vapi", "kind": "story", "note": "The new index had quietly failed to build when the old one was dropped, and the database ran flat out."},
+    {"url": "https://neon.com/blog/delayed-start-compute-operations-triggering-event", "title": "Delayed Start Compute Operations – Triggering Event", "by": "Mihai Bojin and Matt Sherman", "year": 2025, "site": "Neon", "kind": "story", "note": "Postgres picked the wrong index, and a query of a few hundred milliseconds took over 100 seconds."},
+    {"url": "https://use-the-index-luke.com/sql/partial-results/top-n-queries", "title": "Top-N queries: fetch only the first N rows", "by": "Markus Winand", "kind": "book", "note": "The cure: with an index in the right order, the database reads ten rows and stops, however big the table."}
+  ],
+  "lab/practice/vanished-edit": [
+    {"url": "https://engineering.fb.com/2008/08/20/core-infra/scaling-out/", "title": "Scaling Out", "by": "Jason Sobel", "year": 2008, "kind": "story", "note": "Facebook in 2008: for 20 seconds after you save, a cookie sends you to the main database."},
+    {"url": "https://blog.github.com/engineering/infrastructure/mitigating-replication-lag-and-reducing-read-load-with-freno/", "title": "Mitigating replication lag and reducing read load with freno", "by": "Miguel Fernández and Shlomi Noach", "year": 2017, "kind": "story", "note": "GitHub sent people to the main database for five seconds after a write, until it learned to ask how far behind the copies were."},
+    {"url": "https://shopify.engineering/read-consistency-database-replicas", "title": "Read Consistency with Database Replicas", "by": "Thomas Saunders", "year": 2021, "kind": "story", "note": "Copies that lag by different amounts, two answers Shopify turned down, and the one it chose."}
+  ],
+  "lab/blueprints/shop": [
+    {"url": "https://shopify.engineering/surviving-flashes-of-high-write-traffic-using-scriptable-load-balancers-part-i", "title": "Surviving Flashes of High-Write Traffic Using Scriptable Load Balancers (Part I)", "by": "Emil Stolarsky", "year": 2017, "kind": "story", "note": "The waiting line in front of Shopify’s checkout on sale days, and why some waited 40 minutes."},
+    {"url": "https://shopify.engineering/scaling-inventory-reservations", "title": "We replaced Redis with MySQL for inventory reservations—and it scaled", "by": "Emilie Noel", "year": 2026, "kind": "story", "note": "How Shopify keeps two buyers from being promised the same last item, with one row per unit."},
+    {"url": "https://www.allthingsdistributed.com/2007/10/amazons_dynamo.html", "title": "Amazon’s Dynamo", "by": "Giuseppe DeCandia and others", "year": 2007, "kind": "paper", "note": "The store behind Amazon’s basket, which carried more than three million checkouts in one day."}
+  ],
+  "lab/blueprints/photos": [
+    {"url": "https://engineering.fb.com/2009/04/30/core-infra/needle-in-a-haystack-efficient-storage-of-billions-of-photos/", "title": "Needle in a haystack: efficient storage of billions of photos", "by": "Peter Vajgel and others", "year": 2009, "kind": "story", "note": "At 15 billion photos, looking up each file became the slow part, so Facebook packed them together."},
+    {"url": "https://code.flickr.net/2017/01/05/a-year-without-a-byte/", "title": "A Year Without a Byte", "by": "Archie Russell", "year": 2017, "site": "Flickr", "kind": "story", "note": "Twenty-five million photos on a busy day, and a whole year without buying new storage."},
+    {"url": "https://medium.com/pinterest-engineering/sharding-pinterest-how-we-scaled-our-mysql-fleet-3f341e96ca6f", "title": "Sharding Pinterest: How we scaled our MySQL fleet", "by": "Marty Weiner", "year": 2015, "site": "Pinterest Engineering", "kind": "story", "note": "Every pin’s ID has the number of its shard written inside it, so the ID alone says where the pin lives."}
+  ],
+  "lab/blueprints/video": [
+    {"url": "https://about.netflix.com/en/news/how-netflix-works-with-isps-around-the-globe-to-deliver-a-great-viewing-experience", "title": "How Netflix Works With ISPs Around the Globe to Deliver a Great Viewing Experience", "by": "Ken Florance", "year": 2016, "site": "Netflix", "kind": "story", "note": "Each film crosses the sea once, in the quiet hours, then waits in a box inside your own provider."},
+    {"url": "https://engineering.fb.com/2021/04/05/video-engineering/how-facebook-encodes-your-videos/", "title": "How Facebook encodes your videos", "by": "Taein Kim and others", "year": 2021, "kind": "story", "note": "A third of the videos get most of the watching, so those are the ones worth squeezing hardest."},
+    {"url": "https://netflixtechblog.com/rebuilding-netflix-video-processing-pipeline-with-microservices-4e5e6310e359", "title": "Rebuilding Netflix Video Processing Pipeline with Microservices", "year": 2024, "kind": "story", "note": "One encoding system split into small services, each with one job, finished in September 2023."}
+  ],
+  "lab/blueprints/food-delivery": [
+    {"url": "https://www.infoq.com/articles/uber-eats-time-predictions/", "title": "Predicting Time to Cook, Arrive, and Deliver at Uber Eats", "by": "Zi Wang", "year": 2019, "site": "InfoQ", "kind": "story", "note": "Uber Eats stopped giving each order the nearest courier and began to match them all at once."},
+    {"url": "https://engineering.grab.com/how-we-store-millions-orders", "title": "How we store and process millions of orders daily", "by": "Xi Chen and Siliang Cao", "year": 2022, "site": "Grab", "kind": "story", "note": "Live orders in one database and old ones in another, so that history does not slow down lunch."},
+    {"url": "https://engineering.grab.com/pharos-searching-nearby-drivers-on-road-network-at-scale", "title": "Pharos - Searching Nearby Drivers on Road Network at Scale", "by": "Hao Wu and others", "year": 2020, "site": "Grab", "kind": "story", "note": "Where Grab keeps drivers who may move 20 metres a second: in memory, divided by city."}
+  ],
+  "lab/blueprints/chat-app": [
+    {"url": "https://blog.whatsapp.com/1-million-is-so-2011", "title": "1 million is so 2011", "year": 2012, "site": "WhatsApp", "kind": "story", "note": "One WhatsApp server holding over two million open connections, and the settings behind it."},
+    {"url": "https://discord.com/blog/how-discord-scaled-elixir-to-5-000-000-concurrent-users", "title": "How Discord Scaled Elixir to 5,000,000 Concurrent Users", "by": "Stanislav Vishnevskiy", "year": 2017, "kind": "story", "note": "When one group reached 30,000 people online, sending a single message could take two seconds."},
+    {"url": "https://discord.com/blog/how-discord-stores-trillions-of-messages", "title": "How Discord Stores Trillions of Messages", "by": "Bo Ingram", "year": 2023, "kind": "story", "note": "Messages kept by channel, and a move from 177 database servers to 72 while people went on talking."}
+  ],
+  "lab/blueprints/assistant": [
+    {"url": "https://www.linkedin.com/blog/engineering/generative-ai/musings-on-building-a-generative-ai-product", "title": "Musings on Building a Generative AI Product", "by": "Juan Pablo Bottaro and Karthik R.", "year": 2024, "site": "LinkedIn Engineering", "kind": "story", "note": "Four fifths of the way in one month, then four more months trying to pass 95%."},
+    {"url": "https://dropbox.tech/machine-learning/practical-blueprint-evaluating-conversational-ai-at-scale-dash", "title": "A practical blueprint for evaluating conversational AI at scale", "by": "Ranjitha Gurunath Kulkarni and others", "year": 2025, "kind": "guide", "note": "Every change to Dropbox’s assistant is judged on about 150 questions before it may be merged."},
+    {"url": "https://fin.ai/research/david-vs-goliath-are-small-llms-any-good", "title": "David vs Goliath: are small LLMs any good?", "by": "Sagar Joglekar and Ramil Yarullin", "year": 2025, "site": "Intercom", "kind": "story", "note": "Intercom taught a 14-billion-parameter model one narrow job, and it kept up with GPT-4.1."}
+  ]
+}

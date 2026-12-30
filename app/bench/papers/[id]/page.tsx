@@ -2,9 +2,12 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { SolvedDot, SolvedMeter } from "@/components/bench/Solved";
+import { AskDesk } from "@/components/desk/AskDesk";
+import { FurtherReading } from "@/components/reading/FurtherReading";
 import { DetailBody, DetailHead } from "@/components/workshop/DetailHead";
 import { getPaper, papers } from "@/lib/bench/papers";
 import { count } from "@/lib/format";
+import { readingFor } from "@/lib/reading";
 import { md } from "@/lib/workshop/view";
 
 type Props = { params: Promise<{ id: string }> };
@@ -43,6 +46,8 @@ export default async function PaperPage({ params }: Props) {
                 </li>
               ))}
             </ul>
+            <FurtherReading items={readingFor(`bench/papers/${p.id}`)} className="mt-12" />
+            <AskDesk page={`bench/papers/${p.id}`} about={p.papers.length > 1 ? "these papers" : "this paper"} className="mt-12" />
           </div>
           <div className="lg:sticky lg:top-36 lg:self-start">
             <div className="rounded-xl bg-surface p-5 sm:p-7">

@@ -1,0 +1,58 @@
+{
+  "pocket-apps/01-what-makes-a-phone-different": [
+    {"url": "https://dropbox.tech/mobile/how-we-sped-up-dropbox-android-app-startup-by-30-", "title": "How we sped up Dropbox Android app startup by 30%", "by": "Marianna Budnikova", "year": 2021, "kind": "story", "note": "Startup crept up for months unseen, because the team’s charts only showed two weeks."},
+    {"url": "https://danluu.com/slow-device/", "title": "How web bloat impacts users with slow devices", "year": 2024, "kind": "essay", "note": "A phone that runs a 3D shooter at 40 frames a second but scrolls some sites at less than one."},
+    {"url": "https://developer.android.com/guide/components/activities/process-lifecycle", "title": "Processes and app lifecycle", "kind": "docs", "note": "The four ranks Android gives a running app, and which is removed first when memory runs low."},
+    {"url": "https://developer.apple.com/videos/play/wwdc2019/423/", "title": "Optimizing App Launch", "year": 2019, "kind": "talk", "note": "iOS takes the first 100 milliseconds of a launch and leaves you about 300 to draw something."}
+  ],
+  "pocket-apps/02-layers-that-stay-apart": [
+    {"url": "https://martinfowler.com/eaaDev/uiArchs.html", "title": "GUI Architectures", "year": 2006, "kind": "essay", "note": "One small form about ice cream, built the way each school of screen design would have done it."},
+    {"url": "https://developer.android.com/topic/architecture", "title": "Guide to app architecture", "kind": "docs", "note": "Android’s own version of the layers: one owner for each kind of data, state going down and events up."},
+    {"url": "https://developer.apple.com/documentation/swiftui/managing-model-data-in-your-app", "title": "Managing model data in your app", "kind": "docs", "note": "Change a book’s title and only the views that show the title are drawn again, traced case by case."}
+  ],
+  "pocket-apps/03-talking-to-the-server": [
+    {"url": "https://slack.engineering/evolving-api-pagination-at-slack/", "title": "Evolving API Pagination at Slack", "by": "Michael Hahn", "year": 2017, "kind": "story", "note": "From no pages to page numbers to a coded cursor whose insides Slack can change at will."},
+    {"url": "https://stripe.com/blog/idempotency", "title": "Designing robust and predictable APIs with idempotency", "by": "Brandur Leach", "year": 2017, "kind": "guide", "note": "Three places a payment can fail on the way, and one key that keeps the customer from paying twice."},
+    {"url": "https://developer.apple.com/library/archive/qa/qa1941/_index.html", "title": "Handling “The network connection was lost” Errors", "year": 2017, "kind": "docs", "note": "Which failed requests iOS may quietly send again, and why a bank transfer must not be one."}
+  ],
+  "pocket-apps/04-working-without-a-signal": [
+    {"url": "https://www.inkandswitch.com/essay/local-first/", "title": "Local-first software: You own your data, in spite of the cloud", "by": "Martin Kleppmann and others", "year": 2019, "kind": "essay", "note": "Seven ideals for software that keeps your work on your own device, and how today’s tools score on each."},
+    {"url": "https://developer.android.com/topic/architecture/data-layer/offline-first", "title": "Build an offline-first app", "kind": "docs", "note": "Android’s own recipe: the screen reads only from the device, and the network’s job is to update it."},
+    {"url": "https://dropbox.tech/infrastructure/-testing-our-new-sync-engine", "title": "Testing sync at Dropbox", "by": "Isaac Goldberg", "year": 2020, "kind": "story", "note": "Tens of millions of random test runs a night, and any failure replayed exactly from one number."},
+    {"url": "https://developer.apple.com/videos/play/wwdc2023/10188/", "title": "Sync to iCloud with CKSyncEngine", "year": 2023, "kind": "talk", "note": "What Apple’s sync engine does for you, and why a change may wait until the phone is ready to send it."}
+  ],
+  "pocket-apps/05-lists-and-pictures": [
+    {"url": "https://engineering.fb.com/2015/08/06/android/the-technology-behind-preview-photos/", "title": "The technology behind preview photos", "by": "Edward Kandrot", "year": 2015, "kind": "story", "note": "A cover photo squeezed into 200 bytes, by keeping the JPEG header in the app and never sending it."},
+    {"url": "https://developer.apple.com/videos/play/wwdc2018/416/", "title": "iOS Memory Deep Dive", "year": 2018, "kind": "talk", "note": "A 590 KB picture that takes 10 MB of memory, and how to pay only for the size you show."},
+    {"url": "https://developer.android.com/develop/ui/compose/graphics/images/optimization", "title": "Optimizing bitmap images", "kind": "docs", "note": "How to decode only the pixels you draw, and why an empty border inside a picture costs memory too."}
+  ],
+  "pocket-apps/06-battery-and-background-work": [
+    {"url": "https://hpbn.co/optimizing-for-mobile-networks/", "title": "Optimizing for Mobile Networks", "by": "Ilya Grigorik", "year": 2013, "site": "High Performance Browser Networking", "kind": "book", "note": "One app asking the server once a minute costs about 3% of the battery an hour, worked out in joules."},
+    {"url": "https://developer.apple.com/videos/play/wwdc2022/10083/", "title": "Power down: Improve battery consumption", "year": 2022, "kind": "talk", "note": "A scrolling caption that kept the whole screen at 60 frames a second, and the power saved by slowing it."},
+    {"url": "https://developer.android.com/topic/performance/power/power-details", "title": "Power management resource limits", "kind": "docs", "note": "How long a job may run: 20 minutes an hour in an app in use, 10 minutes a day in one hardly opened."}
+  ],
+  "pocket-apps/07-notifications-worth-reading": [
+    {"url": "https://slack.engineering/tracing-notifications/", "title": "Tracing Notifications", "by": "Suman Karumuri and George Luong", "year": 2023, "kind": "story", "note": "The flowchart that decides whether to buzz you, and how each notification became its own trace."},
+    {"url": "https://engineering.fb.com/2022/10/31/ml-applications/instagram-notification-management-machine-learning/", "title": "Improving Instagram notification management with machine learning and causal inference", "by": "Nailong Zhang", "year": 2022, "kind": "story", "note": "Half the digests were dropped at random, to find the people who would have opened the app anyway."},
+    {"url": "https://firebase.google.com/docs/cloud-messaging/scale-fcm", "title": "Best practices when sending FCM messages at scale", "site": "Firebase", "kind": "docs", "note": "Traffic at Google’s push service more than doubles as each hour starts, so send a few minutes later."},
+    {"url": "https://developer.apple.com/documentation/usernotifications/handling-notification-responses-from-apns", "title": "Handling notification responses from APNs", "kind": "docs", "note": "Every answer Apple’s push service can give, and which ones mean you must stop sending."}
+  ],
+  "pocket-apps/08-shipping-without-regret": [
+    {"url": "https://engineering.atspotify.com/2025/4/how-we-release-the-spotify-app-part-1", "title": "A Behind-the-Scenes Look at How We Release the Spotify App (Part 1)", "by": "Jacob Vesterlund", "year": 2025, "kind": "story", "note": "One version followed day by day, from a Friday morning to 1% of users and then everyone."},
+    {"url": "https://martinfowler.com/articles/feature-toggles.html", "title": "Feature Toggles (aka Feature Flags)", "by": "Pete Hodgson", "year": 2017, "kind": "guide", "note": "Four kinds of switch, how long each should live, and a plan for taking them out again."},
+    {"url": "https://developer.android.com/training/data-storage/room/migrating-db-versions", "title": "Migrate your Room database", "kind": "docs", "note": "How to keep every old database shape on file, so an update can be tested from each of them."},
+    {"url": "https://developer.apple.com/help/app-store-connect/update-your-app/release-a-version-update-in-phases/", "title": "Release a version update in phases", "kind": "docs", "note": "1% of users on the first day and all of them on the seventh, with up to 30 days of pauses in between."}
+  ],
+  "pocket-apps/09-a-field-survey-app": [
+    {"url": "https://dropbox.tech/mobile/making-camera-uploads-for-android-faster-and-more-reliable", "title": "Making camera uploads for Android faster and more reliable", "by": "Sarah Tappon and Andrew Haigh", "year": 2022, "kind": "story", "note": "Old and new code hashed the same photos side by side, and the old one turned out to be wrong."},
+    {"url": "https://ciechanow.ski/gps/", "title": "GPS", "year": 2022, "site": "Bartosz Ciechanowski", "kind": "demo", "note": "Drag a small figure between landmarks until three circles, then satellites, pin down where it is."},
+    {"url": "https://developer.apple.com/videos/play/wwdc2023/10006/", "title": "Build robust and resumable file transfers", "year": 2023, "kind": "talk", "note": "After a dropped connection the phone asks the server how many bytes arrived, and sends only the rest."},
+    {"url": "https://docs.gbif.org/sensitive-species-best-practices/en/", "title": "Current Best Practices for Generalizing Sensitive Species Occurrence Data", "by": "Arthur D. Chapman", "year": 2020, "site": "GBIF", "kind": "guide", "note": "A table of questions that decides whether a rare plant’s position is shown to 10 km, 1 km or not at all."}
+  ],
+  "pocket-apps/10-a-walking-tour-app": [
+    {"url": "https://www.uber.com/blog/rethinking-gps/", "title": "Rethinking GPS: Engineering Next-Gen Location at Uber", "by": "Andrew Irish and others", "year": 2018, "kind": "story", "note": "City GPS can be 50 metres out, so Uber works out where you are from the satellites the buildings hide."},
+    {"url": "https://developer.apple.com/documentation/corelocation/monitoring-the-user-s-proximity-to-geographic-regions", "title": "Monitoring the user’s proximity to geographic regions", "kind": "docs", "note": "An iPhone app may watch only 20 places at once, and the system tries to start it when one is reached."},
+    {"url": "https://developer.android.com/media/optimize/audio-focus", "title": "Manage audio focus", "kind": "docs", "note": "Music is turned down under a spoken prompt but speech is not, because the listener would miss some of it."},
+    {"url": "https://www.microsoft.com/en-us/research/publication/hidden-markov-map-matching-noise-sparseness/", "title": "Hidden Markov Map Matching Through Noise and Sparseness", "by": "Paul Newson and John Krumm", "year": 2009, "site": "Microsoft Research", "kind": "paper", "note": "Why the nearest road is often the wrong one, and how to pick the likeliest whole route instead."}
+  ]
+}

@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 
 const STEPS = [
   { n: "01", title: "Make a free account", body: "Use Google or an email address. Making one costs nothing." },
-  { n: "02", title: "Pay once through Razorpay", body: `${PLAN.price}, by UPI, card or netbanking. Nothing renews.` },
+  { n: "02", title: "Pay once through Dodo Payments", body: `${PLAN.price}, by UPI, card or netbanking. Nothing renews.` },
   { n: "03", title: "Everything opens", body: "All six books and all four rooms, on every device you sign in from." },
 ];
 
