@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useState } from "react";
+import { ArrowRight, CheckIcon } from "@/components/icons";
 import { useAuth } from "@/lib/auth";
 import { pay } from "@/lib/billing";
 import { PLAN } from "@/lib/site";
@@ -14,9 +15,10 @@ export function PayButton() {
 
   if (!signedIn) {
     return (
-      <div className="flex flex-wrap items-center gap-x-5 gap-y-3">
-        <Link href="/signup/" className="btn-ink">
+      <div className="plan-actions">
+        <Link href="/signup/" className="btn-ink w-full">
           Create an account to buy
+          <ArrowRight />
         </Link>
         <Link href="/login/" className="link">
           I have an account
@@ -27,7 +29,10 @@ export function PayButton() {
 
   if (account?.isPaid) {
     return (
-      <p className="text-lg" role="status">
+      <p className="plan-paid" role="status">
+        <span className="plan-check" aria-hidden="true">
+          <CheckIcon width={14} height={14} />
+        </span>
         You have the plan. Everything is open.
       </p>
     );
@@ -47,12 +52,13 @@ export function PayButton() {
 
   return (
     <div>
-      <button type="button" onClick={() => void buy()} disabled={busy} className="btn-ink disabled:pointer-events-none disabled:opacity-45">
+      <button type="button" onClick={() => void buy()} disabled={busy} className="btn-ink w-full disabled:pointer-events-none disabled:opacity-45">
         {busy ? "Opening Razorpay…" : `Pay ${PLAN.price}`}
+        {!busy && <ArrowRight />}
       </button>
-      <p className="mt-3 text-[0.9375rem] text-fg-subtle">Paid through Razorpay, by UPI, card or netbanking. Your payment details go to Razorpay and not to this site.</p>
+      <p className="plan-note">Paid through Razorpay, by UPI, card or netbanking. Your payment details go to Razorpay and not to this site.</p>
       {error && (
-        <p className="mt-3 text-bad" role="alert">
+        <p className="auth-error mt-3" role="alert">
           {error}
         </p>
       )}

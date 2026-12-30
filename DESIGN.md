@@ -266,6 +266,11 @@ practice notes as a ribbon list, drop cap, the page-turn link to the next chapte
 AUTH (sign in, create an account, callback): the heading, three account notes and a shelf of
 six cloth spines on the left; the form on a hairline-ruled leaf with a cobalt cloth tab on the
 right. Sign in and create an account share the same frame and only swap their words and fields.
+Neither page scrolls vertically: the frame fits the viewport at every size, dropping the notes,
+shelf and lead as space runs short.
+PLAN (and the locked-page paywall): three numbered steps on the left; the plan on a hairline leaf
+with a cobalt tab, the price in spine lettering, every included room on a ruled row with a cloth
+check, and a wide ink button to buy.
 ```
 
 ## Genericness test

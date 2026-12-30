@@ -74,15 +74,15 @@ export function AuthForm({ mode }: { mode: "login" | "signup" }) {
         <span className="auth-sent-mark" aria-hidden="true">
           <CheckIcon width={20} height={20} />
         </span>
-        <h2 className="head mt-5 text-2xl">Check your email</h2>
-        <p className="mt-3 text-[1.0625rem] leading-relaxed text-fg-muted">
+        <h2 className="head auth-form-title mt-4">Check your email</h2>
+        <p className="auth-form-sub">
           We sent a link to <span className="font-semibold text-fg">{sentTo}</span>. Open it to finish making your account. If an account with this address already exists, no email is sent:{" "}
           <Link href="/login/" className="link text-fg">
             sign in
           </Link>{" "}
           instead.
         </p>
-        <Link href="/login/" className="btn mt-7 w-full">
+        <Link href="/login/" className="btn mt-5 w-full">
           Back to sign in
         </Link>
       </div>
@@ -91,37 +91,35 @@ export function AuthForm({ mode }: { mode: "login" | "signup" }) {
 
   return (
     <div>
-      <h2 className="head text-xl">{signup ? "Start your account" : "Welcome back"}</h2>
-      <p className="mt-1.5 text-[0.9375rem] text-fg-muted">
-        {signup ? "Free to make. Use Google or an email address." : "Use Google, or the email address you signed up with."}
-      </p>
-      <a href={`${API_URL}/auth/google`} className="btn auth-google mt-6 w-full">
+      <h2 className="head auth-form-title">{signup ? "Start your account" : "Welcome back"}</h2>
+      <p className="auth-form-sub">{signup ? "Free to make. Use Google or an email address." : "Use Google, or the email address you signed up with."}</p>
+      <a href={`${API_URL}/auth/google`} className="btn auth-google w-full">
         <GoogleMark />
         Continue with Google
       </a>
       <p className="auth-divider" aria-hidden="true">
         or with your email
       </p>
-      <form onSubmit={submit} className="space-y-4">
+      <form onSubmit={submit} className="auth-fields">
         {signup && (
-          <div>
+          <div className="auth-field">
             <label htmlFor={nameId} className="auth-label">
               Name <span className="font-normal text-fg-subtle">(optional)</span>
             </label>
-            <input id={nameId} value={name} onChange={(e) => setName(e.target.value)} autoComplete="name" maxLength={80} className="field mt-2 h-12 w-full px-4" />
+            <input id={nameId} value={name} onChange={(e) => setName(e.target.value)} autoComplete="name" maxLength={80} className="field auth-input" />
           </div>
         )}
-        <div>
+        <div className="auth-field">
           <label htmlFor={emailId} className="auth-label">
             Email address
           </label>
-          <input id={emailId} type="email" required value={email} onChange={(e) => setEmail(e.target.value)} autoComplete="email" spellCheck={false} className="field mt-2 h-12 w-full px-4" />
+          <input id={emailId} type="email" required value={email} onChange={(e) => setEmail(e.target.value)} autoComplete="email" spellCheck={false} className="field auth-input" />
         </div>
-        <div>
+        <div className="auth-field">
           <label htmlFor={passwordId} className="auth-label">
             Password
           </label>
-          <div className="relative mt-2">
+          <div className="auth-pw-wrap">
             <input
               id={passwordId}
               type={showPassword ? "text" : "password"}
@@ -132,7 +130,7 @@ export function AuthForm({ mode }: { mode: "login" | "signup" }) {
               onChange={(e) => setPassword(e.target.value)}
               autoComplete={signup ? "new-password" : "current-password"}
               aria-describedby={signup ? hintId : undefined}
-              className="field h-12 w-full pl-4 pr-12"
+              className="field auth-input auth-pw"
             />
             <button
               type="button"
@@ -145,7 +143,7 @@ export function AuthForm({ mode }: { mode: "login" | "signup" }) {
             </button>
           </div>
           {signup && (
-            <p id={hintId} className="mt-1.5 text-[0.9375rem] text-fg-subtle">
+            <p id={hintId} className="auth-hint">
               At least 8 characters.
             </p>
           )}
