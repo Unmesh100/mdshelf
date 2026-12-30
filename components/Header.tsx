@@ -4,7 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useCallback, useEffect, useState } from "react";
 import type { NavBook } from "@/lib/content";
-import { bookStyle, OPEN_MENU_EVENT } from "@/lib/format";
+import { OPEN_MENU_EVENT } from "@/lib/format";
 import { ROOMS } from "@/lib/rooms";
 import { REPO, SITE, SPONSOR } from "@/lib/site";
 import { usePresence } from "@/lib/use-presence";
@@ -19,8 +19,6 @@ import { ThemeToggle } from "./ThemeToggle";
 export function Header({ nav }: { nav: NavBook[] }) {
   const pathname = usePathname();
   const place = pathname.split("/")[1];
-  // The leaning book in the mark is bound in the cloth of the book you are reading.
-  const cloth = nav.find((b) => b.slug === place)?.accent ?? "#2443d6";
   const [menuOpen, setMenuOpen] = useState(false);
   const closeMenu = useCallback(() => setMenuOpen(false), []);
   // The header stays above the open menu, so its Menu button also closes it.
@@ -34,14 +32,14 @@ export function Header({ nav }: { nav: NavBook[] }) {
 
   return (
     <>
-      <header style={{ viewTransitionName: "site-header" }} className={`site-header sticky top-0 h-[var(--header-h)] border-b border-line ${mounted ? "z-[75]" : "z-40"}`}>
+      <header style={{ viewTransitionName: "site-header" }} className="site-header sticky top-0 z-[75] h-[var(--header-h)] border-b border-line">
         <div className="flex h-full items-center gap-3 px-[var(--gutter)] sm:gap-8">
           <Link
             href="/"
             className="mark -my-3 flex items-center gap-1.5 py-3 sm:gap-2"
             aria-label={`${SITE.name}, home`}
           >
-            <Mark cloth={cloth} />
+            <Mark />
             <span className="mark-word text-[1.25rem] font-[640] leading-none tracking-[-0.045em] sm:text-[1.3125rem]">{SITE.name}</span>
           </Link>
           <nav aria-label="Main" className="hidden h-full lg:block">
@@ -99,12 +97,13 @@ export function Header({ nav }: { nav: NavBook[] }) {
 }
 
 /**
- * The mark: two books standing on a shelf and a third leaning on them. Under the pointer
- * the leaning book stands up beside the others; let go and it falls back.
+ * The mark: two books standing on a shelf and a third leaning on them, always in cobalt
+ * so the header stays the same on every page. Under the pointer the leaning book stands
+ * up beside the others; let go and it falls back.
  */
-function Mark({ cloth }: { cloth: string }) {
+function Mark() {
   return (
-    <svg viewBox="2 4 29 24" className="mark-glyph h-6 w-auto overflow-visible sm:h-[1.75rem]" style={bookStyle(cloth)} aria-hidden>
+    <svg viewBox="2 4 29 24" className="mark-glyph h-6 w-auto overflow-visible sm:h-[1.75rem]" aria-hidden>
       <rect className="mark-book" x="4" y="7" width="6" height="18" />
       <rect className="mark-band" x="4" y="9.5" width="6" height="1" />
       <rect className="mark-book mark-book-2" x="11.5" y="8" width="6" height="17" />

@@ -63,6 +63,12 @@ export const ShrinkIcon = (p: IconProps) => (
 export const CheckIcon = (p: IconProps) => (
   <svg {...base(p)}><path d="m5 12.500 4.500 4.500L19 7.500" /></svg>
 );
+export const EyeIcon = (p: IconProps) => (
+  <svg {...base(p)}><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12Z" /><circle cx="12" cy="12" r="3" /></svg>
+);
+export const EyeOffIcon = (p: IconProps) => (
+  <svg {...base(p)}><path d="m3 3 18 18M10.6 5.7A9.9 9.9 0 0 1 12 5.5c6 0 9.5 6.5 9.5 6.5a17.300 17.300 0 0 1-2.700 3.5M6.3 7.4A17.700 17.700 0 0 0 2.500 12S6 18.500 12 18.500a9.600 9.600 0 0 0 4.400-1.100M9.900 9.900a3 3 0 0 0 4.200 4.200" /></svg>
+);
 export const PrintIcon = (p: IconProps) => (
   <svg {...base(p)}><path d="M7 9V4h10v5M7 17H4V9h16v8h-3M7 14h10v6H7z" /></svg>
 );
