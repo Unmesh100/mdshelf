@@ -36,15 +36,16 @@ export function AuthCallback() {
 
   if (!error) {
     return (
-      <p className="text-lg text-fg-muted" role="status">
-        Signing you in…
-      </p>
+      <div role="status">
+        <p className="text-lg text-fg-muted">Signing you in…</p>
+        <span className="auth-progress" aria-hidden="true" />
+      </div>
     );
   }
   return (
     <div role="alert">
-      <p className="text-lg">{error}</p>
-      <Link href="/login/" className="btn-ink mt-6">
+      <p className="auth-error">{error}</p>
+      <Link href="/login/" className="btn-ink mt-6 w-full">
         Back to sign in
       </Link>
     </div>

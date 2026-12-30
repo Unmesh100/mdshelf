@@ -97,7 +97,7 @@ site. Each upright spine carries one band (the line stamped across a real cloth 
 the leaning book is set at 20° in marigold on the favicon. The favicon sits on an ink tile so
 it reads on light and dark tabs alike; at 16 px the bands become a soft tick, and the lean,
 the thing that identifies it, survives. In the header the tile goes, the books take the ink
-of the page and the leaning book takes the cloth of the book you are reading.
+of the page and the leaning book keeps its cobalt cloth on every page.
 
 Files: `app/icon.svg` (the source), `app/favicon.ico` (16, 32 and 48), `app/apple-icon.png`
 (180, full-bleed tile).
@@ -134,8 +134,8 @@ Files: `app/icon.svg` (the source), `app/favicon.ico` (16, 32 and 48), `app/appl
   `linear()`, with a cubic fallback.
 - Micro-interactions (each on a transform, each with a focus equivalent):
   - *Mark*: the leaning book swings upright beside the others and falls back; the wordmark
-    widens a little on Archivo's width axis. The leaning book is bound in the cloth of the
-    book you are in (cobalt elsewhere).
+    widens a little on Archivo's width axis. The leaning book stays bound in cobalt
+    everywhere, so the header is the same on every page.
   - *Menu*: three lines fold into a cross. *Lamp switch*: the moon sets as the sun rises.
     *Speaker*: its waves draw out when sound is on, a cross replaces them when off.
   - *Contents rows*: the chapter number slides up and away and an arrow takes its place.
@@ -197,8 +197,9 @@ never under reduced motion, never on a return. Section titles further down a pag
 from the left as they come into view (`components/Reveals.tsx`); only titles that start out
 of sight wait, so nothing on screen ever blinks out.
 
-The header is frosted: the page scrolls under it, softly blurred. A fine paper grain lies
-over every page, still, at 5% (7% inverted in dark).
+The header is solid paper, the same at every scroll position and on every page; the page
+passes beneath it without showing through. A fine paper grain lies over every page, still,
+at 5% (7% inverted in dark).
 
 ## Panels and editors
 
@@ -262,6 +263,9 @@ leaders and a sticky summary.
 CHAPTER: cloth rail with the contents, chapter opener (number in the cloth, title, meta),
 practice notes as a ribbon list, drop cap, the page-turn link to the next chapter.
 404: a gap on the shelf where the book should be, one book leaning into it.
+AUTH (sign in, create an account, callback): the heading, three account notes and a shelf of
+six cloth spines on the left; the form on a hairline-ruled leaf with a cobalt cloth tab on the
+right. Sign in and create an account share the same frame and only swap their words and fields.
 ```
 
 ## Genericness test
