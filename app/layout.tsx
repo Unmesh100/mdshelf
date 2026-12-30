@@ -2,6 +2,8 @@ import type { Metadata, Viewport } from "next";
 import { Archivo, Geist_Mono, Literata } from "next/font/google";
 import { Header } from "@/components/Header";
 import { SmoothScroll } from "@/components/SmoothScroll";
+import { PaidGate } from "@/components/billing/PaidGate";
+import { ACCOUNT_KEYS, OPEN_PATHS } from "@/lib/access";
 import { getNavigation } from "@/lib/content";
 import { SITE } from "@/lib/site";
 import { Reveals } from "@/components/Reveals";
@@ -44,8 +46,11 @@ export const viewport: Viewport = {
   ],
 };
 
+// Decides before paint whether this page is shown or the plan is (see components/billing/PaidGate.tsx), so neither flashes by.
+const accessScript = `(function(){var d=document.documentElement,ok=${OPEN_PATHS}.test(location.pathname);try{if(!ok){var a=JSON.parse(localStorage.getItem('${ACCOUNT_KEYS.account}')||'null');ok=!!(localStorage.getItem('${ACCOUNT_KEYS.tokens}')&&a&&a.isPaid===true)}}catch(e){}d.dataset.access=ok?'open':'locked'})();`;
+
 // Runs before paint so the saved / system theme is applied without a flash.
-const themeScript = `(function(){try{var t=localStorage.getItem('theme');if(t!=='light'&&t!=='dark'){t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}document.documentElement.dataset.theme=t;document.documentElement.dataset.audio=localStorage.getItem('sound')==='off'?'off':'on';if(location.pathname==='/'&&!sessionStorage.getItem('opened')&&!matchMedia('(prefers-reduced-motion: reduce)').matches){var r=document.documentElement;r.dataset.intro='';sessionStorage.setItem('opened','1');setTimeout(function(){delete r.dataset.intro},2600)}}catch(e){}})()`;
+const themeScript = `${accessScript}(function(){try{var t=localStorage.getItem('theme');if(t!=='light'&&t!=='dark'){t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}document.documentElement.dataset.theme=t;document.documentElement.dataset.audio=localStorage.getItem('sound')==='off'?'off':'on';if(location.pathname==='/'&&!sessionStorage.getItem('opened')&&!matchMedia('(prefers-reduced-motion: reduce)').matches){var r=document.documentElement;r.dataset.intro='';sessionStorage.setItem('opened','1');setTimeout(function(){delete r.dataset.intro},2600)}}catch(e){}})()`;
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   const nav = getNavigation();
@@ -72,7 +77,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           Skip to content
         </a>
         <Header nav={nav} />
-        {children}
+        <PaidGate>{children}</PaidGate>
       </body>
     </html>
   );

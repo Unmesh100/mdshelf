@@ -1,6 +1,6 @@
 # mdshelf
 
-Six original books for software engineers, with lessons that move, a board where you draw systems, a workshop where you write and run code, and a bench where you build machine learning from its parts. Free, open source, and all in one website.
+Six original books for software engineers, with lessons that move, a board where you draw systems, a workshop where you write and run code, and a bench where you build machine learning from its parts. Open source, and all in one website.
 
 - **Read.** 67 in-depth chapters, each 100 minutes or more to read, on coding problems, system design, object-oriented design, machine learning, generative AI and mobile apps. They hold more than 1,100 drawn figures, and the code in them has been run and tested.
 - **Watch.** 42 interactive lessons in the Lab, where a diagram of a real system changes one step at a time, with 23 exercises, 6 blueprints and 12 cheatsheets.
@@ -149,7 +149,7 @@ The puzzles: Spread the Load (easy), Short Links (easy), File Drop (easy), Chat 
 
 ## The Workshop
 
-Write code and run it, without installing anything or signing up. Python runs through Pyodide, SQL through SQLite compiled to WebAssembly, and JavaScript in a worker, all inside your browser tab.
+Write code and run it, without installing anything. Python runs through Pyodide, SQL through SQLite compiled to WebAssembly, and JavaScript in a worker, all inside your browser tab.
 
 | Page | What it is |
 | --- | --- |
@@ -191,6 +191,14 @@ The data labs use these tables, which keep their own licences:
 
 Each lab's page says what was changed.
 
+## Accounts and the plan
+
+On the hosted site the books and rooms are for readers with the plan: ₹150, paid once through Razorpay, with nothing to renew. `/pricing/` describes it. The home page, signing in and `/me/` are open to everyone, and making an account is free. Progress, code and notes stay in your browser whether or not you sign in.
+
+`/login/` and `/signup/` take an email address and a password, or Google. An account holds who you are and whether you have the plan, and nothing else. Signing in and paying are handled by a small separate account service, built on Bun, Supabase Auth, Prisma and Razorpay. It is kept in its own repository and is not part of this one. The website reaches it at `NEXT_PUBLIC_API_URL`, which is `http://localhost:4000` unless you set it when building (see `.env.example`). Without the service the site still builds and the open pages work; signing in and paying do not.
+
+The lock is kept by the browser (`lib/access.ts` lists the open pages, `components/billing/PaidGate.tsx` does the hiding). The source, including every chapter, remains here under the MIT licence.
+
 ## The site
 
 - A shelf of six cloth-coloured books on the home page, each as thick as it is long to read
@@ -225,6 +233,8 @@ npm start        # serve out/
 | `public/workshop/` | The workers that run Python, JavaScript and SQL. |
 | `public/bench/` | The data labs' tables and scoring, and the rules of the arena. |
 | `lib/site.ts` | Site name, home page copy, repository and sponsor links. |
+| `lib/auth.ts`, `components/auth/` | The website's side of accounts: the sign-in pages and the signed-in state. |
+| `lib/billing.ts`, `lib/access.ts`, `components/billing/` | The website's side of the plan: Razorpay's checkout, the list of open pages, and the lock. |
 | `lib/content.ts`, `lib/markdown.ts` | Read the chapters and turn them into pages. |
 | `app/`, `components/` | Pages and interface. |
 | `scripts/` | Run before `dev` and `build`: recolour the figures for the light and dark pages, copy them to `public/content/`, and list the Workshop's content files. The `bench-*.py` scripts are run by hand when the Bench changes. |
@@ -260,7 +270,7 @@ Corrections, new chapters, puzzles and problems are welcome. Text, code and figu
 
 ## Sponsor
 
-mdshelf is free and open source, with no ads and no tracking. If it helps you, you can [sponsor it on GitHub](https://github.com/sponsors/Unmesh100).
+mdshelf is open source, with no ads and no tracking. If it helps you, you can [sponsor it on GitHub](https://github.com/sponsors/Unmesh100).
 
 ## License
 

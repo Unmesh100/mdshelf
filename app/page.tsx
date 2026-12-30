@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { PLAN } from "@/lib/site";
 import type { ReactNode } from "react";
 import { BoardPreview } from "@/components/board/BoardPreview";
 import { CoverArt } from "@/components/CoverArt";
@@ -100,7 +101,11 @@ export default function HomePage() {
               </span>
             </h1>
             <p className="lead col-span-12 max-w-[34rem] lg:col-span-4">
-              {chapters} long chapters with tested code and drawn figures, and four rooms to practise what they teach. Free to read, and open source.
+              {chapters} long chapters with tested code and drawn figures, and four rooms to practise what they teach.{" "}
+              <Link href="/pricing/" className="link text-fg">
+                {PLAN.price}, {PLAN.terms}
+              </Link>
+              , for all of it.
             </p>
           </div>
           <Shelf

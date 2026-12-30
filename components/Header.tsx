@@ -8,6 +8,7 @@ import { bookStyle, OPEN_MENU_EVENT } from "@/lib/format";
 import { ROOMS } from "@/lib/rooms";
 import { REPO, SITE, SPONSOR } from "@/lib/site";
 import { usePresence } from "@/lib/use-presence";
+import { AccountButton } from "./auth/AccountButton";
 import { GitHubMark } from "./GitHubMark";
 import { MENU_EXIT_MS, MenuOverlay } from "./MenuOverlay";
 import { Search } from "./Search";
@@ -71,6 +72,7 @@ export function Header({ nav }: { nav: NavBook[] }) {
             </a>
             <SoundToggle />
             <ThemeToggle />
+            <AccountButton />
             <button
               type="button"
               data-sound="fold"

@@ -7,6 +7,7 @@ import type { NavBook } from "@/lib/content";
 import { bookStyle, type BookStyle, count, hours } from "@/lib/format";
 import { ROOMS } from "@/lib/rooms";
 import { REPO, SPONSOR } from "@/lib/site";
+import { AccountLinks } from "./auth/AccountButton";
 
 /** Matches the closing animation of `.menu-panel` in globals.css. */
 export const MENU_EXIT_MS = 140;
@@ -106,6 +107,12 @@ export function MenuOverlay({
                 Your progress
               </Link>
             </li>
+            <li>
+              <Link href="/pricing/" onClick={onClose} className="link">
+                The plan
+              </Link>
+            </li>
+            <AccountLinks onNavigate={onClose} />
             <li>
               <a href={REPO.url} target="_blank" rel="noopener noreferrer" className="link">
                 GitHub

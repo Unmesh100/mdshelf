@@ -28,7 +28,7 @@ export default function DataLabsPage() {
             </li>
           ))}
         </ul>
-        <p className="mt-8 max-w-[42rem] text-fg-muted">There is no public leaderboard, because this site has no server and keeps no accounts. Your scores stay in this browser. The medals mark what a simple, a careful and a good solution reach.</p>
+        <p className="mt-8 max-w-[42rem] text-fg-muted">There is no public leaderboard, because scores are never sent anywhere. Your scores stay in this browser. The medals mark what a simple, a careful and a good solution reach.</p>
       </section>
     </>
   );

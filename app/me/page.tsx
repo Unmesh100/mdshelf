@@ -15,7 +15,7 @@ import { quizzes } from "@/lib/workshop/quizzes";
 
 export const metadata: Metadata = {
   title: "Your progress",
-  description: "Your streak, badges, paths, plans, notes and settings, kept in this browser. Export or import them, and set up the optional AI helper.",
+  description: "Your streak, badges, paths, plans, notes and settings, kept in this browser. Export or import them, set up the optional AI helper, and see your optional account.",
 };
 
 export default function Me() {
@@ -40,7 +40,7 @@ export default function Me() {
   return (
     <>
       <PageHead title="Your progress">
-        Everything here is saved in this browser and nowhere else. There is no account to make.
+        Your progress is saved in this browser and nowhere else. Your account says who you are and whether you have the plan.
       </PageHead>
       <MePage totals={totals} paths={[...allPaths(), ...plans()]} />
     </>

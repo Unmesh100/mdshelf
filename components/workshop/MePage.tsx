@@ -5,6 +5,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { loadSettings, MODELS, saveSettings, type ModelId } from "@/lib/workshop/ai";
 import type { Path } from "@/lib/workshop/paths";
 import { exportAll, importAll, streak, today, useWorkshop, type WorkshopProgress } from "@/lib/workshop/progress";
+import { AccountPanel } from "@/components/auth/AccountPanel";
 import { CheckIcon } from "@/components/icons";
 import { SplitSection, SplitSections } from "@/components/SplitSection";
 import { count } from "@/lib/format";
@@ -151,6 +152,10 @@ export function MePage({ totals, paths }: { totals: MeTotals; paths: Path[] }) {
 
   return (
     <SplitSections>
+      <SplitSection id="account" title="Your account" about="Who you are and whether you have the plan. Your progress below is not part of it: that stays in this browser.">
+        <AccountPanel />
+      </SplitSection>
+
       <SplitSection
         id="so-far"
         title="So far"
@@ -278,7 +283,7 @@ export function MePage({ totals, paths }: { totals: MeTotals; paths: Path[] }) {
         </fieldset>
       </SplitSection>
 
-      <SplitSection id="data" title="Your data" about="Everything lives in this browser only: there are no accounts. Export it to move to another browser or to keep a copy. The AI key is never included.">
+      <SplitSection id="data" title="Your data" about="Your progress lives in this browser only, whether or not you are signed in. Export it to move to another browser or to keep a copy. The AI key is never included.">
         <div className="flex flex-wrap gap-3">
           <Btn tone="ink" onClick={download}>
             Export progress

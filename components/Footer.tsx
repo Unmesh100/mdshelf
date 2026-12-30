@@ -11,7 +11,7 @@ export function Footer() {
         <div className="col-span-12 sm:col-span-7 lg:col-span-4 lg:col-start-7">
           <h2 className="text-[0.9375rem] font-semibold">Colophon</h2>
           <p className="mt-3 font-read text-[1.0625rem] leading-relaxed text-fg-muted">
-            Six books and four rooms for people who build software. Set in Archivo, with Literata for reading and Geist Mono for code. Bound in cobalt, teal, vermilion, burgundy, lavender and marigold cloth. Free and open source, under the MIT licence.
+            Six books and four rooms for people who build software. Set in Archivo, with Literata for reading and Geist Mono for code. Bound in cobalt, teal, vermilion, burgundy, lavender and marigold cloth. The source is open, under the MIT licence.
           </p>
           <p className="mt-4 text-[0.9375rem] text-fg-muted">
             <a href="https://www.netlify.com/" target="_blank" rel="noopener" className="link inline-block bg-origin-content py-1">
@@ -24,6 +24,11 @@ export function Footer() {
           <li>
             <Link href="/me/" className="link inline-block bg-origin-content py-1">
               Your progress
+            </Link>
+          </li>
+          <li>
+            <Link href="/pricing/" className="link inline-block bg-origin-content py-1">
+              The plan
             </Link>
           </li>
           <li>
