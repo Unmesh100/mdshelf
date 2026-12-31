@@ -1,7 +1,7 @@
 /** Site name and home page copy. */
 export const SITE = {
   name: "mdshelf",
-  url: "https://mdshelf.netlify.app",
+  url: "https://mdshelf.unmesh100.in",
   tagline: "Books and Practice for Software Engineers",
   description:
     "Six books on coding, system design, objects, machine learning, generative AI and mobile apps, and four rooms in your browser to practise what they teach. One price, paid once.",
